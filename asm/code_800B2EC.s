@@ -5481,7 +5481,6 @@ _0800DB28:
 	pop {r0}
 	bx r0
 
-
 	thumb_func_start sub_800DB2C
 sub_800DB2C: @ 0x0800DB2C
 	strb r1, [r0]
