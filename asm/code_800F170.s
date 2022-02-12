@@ -32532,7 +32532,7 @@ _08022552:
 	cmp r4, #0xef
 	bls _08022560
 	adds r0, r7, #0
-	bl sub_809BCF0
+	bl method_0809BCF0__7Chicken
 _08022560:
 	ldr r0, _08022670 @ =0x0000012B
 	cmp r5, r0
@@ -32770,7 +32770,7 @@ _08022706:
 	movs r6, #1
 _08022734:
 	adds r0, r7, #0
-	bl sub_809BCAC
+	bl GetGrowthStage__7Chicken
 	adds r5, r0, #0
 	adds r0, r7, #0
 	bl sub_809B50C
@@ -32933,7 +32933,7 @@ _08022868:
 	str r0, [sp, #0x60]
 	add r1, sp, #0x60
 	adds r0, r7, #0
-	bl sub_809BD20
+	bl method_0809BD20__7ChickenPC15UnkBarnAnimal2C
 	mov r0, sb
 	bl sub_8022950
 	adds r1, r0, #0
@@ -32996,7 +32996,7 @@ _080228E0:
 	movs r6, #1
 	rsbs r6, r6, #0
 	ldr r0, [r4, #0x34]
-	bl sub_809BCAC
+	bl GetGrowthStage__7Chicken
 	movs r1, #0
 	cmp r0, #0
 	beq _0802290E
@@ -33073,7 +33073,7 @@ sub_8022980: @ 0x08022980
 	adds r4, r1, #0
 	ldr r5, _080229A0 @ =0x080F0A68
 	ldr r0, [r0, #0x34]
-	bl sub_809BCAC
+	bl GetGrowthStage__7Chicken
 	lsls r1, r0, #2
 	adds r1, r1, r0
 	adds r1, r1, r4
@@ -46173,7 +46173,7 @@ _0802A714:
 	lsls r2, r2, #3
 	adds r0, r0, r2
 	bl sub_800C894
-	bl sub_809BCAC
+	bl GetGrowthStage__7Chicken
 	adds r4, r0, #0
 	cmp r4, #0
 	bne _0802A75C
@@ -55661,7 +55661,7 @@ _0802F7CE:
 	ldr r4, [r0]
 _0802F7D2:
 	ldr r0, [sp, #0xf8]
-	bl sub_809BCAC
+	bl GetGrowthStage__7Chicken
 	movs r1, #0xa5
 	cmp r0, #1
 	bne _0802F7E0
@@ -96604,7 +96604,7 @@ _080447F4:
 	bne _0804480E
 	b _08044A1C
 _0804480E:
-	bl sub_809BCAC
+	bl GetGrowthStage__7Chicken
 _08044812:
 	adds r7, r0, #0
 	b _08044A1C
@@ -158670,7 +158670,7 @@ _08064358:
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _080643AE
-	bl sub_809BCAC
+	bl GetGrowthStage__7Chicken
 	cmp r0, #0
 	beq _0806439C
 	cmp r0, #1
@@ -173960,7 +173960,7 @@ _0806B626:
 	movs r0, #8
 	str r0, [r1, #4]
 	mov r0, sb
-	bl sub_809BCAC
+	bl GetGrowthStage__7Chicken
 	cmp r0, #0
 	beq _0806B664
 	cmp r0, #1
@@ -176135,7 +176135,7 @@ _0806C74E:
 	bne _0806C772
 	b _0806C870
 _0806C772:
-	bl sub_809BCAC
+	bl GetGrowthStage__7Chicken
 	cmp r0, #0
 	bne _0806C788
 	movs r1, #2
@@ -184363,7 +184363,7 @@ _080707F0:
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _08070852
-	bl sub_809BCAC
+	bl GetGrowthStage__7Chicken
 	movs r2, #6
 	mov sb, r2
 	cmp r0, #1
@@ -208496,7 +208496,7 @@ _0807C84A:
 	bl sub_800C894
 	cmp r0, #0
 	beq _0807C830
-	bl sub_809BCAC
+	bl GetGrowthStage__7Chicken
 	cmp r0, #1
 	bne _0807C830
 _0807C860:
@@ -208549,7 +208549,7 @@ _0807C8B8:
 	bl sub_800C894
 	cmp r0, #0
 	beq _0807C90E
-	bl sub_809BCAC
+	bl GetGrowthStage__7Chicken
 	cmp r0, #1
 	bne _0807C90E
 	movs r2, #4
@@ -209164,7 +209164,7 @@ _0807CD5E:
 	adds r0, r5, #0
 	adds r2, r4, #0
 	movs r3, #7
-	bl sub_809BC64
+	bl __7ChickenPcPUiUiUi
 	ldr r0, [r7, #8]
 	movs r2, #0x82
 	lsls r2, r2, #3
@@ -230626,7 +230626,7 @@ _08088494:
 	bl sub_800C894
 	cmp r0, #0
 	beq _080884E8
-	bl sub_809BCAC
+	bl GetGrowthStage__7Chicken
 	cmp r0, #0
 	bne _080884C4
 	ldr r0, [r6, #0x78]
@@ -237413,7 +237413,7 @@ _0808BF24:
 	bl sub_800C894
 	cmp r0, #0
 	beq _0808BF80
-	bl sub_809BCAC
+	bl GetGrowthStage__7Chicken
 	cmp r0, #0
 	bne _0808BF5C
 	ldr r0, [r5, #0x7c]
@@ -238460,7 +238460,7 @@ _0808C7E0:
 	bl sub_800C894
 	cmp r0, #0
 	beq _0808C834
-	bl sub_809BCAC
+	bl GetGrowthStage__7Chicken
 	cmp r0, #0
 	bne _0808C810
 	ldr r0, [r6, #0x78]
@@ -246949,7 +246949,7 @@ _08091218:
 	bl sub_800C894
 	cmp r0, #0
 	beq _08091274
-	bl sub_809BCAC
+	bl GetGrowthStage__7Chicken
 	cmp r0, #0
 	bne _08091250
 	ldr r0, [r5, #0x7c]
@@ -249651,7 +249651,7 @@ _080928D8:
 	bl sub_800C894
 	cmp r0, #0
 	beq _08092934
-	bl sub_809BCAC
+	bl GetGrowthStage__7Chicken
 	cmp r0, #0
 	bne _08092910
 	ldr r0, [r5, #0x7c]
