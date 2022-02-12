@@ -34079,7 +34079,7 @@ _08024690:
 	bl sub_80D11E4
 	movs r1, #0xfa
 	lsls r1, r1, #2
-	bl sub_80D0ED0
+	bl __modsi3
 	movs r1, #0xa
 	bl sub_80D0EC8
 	lsls r0, r0, #0x18
@@ -58573,7 +58573,7 @@ _08030EA8:
 	bl sub_80D11E4
 	asrs r0, r0, #2
 	movs r1, #0x64
-	bl sub_80D0ED0
+	bl __modsi3
 	cmp r0, r4
 	ble _08030EBC
 	bl _08031F0E
@@ -78497,13 +78497,13 @@ sub_803B474: @ 0x0803B474
 	adds r5, r2, #0
 	bl sub_80D11E4
 	movs r1, #0xf0
-	bl sub_80D0ED0
+	bl __modsi3
 	adds r4, r4, r0
 	lsls r4, r4, #0x10
 	str r4, [r6, #0x14]
 	bl sub_80D11E4
 	movs r1, #0xa0
-	bl sub_80D0ED0
+	bl __modsi3
 	adds r5, r5, r0
 	lsls r5, r5, #0x10
 	str r5, [r6, #0x18]
@@ -86211,7 +86211,7 @@ _0803F2D2:
 	adds r4, r5, r2
 	adds r4, r4, r0
 	ldr r0, [r4]
-	bl sub_80D0ED0
+	bl __modsi3
 	b _0803F2B0
 _0803F2F2:
 	adds r3, r5, #0
@@ -86339,7 +86339,7 @@ _0803F3CE:
 	subs r4, #4
 	adds r4, r3, r4
 	ldr r0, [r4]
-	bl sub_80D0ED0
+	bl __modsi3
 	str r0, [r4]
 	b _0803F622
 _0803F3E0:
@@ -89893,7 +89893,7 @@ _0804113A:
 	bl sub_80D11E4
 	subs r1, r7, r5
 	adds r1, #1
-	bl sub_80D0ED0
+	bl __modsi3
 	adds r2, r0, r5
 	bl _08045166
 _08041150:
@@ -115868,7 +115868,7 @@ _0804ECA2:
 	add r4, sp
 	adds r0, r5, #0
 	movs r1, #0xa
-	bl sub_80D0ED0
+	bl __modsi3
 	adds r0, #0x30
 	strb r0, [r4]
 	adds r4, r6, #0
@@ -121345,7 +121345,7 @@ _08051B14:
 	ldr r0, [r2]
 	adds r0, #1
 	movs r1, #0xa
-	bl sub_80D0ED0
+	bl __modsi3
 	adds r3, r0, #0
 	mov r0, sl
 	movs r1, #4
@@ -122277,7 +122277,7 @@ _08052268:
 	bl sub_80D11E4
 	asrs r0, r0, #8
 	movs r1, #0x1e
-	bl sub_80D0ED0
+	bl __modsi3
 	adds r0, #1
 	strb r0, [r5]
 	movs r3, #1
@@ -122310,7 +122310,7 @@ _0805228E:
 	adds r4, r4, r6
 	asrs r0, r0, #8
 	movs r1, #0xa
-	bl sub_80D0ED0
+	bl __modsi3
 	ldrh r1, [r4]
 	adds r1, r1, r0
 	strh r1, [r5, #2]
@@ -125144,7 +125144,7 @@ _08053AA8:
 	bl sub_80D11E4
 	asrs r0, r0, #8
 	adds r1, r4, #0
-	bl sub_80D0ED0
+	bl __modsi3
 	adds r0, r5, r0
 	lsls r0, r0, #0x10
 	lsrs r1, r0, #0x10
@@ -125253,7 +125253,7 @@ _08053B90:
 	lsls r4, r4, #1
 	asrs r0, r0, #8
 	movs r1, #0xa
-	bl sub_80D0ED0
+	bl __modsi3
 	adds r4, r4, r0
 	str r4, [r5]
 _08053BB2:
@@ -126763,7 +126763,7 @@ _080548BC:
 	bl sub_80D11E4
 	asrs r0, r0, #4
 	movs r1, #0x64
-	bl sub_80D0ED0
+	bl __modsi3
 	adds r1, r0, #0
 	movs r4, #7
 	movs r2, #0
@@ -127392,7 +127392,7 @@ _08054D7E:
 	ldrb r4, [r0]
 	bl sub_80D11E4
 	movs r1, #0x64
-	bl sub_80D0ED0
+	bl __modsi3
 	cmp r4, r0
 	ble _08054DB0
 	movs r0, #5
@@ -127473,7 +127473,7 @@ _08054E30:
 _08054E32:
 	bl sub_80D11E4
 	movs r1, #0x64
-	bl sub_80D0ED0
+	bl __modsi3
 	cmp r4, r0
 	ble _08054EE8
 	ldr r3, _08054E64 @ =0x080FA2E8
@@ -127506,7 +127506,7 @@ _08054E6E:
 _08054E74:
 	bl sub_80D11E4
 	movs r1, #0x64
-	bl sub_80D0ED0
+	bl __modsi3
 	movs r2, #2
 	mov r8, r2
 	cmp r0, #0x45
@@ -127542,7 +127542,7 @@ _08054E8A:
 	ble _08054F32
 	bl sub_80D11E4
 	movs r1, #0x64
-	bl sub_80D0ED0
+	bl __modsi3
 	cmp r0, #4
 	bgt _08054F32
 	movs r2, #8
@@ -127585,7 +127585,7 @@ _08054F16:
 _08054F1C:
 	bl sub_80D11E4
 	movs r1, #0x64
-	bl sub_80D0ED0
+	bl __modsi3
 	movs r2, #4
 	mov r8, r2
 	cmp r0, #0x45
@@ -128644,7 +128644,7 @@ _080557C4:
 	ldrh r6, [r4]
 	adds r0, r5, #0
 	movs r1, #3
-	bl sub_80D0ED0
+	bl __modsi3
 	strh r0, [r4, #2]
 	adds r4, #4
 	adds r5, #1
@@ -133766,7 +133766,7 @@ _08057EDC:
 	bl sub_80D11E4
 	asrs r0, r0, #8
 	movs r1, #0x28
-	bl sub_80D0ED0
+	bl __modsi3
 	strb r0, [r6]
 	movs r2, #0
 	movs r1, #0
@@ -133917,7 +133917,7 @@ _08057FDA:
 	ldr r5, [r0]
 	bl sub_80D11E4
 	subs r1, r5, r6
-	bl sub_80D0ED0
+	bl __modsi3
 	adds r0, r0, r6
 	strb r0, [r7]
 	mov r0, sl
@@ -133929,7 +133929,7 @@ _08057FDA:
 	ldr r5, [r4]
 	bl sub_80D11E4
 	subs r1, r5, r6
-	bl sub_80D0ED0
+	bl __modsi3
 	adds r0, r0, r6
 	strb r0, [r7, #1]
 	ldr r1, [sp, #8]
@@ -136445,7 +136445,7 @@ _080595CE:
 	movs r3, #0
 	ldrsh r0, [r1, r3]
 	movs r1, #5
-	bl sub_80D0ED0
+	bl __modsi3
 	lsls r0, r0, #0x10
 	cmp r0, #0
 	bne _080595FC
@@ -143412,7 +143412,7 @@ _0805CDD4:
 	ldrb r4, [r0]
 	bl sub_80D11E4
 	movs r1, #0x64
-	bl sub_80D0ED0
+	bl __modsi3
 	cmp r4, r0
 	ble _0805CE20
 	ldrh r1, [r5, #0x1a]
@@ -179455,7 +179455,7 @@ _0806E106:
 	ldrsb r4, [r0, r4]
 	adds r0, r4, #0
 	movs r1, #0xa
-	bl sub_80D0ED0
+	bl __modsi3
 	lsls r0, r0, #0x18
 	asrs r6, r0, #0x18
 	adds r0, r4, #0
@@ -179532,7 +179532,7 @@ _0806E188:
 	ldrsb r0, [r4, r0]
 	subs r0, #1
 	movs r1, #7
-	bl sub_80D0ED0
+	bl __modsi3
 	lsls r0, r0, #1
 	adds r0, #1
 	strb r0, [r5]
@@ -180056,7 +180056,7 @@ _0806E618:
 	lsls r0, r0, #0x18
 	asrs r0, r0, #0x18
 	movs r1, #0xa
-	bl sub_80D0ED0
+	bl __modsi3
 	lsls r0, r0, #0x18
 	asrs r0, r0, #0x18
 	str r0, [sp, #0x20]
@@ -255224,7 +255224,7 @@ _08095842:
 	ldrb r0, [r4]
 	adds r0, #1
 	movs r1, #0xa
-	bl sub_80D0ED0
+	bl __modsi3
 	ldr r1, _080958B0 @ =0x0000036A
 	add r1, sl
 	strb r0, [r1]
@@ -255245,7 +255245,7 @@ _08095842:
 	ldrb r0, [r4]
 	adds r0, #1
 	movs r1, #0xa
-	bl sub_80D0ED0
+	bl __modsi3
 	ldr r1, _080958BC @ =0x0000036D
 	add r1, sl
 	strb r0, [r1]
