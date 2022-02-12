@@ -33430,7 +33430,7 @@ _080233D4:
 _080233E4: .4byte 0x080F0C3C
 _080233E8:
 	ldr r0, [r4, #0x34]
-	bl sub_809BD90
+	bl method_0809BD90__3Cow
 	lsls r1, r0, #3
 	subs r1, r1, r0
 	lsls r1, r1, #1
@@ -96572,7 +96572,7 @@ _080447B4:
 	bne _080447CE
 	b _08044A1C
 _080447CE:
-	bl sub_809BD90
+	bl method_0809BD90__3Cow
 	b _08044812
 _080447D4:
 	movs r2, #0xd4
@@ -158761,7 +158761,7 @@ _0806441A:
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _080644BA
-	bl sub_809BD90
+	bl method_0809BD90__3Cow
 	cmp r0, #1
 	beq _08064494
 	cmp r0, #1
@@ -158789,7 +158789,7 @@ _08064470: .4byte 0x08751C8C
 _08064474: .4byte 0x08751D0C
 _08064478:
 	adds r0, r4, #0
-	bl sub_809BE38
+	bl method_0809BE38__3Cow
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080644A8
@@ -174426,7 +174426,7 @@ _0806B9DA:
 	movs r0, #8
 	str r0, [r1, #4]
 	mov r0, sb
-	bl sub_809BD90
+	bl method_0809BD90__3Cow
 	cmp r0, #1
 	beq _0806BA38
 	cmp r0, #1
@@ -176173,7 +176173,7 @@ _0806C7A0:
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _0806C870
-	bl sub_809BD90
+	bl method_0809BD90__3Cow
 	cmp r0, #1
 	bhi _0806C7D8
 	movs r1, #2
@@ -228668,7 +228668,7 @@ _08087468:
 	cmp r0, #0
 	bne _0808748C
 	adds r0, r5, #0
-	bl sub_809BD90
+	bl method_0809BD90__3Cow
 	cmp r0, #2
 	beq _0808749A
 _0808748C:
@@ -228738,7 +228738,7 @@ _080874FC:
 	cmp r0, #0
 	bne _08087562
 	adds r0, r5, #0
-	bl sub_809BD90
+	bl method_0809BD90__3Cow
 	cmp r0, #2
 	bne _08087562
 	movs r2, #9
@@ -229729,7 +229729,7 @@ _08087CBE:
 	adds r0, r5, #0
 	adds r2, r4, #0
 	movs r3, #0xe
-	bl sub_809BD48
+	bl __3CowPcPUiUiUi
 	ldr r0, [r7, #8]
 	movs r1, #0xbe
 	lsls r1, r1, #3
