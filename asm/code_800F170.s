@@ -33409,12 +33409,12 @@ sub_80233B4: @ 0x080233B4
 	adds r5, r1, #0
 	movs r6, #0
 	ldr r0, [r4, #0x34]
-	bl sub_809B8B0
+	bl IsPregnant__10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080233D4
 	ldr r0, [r4, #0x34]
-	bl sub_809B8BC
+	bl method_0809B8BC__10BarnAnimal
 	rsbs r1, r0, #0
 	orrs r1, r0
 	lsrs r6, r1, #0x1f
@@ -33430,7 +33430,7 @@ _080233D4:
 _080233E4: .4byte 0x080F0C3C
 _080233E8:
 	ldr r0, [r4, #0x34]
-	bl method_0809BD90__3Cow
+	bl GetGrowthStage__3Cow
 	lsls r1, r0, #3
 	subs r1, r1, r0
 	lsls r1, r1, #1
@@ -33815,12 +33815,12 @@ sub_802405C: @ 0x0802405C
 	adds r4, r1, #0
 	movs r6, #0
 	ldr r0, [r5, #0x34]
-	bl sub_809B8B0
+	bl IsPregnant__10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0802407C
 	ldr r0, [r5, #0x34]
-	bl sub_809B8BC
+	bl method_0809B8BC__10BarnAnimal
 	rsbs r1, r0, #0
 	orrs r1, r0
 	lsrs r6, r1, #0x1f
@@ -33836,7 +33836,7 @@ _0802407C:
 _0802408C: .4byte 0x080F0E34
 _08024090:
 	ldr r0, [r5, #0x34]
-	bl method_0809BF00__5Sheep
+	bl IsSheared__5Sheep
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080240A2
@@ -33845,7 +33845,7 @@ _08024090:
 	b _080240B0
 _080240A2:
 	ldr r0, [r5, #0x34]
-	bl method_0809BEDC__5Sheep
+	bl GetGrowthStage__5Sheep
 	lsls r1, r0, #3
 	subs r1, r1, r0
 	lsls r1, r1, #1
@@ -62190,7 +62190,7 @@ _08032CBC:
 	cmp r0, #0
 	bne _08032D00
 	adds r0, r4, #0
-	bl sub_809B8B0
+	bl IsPregnant__10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08032D00
@@ -96412,7 +96412,7 @@ _0804467C:
 	bne _0804468C
 	bl _08045166
 _0804468C:
-	bl sub_809B8B0
+	bl IsPregnant__10BarnAnimal
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -96449,7 +96449,7 @@ _080446C6:
 	bne _080446D6
 	bl _08045166
 _080446D6:
-	bl sub_809B8D4
+	bl method_0809B8D4__10BarnAnimal
 	adds r2, r0, #0
 	bl _08045166
 _080446E0:
@@ -96572,7 +96572,7 @@ _080447B4:
 	bne _080447CE
 	b _08044A1C
 _080447CE:
-	bl method_0809BD90__3Cow
+	bl GetGrowthStage__3Cow
 	b _08044812
 _080447D4:
 	movs r2, #0xd4
@@ -96588,7 +96588,7 @@ _080447D4:
 	bne _080447EE
 	b _08044A1C
 _080447EE:
-	bl method_0809BEDC__5Sheep
+	bl GetGrowthStage__5Sheep
 	b _08044812
 _080447F4:
 	movs r1, #0xd4
@@ -96632,7 +96632,7 @@ _08044832:
 	bne _08044844
 	bl _08045166
 _08044844:
-	bl method_0809BF00__5Sheep
+	bl IsSheared__5Sheep
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -158761,7 +158761,7 @@ _0806441A:
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _080644BA
-	bl method_0809BD90__3Cow
+	bl GetGrowthStage__3Cow
 	cmp r0, #1
 	beq _08064494
 	cmp r0, #1
@@ -158771,7 +158771,7 @@ _0806441A:
 	ldr r6, _08064468 @ =0x08751B4C
 	ldr r5, _0806446C @ =0x08751BCC
 	adds r0, r4, #0
-	bl sub_809B8B0
+	bl IsPregnant__10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08064478
@@ -158789,7 +158789,7 @@ _08064470: .4byte 0x08751C8C
 _08064474: .4byte 0x08751D0C
 _08064478:
 	adds r0, r4, #0
-	bl method_0809BE38__3Cow
+	bl HasBeenMilked__3Cow
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080644A8
@@ -158888,7 +158888,7 @@ _0806452E:
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _080645BA
-	bl method_0809BEDC__5Sheep
+	bl GetGrowthStage__5Sheep
 	cmp r0, #0
 	beq _080645A4
 	cmp r0, #1
@@ -158896,7 +158896,7 @@ _0806452E:
 	ldr r6, _08064578 @ =0x0875320C
 	ldr r5, _0806457C @ =0x0875328C
 	adds r0, r4, #0
-	bl sub_809B8B0
+	bl IsPregnant__10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08064588
@@ -158914,7 +158914,7 @@ _08064580: .4byte 0x0875334C
 _08064584: .4byte 0x087533CC
 _08064588:
 	adds r0, r4, #0
-	bl method_0809BF00__5Sheep
+	bl IsSheared__5Sheep
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080645A8
@@ -174426,7 +174426,7 @@ _0806B9DA:
 	movs r0, #8
 	str r0, [r1, #4]
 	mov r0, sb
-	bl method_0809BD90__3Cow
+	bl GetGrowthStage__3Cow
 	cmp r0, #1
 	beq _0806BA38
 	cmp r0, #1
@@ -174439,7 +174439,7 @@ _0806B9DA:
 	ldr r0, _0806BA2C @ =0x08751BCC
 	str r0, [r2, #0xc]
 	mov r0, sb
-	bl sub_809B8B0
+	bl IsPregnant__10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806BA56
@@ -174915,7 +174915,7 @@ _0806BDC2:
 	movs r0, #8
 	str r0, [r1, #4]
 	mov r0, sb
-	bl method_0809BEDC__5Sheep
+	bl GetGrowthStage__5Sheep
 	cmp r0, #0
 	beq _0806BE3C
 	cmp r0, #1
@@ -174926,7 +174926,7 @@ _0806BDC2:
 	ldr r0, _0806BE28 @ =0x0875328C
 	str r0, [r2, #0xc]
 	mov r0, sb
-	bl sub_809B8B0
+	bl IsPregnant__10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806BE06
@@ -174937,7 +174937,7 @@ _0806BDC2:
 	str r0, [r3, #0xc]
 _0806BE06:
 	mov r0, sb
-	bl method_0809BF00__5Sheep
+	bl IsSheared__5Sheep
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806BE46
@@ -176173,7 +176173,7 @@ _0806C7A0:
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _0806C870
-	bl method_0809BD90__3Cow
+	bl GetGrowthStage__3Cow
 	cmp r0, #1
 	bhi _0806C7D8
 	movs r1, #2
@@ -176191,7 +176191,7 @@ _0806C7D8:
 	b _0806C7F8
 _0806C7E8:
 	adds r0, r4, #0
-	bl sub_809B8B0
+	bl IsPregnant__10BarnAnimal
 	lsls r0, r0, #0x18
 	movs r1, #1
 	cmp r0, #0
@@ -176219,7 +176219,7 @@ _0806C800:
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _0806C870
-	bl method_0809BEDC__5Sheep
+	bl GetGrowthStage__5Sheep
 	cmp r0, #0
 	bne _0806C838
 	movs r1, #2
@@ -176237,7 +176237,7 @@ _0806C838:
 	b _0806C868
 _0806C848:
 	adds r0, r4, #0
-	bl sub_809B8B0
+	bl IsPregnant__10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806C858
@@ -176245,7 +176245,7 @@ _0806C848:
 	b _0806C868
 _0806C858:
 	adds r0, r4, #0
-	bl method_0809BF00__5Sheep
+	bl IsSheared__5Sheep
 	lsls r0, r0, #0x18
 	movs r1, #1
 	cmp r0, #0
@@ -227369,7 +227369,7 @@ _080869CC:
 	adds r1, r5, #0
 	bl sub_800D3F8
 _080869E4:
-	bl sub_809B8B0
+	bl IsPregnant__10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080869F0
@@ -228663,12 +228663,12 @@ _08087468:
 	adds r5, r0, #0
 	cmp r5, #0
 	beq _0808748C
-	bl sub_809B8B0
+	bl IsPregnant__10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0808748C
 	adds r0, r5, #0
-	bl method_0809BD90__3Cow
+	bl GetGrowthStage__3Cow
 	cmp r0, #2
 	beq _0808749A
 _0808748C:
@@ -228733,12 +228733,12 @@ _080874FC:
 	adds r5, r0, #0
 	cmp r5, #0
 	beq _08087562
-	bl sub_809B8B0
+	bl IsPregnant__10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08087562
 	adds r0, r5, #0
-	bl method_0809BD90__3Cow
+	bl GetGrowthStage__3Cow
 	cmp r0, #2
 	bne _08087562
 	movs r2, #9
@@ -228815,12 +228815,12 @@ _080875A2:
 	adds r5, r0, #0
 	cmp r5, #0
 	beq _080875C6
-	bl sub_809B8B0
+	bl IsPregnant__10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080875C6
 	adds r0, r5, #0
-	bl method_0809BEDC__5Sheep
+	bl GetGrowthStage__5Sheep
 	cmp r0, #1
 	beq _080875D4
 _080875C6:
@@ -228891,12 +228891,12 @@ _08087644:
 	adds r5, r0, #0
 	cmp r5, #0
 	beq _080876AA
-	bl sub_809B8B0
+	bl IsPregnant__10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080876AA
 	adds r0, r5, #0
-	bl method_0809BEDC__5Sheep
+	bl GetGrowthStage__5Sheep
 	cmp r0, #1
 	bne _080876AA
 	movs r2, #0xa
