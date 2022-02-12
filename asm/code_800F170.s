@@ -2193,7 +2193,7 @@ _080101A0:
 sub_8010348: @ 0x08010348
 	push {lr}
 _0801034A:
-	bl sub_80D11E4
+	bl rand
 	cmp r0, #0
 	beq _0801034A
 	pop {r1}
@@ -2512,11 +2512,11 @@ _080105D6:
 	movs r7, #1
 	cmp r7, #0
 	beq _08010664
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x2a
 	bl sub_80D0F4E
 	adds r6, r0, #0
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x18
 	b _08010676
 	.align 2, 0
@@ -2550,11 +2550,11 @@ _08010658: .4byte 0x000034D8
 _0801065C: .4byte 0x000034DC
 _08010660: .4byte 0x000009DC
 _08010664:
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x2b
 	bl sub_80D0F4E
 	adds r6, r0, #0
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x19
 _08010676:
 	bl sub_80D0F4E
@@ -2725,21 +2725,21 @@ _080107C0:
 	movs r7, #1
 	cmp r7, #0
 	beq _080107E0
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x2a
 	bl sub_80D0F4E
 	adds r6, r0, #0
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x18
 	b _080107F2
 	.align 2, 0
 _080107DC: .4byte 0x000009DC
 _080107E0:
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x2b
 	bl sub_80D0F4E
 	adds r6, r0, #0
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x19
 _080107F2:
 	bl sub_80D0F4E
@@ -2908,21 +2908,21 @@ _0801093A:
 	movs r7, #1
 	cmp r7, #0
 	beq _08010958
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x2a
 	bl sub_80D0F4E
 	adds r6, r0, #0
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x18
 	b _0801096A
 	.align 2, 0
 _08010954: .4byte 0x000009DC
 _08010958:
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x2b
 	bl sub_80D0F4E
 	adds r6, r0, #0
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x19
 _0801096A:
 	bl sub_80D0F4E
@@ -3091,21 +3091,21 @@ _08010AB2:
 	movs r7, #0
 	cmp r7, #0
 	beq _08010AD0
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x2a
 	bl sub_80D0F4E
 	adds r6, r0, #0
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x18
 	b _08010AE2
 	.align 2, 0
 _08010ACC: .4byte 0x000009DC
 _08010AD0:
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x2b
 	bl sub_80D0F4E
 	adds r6, r0, #0
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x19
 _08010AE2:
 	bl sub_80D0F4E
@@ -3242,22 +3242,22 @@ _08010BE4:
 	movs r3, #0
 	cmp r3, #0
 	beq _08010C08
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x2a
 	bl sub_80D0F4E
 	adds r6, r0, #0
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x18
 	b _08010C1A
 	.align 2, 0
 _08010C00: .4byte 0x0000012B
 _08010C04: .4byte 0x000009DC
 _08010C08:
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x2b
 	bl sub_80D0F4E
 	adds r6, r0, #0
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x19
 _08010C1A:
 	bl sub_80D0F4E
@@ -3393,21 +3393,21 @@ _08010D1A:
 	movs r3, #0
 	cmp r3, #0
 	beq _08010D38
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x2a
 	bl sub_80D0F4E
 	adds r6, r0, #0
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x18
 	b _08010D4A
 	.align 2, 0
 _08010D34: .4byte 0x000009DC
 _08010D38:
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x2b
 	bl sub_80D0F4E
 	adds r6, r0, #0
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x19
 _08010D4A:
 	bl sub_80D0F4E
@@ -3919,7 +3919,7 @@ _080110FC: .4byte 0x00001EB8
 _08011100: .4byte 0x00001EE4
 _08011104: .4byte 0x00001F38
 _08011108:
-	bl sub_80D11E4
+	bl rand
 	asrs r2, r0, #2
 	movs r0, #0xff
 	ands r2, r0
@@ -15906,7 +15906,7 @@ sub_8016DB0: @ 0x08016DB0
 	bl sub_809AAD4
 	adds r4, r0, #0
 	adds r4, #2
-	bl sub_80D11E4
+	bl rand
 	adds r1, r4, #0
 	bl sub_80D0F4E
 	cmp r0, #0
@@ -26346,7 +26346,7 @@ _0801E7FC: @ jump table
 _0801E8A0:
 	cmp r5, #0
 	beq _0801E8EA
-	bl sub_80D11E4
+	bl rand
 	mov r1, sl
 	bl sub_80D0F4E
 	lsls r0, r0, #2
@@ -34076,7 +34076,7 @@ _0802468C:
 	movs r0, #0x10
 	b _080246B8
 _08024690:
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0xfa
 	lsls r1, r1, #2
 	bl __modsi3
@@ -36961,7 +36961,7 @@ _08025CAA:
 	bl sub_8008B6C
 	b _08025E2E
 _08025CB2:
-	bl sub_80D11E4
+	bl rand
 	adds r1, r0, #0
 	cmp r0, #0
 	bge _08025CBE
@@ -57679,7 +57679,7 @@ _080306B0:
 	ands r4, r0
 	cmp r4, #0
 	bne _080307C4
-	bl sub_80D11E4
+	bl rand
 	asrs r0, r0, #4
 	movs r1, #0xff
 	ands r0, r1
@@ -58570,7 +58570,7 @@ _08030E96:
 	bne _08030EA8
 	movs r4, #0x3c
 _08030EA8:
-	bl sub_80D11E4
+	bl rand
 	asrs r0, r0, #2
 	movs r1, #0x64
 	bl __modsi3
@@ -59266,7 +59266,7 @@ _080313F0: @ jump table
 	.4byte _08031436 @ case 3
 	.4byte _08031424 @ case 4
 _08031404:
-	bl sub_80D11E4
+	bl rand
 	adds r1, r0, #0
 	mov r2, sl
 	adds r2, #0x50
@@ -77904,7 +77904,7 @@ _0803B01A:
 	mov r2, r8
 	cmp r2, #0
 	beq _0803B03A
-	bl sub_80D11E4
+	bl rand
 	mov r1, r8
 	bl sub_80D0F4E
 	b _0803B03C
@@ -78495,19 +78495,19 @@ sub_803B474: @ 0x0803B474
 	adds r6, r0, #0
 	adds r4, r1, #0
 	adds r5, r2, #0
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0xf0
 	bl __modsi3
 	adds r4, r4, r0
 	lsls r4, r4, #0x10
 	str r4, [r6, #0x14]
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0xa0
 	bl __modsi3
 	adds r5, r5, r0
 	lsls r5, r5, #0x10
 	str r5, [r6, #0x18]
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x90
 	ands r1, r0
 	adds r1, #0x60
@@ -89850,7 +89850,7 @@ _080410E0:
 	.align 2, 0
 _080410EC: .4byte 0x080F9EB8
 _080410F0:
-	bl sub_80D11E4
+	bl rand
 	adds r4, r0, #0
 	ldr r0, _08041108 @ =0x00007FFF
 	ands r4, r0
@@ -89890,7 +89890,7 @@ _08041128:
 _0804113A:
 	cmp r5, r7
 	bgt _08041150
-	bl sub_80D11E4
+	bl rand
 	subs r1, r7, r5
 	adds r1, #1
 	bl __modsi3
@@ -93608,7 +93608,7 @@ _08042F54:
 	cmp r7, r0
 	beq _08042F72
 	str r2, [sp, #0x3c]
-	bl sub_80D11E4
+	bl rand
 	asrs r0, r0, #8
 	movs r1, #1
 	ands r0, r1
@@ -94159,7 +94159,7 @@ _0804344E:
 	str r6, [r0]
 	bl _080454BE
 _08043458:
-	bl sub_80D11E4
+	bl rand
 	asrs r1, r0, #4
 	movs r0, #0xff
 	ands r1, r0
@@ -94181,7 +94181,7 @@ _08043478:
 	bls _08043466
 	bl _08045572
 _08043484:
-	bl sub_80D11E4
+	bl rand
 	asrs r1, r0, #4
 	movs r0, #0xff
 	ands r1, r0
@@ -122274,7 +122274,7 @@ _08052258:
 	adds r5, r7, r6
 	str r5, [sp, #8]
 _08052268:
-	bl sub_80D11E4
+	bl rand
 	asrs r0, r0, #8
 	movs r1, #0x1e
 	bl __modsi3
@@ -122299,7 +122299,7 @@ _0805228E:
 	ble _0805227E
 	cmp r3, #0
 	beq _08052268
-	bl sub_80D11E4
+	bl rand
 	mov r1, r8
 	adds r5, r7, r1
 	ldr r4, [sp]
@@ -123162,7 +123162,7 @@ sub_08052A1E: @ 0x08052A1E
 	bl sub_80087C8
 	adds r0, r5, #0
 	bl sub_80088B8
-	bl sub_80D11E4
+	bl rand
 	ldr r3, _08052A80 @ =0x00002321
 	adds r4, r5, r3
 	ldrb r1, [r4]
@@ -125141,7 +125141,7 @@ _08053AA8:
 	asrs r4, r0, #0x10
 	cmp r4, #1
 	ble _08053AD0
-	bl sub_80D11E4
+	bl rand
 	asrs r0, r0, #8
 	adds r1, r4, #0
 	bl __modsi3
@@ -125241,7 +125241,7 @@ _08053B84: .4byte 0x00002298
 _08053B88: .4byte 0x000022D8
 _08053B8C: .4byte 0x000003E7
 _08053B90:
-	bl sub_80D11E4
+	bl rand
 	ldr r1, _08053BD0 @ =0x00002270
 	adds r5, r6, r1
 	movs r3, #0
@@ -126581,7 +126581,7 @@ _08054744:
 	beq _08054754
 	b _08054C4A
 _08054754:
-	bl sub_80D11E4
+	bl rand
 	movs r1, #1
 	ands r1, r0
 	cmp r1, #0
@@ -126752,7 +126752,7 @@ _0805489C:
 	blt _080548AC
 	b _08054C4A
 _080548AC:
-	bl sub_80D11E4
+	bl rand
 	asrs r0, r0, #4
 	movs r1, #1
 	ands r0, r1
@@ -126760,7 +126760,7 @@ _080548AC:
 	bne _080548BC
 	b _08054BDC
 _080548BC:
-	bl sub_80D11E4
+	bl rand
 	asrs r0, r0, #4
 	movs r1, #0x64
 	bl __modsi3
@@ -127390,7 +127390,7 @@ _08054D7E:
 	adds r0, r3, r0
 	adds r0, r0, r2
 	ldrb r4, [r0]
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x64
 	bl __modsi3
 	cmp r4, r0
@@ -127471,7 +127471,7 @@ _08054E2C: .4byte 0x00002264
 _08054E30:
 	movs r5, #0
 _08054E32:
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x64
 	bl __modsi3
 	cmp r4, r0
@@ -127504,7 +127504,7 @@ _08054E6E:
 	mov r8, r1
 	b _08054E8A
 _08054E74:
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x64
 	bl __modsi3
 	movs r2, #2
@@ -127540,7 +127540,7 @@ _08054E8A:
 	ldrsh r0, [r0, r1]
 	cmp r0, #0x64
 	ble _08054F32
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x64
 	bl __modsi3
 	cmp r0, #4
@@ -127583,7 +127583,7 @@ _08054F16:
 	mov r8, r1
 	b _08054F32
 _08054F1C:
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x64
 	bl __modsi3
 	movs r2, #4
@@ -128615,7 +128615,7 @@ _0805578C:
 	ands r0, r2
 	cmp r0, #0
 	beq _080557B8
-	bl sub_80D11E4
+	bl rand
 	asrs r0, r0, #8
 	mov r3, r8
 	ands r0, r3
@@ -128628,7 +128628,7 @@ _080557AC: .4byte 0x05000200
 _080557B0: .4byte 0x06010000
 _080557B4: .4byte 0x000022E0
 _080557B8:
-	bl sub_80D11E4
+	bl rand
 	asrs r0, r0, #8
 	movs r1, #3
 	ands r0, r1
@@ -133763,7 +133763,7 @@ _08057ED4:
 	mov r8, r0
 	adds r7, r6, #0
 _08057EDC:
-	bl sub_80D11E4
+	bl rand
 	asrs r0, r0, #8
 	movs r1, #0x28
 	bl __modsi3
@@ -133915,7 +133915,7 @@ _08057FDA:
 	adds r0, #4
 	adds r0, r4, r0
 	ldr r5, [r0]
-	bl sub_80D11E4
+	bl rand
 	subs r1, r5, r6
 	bl __modsi3
 	adds r0, r0, r6
@@ -133927,7 +133927,7 @@ _08057FDA:
 	ldr r0, _08058068 @ =0x080FA728
 	adds r4, r4, r0
 	ldr r5, [r4]
-	bl sub_80D11E4
+	bl rand
 	subs r1, r5, r6
 	bl __modsi3
 	adds r0, r0, r6
@@ -133951,7 +133951,7 @@ _08057FDA:
 	lsls r1, r1, #2
 	bl sub_80D0EC8
 	adds r4, r0, #0
-	bl sub_80D11E4
+	bl rand
 	movs r1, #3
 	ands r0, r1
 	adds r0, #1
@@ -142684,7 +142684,7 @@ sub_805C80C: @ 0x0805C80C
 	lsls r1, r1, #2
 	bl sub_80D0EC8
 	adds r4, r0, #0
-	bl sub_80D11E4
+	bl rand
 	movs r1, #3
 	ands r0, r1
 	adds r0, #1
@@ -143410,7 +143410,7 @@ _0805CDD4:
 	adds r0, #0x24
 	adds r0, r0, r2
 	ldrb r4, [r0]
-	bl sub_80D11E4
+	bl rand
 	movs r1, #0x64
 	bl __modsi3
 	cmp r4, r0
