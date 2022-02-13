@@ -2305,7 +2305,7 @@ sub_8010358: @ 0x08010358
 	ldr r3, _08010608 @ =0x00001C70
 	adds r0, r2, r3
 	adds r1, r7, #0
-	bl sub_809B9D4
+	bl __3DogPCc
 	ldr r7, [sp, #0x48]
 	movs r1, #0xe5
 	lsls r1, r1, #5
@@ -4011,7 +4011,7 @@ _080111A0:
 	bl sub_800EE60
 	ldr r1, _0801120C @ =0x00001C70
 	adds r0, r6, r1
-	bl sub_809BBA8
+	bl DayUpdate__3Dog
 	ldr r1, _08011210 @ =0x00002C74
 	adds r0, r6, r1
 	bl sub_8011568
@@ -4686,7 +4686,7 @@ sub_8011650: @ 0x08011650
 	ldr r1, _08011880 @ =0x00001C70
 	adds r0, r7, r1
 	adds r1, r5, #0
-	bl sub_809B9D4
+	bl __3DogPCc
 	movs r2, #0xe5
 	lsls r2, r2, #5
 	adds r0, r7, r2
@@ -11608,7 +11608,7 @@ sub_8014C34: @ 0x08014C34
 	lsls r2, r2, #3
 	mov r0, sp
 	adds r1, r4, #0
-	bl __5HorsePC13ActorLocationUi
+	bl __5HorseRC13ActorLocationUi
 	mov r0, sl
 	mov r1, sp
 	bl sub_8009BE4
@@ -29542,7 +29542,7 @@ _08020426:
 	str r0, [sp]
 	ldr r0, [r4, #0x34]
 	mov r1, sp
-	bl sub_809BB48
+	bl method_0809BB48__3DogPC15UnkBarnAnimal2C
 	adds r0, r4, #0
 	adds r0, #0x20
 	ldrb r2, [r0]
@@ -29592,7 +29592,7 @@ sub_80204CC: @ 0x080204CC
 	ldr r1, [r6, #0x34]
 	mov sl, r1
 	mov r0, sl
-	bl sub_809BB34
+	bl GetGrowthStage__3Dog
 	adds r5, r0, #0
 	ldrh r2, [r6, #4]
 	str r2, [sp, #0xdc]
@@ -30188,7 +30188,7 @@ _08020968:
 	cmp r0, #0
 	beq _08020A48
 	mov r0, sl
-	bl sub_809BB34
+	bl GetGrowthStage__3Dog
 	cmp r0, #1
 	bne _080209C8
 	ldr r4, [sp, #0xd8]
@@ -30214,7 +30214,7 @@ _08020968:
 	ands r0, r2
 	str r0, [r1]
 	mov r0, sl
-	bl sub_809BB9C
+	bl method_0809BB9C__3DogPC15UnkBarnAnimal2C
 	b _08020FD6
 	.align 2, 0
 _080209C0: .4byte 0xFFFF0000
@@ -30238,7 +30238,7 @@ _080209C8:
 	movs r4, #1
 _080209EA:
 	mov r0, sl
-	bl sub_809BB34
+	bl GetGrowthStage__3Dog
 	movs r1, #0x68
 	muls r4, r1, r4
 	movs r1, #0x34
@@ -30641,7 +30641,7 @@ _08020CE4:
 	orrs r2, r0
 	str r2, [r1]
 	mov r0, sl
-	bl sub_809BB80
+	bl method_0809BB80__3DogPC15UnkBarnAnimal2C
 	b _08020FD6
 	.align 2, 0
 _08020D04: .4byte 0xFFFF0000
@@ -30712,7 +30712,7 @@ _08020D52:
 	lsrs r0, r0, #0x10
 	str r0, [r1]
 	ldr r0, [r6, #0x34]
-	bl sub_809BB8C
+	bl method_0809BB8C__3DogPC18UnkBarnAnimal2C_x2
 	adds r0, r6, #0
 	bl sub_8021264
 	adds r1, r0, #0
@@ -31006,7 +31006,7 @@ _08020FA0:
 	str r2, [r1]
 _08020FD0:
 	mov r0, sl
-	bl sub_809BB48
+	bl method_0809BB48__3DogPC15UnkBarnAnimal2C
 _08020FD6:
 	adds r0, r6, #0
 	bl sub_8021264
@@ -31097,7 +31097,7 @@ _08021074:
 	ands r0, r2
 	str r0, [r1]
 	mov r0, sl
-	bl sub_809BB48
+	bl method_0809BB48__3DogPC15UnkBarnAnimal2C
 	adds r0, r6, #0
 	bl sub_8021264
 	adds r1, r0, #0
@@ -31171,7 +31171,7 @@ sub_802110C: @ 0x0802110C
 	ldr r5, _0802112C @ =0x080F0908
 	lsls r4, r4, #1
 	ldr r0, [r0, #0x34]
-	bl sub_809BB34
+	bl GetGrowthStage__3Dog
 	cmp r0, #1
 	bne _08021120
 	adds r4, #0x1a
@@ -31600,7 +31600,7 @@ _080214C4:
 	str r0, [sp]
 	ldr r0, [r6, #0x34]
 	mov r1, sp
-	bl sub_809BB54
+	bl method_0809BB54__3DogPC18UnkBarnAnimal2C_x2
 	adds r0, r6, #0
 	adds r0, #0x40
 	ldrb r0, [r0]
@@ -31636,7 +31636,7 @@ sub_802151C: @ 0x0802151C
 	adds r6, r0, #0
 	adds r7, r1, #0
 	ldr r0, [r6, #0x34]
-	bl sub_809BB34
+	bl GetGrowthStage__3Dog
 	cmp r0, #1
 	bne _080215EC
 	ldrh r0, [r7]
@@ -31708,7 +31708,7 @@ _080215A6:
 	str r0, [sp]
 	ldr r0, [r6, #0x34]
 	mov r1, sp
-	bl sub_809BB70
+	bl method_0809BB70__3DogPC18UnkBarnAnimal2C_x2
 	adds r0, r6, #0
 	adds r0, #0x40
 	ldrb r0, [r0]
@@ -31960,7 +31960,7 @@ sub_8021EE0: @ 0x08021EE0
 	sub sp, #4
 	adds r4, r0, #0
 	ldr r0, [r4, #0x34]
-	bl sub_809BC10
+	bl GetGrowthStage__5Horse
 	adds r5, r0, #0
 	cmp r5, #1
 	bne _08021F2A
@@ -31974,7 +31974,7 @@ sub_8021EE0: @ 0x08021EE0
 	str r0, [sp]
 	ldr r0, [r4, #0x34]
 	mov r1, sp
-	bl sub_809BC24
+	bl method_0809BC24__5HorsePC15UnkBarnAnimal2C
 	adds r0, r4, #0
 	bl sub_80220D4
 	adds r1, r0, #0
@@ -32016,7 +32016,7 @@ sub_8021F3C: @ 0x08021F3C
 	str r0, [sp]
 	ldr r0, [r4, #0x34]
 	mov r1, sp
-	bl sub_809BC24
+	bl method_0809BC24__5HorsePC15UnkBarnAnimal2C
 	adds r0, r4, #0
 	bl sub_80220D4
 	adds r1, r0, #0
@@ -32039,7 +32039,7 @@ sub_8021F88: @ 0x08021F88
 	adds r4, r1, #0
 	ldr r5, _08021FA8 @ =0x080F09AC
 	ldr r0, [r0, #0x34]
-	bl sub_809BC10
+	bl GetGrowthStage__5Horse
 	lsls r1, r0, #3
 	subs r1, r1, r0
 	adds r1, r1, r4
@@ -32317,7 +32317,7 @@ sub_80221F0: @ 0x080221F0
 	str r1, [sp]
 	ldr r0, [r6, #0x34]
 	mov r1, sp
-	bl sub_809BC30
+	bl method_0809BC30__5HorsePC18UnkBarnAnimal2C_x2
 	adds r0, r6, #0
 	adds r0, #0x3d
 	ldrb r0, [r0]
@@ -33414,7 +33414,7 @@ sub_80233B4: @ 0x080233B4
 	cmp r0, #0
 	beq _080233D4
 	ldr r0, [r4, #0x34]
-	bl method_0809B8BC__10BarnAnimal
+	bl GetDaysPregnant__10BarnAnimal
 	rsbs r1, r0, #0
 	orrs r1, r0
 	lsrs r6, r1, #0x1f
@@ -33820,7 +33820,7 @@ sub_802405C: @ 0x0802405C
 	cmp r0, #0
 	beq _0802407C
 	ldr r0, [r5, #0x34]
-	bl method_0809B8BC__10BarnAnimal
+	bl GetDaysPregnant__10BarnAnimal
 	rsbs r1, r0, #0
 	orrs r1, r0
 	lsrs r6, r1, #0x1f
@@ -34676,7 +34676,7 @@ _08024B40:
 	bl sub_8032170
 	adds r0, r4, #0
 	mov r1, sp
-	bl SetLocation__5ActorPC13ActorLocation
+	bl SetLocation__5ActorRC13ActorLocation
 	b _08024B6A
 _08024B52:
 	ldr r4, [r5, #0x34]
@@ -46128,7 +46128,7 @@ _0802A6BE:
 	ldr r0, [r6, #0x34]
 	ldr r2, _0802A6F4 @ =0x00001C70
 	adds r0, r0, r2
-	bl sub_809BB34
+	bl GetGrowthStage__3Dog
 	adds r4, r0, #0
 	cmp r4, #0
 	bne _0802A6FC
@@ -53050,7 +53050,7 @@ _0802E30C:
 	ldr r0, [r7, #0x34]
 	adds r0, #0x14
 	bl sub_8009C3C
-	bl sub_809BC10
+	bl GetGrowthStage__5Horse
 	cmp r0, #1
 	beq _0802E31E
 	b _0802E510
@@ -55385,7 +55385,7 @@ _0802F500:
 	strb r5, [r4, #6]
 	ldr r0, [sp, #0xf4]
 	adds r1, r4, #0
-	bl SetLocation__5ActorPC13ActorLocation
+	bl SetLocation__5ActorRC13ActorLocation
 	ldr r0, [sp, #0xf4]
 	bl HasBeenTalkedTo__6Animal
 	movs r1, #1
@@ -55547,7 +55547,7 @@ _0802F648:
 	strb r4, [r5, #6]
 	ldr r0, [sp, #0xf8]
 	mov r1, sp
-	bl SetLocation__5ActorPC13ActorLocation
+	bl SetLocation__5ActorRC13ActorLocation
 	ldr r0, [sp, #0xf8]
 	bl HasBeenTalkedTo__6Animal
 	movs r1, #1
@@ -75088,7 +75088,7 @@ sub_80399C0: @ 0x080399C0
 	bl sub_8032170
 	adds r0, r4, #0
 	mov r1, sp
-	bl SetLocation__5ActorPC13ActorLocation
+	bl SetLocation__5ActorRC13ActorLocation
 	adds r0, r5, #0
 	adds r0, #0x38
 	cmp r0, #0
@@ -96449,7 +96449,7 @@ _080446C6:
 	bne _080446D6
 	bl _08045166
 _080446D6:
-	bl method_0809B8D4__10BarnAnimal
+	bl GetDaysPregnantHealthy__10BarnAnimal
 	adds r2, r0, #0
 	bl _08045166
 _080446E0:
@@ -96545,7 +96545,7 @@ _08044784:
 	bne _08044798
 	b _08044A1C
 _08044798:
-	bl sub_809BC10
+	bl GetGrowthStage__5Horse
 	b _08044812
 _0804479E:
 	movs r1, #0xd4
@@ -96554,7 +96554,7 @@ _0804479E:
 	ldr r0, [r0]
 	ldr r2, _080447B0 @ =0x00001C70
 	adds r0, r0, r2
-	bl sub_809BB34
+	bl GetGrowthStage__3Dog
 	b _08044812
 	.align 2, 0
 _080447B0: .4byte 0x00001C70
@@ -99909,7 +99909,7 @@ _0804661C:
 	ldr r0, [r0]
 	ldr r2, _08046630 @ =0x00001C70
 	adds r0, r0, r2
-	bl sub_809BB34
+	bl GetGrowthStage__3Dog
 	bl _08048FEE
 	.align 2, 0
 _08046630: .4byte 0x00001C70
@@ -100183,7 +100183,7 @@ _08046848:
 	bne _0804685E
 	bl sub_08048FEC
 _0804685E:
-	bl sub_809BC10
+	bl GetGrowthStage__5Horse
 	bl _08048FEE
 _08046866:
 	movs r1, #0xd4
@@ -209164,7 +209164,7 @@ _0807CD5E:
 	adds r0, r5, #0
 	adds r2, r4, #0
 	movs r3, #7
-	bl __7ChickenPCcPC13ActorLocationUiUi
+	bl __7ChickenPCcRC13ActorLocationUiUi
 	ldr r0, [r7, #8]
 	movs r2, #0x82
 	lsls r2, r2, #3
@@ -229729,7 +229729,7 @@ _08087CBE:
 	adds r0, r5, #0
 	adds r2, r4, #0
 	movs r3, #0xe
-	bl __3CowPCcPC13ActorLocationUiUi
+	bl __3CowPCcRC13ActorLocationUiUi
 	ldr r0, [r7, #8]
 	movs r1, #0xbe
 	lsls r1, r1, #3
@@ -229803,7 +229803,7 @@ _08087D96:
 	adds r0, r5, #0
 	adds r2, r4, #0
 	movs r3, #0xe
-	bl __5SheepPCcPC13ActorLocationUiUi
+	bl __5SheepPCcRC13ActorLocationUiUi
 	ldr r0, [r7, #8]
 	movs r1, #0xbe
 	lsls r1, r1, #3
@@ -230596,7 +230596,7 @@ _08088460:
 	ldr r0, [r6, #8]
 	ldr r2, _08088478 @ =0x00001C70
 	adds r0, r0, r2
-	bl sub_809BB34
+	bl GetGrowthStage__3Dog
 	cmp r0, #0
 	bne _08088484
 	ldr r0, [r6, #0x78]
@@ -237380,7 +237380,7 @@ _0808BEF0:
 	ldr r0, [r5, #8]
 	ldr r2, _0808BF08 @ =0x00001C70
 	adds r0, r0, r2
-	bl sub_809BB34
+	bl GetGrowthStage__3Dog
 	cmp r0, #0
 	bne _0808BF14
 	ldr r0, [r5, #0x7c]
@@ -238430,7 +238430,7 @@ _0808C7AC:
 	ldr r0, [r6, #8]
 	ldr r2, _0808C7C4 @ =0x00001C70
 	adds r0, r0, r2
-	bl sub_809BB34
+	bl GetGrowthStage__3Dog
 	cmp r0, #0
 	bne _0808C7D0
 	ldr r0, [r6, #0x78]
@@ -246916,7 +246916,7 @@ _080911E4:
 	ldr r0, [r5, #8]
 	ldr r2, _080911FC @ =0x00001C70
 	adds r0, r0, r2
-	bl sub_809BB34
+	bl GetGrowthStage__3Dog
 	cmp r0, #0
 	bne _08091208
 	ldr r0, [r5, #0x7c]
@@ -249618,7 +249618,7 @@ _080928A4:
 	ldr r0, [r5, #8]
 	ldr r2, _080928BC @ =0x00001C70
 	adds r0, r0, r2
-	bl sub_809BB34
+	bl GetGrowthStage__3Dog
 	cmp r0, #0
 	bne _080928C8
 	ldr r0, [r5, #0x7c]
