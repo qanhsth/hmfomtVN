@@ -1,26 +1,28 @@
-#include "pet.h"
+#include "pet.hh"
 
 // TODO: cstdlib
 #include <stdlib.h>
 
 //Initializes a pet struct with a name
-struct Pet * sub_809B32C(struct Pet *pet, u8 *name, u32 *param, u32 age){
-    sub_809B12C(&pet->animal, name, param, age);
-    pet->_0x1C = 0;
-    pet->_0x1D_0 = FALSE;
-    pet->unk_0x1D_1 = FALSE;
-    return pet;
+Pet::Pet(u8 * name, u32 * param, u32 age)
+    : Animal(name, param, age)
+{
+    _0x1C = 0;
+    _0x1D_0 = FALSE;
+    unk_0x1D_1 = FALSE;
 }
 
 //Initializes a pet struct without a name
-struct Pet * sub_809B350(struct Pet *pet, u32 *param, u32 age){
-    sub_809B1A4(&pet->animal, param, age);
-    pet->_0x1C = 0;
-    pet->_0x1D_0 = FALSE;
-    pet->unk_0x1D_1 = FALSE;
-    return pet;
+Pet::Pet(u32 * param, u32 age)
+    : Animal(param, age)
+{
+    _0x1C = 0;
+    _0x1D_0 = FALSE;
+    unk_0x1D_1 = FALSE;
 }
 
+extern "C"
+{
 //Returns the number of times (individual days) you've ridden your horse or played catch with your dog
 u32 sub_809B374(struct Pet *pet){ //Times played with dog?
     return pet->_0x1C;
@@ -67,27 +69,29 @@ void sub_809B3BC(struct Pet *pet){
 
 //Checks if you talked, brushed, or played with/rode your dog/horse
 void sub_809B3C8(struct Pet *pet, u8 param){
-    bool8 brushed = sub_809B230(&pet->animal);
-    bool8 talked = sub_809B238(&pet->animal);
-    bool8 temp; //Won't match without these
+    u8 brushed = sub_809B230(pet);
+    u8 talked = sub_809B238(pet);
+    u8 temp; //Won't match without these
 
-    sub_809B2E8(&pet->animal);
+    sub_809B2E8(pet);
 
     if(!param
     && !brushed
     && !talked
     && !pet->_0x1D_0
-    && pet->unk_0x1D_1 < 1
+    && !pet->unk_0x1D_1
     && (rand() % 100) < 30)
-        sub_809B2DC(&pet->animal, 1);
-    
+        sub_809B2DC(pet, 1);
+
     temp = pet->_0x1D_0;
     if(temp){
         sub_809B388(pet, 1);
         pet->_0x1D_0 = FALSE;
     }
     if(pet->unk_0x1D_1){
-        sub_809B2A8(&pet->animal, 1);
+        sub_809B2A8(pet, 1);
         pet->unk_0x1D_1 = FALSE;
     }
+}
+
 }

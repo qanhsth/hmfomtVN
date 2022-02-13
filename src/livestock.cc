@@ -1,49 +1,44 @@
-#include "livestock.h"
+#include "livestock.hh"
 
 // TODO: cstdlib
 #include <stdlib.h>
 
-//Initializes a livestock struct with a name
-struct Livestock * sub_809B454(struct Livestock *lstock, u8 *name, u32 *param, u32 age, u32 daysFed){
-    sub_809B12C(&lstock->animal, name, param, age);
-    
-    lstock->daysFed = daysFed;
-    lstock->fed = FALSE;
-    lstock->unhappy = FALSE;
-    lstock->sick = FALSE;
-
-    lstock->unk_0x1D_0 = 0;
-    lstock->daysUnhappy = 0;
-    lstock->daysSick = 0;
-    
-    lstock->currentOutdoorMinutes = 0;
-    lstock->totalOutdoorMinutes = 0;
-
-    return lstock;
+// Initializes a livestock struct with a name
+Livestock::Livestock(u8 * name, u32 * param, u32 age, u32 days_fed)
+    : Animal(name, param, age)
+{
+    this->days_fed = days_fed;
+    fed = false;
+    unhappy = false;
+    sick = false;
+    unk_0x1D_0 = 0;
+    daysUnhappy = 0;
+    daysSick = 0;
+    currentOutdoorMinutes = 0;
+    totalOutdoorMinutes = 0;
 }
 
-//Initializes a livestock struct
-struct Livestock * sub_809B4A4(struct Livestock *lstock, u32 *param, u32 age, u32 daysFed){
-    sub_809B1A4(&lstock->animal, param, age);
-    
-    lstock->daysFed = daysFed;
-    lstock->fed = FALSE;
-    lstock->unhappy = FALSE;
-    lstock->sick = FALSE;
-
-    lstock->unk_0x1D_0 = 0;
-    lstock->daysUnhappy = 0;
-    lstock->daysSick = 0;
-    
-    lstock->currentOutdoorMinutes = 0;
-    lstock->totalOutdoorMinutes = 0;
-
-    return lstock;
+// Initializes a livestock struct
+Livestock::Livestock(u32 * param, u32 age, u32 days_fed)
+    : Animal(param, age)
+{
+    this->days_fed = days_fed;
+    fed = false;
+    unhappy = false;
+    sick = false;
+    unk_0x1D_0 = 0;
+    daysUnhappy = 0;
+    daysSick = 0;
+    currentOutdoorMinutes = 0;
+    totalOutdoorMinutes = 0;
 }
+
+extern "C"
+{
 
 //Returns the number of days fed
 u32 sub_809B4F4(struct Livestock *lstock){
-    return lstock->daysFed;
+    return lstock->days_fed;
 }
 
 //Returns the fed flag
@@ -78,7 +73,7 @@ u32 sub_809B524(struct Livestock *lstock){
 
 //Returns a livestock's product level
 u32 sub_809B538(struct Livestock *lstock){
-    u32 affection = sub_809B228(&lstock->animal);
+    u32 affection = sub_809B228(lstock);
     
     //0-3 Hearts
     if(affection <= 100)
@@ -89,7 +84,7 @@ u32 sub_809B538(struct Livestock *lstock){
         return 1;
     
     //Festival winner + 8-10 Hearts
-    else if(sub_809B218(&lstock->animal)){
+    else if(sub_809B218(lstock)){
         //600 outdoor hours
         if(sub_809B524(lstock) >= 36000)
             return 4;
@@ -518,3 +513,6 @@ void sub_809B674(struct Livestock *lstock, u8 *param){
     lstock->unk_0x1D_0 = val;
 }
 */
+
+}
+// extern "C"

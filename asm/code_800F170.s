@@ -117,7 +117,7 @@ sub_800F20C: @ 0x0800F20C
 	adds r0, r5, #0
 	mov r1, sp
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	b _0800F24C
 _0800F244:
 	adds r0, r5, #0
@@ -191,7 +191,7 @@ sub_800F294: @ 0x0800F294
 	adds r0, r4, #0
 	mov r1, sp
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #9
@@ -599,7 +599,7 @@ _0800F5B2:
 	adds r0, r4, #0
 	add r1, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 _0800F5C0:
 	subs r5, #1
 	adds r4, #2
@@ -1437,7 +1437,7 @@ _0800FC08:
 	adds r0, r4, #0
 	adds r1, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 _0800FC16:
 	adds r5, #2
 	adds r4, #2
@@ -1460,7 +1460,7 @@ _0800FC32:
 	adds r0, r6, #0
 	adds r1, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	subs r4, #1
 	cmp r4, #0
 	bgt _0800FC32
@@ -1473,7 +1473,7 @@ _0800FC4E:
 	adds r0, r5, #0
 	ldr r1, [sp, #4]
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	subs r4, #1
 	adds r5, #2
 	cmp r4, #0
@@ -1492,7 +1492,7 @@ _0800FC6E:
 	adds r0, r4, #0
 	ldr r1, [sp, #4]
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 _0800FC7C:
 	subs r5, #1
 	adds r4, #2
@@ -1514,7 +1514,7 @@ _0800FC96:
 	adds r0, r4, #0
 	adds r1, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 _0800FCA4:
 	adds r5, #2
 	adds r4, #2
@@ -1532,7 +1532,7 @@ _0800FCBA:
 	adds r0, r4, #0
 	ldr r1, [sp, #4]
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	adds r4, #2
 	cmp r4, r6
 	bne _0800FCBA
@@ -1747,18 +1747,18 @@ sub_800FE24: @ 0x0800FE24
 	mov r0, sp
 	adds r1, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r4, sp, #4
 	adds r0, r4, #0
 	bl sub_800DBC8
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, #0
 	mov r1, sp
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	b _0800FE6C
 _0800FE66:
 	adds r0, r6, #0
@@ -1780,7 +1780,7 @@ sub_800FE78: @ 0x0800FE78
 	adds r1, r2, #0
 	mov r0, sp
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	adds r5, #0x24
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -1801,7 +1801,7 @@ sub_800FEA0: @ 0x0800FEA0
 	adds r1, r2, #0
 	mov r0, sp
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	adds r5, #0x24
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -1864,7 +1864,7 @@ _0800FF0E:
 	adds r0, r5, #0
 	mov r1, sp
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	b _0800FF70
 _0800FF30:
 	adds r0, r5, #0
@@ -1974,7 +1974,7 @@ sub_800FFE0: @ 0x0800FFE0
 	adds r4, r0, #0
 	adds r1, #0x24
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r4, #0
 	pop {r4}
 	pop {r1}
@@ -2006,7 +2006,7 @@ sub_8010014: @ 0x08010014
 	push {lr}
 	adds r0, #0x24
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -4973,11 +4973,11 @@ sub_8011934: @ 0x08011934
 	ldr r1, _080119AC @ =0x080F0654
 	mov r0, sp
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #4
 	ldr r1, _080119B0 @ =0x080F0658
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	movs r0, #1
 	str r0, [sp, #0x10]
 	movs r1, #0
@@ -5024,7 +5024,7 @@ _080119B4:
 	ldr r1, _08011ABC @ =0x080F0654
 	mov r8, r1
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	mov r2, sb
 	adds r6, r2, r0
 	ldr r1, _08011AC0 @ =0x00000383
@@ -5032,7 +5032,7 @@ _080119B4:
 	cmp r5, #0
 	beq _080119EA
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080119D8
@@ -5041,7 +5041,7 @@ _080119D8:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	mov r2, sp
 	ldrb r2, [r2, #0x10]
@@ -5052,7 +5052,7 @@ _080119EA:
 	adds r7, r0, #0
 	adds r4, r7, #0
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	mov r1, sb
 	adds r6, r1, r0
 	ldr r2, _08011AC0 @ =0x00000383
@@ -5060,7 +5060,7 @@ _080119EA:
 	cmp r5, #0
 	beq _08011A24
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08011A14
@@ -5069,7 +5069,7 @@ _08011A14:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -5081,7 +5081,7 @@ _08011A24:
 	bls _08011A64
 	ldr r7, _08011AC4 @ =0x080F0658
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	mov r2, sb
 	adds r6, r2, r0
 	ldr r1, _08011AC0 @ =0x00000383
@@ -5089,7 +5089,7 @@ _08011A24:
 	cmp r5, #0
 	beq _08011A60
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08011A50
@@ -5098,7 +5098,7 @@ _08011A50:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -5156,7 +5156,7 @@ _08011AC8:
 	ldr r2, _08011BBC @ =0x080F0654
 	mov r8, r2
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	mov r1, sb
 	adds r6, r1, r0
 	ldr r2, _08011BC0 @ =0x00000383
@@ -5164,7 +5164,7 @@ _08011AC8:
 	cmp r5, #0
 	beq _08011AFE
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08011AEC
@@ -5173,7 +5173,7 @@ _08011AEC:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	mov r1, sp
 	ldrb r1, [r1, #0x10]
@@ -5184,7 +5184,7 @@ _08011AFE:
 	mov r8, r0
 	mov r6, r8
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	mov r2, sb
 	adds r7, r2, r0
 	ldr r1, _08011BC0 @ =0x00000383
@@ -5192,7 +5192,7 @@ _08011AFE:
 	cmp r5, #0
 	beq _08011B38
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08011B28
@@ -5201,7 +5201,7 @@ _08011B28:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -5213,7 +5213,7 @@ _08011B38:
 	bls _08011B78
 	ldr r7, _08011BC4 @ =0x080F0658
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	mov r1, sb
 	adds r6, r1, r0
 	ldr r2, _08011BC0 @ =0x00000383
@@ -5221,7 +5221,7 @@ _08011B38:
 	cmp r5, #0
 	beq _08011B74
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08011B64
@@ -5230,7 +5230,7 @@ _08011B64:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -5279,7 +5279,7 @@ _08011BC8:
 	ldr r2, _08011CCC @ =0x080F0654
 	mov r8, r2
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	mov r1, sb
 	adds r6, r1, r0
 	ldr r2, _08011CD0 @ =0x00000383
@@ -5287,7 +5287,7 @@ _08011BC8:
 	cmp r5, #0
 	beq _08011BFE
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08011BEC
@@ -5296,7 +5296,7 @@ _08011BEC:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	mov r1, sp
 	ldrb r1, [r1, #0x10]
@@ -5307,7 +5307,7 @@ _08011BFE:
 	mov r8, r0
 	mov r6, r8
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	mov r2, sb
 	adds r7, r2, r0
 	ldr r1, _08011CD0 @ =0x00000383
@@ -5315,7 +5315,7 @@ _08011BFE:
 	cmp r5, #0
 	beq _08011C38
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08011C28
@@ -5324,7 +5324,7 @@ _08011C28:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -5336,7 +5336,7 @@ _08011C38:
 	bls _08011C78
 	ldr r7, _08011CD4 @ =0x080F0658
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	mov r1, sb
 	adds r6, r1, r0
 	ldr r2, _08011CD0 @ =0x00000383
@@ -5344,7 +5344,7 @@ _08011C38:
 	cmp r5, #0
 	beq _08011C74
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08011C64
@@ -5353,7 +5353,7 @@ _08011C64:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -5373,7 +5373,7 @@ _08011C84:
 	beq _08011CBC
 	ldr r7, _08011CD4 @ =0x080F0658
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	mov r1, sb
 	adds r6, r1, r0
 	ldr r1, _08011CD0 @ =0x00000383
@@ -5381,7 +5381,7 @@ _08011C84:
 	cmp r5, #0
 	beq _08011CBC
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08011CAC
@@ -5390,7 +5390,7 @@ _08011CAC:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -11600,7 +11600,7 @@ sub_8014C34: @ 0x08014C34
 	add r4, sp, #0x2c
 	adds r0, r4, #0
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	strb r7, [r4, #6]
 	ldr r3, [sp, #0x3c]
 	lsls r2, r3, #4
@@ -11608,7 +11608,7 @@ sub_8014C34: @ 0x08014C34
 	lsls r2, r2, #3
 	mov r0, sp
 	adds r1, r4, #0
-	bl sub_809BBF0
+	bl __5HorsePUiUi
 	mov r0, sl
 	mov r1, sp
 	bl sub_8009BE4
@@ -11734,20 +11734,20 @@ _08014DBE:
 	ldr r1, _08015110 @ =0x080F0654
 	add r0, sp, #0x384
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldr r1, _08015114 @ =0x080F0658
 	add r0, sp, #0x388
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r1, _08015118 @ =0x080F065C
 	add r0, sp, #0x38c
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov sb, sp
 	ldr r0, _0801511C @ =0x080F0660
 	mov r8, r0
 	mov r0, sp
-	bl sub_80D3B78
+	bl strlen
 	mov r1, sp
 	adds r6, r1, r0
 	ldr r1, _08015120 @ =0x00000383
@@ -11755,7 +11755,7 @@ _08014DBE:
 	cmp r5, #0
 	beq _08014E16
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08014E08
@@ -11764,7 +11764,7 @@ _08014E08:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	strb r7, [r0]
 _08014E16:
@@ -11772,14 +11772,14 @@ _08014E16:
 	ldr r0, _08015110 @ =0x080F0654
 	mov r8, r0
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _08015120 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08014E4A
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08014E3A
@@ -11788,7 +11788,7 @@ _08014E3A:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -11796,14 +11796,14 @@ _08014E4A:
 	ldr r1, _08015124 @ =0x080F067C
 	mov r8, r1
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _08015120 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08014E7C
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08014E6C
@@ -11812,7 +11812,7 @@ _08014E6C:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -11825,14 +11825,14 @@ _08014E7C:
 	mov r8, r0
 	mov r4, r8
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _08015120 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08014EBA
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08014EAA
@@ -11841,7 +11841,7 @@ _08014EAA:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -11849,14 +11849,14 @@ _08014EBA:
 	ldr r0, _08015128 @ =0x080F0684
 	mov r8, r0
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _08015120 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08014EEC
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08014EDC
@@ -11865,7 +11865,7 @@ _08014EDC:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -11873,14 +11873,14 @@ _08014EEC:
 	ldr r1, _08015110 @ =0x080F0654
 	mov r8, r1
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _08015120 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08014F1E
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08014F0E
@@ -11889,7 +11889,7 @@ _08014F0E:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -11897,14 +11897,14 @@ _08014F1E:
 	ldr r0, _0801512C @ =0x080F068C
 	mov r8, r0
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _08015120 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08014F50
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08014F40
@@ -11913,7 +11913,7 @@ _08014F40:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -11921,14 +11921,14 @@ _08014F50:
 	ldr r1, _08015114 @ =0x080F0658
 	mov r8, r1
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _08015120 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08014F82
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08014F72
@@ -11937,7 +11937,7 @@ _08014F72:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -11945,14 +11945,14 @@ _08014F82:
 	ldr r0, _08015110 @ =0x080F0654
 	mov r8, r0
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _08015120 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08014FB4
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08014FA4
@@ -11961,7 +11961,7 @@ _08014FA4:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -11969,14 +11969,14 @@ _08014FB4:
 	ldr r1, _08015130 @ =0x080F069C
 	mov r8, r1
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _08015120 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08014FE6
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08014FD6
@@ -11985,7 +11985,7 @@ _08014FD6:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -11993,14 +11993,14 @@ _08014FE6:
 	ldr r0, _08015114 @ =0x080F0658
 	mov r8, r0
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _08015120 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08015018
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08015008
@@ -12009,7 +12009,7 @@ _08015008:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12017,14 +12017,14 @@ _08015018:
 	ldr r1, _08015110 @ =0x080F0654
 	mov r8, r1
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _08015120 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0801504A
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0801503A
@@ -12033,21 +12033,21 @@ _0801503A:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
 _0801504A:
 	ldr r7, _08015118 @ =0x080F065C
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r6, r0
 	ldr r1, _08015120 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0801507A
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0801506A
@@ -12056,7 +12056,7 @@ _0801506A:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12068,7 +12068,7 @@ _0801507A:
 	mov r8, sp
 	ldr r7, _08015118 @ =0x080F065C
 	mov r0, sp
-	bl sub_80D3B78
+	bl strlen
 	mov r1, sp
 	adds r6, r1, r0
 	ldr r1, _08015120 @ =0x00000383
@@ -12076,7 +12076,7 @@ _0801507A:
 	cmp r5, #0
 	beq _080150B8
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080150A8
@@ -12085,7 +12085,7 @@ _080150A8:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12094,14 +12094,14 @@ _080150B8:
 	ldr r0, _08015134 @ =0x080F06B4
 	mov r8, r0
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _08015120 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080150EC
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080150DC
@@ -12110,7 +12110,7 @@ _080150DC:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12118,14 +12118,14 @@ _080150EC:
 	ldr r1, _08015110 @ =0x080F0654
 	mov r8, r1
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _08015120 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0801514C
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	b _08015138
@@ -12148,7 +12148,7 @@ _0801513C:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12156,14 +12156,14 @@ _0801514C:
 	ldr r0, _08015204 @ =0x080F06D0
 	mov r8, r0
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _08015208 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0801517E
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0801516E
@@ -12172,21 +12172,21 @@ _0801516E:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
 _0801517E:
 	ldr r7, _0801520C @ =0x080F0658
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r6, r0
 	ldr r1, _08015208 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080151AE
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0801519E
@@ -12195,7 +12195,7 @@ _0801519E:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12400,20 +12400,20 @@ _0801533E:
 	ldr r1, _08015690 @ =0x080F0654
 	add r0, sp, #0x384
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldr r1, _08015694 @ =0x080F0658
 	add r0, sp, #0x388
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r1, _08015698 @ =0x080F065C
 	add r0, sp, #0x38c
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov sb, sp
 	ldr r0, _0801569C @ =0x080F0660
 	mov r8, r0
 	mov r0, sp
-	bl sub_80D3B78
+	bl strlen
 	mov r1, sp
 	adds r6, r1, r0
 	ldr r1, _080156A0 @ =0x00000383
@@ -12421,7 +12421,7 @@ _0801533E:
 	cmp r5, #0
 	beq _08015396
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08015388
@@ -12430,7 +12430,7 @@ _08015388:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	strb r7, [r0]
 _08015396:
@@ -12438,14 +12438,14 @@ _08015396:
 	ldr r0, _08015690 @ =0x080F0654
 	mov r8, r0
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _080156A0 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080153CA
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080153BA
@@ -12454,7 +12454,7 @@ _080153BA:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12462,14 +12462,14 @@ _080153CA:
 	ldr r1, _080156A4 @ =0x080F067C
 	mov r8, r1
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _080156A0 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080153FC
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080153EC
@@ -12478,7 +12478,7 @@ _080153EC:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12491,14 +12491,14 @@ _080153FC:
 	mov r8, r0
 	mov r4, r8
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _080156A0 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0801543A
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0801542A
@@ -12507,7 +12507,7 @@ _0801542A:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12515,14 +12515,14 @@ _0801543A:
 	ldr r0, _080156A8 @ =0x080F0684
 	mov r8, r0
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _080156A0 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0801546C
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0801545C
@@ -12531,7 +12531,7 @@ _0801545C:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12539,14 +12539,14 @@ _0801546C:
 	ldr r1, _08015690 @ =0x080F0654
 	mov r8, r1
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _080156A0 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0801549E
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0801548E
@@ -12555,7 +12555,7 @@ _0801548E:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12563,14 +12563,14 @@ _0801549E:
 	ldr r0, _080156AC @ =0x080F068C
 	mov r8, r0
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _080156A0 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080154D0
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080154C0
@@ -12579,7 +12579,7 @@ _080154C0:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12587,14 +12587,14 @@ _080154D0:
 	ldr r1, _08015694 @ =0x080F0658
 	mov r8, r1
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _080156A0 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08015502
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080154F2
@@ -12603,7 +12603,7 @@ _080154F2:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12611,14 +12611,14 @@ _08015502:
 	ldr r0, _08015690 @ =0x080F0654
 	mov r8, r0
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _080156A0 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08015534
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08015524
@@ -12627,7 +12627,7 @@ _08015524:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12635,14 +12635,14 @@ _08015534:
 	ldr r1, _080156B0 @ =0x080F069C
 	mov r8, r1
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _080156A0 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08015566
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08015556
@@ -12651,7 +12651,7 @@ _08015556:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12659,14 +12659,14 @@ _08015566:
 	ldr r0, _08015694 @ =0x080F0658
 	mov r8, r0
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _080156A0 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08015598
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08015588
@@ -12675,7 +12675,7 @@ _08015588:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12683,14 +12683,14 @@ _08015598:
 	ldr r1, _08015690 @ =0x080F0654
 	mov r8, r1
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _080156A0 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080155CA
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080155BA
@@ -12699,21 +12699,21 @@ _080155BA:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
 _080155CA:
 	ldr r7, _08015698 @ =0x080F065C
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r6, r0
 	ldr r1, _080156A0 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080155FA
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080155EA
@@ -12722,7 +12722,7 @@ _080155EA:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12734,7 +12734,7 @@ _080155FA:
 	mov r8, sp
 	ldr r7, _08015698 @ =0x080F065C
 	mov r0, sp
-	bl sub_80D3B78
+	bl strlen
 	mov r1, sp
 	adds r6, r1, r0
 	ldr r1, _080156A0 @ =0x00000383
@@ -12742,7 +12742,7 @@ _080155FA:
 	cmp r5, #0
 	beq _08015638
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08015628
@@ -12751,7 +12751,7 @@ _08015628:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12760,14 +12760,14 @@ _08015638:
 	ldr r0, _080156B4 @ =0x080F06B4
 	mov r8, r0
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _080156A0 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0801566C
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0801565C
@@ -12776,7 +12776,7 @@ _0801565C:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12784,14 +12784,14 @@ _0801566C:
 	ldr r1, _08015690 @ =0x080F0654
 	mov r8, r1
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _080156A0 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080156CC
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	b _080156B8
@@ -12814,7 +12814,7 @@ _080156BC:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -12822,14 +12822,14 @@ _080156CC:
 	ldr r0, _08015784 @ =0x080F06D0
 	mov r8, r0
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	ldr r1, _08015788 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080156FE
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080156EE
@@ -12838,21 +12838,21 @@ _080156EE:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
 _080156FE:
 	ldr r7, _0801578C @ =0x080F0658
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r6, r0
 	ldr r1, _08015788 @ =0x00000383
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0801572E
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0801571E
@@ -12861,7 +12861,7 @@ _0801571E:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -15937,7 +15937,7 @@ sub_8016DB0: @ 0x08016DB0
 	mov r0, sp
 	add r1, sp, #0x18
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	b _08016E50
 	.align 2, 0
 _08016E30: .4byte 0x00002214
@@ -15959,7 +15959,7 @@ _08016E50:
 	mov r0, sp
 	mov r1, sp
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	mov r1, r8
 	ldr r2, [r1, #0x58]
 	adds r0, r7, #0
@@ -16213,7 +16213,7 @@ _08016FD4:
 	mov r4, sp
 	mov r0, sp
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldr r0, [sp, #0x3c]
 	strb r0, [r4, #6]
 	adds r0, r7, #0
@@ -22592,7 +22592,7 @@ _0801A378:
 	adds r0, #0x20
 	adds r1, r5, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	b _0801A79E
 	.align 2, 0
 _0801A394: .4byte 0xFFFFFC1F
@@ -22604,7 +22604,7 @@ _0801A3A0:
 	adds r0, r4, #0
 	adds r1, r5, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r2, sp, #0x38
 	movs r3, #3
 	ldrb r1, [r2]
@@ -27818,7 +27818,7 @@ sub_801F3E4: @ 0x0801F3E4
 	mov r0, sp
 	mov r1, sp
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r4, #0
 	adds r1, #0x28
 	mov r0, sp
@@ -29448,7 +29448,7 @@ sub_8020310: @ 0x08020310
 	adds r5, r3, #0
 	add r0, sp, #4
 	adds r1, r4, #0
-	bl sub_809B114
+	bl __7LocatedRC7Located
 	movs r3, #0xd0
 	lsls r3, r3, #2
 	adds r0, r6, #0
@@ -29772,7 +29772,7 @@ _080205C8:
 	str r3, [sp, #0x78]
 	add r0, sp, #0x14
 	movs r2, #0x34
-	bl sub_80D3994
+	bl memcpy
 	mov r4, sb
 	cmp r4, #0
 	beq _08020670
@@ -31779,7 +31779,7 @@ sub_80216BC: @ 0x080216BC
 	adds r5, r2, #0
 	mov r0, sp
 	adds r1, r5, #0
-	bl sub_809B114
+	bl __7LocatedRC7Located
 	ldr r3, _08021734 @ =0x00000782
 	adds r0, r6, #0
 	adds r1, r4, #0
@@ -32432,7 +32432,7 @@ sub_80223A8: @ 0x080223A8
 	adds r6, r2, #0
 	mov r0, sp
 	adds r1, r6, #0
-	bl sub_809B114
+	bl __7LocatedRC7Located
 	movs r3, #0xe4
 	lsls r3, r3, #3
 	adds r0, r4, #0
@@ -33171,7 +33171,7 @@ sub_8022C18: @ 0x08022C18
 	adds r6, r2, #0
 	mov r0, sp
 	adds r1, r6, #0
-	bl sub_809B114
+	bl __7LocatedRC7Located
 	movs r3, #0xac
 	lsls r3, r3, #2
 	adds r0, r4, #0
@@ -33576,7 +33576,7 @@ sub_80238A8: @ 0x080238A8
 	adds r6, r2, #0
 	mov r0, sp
 	adds r1, r6, #0
-	bl sub_809B114
+	bl __7LocatedRC7Located
 	ldr r3, _080238EC @ =0x00000921
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -34646,7 +34646,7 @@ _08024AE4:
 	adds r0, r4, #0
 	mov r1, sp
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	b _08024B6A
 	.align 2, 0
 _08024B14: .4byte 0x00001CCC
@@ -34676,7 +34676,7 @@ _08024B40:
 	bl sub_8032170
 	adds r0, r4, #0
 	mov r1, sp
-	bl sub_809B124
+	bl SetLocation__7LocatedPC8Location
 	b _08024B6A
 _08024B52:
 	ldr r4, [r5, #0x34]
@@ -46688,7 +46688,7 @@ _0802AB6C:
 	ldr r1, _0802AB94 @ =0x080F11B4
 	mov r0, sp
 	movs r2, #7
-	bl sub_80D3994
+	bl memcpy
 	mov r0, sp
 	add r0, sb
 	ldrb r0, [r0]
@@ -48109,7 +48109,7 @@ sub_802B944: @ 0x0802B944
 	add r4, sp, #4
 	adds r0, r4, #0
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	strb r6, [r4, #6]
 	mov r0, r8
 	str r0, [sp]
@@ -53641,7 +53641,7 @@ _0802E7CA:
 	adds r0, r4, #0
 	ldr r1, [sp, #0x68]
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldr r1, [sp, #0x78]
 	ldrb r0, [r1]
 	adds r1, r0, #0
@@ -54026,7 +54026,7 @@ _0802EA86:
 	adds r0, r4, #0
 	add r1, sp, #8
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldr r0, [r7]
 	ldr r1, [r0]
 	ldr r2, [r1, #0x38]
@@ -54697,7 +54697,7 @@ _0802EFA2:
 	ldr r1, _0802F038 @ =0x080F117F
 	mov r0, sp
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	mov r1, r8
 	ldrb r0, [r1]
 	add r0, sp
@@ -55381,11 +55381,11 @@ _0802F500:
 	adds r0, r4, #0
 	mov r1, sp
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	strb r5, [r4, #6]
 	ldr r0, [sp, #0xf4]
 	adds r1, r4, #0
-	bl sub_809B124
+	bl SetLocation__7LocatedPC8Location
 	ldr r0, [sp, #0xf4]
 	bl sub_809B238
 	movs r1, #1
@@ -55543,11 +55543,11 @@ _0802F648:
 	movs r4, #0
 	mov r0, sp
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	strb r4, [r5, #6]
 	ldr r0, [sp, #0xf8]
 	mov r1, sp
-	bl sub_809B124
+	bl SetLocation__7LocatedPC8Location
 	ldr r0, [sp, #0xf8]
 	bl sub_809B238
 	movs r1, #1
@@ -56328,7 +56328,7 @@ _0802FCE4:
 	adds r0, r5, #0
 	mov r1, sp
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sl
 	ldr r0, [r1]
 	ldr r2, [r0]
@@ -56370,7 +56370,7 @@ _0802FD44:
 	adds r0, r5, #0
 	mov r1, sp
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sl
 	ldr r0, [r1]
 	ldr r2, [r0]
@@ -59889,7 +59889,7 @@ _080318B2:
 	mov r0, sp
 	adds r1, r4, #0
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	mov r2, sl
 	adds r2, #0x79
 	ldrb r1, [r2]
@@ -60968,7 +60968,7 @@ sub_8032170: @ 0x08032170
 	adds r0, r4, #0
 	mov r1, sp
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	strb r5, [r4, #6]
 	adds r0, r4, #0
 	add sp, #8
@@ -65039,7 +65039,7 @@ _080348FE:
 	ldr r1, _0803493C @ =0x080F1496
 	mov r0, r8
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	cmp r6, #3
 	beq _08034928
 	movs r0, #0xc8
@@ -71858,7 +71858,7 @@ sub_8038098: @ 0x08038098
 	adds r0, r4, #0
 	mov r1, sp
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldr r0, _080380E8 @ =0x080E6250
 	str r0, [r5, #0x14]
 	ldr r1, [r5, #0x10]
@@ -72097,7 +72097,7 @@ _0803825C:
 	ldr r0, [r6, #0x18]
 	adds r1, r4, #0
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldr r0, [r6, #8]
 	ldr r1, [r6, #0xc]
 	asrs r0, r0, #0x13
@@ -74954,7 +74954,7 @@ sub_80398A4: @ 0x080398A4
 	adds r5, r2, #0
 	mov r0, sp
 	adds r1, r5, #0
-	bl sub_809B114
+	bl __7LocatedRC7Located
 	ldr r3, _080399A4 @ =0x000009C7
 	adds r0, r6, #0
 	adds r1, r4, #0
@@ -75088,7 +75088,7 @@ sub_80399C0: @ 0x080399C0
 	bl sub_8032170
 	adds r0, r4, #0
 	mov r1, sp
-	bl sub_809B124
+	bl SetLocation__7LocatedPC8Location
 	adds r0, r5, #0
 	adds r0, #0x38
 	cmp r0, #0
@@ -75294,7 +75294,7 @@ _08039ACE:
 	adds r0, r4, #0
 	mov r1, sp
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	strb r5, [r4, #6]
 	adds r0, r7, #0
 	adds r1, r4, #0
@@ -77367,7 +77367,7 @@ _0803ABFA:
 	mov r0, sp
 	mov r1, sp
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r0, sp
 	ldm r0!, {r1, r2, r3}
 	stm r4!, {r1, r2, r3}
@@ -78583,7 +78583,7 @@ sub_803B6B8: @ 0x0803B6B8
 	adds r6, r1, #0
 	adds r5, r2, #0
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, #0x16
 	bls _0803B6D0
@@ -78592,7 +78592,7 @@ _0803B6D0:
 	mov r0, sp
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r0, sp
 	adds r1, r0, r4
 	movs r0, #0
@@ -80676,7 +80676,7 @@ sub_803C5B0: @ 0x0803C5B0
 	lsls r2, r2, #1
 	adds r0, r7, r2
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r0, sl
 	strb r6, [r0]
 	mov r0, sp
@@ -80688,7 +80688,7 @@ sub_803C5B0: @ 0x0803C5B0
 	adds r0, r7, r1
 	mov r1, sp
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r2, sb
 	strb r6, [r2]
 	movs r1, #0x82
@@ -80696,7 +80696,7 @@ sub_803C5B0: @ 0x0803C5B0
 	adds r0, r7, r1
 	mov r1, sp
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r2, sb
 	strb r6, [r2]
 	ldr r0, [sp, #0x20]
@@ -81477,7 +81477,7 @@ _0803CD8E:
 	mov sl, r2
 	add r1, sl
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	movs r0, #0xc6
 	lsls r0, r0, #1
 	adds r4, r7, r0
@@ -81490,7 +81490,7 @@ _0803CD8E:
 	adds r0, r7, #0
 	adds r0, #0xa4
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	strb r0, [r4]
 	ldr r1, [sp, #0x20]
@@ -81540,7 +81540,7 @@ _0803CDFA:
 	adds r0, r7, #0
 	adds r0, #0xc4
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	mov r2, sb
 	strb r0, [r2]
@@ -81556,7 +81556,7 @@ _0803CE34:
 	adds r0, #0xc4
 	mov r1, sp
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	mov r1, sb
 	strb r2, [r1]
@@ -81567,7 +81567,7 @@ _0803CE50:
 	adds r0, r7, #0
 	adds r0, #0xe4
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	movs r0, #1
 	mov r1, sb
 	strb r0, [r1]
@@ -81648,7 +81648,7 @@ _0803CEEA:
 	mov r8, r2
 	add r1, r8
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	movs r0, #0xac
 	lsls r0, r0, #2
 	adds r4, r7, r0
@@ -81661,7 +81661,7 @@ _0803CEEA:
 	lsls r2, r2, #1
 	adds r0, r7, r2
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	strb r6, [r4]
 	ldr r1, [sp, #8]
 	lsls r1, r1, #5
@@ -81670,7 +81670,7 @@ _0803CEEA:
 	lsls r2, r2, #1
 	adds r0, r7, r2
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	strb r6, [r4]
 	ldr r1, [sp, #0x20]
 	ldr r0, [r1]
@@ -81689,7 +81689,7 @@ _0803CF48:
 	lsls r2, r2, #1
 	adds r0, r7, r2
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r0, sb
 	strb r6, [r0]
 	movs r4, #0xc
@@ -81730,7 +81730,7 @@ _0803CF94:
 	mov r1, sp
 _0803CFA6:
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	movs r0, #1
 	mov r1, sb
 	strb r0, [r1]
@@ -81742,7 +81742,7 @@ _0803CFA6:
 	lsls r2, r2, #1
 	adds r0, r7, r2
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	movs r0, #1
 	mov r8, r0
 	mov r2, r8
@@ -81777,7 +81777,7 @@ _0803CFA6:
 	adds r0, r7, r1
 	adds r1, r5, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	ldr r2, [sp, #0x2c]
 	strb r0, [r2]
@@ -81788,7 +81788,7 @@ _0803CFA6:
 	adds r0, r7, r1
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	ldr r2, [sp, #0x2c]
 	strb r0, [r2]
@@ -81800,7 +81800,7 @@ _0803CFA6:
 	add r1, sl
 	adds r0, r6, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	ldr r2, [sp, #0x2c]
 	strb r0, [r2]
@@ -81815,7 +81815,7 @@ _0803D054:
 	adds r0, r6, #0
 	mov r1, sp
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	ldr r1, [sp, #0x2c]
 	strb r2, [r1]
@@ -81871,7 +81871,7 @@ _0803D0B4:
 	ldr r5, _0803D0EC @ =0x0875A440
 	adds r1, r1, r5
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	movs r0, #0xc6
 	lsls r0, r0, #1
 	adds r6, r7, r0
@@ -81883,7 +81883,7 @@ _0803D0B4:
 	adds r0, r7, #0
 	adds r0, #0xa4
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	strb r4, [r6]
 	add sp, #8
 	pop {r4, r5, r6, r7}
@@ -81915,7 +81915,7 @@ sub_803D0F0: @ 0x0803D0F0
 	adds r0, r7, #0
 	adds r0, #0xc4
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	movs r0, #0xc6
 	lsls r0, r0, #1
 	adds r1, r7, r0
@@ -81931,7 +81931,7 @@ _0803D130:
 	adds r0, #0xc4
 	mov r1, sp
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	movs r2, #0xc6
 	lsls r2, r2, #1
 	adds r1, r7, r2
@@ -81944,7 +81944,7 @@ _0803D14C:
 	adds r0, r7, #0
 	adds r0, #0xe4
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	movs r0, #0xc6
 	lsls r0, r0, #1
 	adds r1, r7, r0
@@ -82026,7 +82026,7 @@ _0803D1EE:
 	ldr r5, _0803D23C @ =0x0875A440
 	adds r1, r1, r5
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	movs r2, #0xac
 	lsls r2, r2, #2
 	adds r6, r7, r2
@@ -82038,7 +82038,7 @@ _0803D1EE:
 	subs r2, #0xe8
 	adds r0, r7, r2
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	strb r4, [r6]
 	ldr r1, [sp, #8]
 	lsls r1, r1, #5
@@ -82047,7 +82047,7 @@ _0803D1EE:
 	lsls r2, r2, #1
 	adds r0, r7, r2
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	strb r4, [r6]
 	add sp, #0x20
 	pop {r4, r5, r6, r7}
@@ -82074,7 +82074,7 @@ _0803D250:
 	lsls r2, r2, #1
 	adds r0, r6, r2
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	movs r0, #0xc6
 	lsls r0, r0, #1
 	adds r1, r6, r0
@@ -82119,7 +82119,7 @@ _0803D2A8:
 	mov r1, sp
 _0803D2BA:
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	movs r0, #1
 	strb r0, [r7]
 	lsls r1, r4, #5
@@ -82129,7 +82129,7 @@ _0803D2BA:
 	lsls r2, r2, #1
 	adds r0, r6, r2
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	movs r0, #1
 	strb r0, [r7]
 	add sp, #0x20
@@ -82155,7 +82155,7 @@ sub_803D2E8: @ 0x0803D2E8
 	lsls r2, r2, #2
 	adds r0, r4, r2
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	movs r0, #0xac
 	lsls r0, r0, #2
 	adds r1, r4, r0
@@ -82172,7 +82172,7 @@ _0803D314:
 	adds r0, r4, r1
 	mov r1, sp
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	movs r2, #0xac
 	lsls r2, r2, #2
 	adds r1, r4, r2
@@ -82209,7 +82209,7 @@ sub_803D340: @ 0x0803D340
 	adds r0, r7, r1
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	movs r0, #0xac
 	lsls r0, r0, #2
 	adds r6, r7, r0
@@ -82222,7 +82222,7 @@ sub_803D340: @ 0x0803D340
 	adds r0, r7, r1
 	adds r1, r5, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	strb r4, [r6]
 	pop {r3}
 	mov r8, r3
@@ -82675,7 +82675,7 @@ _0803D6C8:
 	mov r5, sp
 	mov r0, sp
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	strb r4, [r5, #6]
 	b _0803D78E
 	.align 2, 0
@@ -82709,7 +82709,7 @@ _0803D750:
 	mov r4, sp
 	mov r0, sp
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	strb r5, [r4, #6]
 _0803D78E:
 	adds r0, r7, #0
@@ -85714,7 +85714,7 @@ sub_803EEEC: @ 0x0803EEEC
 	adds r6, r1, #0
 	mov r0, sp
 	movs r2, #0xc
-	bl sub_80D3994
+	bl memcpy
 	movs r4, #0xc
 	ldr r1, [sp]
 	ldr r0, _0803EF48 @ =0x46464952
@@ -85735,7 +85735,7 @@ _0803EF24:
 	adds r1, r6, r4
 	add r0, sp, #0xc
 	movs r2, #8
-	bl sub_80D3994
+	bl memcpy
 	adds r4, #8
 	ldr r1, [sp, #0xc]
 	ldr r0, _0803EF50 @ =0x45444F43
@@ -90775,7 +90775,7 @@ _08041860:
 _08041874:
 	add r1, sp, #0xc
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	bl _08045572
 	.align 2, 0
 _08041880: .4byte 0x00001C34
@@ -94340,7 +94340,7 @@ _080435B8:
 	ldr r4, _080435F0 @ =0x080F9EB8
 _080435BA:
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	cmp r0, #1
 	bls _080435FC
 	ldrb r0, [r4]
@@ -95079,7 +95079,7 @@ _08043BB0:
 	adds r0, r7, #0
 	add r1, sp, #0xc
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	movs r3, #0
 	mov sb, r3
 	movs r4, #1
@@ -98040,7 +98040,7 @@ _0804530E:
 	adds r0, r6, #0
 	add r1, sp, #0xc
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 _08045322:
 	adds r5, #1
 	cmp r5, #0x3f
@@ -118987,7 +118987,7 @@ _080504FE:
 	cmp r7, #0
 	beq _0805050C
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	cmp r0, r6
 	bls _0805050E
 _0805050C:
@@ -118997,7 +118997,7 @@ _0805050E:
 	cmp r2, #0
 	beq _0805051E
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	cmp r0, r6
 	bls _08050522
 _0805051E:
@@ -119008,7 +119008,7 @@ _08050522:
 	cmp r1, #0
 	beq _08050532
 	mov r0, sl
-	bl sub_80D3B78
+	bl strlen
 	cmp r0, r6
 	bls _08050536
 _08050532:
@@ -119018,7 +119018,7 @@ _08050536:
 	mov r0, sb
 	cmp r0, #0
 	beq _08050544
-	bl sub_80D3B78
+	bl strlen
 	cmp r0, r6
 	bls _08050548
 _08050544:
@@ -119029,7 +119029,7 @@ _08050548:
 	cmp r2, #0
 	beq _08050558
 	adds r0, r2, #0
-	bl sub_80D3B78
+	bl strlen
 	cmp r0, r6
 	bls _0805055C
 _08050558:
@@ -119040,7 +119040,7 @@ _0805055C:
 	cmp r1, #0
 	beq _0805056C
 	adds r0, r1, #0
-	bl sub_80D3B78
+	bl strlen
 	cmp r0, r6
 	bls _08050570
 _0805056C:
@@ -119176,7 +119176,7 @@ sub_8050664: @ 0x08050664
 	cmp r7, #0
 	beq _0805068C
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	cmp r0, #0x1c
 	bls _0805068E
 _0805068C:
@@ -119213,7 +119213,7 @@ _080506BE:
 	cmp r6, #0
 	beq _080506CC
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	cmp r0, r8
 	bls _080506CE
 _080506CC:
@@ -119223,7 +119223,7 @@ _080506CE:
 	cmp r1, #0
 	beq _080506DE
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	cmp r0, r8
 	bls _080506E2
 _080506DE:
@@ -119233,7 +119233,7 @@ _080506E2:
 	mov r0, sl
 	cmp r0, #0
 	beq _080506F0
-	bl sub_80D3B78
+	bl strlen
 	cmp r0, r8
 	bls _080506F4
 _080506F0:
@@ -119244,7 +119244,7 @@ _080506F4:
 	cmp r2, #0
 	beq _08050704
 	adds r0, r2, #0
-	bl sub_80D3B78
+	bl strlen
 	cmp r0, r8
 	bls _08050708
 _08050704:
@@ -119832,7 +119832,7 @@ sub_8050B50: @ 0x08050B50
 	cmp r4, #0
 	beq _08050B6E
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r0, #0
 	b _08050B70
 _08050B6E:
@@ -121670,7 +121670,7 @@ _08051DBE:
 	adds r0, r6, #0
 	adds r1, r6, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x1c
 	adds r0, r6, #0
 	ldm r0!, {r2, r3, r5}
@@ -121919,7 +121919,7 @@ _08051FA0:
 	adds r0, r6, #0
 	adds r1, r6, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x1c
 	adds r0, r6, #0
 	ldm r0!, {r2, r3, r4}
@@ -128024,7 +128024,7 @@ sub_8055264: @ 0x08055264
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	adds r0, r4, #0
 	ldm r0!, {r2, r3, r6}
@@ -128073,7 +128073,7 @@ _080552F0:
 	mov r0, sl
 	mov r1, sl
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	mov r0, sl
 	ldm r0!, {r2, r3, r6}
@@ -128146,7 +128146,7 @@ _0805538E:
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	mov r0, sb
 	ldm r0!, {r2, r3, r4}
@@ -128208,7 +128208,7 @@ _08055408:
 	mov r0, sl
 	mov r1, sl
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	mov r0, sl
 	ldm r0!, {r2, r3, r4}
@@ -128308,7 +128308,7 @@ _080554CE:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	adds r0, r4, #0
 	ldm r0!, {r2, r3, r5}
@@ -128377,7 +128377,7 @@ _0805556E:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	adds r0, r4, #0
 	ldm r0!, {r2, r3, r6}
@@ -128419,7 +128419,7 @@ _080555CA:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	adds r0, r4, #0
 	ldm r0!, {r2, r3, r6}
@@ -128468,7 +128468,7 @@ _08055628:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	adds r0, r4, #0
 	ldm r0!, {r2, r3, r4}
@@ -128556,7 +128556,7 @@ _080556DC:
 	mov r0, sl
 	mov r1, sl
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	mov r0, sl
 	ldm r0!, {r2, r3, r4}
@@ -128679,7 +128679,7 @@ _080557E8:
 	mov r0, sl
 	mov r1, sl
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	mov r0, sl
 	ldm r0!, {r2, r3, r5}
@@ -130350,7 +130350,7 @@ sub_08056442: @ 0x08056442
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x20
 	mov r0, sb
 	ldm r0!, {r2, r3, r7}
@@ -130464,7 +130464,7 @@ _08056536:
 	mov r0, r8
 	mov r1, r8
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x20
 	mov r0, r8
 	ldm r0!, {r2, r3, r4}
@@ -130554,7 +130554,7 @@ _080565F2:
 	mov r0, r8
 	mov r1, r8
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x20
 	mov r0, r8
 	ldm r0!, {r2, r3, r4}
@@ -130643,7 +130643,7 @@ _080566B4:
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x20
 	mov r0, sb
 	ldm r0!, {r2, r3, r7}
@@ -131245,7 +131245,7 @@ _08056B2A:
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x20
 	mov r0, sb
 	ldm r0!, {r2, r5, r7}
@@ -131503,7 +131503,7 @@ _08056D26:
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x20
 	mov r0, sb
 	ldm r0!, {r2, r3, r4}
@@ -131772,7 +131772,7 @@ _08056F30:
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x20
 	mov r0, sb
 	ldm r0!, {r2, r5, r7}
@@ -132042,7 +132042,7 @@ _08057144:
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x20
 	mov r0, sb
 	ldm r0!, {r2, r5, r7}
@@ -132319,7 +132319,7 @@ _08057366:
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x20
 	mov r0, sb
 	ldm r0!, {r2, r5, r7}
@@ -132588,7 +132588,7 @@ _08057572:
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x20
 	mov r0, sb
 	ldm r0!, {r2, r5, r7}
@@ -132854,7 +132854,7 @@ _0805776E:
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x20
 	mov r0, sb
 	ldm r0!, {r2, r3, r7}
@@ -132938,7 +132938,7 @@ _08057824:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	ldm r4!, {r1, r2, r7}
 	stm r0!, {r1, r2, r7}
@@ -133030,7 +133030,7 @@ _080578DE:
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x20
 	mov r0, sb
 	ldm r0!, {r2, r3, r5}
@@ -137295,7 +137295,7 @@ sub_8059C94: @ 0x08059C94
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0xc
 	adds r0, r4, #0
 	ldm r0!, {r2, r3, r6}
@@ -137318,7 +137318,7 @@ sub_8059C94: @ 0x08059C94
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0xc
 	adds r0, r4, #0
 	ldm r0!, {r2, r3, r6}
@@ -137379,7 +137379,7 @@ _08059D76:
 	mov r0, r8
 	mov r1, r8
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0xc
 	mov r0, r8
 	ldm r0!, {r2, r3, r4}
@@ -138582,7 +138582,7 @@ sub_805A744: @ 0x0805A744
 	adds r0, r7, #0
 	adds r1, r7, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x1c
 	adds r0, r7, #0
 	ldm r0!, {r2, r3, r4}
@@ -138690,7 +138690,7 @@ _0805A874:
 	ldr r0, [sp, #0x64]
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x1c
 	ldr r0, [sp, #0x64]
 	ldm r0!, {r2, r3, r7}
@@ -140123,7 +140123,7 @@ sub_805B38C: @ 0x0805B38C
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	adds r0, r4, #0
 	ldm r0!, {r2, r3, r7}
@@ -140216,7 +140216,7 @@ _0805B47A:
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	mov r0, sb
 	ldm r0!, {r2, r3, r4}
@@ -140273,7 +140273,7 @@ _0805B4E8:
 	add r0, sp, #0x20
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	add r0, sp, #0x20
 	ldm r0!, {r2, r3, r7}
@@ -140344,7 +140344,7 @@ _0805B57E:
 	add r0, sp, #0x20
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	add r0, sp, #0x20
 	ldm r0!, {r2, r3, r7}
@@ -140421,7 +140421,7 @@ _0805B610:
 	add r0, sp, #0x20
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	add r0, sp, #0x20
 	ldm r0!, {r2, r4, r7}
@@ -140501,7 +140501,7 @@ _0805B6D0:
 	add r0, sp, #0x20
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	add r0, sp, #0x20
 	ldm r0!, {r2, r4, r7}
@@ -140572,7 +140572,7 @@ _0805B766:
 	add r0, sp, #0x20
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	add r0, sp, #0x20
 	ldm r0!, {r2, r5, r7}
@@ -140739,7 +140739,7 @@ _0805B8A8:
 	add r0, sp, #0x20
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	add r0, sp, #0x20
 	ldm r0!, {r2, r5, r7}
@@ -140798,7 +140798,7 @@ _0805B93A:
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	mov r0, sb
 	ldm r0!, {r2, r3, r4}
@@ -140922,7 +140922,7 @@ _0805BA32:
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	mov r0, sb
 	ldm r0!, {r2, r3, r4}
@@ -140979,7 +140979,7 @@ _0805BAAA:
 	add r0, sp, #0x20
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	add r0, sp, #0x20
 	ldm r0!, {r2, r3, r7}
@@ -141047,7 +141047,7 @@ _0805BB60:
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	mov r0, sb
 	ldm r0!, {r2, r3, r4}
@@ -141104,7 +141104,7 @@ _0805BBB8:
 	add r0, sp, #0x20
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	add r0, sp, #0x20
 	ldm r0!, {r2, r3, r7}
@@ -141294,7 +141294,7 @@ _0805BD40:
 	adds r0, r6, #0
 	adds r1, r6, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x20
 	adds r0, r6, #0
 	ldm r0!, {r2, r3, r7}
@@ -141626,7 +141626,7 @@ _0805BFEC:
 	ldr r0, [sp, #0x84]
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x20
 	ldr r0, [sp, #0x84]
 	ldm r0!, {r2, r3, r6}
@@ -141735,7 +141735,7 @@ _0805C0BE:
 	ldr r0, [sp, #0x84]
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x20
 	ldr r0, [sp, #0x84]
 	ldm r0!, {r2, r3, r4}
@@ -141872,7 +141872,7 @@ _0805C1E4:
 	ldr r0, [sp, #0x84]
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x20
 	ldr r0, [sp, #0x84]
 	ldm r0!, {r2, r6, r7}
@@ -142144,7 +142144,7 @@ _0805C3C8:
 	ldr r0, [sp, #0x84]
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x20
 	ldr r0, [sp, #0x84]
 	ldm r0!, {r2, r6, r7}
@@ -142231,7 +142231,7 @@ _0805C4A2:
 	ldr r0, [sp, #0x84]
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x20
 	ldr r0, [sp, #0x84]
 	ldm r0!, {r2, r6, r7}
@@ -144346,7 +144346,7 @@ _0805D588:
 	adds r0, r4, #0
 	adds r1, r7, #0
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0xd
@@ -145138,7 +145138,7 @@ sub_805DC24: @ 0x0805DC24
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0xc
 	adds r0, r4, #0
 	ldm r0!, {r2, r3, r5}
@@ -145622,7 +145622,7 @@ sub_805DFC4: @ 0x0805DFC4
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #0x1c
 	ldm r4!, {r1, r5, r7}
 	stm r0!, {r1, r5, r7}
@@ -145720,7 +145720,7 @@ _0805E0DC:
 	adds r0, r7, #0
 	adds r1, r7, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x1c
 	adds r0, r7, #0
 	ldm r0!, {r2, r3, r4}
@@ -145979,7 +145979,7 @@ _0805E2D6:
 	adds r0, r7, #0
 	adds r1, r7, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x1c
 	adds r0, r7, #0
 	ldm r0!, {r2, r3, r4}
@@ -149456,7 +149456,7 @@ sub_805FF14: @ 0x0805FF14
 	bl sub_8009AF4
 	adds r6, r0, #0
 	add r5, sp, #0x20
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, #0x16
 	bls _0805FF40
@@ -149465,7 +149465,7 @@ _0805FF40:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r5, r4
 	movs r1, #0
 	mov sb, r1
@@ -149474,14 +149474,14 @@ _0805FF40:
 	ldr r2, _080600A8 @ =0x080FB824
 	mov r8, r2
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r7, r0
 	movs r1, #0x16
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0805FF86
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0805FF76
@@ -149490,7 +149490,7 @@ _0805FF76:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	mov r3, sb
 	strb r3, [r0]
@@ -149501,7 +149501,7 @@ _0805FF86:
 	add r0, sp, #8
 	adds r1, r0, #0
 	movs r2, #0x18
-	bl sub_80D3994
+	bl memcpy
 	add r4, sp, #8
 	str r4, [sp]
 	ldr r0, [sp, #0x1c4]
@@ -181353,7 +181353,7 @@ _0806F016:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r5, #0
 	adds r0, #0x18
 	movs r1, #0
@@ -181380,7 +181380,7 @@ _0806F09C:
 	add r0, sp, #4
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r5, #0
 	adds r0, #0x18
 	movs r1, #0x98
@@ -181407,7 +181407,7 @@ _0806F0D6:
 	add r0, sp, #4
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r5, #0
 	adds r0, #0x18
 	movs r1, #0x4c
@@ -181435,7 +181435,7 @@ _0806F110:
 	add r0, sp, #4
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r5, #0
 	adds r0, #0x18
 	movs r1, #0x4c
@@ -183589,7 +183589,7 @@ _0807015A:
 	add r0, sp, #4
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	ldr r1, [r5, #0x14]
 	cmp r1, #0
 	bge _0807018A
@@ -183765,7 +183765,7 @@ _080702D2:
 	add r0, sp, #0xc
 	add r1, sp, #0x14
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldrh r1, [r6]
 	lsls r1, r1, #0x16
 	lsrs r1, r1, #0x16
@@ -183801,11 +183801,11 @@ _080702D2:
 	ldr r0, _08070508 @ =0x00001C70
 	adds r1, r2, r0
 	add r0, sp, #0x14
-	bl sub_809B114
+	bl __7LocatedRC7Located
 	adds r0, r6, #0
 	add r1, sp, #0x14
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldrh r1, [r6]
 	lsls r1, r1, #0x16
 	lsrs r1, r1, #0x16
@@ -183853,11 +183853,11 @@ _08070372:
 	bne _080703E0
 	add r0, sp, #0x14
 	adds r1, r3, #0
-	bl sub_809B114
+	bl __7LocatedRC7Located
 	adds r0, r6, #0
 	add r1, sp, #0x14
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldrh r1, [r6]
 	lsls r1, r1, #0x16
 	lsrs r1, r1, #0x16
@@ -183978,7 +183978,7 @@ _080704A8:
 	adds r1, r1, r2
 	add r0, sp, #0xc
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldrh r1, [r6]
 	lsls r1, r1, #0x16
 	lsrs r1, r1, #0x16
@@ -184033,7 +184033,7 @@ _08070528:
 	add r0, sp, #0xc
 	add r1, sp, #0x14
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldrh r1, [r6]
 	lsls r1, r1, #0x16
 	lsrs r1, r1, #0x16
@@ -184067,7 +184067,7 @@ _08070528:
 	adds r0, r6, #0
 	add r1, sp, #0x14
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldrh r1, [r6]
 	lsls r1, r1, #0x16
 	lsrs r1, r1, #0x16
@@ -184099,7 +184099,7 @@ _08070528:
 	adds r0, r6, #0
 	add r1, sp, #0x14
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldrh r1, [r6]
 	lsls r1, r1, #0x16
 	lsrs r1, r1, #0x16
@@ -184131,7 +184131,7 @@ _08070528:
 	adds r0, r6, #0
 	add r1, sp, #0x14
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldrh r1, [r6]
 	lsls r1, r1, #0x16
 	lsrs r1, r1, #0x16
@@ -184163,7 +184163,7 @@ _08070528:
 	adds r0, r6, #0
 	add r1, sp, #0x14
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldrh r1, [r6]
 	lsls r1, r1, #0x16
 	lsrs r1, r1, #0x16
@@ -184197,7 +184197,7 @@ _08070528:
 	adds r0, r6, #0
 	add r1, sp, #0x14
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldrh r1, [r6]
 	lsls r1, r1, #0x16
 	lsrs r1, r1, #0x16
@@ -184229,7 +184229,7 @@ _08070528:
 	adds r0, r6, #0
 	add r1, sp, #0x14
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldrh r1, [r6]
 	lsls r1, r1, #0x16
 	lsrs r1, r1, #0x16
@@ -184293,11 +184293,11 @@ _08070748:
 	beq _080707B4
 _0807076C:
 	add r0, sp, #0x14
-	bl sub_809B114
+	bl __7LocatedRC7Located
 	add r0, sp, #0xc
 	add r1, sp, #0x14
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldrh r1, [r4]
 	lsls r1, r1, #0x16
 	lsrs r1, r1, #0x16
@@ -184373,11 +184373,11 @@ _080707F0:
 _0807080E:
 	add r0, sp, #0x14
 	adds r1, r4, #0
-	bl sub_809B114
+	bl __7LocatedRC7Located
 	add r0, sp, #0xc
 	add r1, sp, #0x14
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldrh r1, [r5]
 	lsls r1, r1, #0x16
 	lsrs r1, r1, #0x16
@@ -184411,7 +184411,7 @@ _08070852:
 	beq _0807089C
 	add r0, sp, #0xc
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldrh r1, [r5]
 	lsls r1, r1, #0x16
 	lsrs r1, r1, #0x16
@@ -184449,11 +184449,11 @@ _080708A6:
 	ldr r3, _08070904 @ =0x000034DC
 	adds r1, r1, r3
 	add r0, sp, #0x14
-	bl sub_809B114
+	bl __7LocatedRC7Located
 	add r0, sp, #0xc
 	add r1, sp, #0x14
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	ldrh r1, [r6]
 	lsls r1, r1, #0x16
 	lsrs r1, r1, #0x16
@@ -185585,7 +185585,7 @@ _08071142:
 	ldr r0, [sp, #0xf4]
 	bl sub_800E1C0
 	adds r5, r0, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, #0x1c
 	bls _08071178
@@ -185594,7 +185594,7 @@ _08071178:
 	mov r0, sl
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, sl
 	adds r0, r2, r4
 	strb r7, [r0]
@@ -187437,7 +187437,7 @@ _08071F10:
 	ldr r1, [sp, #0x110]
 	bl sub_809CE7C
 	adds r5, r0, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, #0x14
 	bls _08071F4A
@@ -187446,7 +187446,7 @@ _08071F4A:
 	ldr r0, [sp, #0x11c]
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	ldr r5, [sp, #0x11c]
 	adds r0, r5, r4
 	strb r6, [r0]
@@ -187460,7 +187460,7 @@ _08071F64: .4byte 0x0000FFFF
 _08071F68:
 	ldr r7, _08072090 @ =0x080FBED4
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	mov r1, r8
 	adds r6, r1, r0
 	movs r1, #0x1c
@@ -187468,7 +187468,7 @@ _08071F68:
 	cmp r5, #0
 	beq _08071F9A
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08071F8A
@@ -187477,7 +187477,7 @@ _08071F8A:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	movs r2, #0
 	strb r2, [r0]
@@ -187486,14 +187486,14 @@ _08071F9A:
 	add sb, r3
 _08071F9E:
 	add r0, sp, #0x48
-	bl sub_80D3B78
+	bl strlen
 	movs r1, #0x11
 	subs r1, r1, r0
 	cmp sb, r1
 	blo _08071F68
 	ldr r4, [sp, #0x11c]
 	ldr r0, [sp, #0x120]
-	bl sub_80D3B78
+	bl strlen
 	ldr r5, [sp, #0x120]
 	adds r7, r5, r0
 	movs r1, #0x1c
@@ -187501,7 +187501,7 @@ _08071F9E:
 	cmp r5, #0
 	beq _08071FDE
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08071FCE
@@ -187510,7 +187510,7 @@ _08071FCE:
 	adds r0, r7, #0
 	ldr r1, [sp, #0x11c]
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r7, r4
 	movs r6, #0
 	strb r6, [r0]
@@ -194024,7 +194024,7 @@ _08075136:
 	add r1, sp, #0x78
 	adds r0, r1, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	ldr r4, [sp, #0x20c]
 	lsls r2, r4, #3
 	ldr r3, [sp, #0x80]
@@ -195210,7 +195210,7 @@ _08075B64:
 	adds r0, r4, #0
 	add r1, sp, #4
 	movs r2, #0x40
-	bl sub_80D3994
+	bl memcpy
 _08075B72:
 	subs r5, #1
 	adds r4, #0x40
@@ -197427,7 +197427,7 @@ sub_8076BFC: @ 0x08076BFC
 	movs r2, #0
 	bl sub_804E7A0
 	ldr r0, [sp, #0x58]
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r0, #0
 	movs r0, #1
 	ands r0, r1
@@ -199979,7 +199979,7 @@ _080780B2:
 	add r0, sp, #4
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r7, #0
 	adds r0, #0x20
 	mov r3, r8
@@ -200670,7 +200670,7 @@ _080785E0:
 	add r0, sp, #4
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	ldr r3, [r5]
 	ldr r0, [r5, #4]
 	str r0, [sp]
@@ -200888,7 +200888,7 @@ _080787D0:
 	ldr r1, _08078A08 @ =0x080FC6C2
 	add r0, sp, #0x24
 	movs r2, #8
-	bl sub_80D3994
+	bl memcpy
 	movs r6, #0
 	mov r8, sl
 _080787DE:
@@ -200941,7 +200941,7 @@ _0807882E:
 	ldr r6, [sp, #0x8c]
 	mov r4, sb
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r3, r6, r0
 	mov r8, r3
 	movs r1, #0x7f
@@ -200949,7 +200949,7 @@ _0807882E:
 	cmp r5, #0
 	beq _08078872
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08078860
@@ -200958,7 +200958,7 @@ _08078860:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	adds r1, r0, r4
 	movs r0, #0
@@ -200967,7 +200967,7 @@ _08078872:
 	ldr r1, _08078A0C @ =0x080FC6CC
 	mov sb, r1
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r2, r6, r0
 	mov r8, r2
 	movs r1, #0x7f
@@ -200975,7 +200975,7 @@ _08078872:
 	cmp r5, #0
 	beq _080788A8
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08078896
@@ -200984,7 +200984,7 @@ _08078896:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r3, r8
 	adds r1, r3, r4
 	movs r0, #0
@@ -200993,14 +200993,14 @@ _080788A8:
 	ldr r0, _08078A10 @ =0x080FC6D4
 	mov r8, r0
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080788DA
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080788CA
@@ -201009,7 +201009,7 @@ _080788CA:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -201021,7 +201021,7 @@ _080788DA:
 	ldr r6, [sp, #0x84]
 	mov r4, sb
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r6, r0
 	mov r8, r1
 	movs r1, #0x7f
@@ -201029,7 +201029,7 @@ _080788DA:
 	cmp r5, #0
 	beq _0807891A
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08078908
@@ -201038,7 +201038,7 @@ _08078908:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r1, r2, r4
 	movs r0, #0
@@ -201047,14 +201047,14 @@ _0807891A:
 	ldr r3, _08078A14 @ =0x080FC6E8
 	mov r8, r3
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807894C
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807893C
@@ -201063,7 +201063,7 @@ _0807893C:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -201088,7 +201088,7 @@ _0807894C:
 	ldr r3, _08078A20 @ =0x00001C70
 	adds r1, r1, r3
 	add r0, sp, #0x2c
-	bl sub_809B114
+	bl __7LocatedRC7Located
 	adds r0, r7, #0
 	add r1, sp, #0x2c
 	movs r2, #1
@@ -204599,7 +204599,7 @@ sub_807A878: @ 0x0807A878
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sp
 	adds r0, r4, #0
 	ldm r0!, {r2, r3, r6}
@@ -204850,7 +204850,7 @@ _0807AAA4:
 	adds r0, r7, #0
 	adds r1, r7, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x1c
 	adds r0, r7, #0
 	ldm r0!, {r2, r3, r4}
@@ -205111,7 +205111,7 @@ _0807ACC2:
 	adds r0, r7, #0
 	adds r1, r7, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x1c
 	adds r0, r7, #0
 	ldm r0!, {r2, r3, r4}
@@ -205356,7 +205356,7 @@ _0807AE9C:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #0x1c
 	ldm r4!, {r1, r2, r3}
 	stm r0!, {r1, r2, r3}
@@ -205611,7 +205611,7 @@ _0807B12C:
 	ldr r0, _0807B16C @ =0x00002234
 	adds r6, r5, r0
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, #0x7f
 	bls _0807B144
@@ -205620,7 +205620,7 @@ _0807B144:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -205807,7 +205807,7 @@ _0807B2AA:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	ldm r4!, {r1, r2, r3}
 	stm r0!, {r1, r2, r3}
@@ -206678,7 +206678,7 @@ sub_807B920: @ 0x0807B920
 	add r5, r8
 	ldr r6, _0807B980 @ =0x080FD964
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, #0x7f
 	bls _0807B956
@@ -206687,7 +206687,7 @@ _0807B956:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r5, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -206761,14 +206761,14 @@ _0807B9D0:
 	add r4, r8
 	ldr r7, _0807BA38 @ =0x080FD9F0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807BABC
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807BA1E
@@ -206777,7 +206777,7 @@ _0807BA1E:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -206797,14 +206797,14 @@ _0807BA3C:
 	add r4, r8
 	ldr r7, _0807BA84 @ =0x080FD9FC
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807BABC
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807BA6E
@@ -206813,7 +206813,7 @@ _0807BA6E:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	mov r2, sb
 	strb r2, [r0]
@@ -206827,14 +206827,14 @@ _0807BA88:
 	ldr r3, _0807BB98 @ =0x080FDA10
 	mov sb, r3
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807BABC
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807BAAE
@@ -206843,7 +206843,7 @@ _0807BAAE:
 	adds r0, r6, #0
 	mov r1, sb
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	strb r7, [r0]
 _0807BABC:
@@ -206859,14 +206859,14 @@ _0807BABC:
 	ldr r0, _0807BB9C @ =0x080FDA20
 	mov sb, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807BB04
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807BAF4
@@ -206875,7 +206875,7 @@ _0807BAF4:
 	adds r0, r7, #0
 	mov r1, sb
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -206888,14 +206888,14 @@ _0807BB04:
 	ldr r6, _0807BB94 @ =0x00002234
 	add r6, r8
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807BB42
 	add r0, sp, #0x14
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807BB32
@@ -206904,21 +206904,21 @@ _0807BB32:
 	adds r0, r7, #0
 	add r1, sp, #0x14
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
 _0807BB42:
 	ldr r7, _0807BBA0 @ =0x080FDA24
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807BB72
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807BB62
@@ -206927,7 +206927,7 @@ _0807BB62:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -207015,14 +207015,14 @@ _0807BC10:
 	ldr r2, _0807BC4C @ =0x080FDA40
 	mov sb, r2
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807BCA4
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807BC36
@@ -207031,7 +207031,7 @@ _0807BC36:
 	adds r0, r7, #0
 	mov r1, sb
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r7, r4
 	strb r6, [r0]
 	b _0807BCA4
@@ -207060,14 +207060,14 @@ _0807BC70:
 	ldr r7, _0807BE60 @ =0x080FDA58
 _0807BC76:
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807BCA4
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807BC94
@@ -207076,7 +207076,7 @@ _0807BC94:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -207091,14 +207091,14 @@ _0807BCA4:
 	add r4, r8
 	ldr r7, _0807BE64 @ =0x080FDA20
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807BCE4
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807BCD4
@@ -207107,7 +207107,7 @@ _0807BCD4:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -207124,14 +207124,14 @@ _0807BCE4:
 	ldr r0, _0807BE64 @ =0x080FDA20
 	mov sb, r0
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807BD2A
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807BD1A
@@ -207140,20 +207140,20 @@ _0807BD1A:
 	adds r0, r7, #0
 	mov r1, sb
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
 _0807BD2A:
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807BD58
 	add r0, sp, #0x14
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807BD48
@@ -207162,21 +207162,21 @@ _0807BD48:
 	adds r0, r7, #0
 	add r1, sp, #0x14
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
 _0807BD58:
 	ldr r7, _0807BE68 @ =0x080FDA60
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807BD88
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807BD78
@@ -207185,7 +207185,7 @@ _0807BD78:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -207206,14 +207206,14 @@ _0807BD88:
 	ldr r2, _0807BE64 @ =0x080FDA20
 	mov sb, r2
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807BDD4
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807BDC4
@@ -207222,7 +207222,7 @@ _0807BDC4:
 	adds r0, r7, #0
 	mov r1, sb
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -207235,14 +207235,14 @@ _0807BDD4:
 	ldr r6, _0807BE5C @ =0x00002234
 	add r6, r8
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807BE12
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807BE02
@@ -207251,21 +207251,21 @@ _0807BE02:
 	adds r0, r7, #0
 	add r1, sp, #0x14
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
 _0807BE12:
 	ldr r7, _0807BE70 @ =0x080FDA78
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807BE42
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807BE32
@@ -207274,7 +207274,7 @@ _0807BE32:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -207913,7 +207913,7 @@ _0807C308:
 	mov sb, r0
 	mov r5, sb
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r4, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -207921,7 +207921,7 @@ _0807C308:
 	cmp r6, #0
 	beq _0807C38A
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807C378
@@ -207930,7 +207930,7 @@ _0807C378:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r0, r2, r5
 	mov r3, sl
@@ -207939,7 +207939,7 @@ _0807C38A:
 	ldr r5, _0807C478 @ =0x080FDAD4
 	mov sb, r5
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	mov r8, r6
 	movs r1, #0x63
@@ -207947,7 +207947,7 @@ _0807C38A:
 	cmp r6, #0
 	beq _0807C3C0
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807C3AE
@@ -207956,7 +207956,7 @@ _0807C3AE:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	adds r1, r0, r5
 	movs r0, #0
@@ -207966,7 +207966,7 @@ _0807C3C0:
 	ldr r0, [r0]
 	mov sb, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r4, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -207974,7 +207974,7 @@ _0807C3C0:
 	cmp r6, #0
 	beq _0807C3F8
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807C3E6
@@ -207983,14 +207983,14 @@ _0807C3E6:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r1, r2, r5
 	movs r0, #0
 	strb r0, [r1]
 _0807C3F8:
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r3, r4, r0
 	mov r8, r3
 	movs r1, #0x63
@@ -207998,7 +207998,7 @@ _0807C3F8:
 	cmp r6, #0
 	beq _0807C42A
 	add r0, sp, #0x30
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807C418
@@ -208007,7 +208007,7 @@ _0807C418:
 	mov r0, r8
 	add r1, sp, #0x30
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r6, r8
 	adds r1, r6, r5
 	movs r0, #0
@@ -208017,14 +208017,14 @@ _0807C42A:
 	ldr r0, [r0]
 	mov r8, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x63
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807C45E
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807C44E
@@ -208033,7 +208033,7 @@ _0807C44E:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -208212,7 +208212,7 @@ _0807C5C2:
 	mov sb, r0
 	mov r5, sb
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r4, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -208220,7 +208220,7 @@ _0807C5C2:
 	cmp r6, #0
 	beq _0807C624
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807C612
@@ -208229,7 +208229,7 @@ _0807C612:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r0, r2, r5
 	mov r3, sl
@@ -208238,7 +208238,7 @@ _0807C624:
 	ldr r5, _0807C728 @ =0x080FDAD4
 	mov sb, r5
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	mov r8, r6
 	movs r1, #0x63
@@ -208246,7 +208246,7 @@ _0807C624:
 	cmp r6, #0
 	beq _0807C65A
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807C648
@@ -208255,7 +208255,7 @@ _0807C648:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	adds r1, r0, r5
 	movs r0, #0
@@ -208265,7 +208265,7 @@ _0807C65A:
 	ldr r0, [r0]
 	mov sb, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r4, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -208273,7 +208273,7 @@ _0807C65A:
 	cmp r6, #0
 	beq _0807C692
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807C680
@@ -208282,14 +208282,14 @@ _0807C680:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r1, r2, r5
 	movs r0, #0
 	strb r0, [r1]
 _0807C692:
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r3, r4, r0
 	mov r8, r3
 	movs r1, #0x63
@@ -208297,7 +208297,7 @@ _0807C692:
 	cmp r6, #0
 	beq _0807C6C4
 	add r0, sp, #0x24
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807C6B2
@@ -208306,7 +208306,7 @@ _0807C6B2:
 	mov r0, r8
 	add r1, sp, #0x24
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r6, r8
 	adds r1, r6, r5
 	movs r0, #0
@@ -208316,14 +208316,14 @@ _0807C6C4:
 	ldr r0, [r0]
 	mov r8, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x63
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807C6F8
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807C6E8
@@ -208332,7 +208332,7 @@ _0807C6E8:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -208719,7 +208719,7 @@ _0807CA06:
 	ldr r3, _0807CAFC @ =0x080FDBE8
 	mov sb, r3
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r4, r0
 	mov r8, r5
 	movs r1, #0x7f
@@ -208727,7 +208727,7 @@ _0807CA06:
 	cmp r6, #0
 	beq _0807CA5E
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807CA4C
@@ -208736,14 +208736,14 @@ _0807CA4C:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r6, r8
 	adds r0, r6, r5
 	mov r1, sl
 	strb r1, [r0]
 _0807CA5E:
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r2, r4, r0
 	mov r8, r2
 	movs r1, #0x7f
@@ -208751,7 +208751,7 @@ _0807CA5E:
 	cmp r6, #0
 	beq _0807CA90
 	add r0, sp, #0x24
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807CA7E
@@ -208760,7 +208760,7 @@ _0807CA7E:
 	mov r0, r8
 	add r1, sp, #0x24
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r3, r8
 	adds r1, r3, r5
 	movs r0, #0
@@ -208769,14 +208769,14 @@ _0807CA90:
 	ldr r5, _0807CB00 @ =0x080FDA78
 	mov r8, r5
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807CAC2
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807CAB2
@@ -208785,7 +208785,7 @@ _0807CAB2:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -208957,7 +208957,7 @@ _0807CC04:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	movs r0, #0
 	mov r8, r0
 	b _0807CC90
@@ -209155,7 +209155,7 @@ _0807CD5E:
 	movs r5, #0
 	adds r0, r4, #0
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	strb r5, [r4, #6]
 	add r5, sp, #0x40
 	ldr r1, _0807CE38 @ =0x080FD964
@@ -210073,7 +210073,7 @@ _0807D58E:
 	ldr r0, [sp, #0xe4]
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x80
 	ldr r0, [sp, #0xe4]
 	ldm r0!, {r2, r3, r4}
@@ -210430,7 +210430,7 @@ _0807D8A8:
 	mov sb, r0
 	mov r5, sb
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r3, r4, r0
 	mov r8, r3
 	movs r1, #0x63
@@ -210438,7 +210438,7 @@ _0807D8A8:
 	cmp r6, #0
 	beq _0807D916
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807D904
@@ -210447,7 +210447,7 @@ _0807D904:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r1, r8
 	adds r0, r1, r5
 	mov r2, sl
@@ -210456,7 +210456,7 @@ _0807D916:
 	ldr r3, _0807DA00 @ =0x080FDE70
 	mov sb, r3
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r4, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -210464,7 +210464,7 @@ _0807D916:
 	cmp r6, #0
 	beq _0807D94C
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807D93A
@@ -210473,7 +210473,7 @@ _0807D93A:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r1, r2, r5
 	movs r0, #0
@@ -210483,7 +210483,7 @@ _0807D94C:
 	ldr r0, [r0]
 	mov sb, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r3, r4, r0
 	mov r8, r3
 	movs r1, #0x63
@@ -210491,7 +210491,7 @@ _0807D94C:
 	cmp r6, #0
 	beq _0807D984
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807D972
@@ -210500,14 +210500,14 @@ _0807D972:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	adds r1, r0, r5
 	movs r0, #0
 	strb r0, [r1]
 _0807D984:
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r4, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -210515,7 +210515,7 @@ _0807D984:
 	cmp r6, #0
 	beq _0807D9B6
 	add r0, sp, #0xa4
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807D9A4
@@ -210524,7 +210524,7 @@ _0807D9A4:
 	mov r0, r8
 	add r1, sp, #0xa4
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r1, r2, r5
 	movs r0, #0
@@ -210534,14 +210534,14 @@ _0807D9B6:
 	ldr r0, [r0]
 	mov r8, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x63
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807D9EA
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807D9DA
@@ -210550,7 +210550,7 @@ _0807D9DA:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -210749,7 +210749,7 @@ _0807DB0E:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	b _0807DC58
 	.align 2, 0
 _0807DB98: .4byte 0x00000684
@@ -211152,7 +211152,7 @@ sub_807DE3C: @ 0x0807DE3C
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r4, #0
 	ldm r0!, {r1, r2, r3}
 	stm r5!, {r1, r2, r3}
@@ -211374,7 +211374,7 @@ _0807E0C0:
 	mov sb, r0
 	mov r5, sb
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r4, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -211382,7 +211382,7 @@ _0807E0C0:
 	cmp r6, #0
 	beq _0807E120
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807E10E
@@ -211391,7 +211391,7 @@ _0807E10E:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r0, r2, r5
 	movs r3, #0
@@ -211400,7 +211400,7 @@ _0807E120:
 	ldr r0, _0807E210 @ =0x080FDE70
 	mov sb, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r4, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -211408,7 +211408,7 @@ _0807E120:
 	cmp r6, #0
 	beq _0807E156
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807E144
@@ -211417,7 +211417,7 @@ _0807E144:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r1, r2, r5
 	movs r0, #0
@@ -211427,7 +211427,7 @@ _0807E156:
 	ldr r0, [r0]
 	mov sb, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r3, r4, r0
 	mov r8, r3
 	movs r1, #0x63
@@ -211435,7 +211435,7 @@ _0807E156:
 	cmp r6, #0
 	beq _0807E18E
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807E17C
@@ -211444,14 +211444,14 @@ _0807E17C:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	adds r1, r0, r5
 	movs r0, #0
 	strb r0, [r1]
 _0807E18E:
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r4, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -211459,7 +211459,7 @@ _0807E18E:
 	cmp r6, #0
 	beq _0807E1C0
 	add r0, sp, #0xa4
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807E1AE
@@ -211468,7 +211468,7 @@ _0807E1AE:
 	mov r0, r8
 	add r1, sp, #0xa4
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r1, r2, r5
 	movs r0, #0
@@ -211478,14 +211478,14 @@ _0807E1C0:
 	ldr r0, [r0]
 	mov r8, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x63
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807E222
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807E1E4
@@ -211494,7 +211494,7 @@ _0807E1E4:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	b _0807E21C
 	.align 2, 0
 _0807E1F0: .4byte 0x086678A0
@@ -212098,7 +212098,7 @@ _0807E6B4:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #0x80
 	ldm r4!, {r1, r2, r3}
 	stm r0!, {r1, r2, r3}
@@ -212457,7 +212457,7 @@ _0807E9D8:
 	mov sb, r0
 	mov r5, sb
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r4, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -212465,7 +212465,7 @@ _0807E9D8:
 	cmp r6, #0
 	beq _0807EA44
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807EA32
@@ -212474,7 +212474,7 @@ _0807EA32:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r0, r2, r5
 	mov r3, sl
@@ -212483,7 +212483,7 @@ _0807EA44:
 	ldr r0, _0807EB2C @ =0x080FE0BC
 	mov sb, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r4, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -212491,7 +212491,7 @@ _0807EA44:
 	cmp r6, #0
 	beq _0807EA7A
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807EA68
@@ -212500,7 +212500,7 @@ _0807EA68:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r1, r2, r5
 	movs r0, #0
@@ -212510,7 +212510,7 @@ _0807EA7A:
 	ldr r0, [r0]
 	mov sb, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r3, r4, r0
 	mov r8, r3
 	movs r1, #0x63
@@ -212518,7 +212518,7 @@ _0807EA7A:
 	cmp r6, #0
 	beq _0807EAB2
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807EAA0
@@ -212527,14 +212527,14 @@ _0807EAA0:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	adds r1, r0, r5
 	movs r0, #0
 	strb r0, [r1]
 _0807EAB2:
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r4, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -212542,7 +212542,7 @@ _0807EAB2:
 	cmp r6, #0
 	beq _0807EAE4
 	add r0, sp, #0xa4
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0807EAD2
@@ -212551,7 +212551,7 @@ _0807EAD2:
 	mov r0, r8
 	add r1, sp, #0xa4
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r1, r2, r5
 	movs r0, #0
@@ -212561,14 +212561,14 @@ _0807EAE4:
 	ldr r0, [r0]
 	mov r8, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x63
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807EB18
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807EB08
@@ -212577,7 +212577,7 @@ _0807EB08:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -213428,7 +213428,7 @@ _0807F19E:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #0x9c
 	ldm r4!, {r1, r2, r3}
 	stm r0!, {r1, r2, r3}
@@ -214204,7 +214204,7 @@ _0807F7FE:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #0x80
 	ldm r4!, {r1, r2, r3}
 	stm r0!, {r1, r2, r3}
@@ -214996,7 +214996,7 @@ _0807FE3C:
 	adds r7, r4, #0
 	mov r5, sb
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r2, r7, r0
 	mov r8, r2
 	movs r1, #0x63
@@ -215004,7 +215004,7 @@ _0807FE3C:
 	cmp r4, #0
 	beq _0807FEA6
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r4
 	bls _0807FE94
@@ -215013,7 +215013,7 @@ _0807FE94:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r3, r8
 	adds r0, r3, r5
 	mov r4, sl
@@ -215022,7 +215022,7 @@ _0807FEA6:
 	ldr r5, _0807FF9C @ =0x080FE540
 	mov sb, r5
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r7, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -215030,7 +215030,7 @@ _0807FEA6:
 	cmp r4, #0
 	beq _0807FEDC
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r4
 	bls _0807FECA
@@ -215039,7 +215039,7 @@ _0807FECA:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r1, r2, r5
 	movs r0, #0
@@ -215049,7 +215049,7 @@ _0807FEDC:
 	ldr r0, [r0]
 	mov sb, r0
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r3, r7, r0
 	mov r8, r3
 	movs r1, #0x63
@@ -215057,7 +215057,7 @@ _0807FEDC:
 	cmp r4, #0
 	beq _0807FF14
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r4
 	bls _0807FF02
@@ -215066,14 +215066,14 @@ _0807FF02:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r4, r8
 	adds r1, r4, r5
 	movs r0, #0
 	strb r0, [r1]
 _0807FF14:
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r7, r0
 	mov r8, r5
 	movs r1, #0x63
@@ -215081,7 +215081,7 @@ _0807FF14:
 	cmp r4, #0
 	beq _0807FF46
 	add r0, sp, #8
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r4
 	bls _0807FF34
@@ -215090,7 +215090,7 @@ _0807FF34:
 	mov r0, r8
 	add r1, sp, #8
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	adds r1, r0, r5
 	movs r0, #0
@@ -215100,14 +215100,14 @@ _0807FF46:
 	ldr r0, [r0]
 	mov r8, r0
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r7, r0
 	movs r1, #0x63
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0807FF7A
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0807FF6A
@@ -215116,7 +215116,7 @@ _0807FF6A:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -215501,7 +215501,7 @@ _0808023E:
 	adds r0, r5, #0
 	mov r1, sp
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	b _08080378
 	.align 2, 0
 _080802BC: .4byte 0x00000684
@@ -215966,7 +215966,7 @@ _08080620:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #0x80
 	ldm r4!, {r1, r2, r3}
 	stm r0!, {r1, r2, r3}
@@ -216342,7 +216342,7 @@ _0808097A:
 	mov sb, r0
 	mov r5, sb
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r2, r4, r0
 	mov r8, r2
 	movs r1, #0x63
@@ -216350,7 +216350,7 @@ _0808097A:
 	cmp r6, #0
 	beq _080809DC
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _080809CA
@@ -216359,7 +216359,7 @@ _080809CA:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r3, r8
 	adds r0, r3, r5
 	mov r1, sl
@@ -216368,7 +216368,7 @@ _080809DC:
 	ldr r2, _08080AD8 @ =0x080FE7A0
 	mov sb, r2
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r3, r4, r0
 	mov r8, r3
 	movs r1, #0x63
@@ -216376,7 +216376,7 @@ _080809DC:
 	cmp r6, #0
 	beq _08080A12
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _08080A00
@@ -216385,7 +216385,7 @@ _08080A00:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	adds r1, r0, r5
 	movs r0, #0
@@ -216395,7 +216395,7 @@ _08080A12:
 	ldr r0, [r0]
 	mov sb, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r4, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -216403,7 +216403,7 @@ _08080A12:
 	cmp r6, #0
 	beq _08080A4A
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _08080A38
@@ -216412,14 +216412,14 @@ _08080A38:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r1, r2, r5
 	movs r0, #0
 	strb r0, [r1]
 _08080A4A:
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r3, r4, r0
 	mov r8, r3
 	movs r1, #0x63
@@ -216427,7 +216427,7 @@ _08080A4A:
 	cmp r6, #0
 	beq _08080A7C
 	add r0, sp, #0xa4
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _08080A6A
@@ -216436,7 +216436,7 @@ _08080A6A:
 	mov r0, r8
 	add r1, sp, #0xa4
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	adds r1, r0, r5
 	movs r0, #0
@@ -216446,14 +216446,14 @@ _08080A7C:
 	ldr r0, [r0]
 	mov r8, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x63
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08080AB0
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08080AA0
@@ -216462,7 +216462,7 @@ _08080AA0:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -217060,7 +217060,7 @@ _08080F2C:
 	adds r0, r6, #0
 	adds r1, r6, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x80
 	adds r0, r6, #0
 	ldm r0!, {r2, r3, r4}
@@ -217141,7 +217141,7 @@ _08080FD0:
 	adds r0, r6, #0
 	adds r1, r6, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x80
 	adds r0, r6, #0
 	ldm r0!, {r2, r3, r4}
@@ -217725,7 +217725,7 @@ _080814B8:
 	adds r7, r4, #0
 	mov r5, sb
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r2, r7, r0
 	mov r8, r2
 	movs r1, #0x63
@@ -217733,7 +217733,7 @@ _080814B8:
 	cmp r4, #0
 	beq _0808151C
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r4
 	bls _0808150A
@@ -217742,7 +217742,7 @@ _0808150A:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r1, r8
 	adds r0, r1, r5
 	mov r2, sl
@@ -217751,7 +217751,7 @@ _0808151C:
 	ldr r0, _08081614 @ =0x080FE9CC
 	mov sb, r0
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r7, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -217759,7 +217759,7 @@ _0808151C:
 	cmp r4, #0
 	beq _08081552
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r4
 	bls _08081540
@@ -217768,7 +217768,7 @@ _08081540:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r1, r2, r5
 	movs r0, #0
@@ -217778,7 +217778,7 @@ _08081552:
 	ldr r0, [r0]
 	mov sb, r0
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r7, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -217786,7 +217786,7 @@ _08081552:
 	cmp r4, #0
 	beq _0808158A
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r4
 	bls _08081578
@@ -217795,14 +217795,14 @@ _08081578:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r1, r2, r5
 	movs r0, #0
 	strb r0, [r1]
 _0808158A:
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r7, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -217810,7 +217810,7 @@ _0808158A:
 	cmp r4, #0
 	beq _080815BC
 	add r0, sp, #8
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r4
 	bls _080815AA
@@ -217819,7 +217819,7 @@ _080815AA:
 	mov r0, r8
 	add r1, sp, #8
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r1, r2, r5
 	movs r0, #0
@@ -217829,14 +217829,14 @@ _080815BC:
 	ldr r0, [r0]
 	mov r8, r0
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r7, r0
 	movs r1, #0x63
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080815F0
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080815E0
@@ -217845,7 +217845,7 @@ _080815E0:
 	adds r0, r7, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -218769,7 +218769,7 @@ _08081D42:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #0x9c
 	ldm r4!, {r1, r2, r3}
 	stm r0!, {r1, r2, r3}
@@ -219436,7 +219436,7 @@ sub_8082264: @ 0x08082264
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	ldm r4!, {r1, r2, r3}
 	stm r5!, {r1, r2, r3}
 	ldm r4!, {r0, r1, r2}
@@ -219557,7 +219557,7 @@ sub_808234C: @ 0x0808234C
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r4, #0
 	ldm r0!, {r1, r2, r3}
 	stm r5!, {r1, r2, r3}
@@ -221258,7 +221258,7 @@ _080831BC:
 	adds r0, r5, #0
 	mov r1, sb
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	b _08083252
 	.align 2, 0
 _08083228: .4byte 0x080FED8C
@@ -222131,7 +222131,7 @@ _0808393E:
 	movs r5, #0
 	adds r0, r4, #0
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	strb r5, [r4, #6]
 	adds r0, r6, #0
 	adds r1, r4, #0
@@ -222433,7 +222433,7 @@ _08083C00:
 	adds r6, r5, r0
 	ldr r7, _08083C48 @ =0x080FF838
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, #0x7f
 	bls _08083C1A
@@ -222442,7 +222442,7 @@ _08083C1A:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -222905,7 +222905,7 @@ _08083F7C:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #0x80
 	ldm r4!, {r1, r2, r3}
 	stm r0!, {r1, r2, r3}
@@ -223093,7 +223093,7 @@ sub_80840F4: @ 0x080840F4
 	ldr r2, _08084150 @ =0x080FF83C
 	mov r8, r2
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, #0x7f
 	bls _08084118
@@ -223102,7 +223102,7 @@ _08084118:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -224817,7 +224817,7 @@ _080855CA:
 	ldr r0, _08085620 @ =0x00003AB4
 	adds r6, r5, r0
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, #0x7f
 	bls _080855E2
@@ -224826,7 +224826,7 @@ _080855E2:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -225036,7 +225036,7 @@ _08085766:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	ldm r4!, {r1, r2, r3}
 	stm r0!, {r1, r2, r3}
@@ -226125,7 +226125,7 @@ _08085FBA:
 	adds r5, r1, r3
 	ldr r6, _08086058 @ =0x080FFB60
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, #0x7f
 	bls _08085FCE
@@ -226134,7 +226134,7 @@ _08085FCE:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r5, r4
 	add r4, sp, #0x2c
 	ldrb r4, [r4]
@@ -226167,14 +226167,14 @@ _08085FF6:
 	beq _08086060
 	ldr r7, _0808605C @ =0x080FFC70
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r5, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080860D6
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08086036
@@ -226183,7 +226183,7 @@ _08086036:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	add r1, sp, #0x2c
 	ldrb r1, [r1]
@@ -226203,14 +226203,14 @@ _08086060:
 	beq _080860A4
 	ldr r7, _080860A0 @ =0x080FFC80
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r5, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080860D6
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0808608C
@@ -226219,7 +226219,7 @@ _0808608C:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	add r2, sp, #0x2c
 	ldrb r2, [r2]
@@ -226230,14 +226230,14 @@ _080860A0: .4byte 0x080FFC80
 _080860A4:
 	ldr r7, _080861C0 @ =0x080FFC90
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r5, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080860D6
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080860C4
@@ -226246,7 +226246,7 @@ _080860C4:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	add r3, sp, #0x2c
 	ldrb r3, [r3]
@@ -226268,14 +226268,14 @@ _080860D6:
 	ldr r0, _080861C4 @ =0x00003B9C
 	adds r4, r4, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08086126
 	ldr r0, _080861C8 @ =0x080FFCA0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08086116
@@ -226284,7 +226284,7 @@ _08086116:
 	adds r0, r7, #0
 	ldr r1, _080861C8 @ =0x080FFCA0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -226302,14 +226302,14 @@ _08086126:
 	ldr r2, _080861C4 @ =0x00003B9C
 	adds r6, r6, r2
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0808616E
 	add r0, sp, #0x14
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0808615E
@@ -226318,21 +226318,21 @@ _0808615E:
 	adds r0, r7, #0
 	add r1, sp, #0x14
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
 _0808616E:
 	ldr r7, _080861CC @ =0x080FFCA4
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0808619E
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0808618E
@@ -226341,7 +226341,7 @@ _0808618E:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -226432,14 +226432,14 @@ _0808623E:
 	ldr r0, _08086278 @ =0x00003B9C
 	adds r4, r4, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080862EC
 	ldr r0, _0808627C @ =0x080FFCC0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08086268
@@ -226448,7 +226448,7 @@ _08086268:
 	adds r0, r7, #0
 	ldr r1, _0808627C @ =0x080FFCC0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r7, r4
 	strb r6, [r0]
 	b _080862EC
@@ -226489,14 +226489,14 @@ _080862B0:
 	ldr r7, _08086424 @ =0x080FFCD8
 _080862BE:
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080862EC
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080862DC
@@ -226505,7 +226505,7 @@ _080862DC:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -226525,14 +226525,14 @@ _080862EC:
 	adds r4, r4, r0
 	ldr r7, _08086428 @ =0x080FFCA0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08086336
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08086326
@@ -226541,7 +226541,7 @@ _08086326:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -226562,14 +226562,14 @@ _08086336:
 	ldr r3, _08086420 @ =0x00003B9C
 	adds r6, r6, r3
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08086384
 	ldr r0, _08086428 @ =0x080FFCA0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08086374
@@ -226578,20 +226578,20 @@ _08086374:
 	adds r0, r7, #0
 	ldr r1, _08086428 @ =0x080FFCA0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
 _08086384:
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080863B2
 	add r0, sp, #0x14
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080863A2
@@ -226600,21 +226600,21 @@ _080863A2:
 	adds r0, r7, #0
 	add r1, sp, #0x14
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
 _080863B2:
 	ldr r7, _0808642C @ =0x080FFCE0
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080863E2
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080863D2
@@ -226623,7 +226623,7 @@ _080863D2:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -226647,7 +226647,7 @@ _080863E2:
 	ldr r0, _08086420 @ =0x00003B9C
 	adds r6, r6, r0
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
@@ -226681,14 +226681,14 @@ _08086430:
 	beq _0808648C
 	ldr r7, _08086488 @ =0x080FFCF8
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r5, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08086500
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08086474
@@ -226697,7 +226697,7 @@ _08086474:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	add r4, sp, #0x2c
 	ldrb r4, [r4]
@@ -226714,14 +226714,14 @@ _0808648C:
 	beq _080864D0
 	ldr r7, _080864CC @ =0x080FFC80
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r5, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08086500
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080864BA
@@ -226730,7 +226730,7 @@ _080864BA:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	mov r1, sb
 	strb r1, [r0]
@@ -226741,14 +226741,14 @@ _080864D0:
 	ldr r2, _080865EC @ =0x080FFC90
 	mov sb, r2
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r5, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08086500
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080864F2
@@ -226757,7 +226757,7 @@ _080864F2:
 	adds r0, r6, #0
 	mov r1, sb
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	strb r7, [r0]
 _08086500:
@@ -226778,14 +226778,14 @@ _08086500:
 	ldr r0, _080865F0 @ =0x00003B9C
 	adds r4, r4, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08086552
 	ldr r0, _080865F4 @ =0x080FFCA0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08086542
@@ -226794,7 +226794,7 @@ _08086542:
 	adds r0, r7, #0
 	ldr r1, _080865F4 @ =0x080FFCA0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -226812,14 +226812,14 @@ _08086552:
 	ldr r2, _080865F0 @ =0x00003B9C
 	adds r6, r6, r2
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0808659A
 	add r0, sp, #0x14
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0808658A
@@ -226828,21 +226828,21 @@ _0808658A:
 	adds r0, r7, #0
 	add r1, sp, #0x14
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
 _0808659A:
 	ldr r7, _080865F8 @ =0x080FFD08
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080865CA
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080865BA
@@ -226851,7 +226851,7 @@ _080865BA:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -226942,14 +226942,14 @@ _0808666A:
 	ldr r0, _080866A4 @ =0x00003B9C
 	adds r4, r4, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08086718
 	ldr r0, _080866A8 @ =0x080FFCC0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08086694
@@ -226958,7 +226958,7 @@ _08086694:
 	adds r0, r7, #0
 	ldr r1, _080866A8 @ =0x080FFCC0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r7, r4
 	strb r6, [r0]
 	b _08086718
@@ -226999,14 +226999,14 @@ _080866DC:
 	ldr r7, _080868D0 @ =0x080FFCD8
 _080866EA:
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08086718
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08086708
@@ -227015,7 +227015,7 @@ _08086708:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -227035,14 +227035,14 @@ _08086718:
 	adds r4, r4, r0
 	ldr r7, _080868D4 @ =0x080FFCA0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08086762
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08086752
@@ -227051,7 +227051,7 @@ _08086752:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -227072,14 +227072,14 @@ _08086762:
 	ldr r3, _080868CC @ =0x00003B9C
 	adds r6, r6, r3
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080867B0
 	ldr r0, _080868D4 @ =0x080FFCA0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080867A0
@@ -227088,20 +227088,20 @@ _080867A0:
 	adds r0, r7, #0
 	ldr r1, _080868D4 @ =0x080FFCA0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
 _080867B0:
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080867DE
 	add r0, sp, #0x14
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080867CE
@@ -227110,21 +227110,21 @@ _080867CE:
 	adds r0, r7, #0
 	add r1, sp, #0x14
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
 _080867DE:
 	ldr r7, _080868D8 @ =0x080FFD24
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0808680E
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080867FE
@@ -227133,7 +227133,7 @@ _080867FE:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -227159,7 +227159,7 @@ _0808680E:
 	ldr r2, _080868CC @ =0x00003B9C
 	adds r6, r6, r2
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r7, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
@@ -227167,7 +227167,7 @@ _0808680E:
 	beq _08086866
 	adds r0, r4, #0
 _0808684A:
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08086856
@@ -227176,21 +227176,21 @@ _08086856:
 	adds r0, r7, #0
 	add r1, sp, #0x14
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r7, r4
 	movs r0, #0
 	strb r0, [r1]
 _08086866:
 	ldr r7, _080868DC @ =0x080FFCF4
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r6, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08086896
 	adds r0, r7, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08086886
@@ -227199,7 +227199,7 @@ _08086886:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -228113,7 +228113,7 @@ _08086F84:
 	mov sb, r0
 	mov r5, sb
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r4, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -228121,7 +228121,7 @@ _08086F84:
 	cmp r6, #0
 	beq _08086FF8
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _08086FE6
@@ -228130,7 +228130,7 @@ _08086FE6:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r0, r2, r5
 	mov r3, sl
@@ -228139,7 +228139,7 @@ _08086FF8:
 	ldr r5, _08087098 @ =0x080FFD90
 	mov sb, r5
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	mov r8, r6
 	movs r1, #0x63
@@ -228147,7 +228147,7 @@ _08086FF8:
 	cmp r6, #0
 	beq _0808702E
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0808701C
@@ -228156,7 +228156,7 @@ _0808701C:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	adds r1, r0, r5
 	movs r0, #0
@@ -228166,7 +228166,7 @@ _0808702E:
 	ldr r0, [r0]
 	mov sb, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r4, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -228174,7 +228174,7 @@ _0808702E:
 	cmp r6, #0
 	beq _08087066
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _08087054
@@ -228183,14 +228183,14 @@ _08087054:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r1, r2, r5
 	movs r0, #0
 	strb r0, [r1]
 _08087066:
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r3, r4, r0
 	mov r8, r3
 	movs r1, #0x63
@@ -228200,7 +228200,7 @@ _08087066:
 	b _080872FC
 _0808707A:
 	add r0, sp, #0x30
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _08087088
@@ -228394,7 +228394,7 @@ _080871FA:
 	mov sb, r0
 	mov r5, sb
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r4, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -228402,7 +228402,7 @@ _080871FA:
 	cmp r6, #0
 	beq _0808725C
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _0808724A
@@ -228411,7 +228411,7 @@ _0808724A:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r0, r2, r5
 	mov r3, sl
@@ -228420,7 +228420,7 @@ _0808725C:
 	ldr r5, _08087360 @ =0x080FFD90
 	mov sb, r5
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	mov r8, r6
 	movs r1, #0x63
@@ -228428,7 +228428,7 @@ _0808725C:
 	cmp r6, #0
 	beq _08087292
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _08087280
@@ -228437,7 +228437,7 @@ _08087280:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	adds r1, r0, r5
 	movs r0, #0
@@ -228447,7 +228447,7 @@ _08087292:
 	ldr r0, [r0]
 	mov sb, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r4, r0
 	mov r8, r1
 	movs r1, #0x63
@@ -228455,7 +228455,7 @@ _08087292:
 	cmp r6, #0
 	beq _080872CA
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _080872B8
@@ -228464,14 +228464,14 @@ _080872B8:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r1, r2, r5
 	movs r0, #0
 	strb r0, [r1]
 _080872CA:
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r3, r4, r0
 	mov r8, r3
 	movs r1, #0x63
@@ -228479,7 +228479,7 @@ _080872CA:
 	cmp r6, #0
 	beq _080872FC
 	add r0, sp, #0x24
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _080872EA
@@ -228489,7 +228489,7 @@ _080872EA:
 	add r1, sp, #0x24
 _080872EE:
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r6, r8
 	adds r1, r6, r5
 	movs r0, #0
@@ -228499,14 +228499,14 @@ _080872FC:
 	ldr r0, [r0]
 	mov r8, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x63
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08087330
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08087320
@@ -228515,7 +228515,7 @@ _08087320:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -229066,7 +229066,7 @@ _0808779A:
 	ldr r3, _08087894 @ =0x080FFE9C
 	mov sb, r3
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r4, r0
 	mov r8, r5
 	movs r1, #0x7f
@@ -229074,7 +229074,7 @@ _0808779A:
 	cmp r6, #0
 	beq _080877F2
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _080877E0
@@ -229083,14 +229083,14 @@ _080877E0:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r6, r8
 	adds r0, r6, r5
 	mov r1, sl
 	strb r1, [r0]
 _080877F2:
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r2, r4, r0
 	mov r8, r2
 	movs r1, #0x7f
@@ -229098,7 +229098,7 @@ _080877F2:
 	cmp r6, #0
 	beq _08087824
 	add r0, sp, #0x24
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _08087812
@@ -229107,7 +229107,7 @@ _08087812:
 	mov r0, r8
 	add r1, sp, #0x24
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r3, r8
 	adds r1, r3, r5
 	movs r0, #0
@@ -229116,14 +229116,14 @@ _08087824:
 	ldr r5, _08087898 @ =0x080FFEA8
 	mov r8, r5
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08087856
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08087846
@@ -229132,7 +229132,7 @@ _08087846:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -229310,7 +229310,7 @@ _080879BC:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	movs r1, #0
 	mov r8, r1
 	b _08087A3E
@@ -229486,7 +229486,7 @@ _08087AF8:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	b _08087B7C
 	.align 2, 0
 _08087B58: .4byte 0x080FFB90
@@ -229720,7 +229720,7 @@ _08087CBE:
 	movs r6, #0
 	adds r0, r4, #0
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	strb r6, [r4, #6]
 	add r5, sp, #0x40
 	ldr r1, _08087D7C @ =0x080FFB60
@@ -229794,7 +229794,7 @@ _08087D96:
 	movs r5, #0
 	adds r0, r4, #0
 	movs r2, #6
-	bl sub_80D3994
+	bl memcpy
 	strb r5, [r4, #6]
 	add r5, sp, #0x24
 	ldr r1, _08087E10 @ =0x080FFB60
@@ -230024,7 +230024,7 @@ _08087F82:
 	adds r5, r7, r4
 	ldr r6, _080880B8 @ =0x080FFB60
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, #0x7f
 	bls _08087FCA
@@ -230033,7 +230033,7 @@ _08087FCA:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r5, r4
 	movs r6, #0
 	mov sb, r6
@@ -230041,14 +230041,14 @@ _08087FCA:
 	ldr r0, _080880BC @ =0x080FFFE8
 	mov r8, r0
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r5, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0808800E
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08087FFE
@@ -230057,7 +230057,7 @@ _08087FFE:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	mov r1, sb
 	strb r1, [r0]
@@ -230070,14 +230070,14 @@ _0808800E:
 	adds r4, r7, r2
 	mov r8, sb
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0808804C
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0808803C
@@ -230086,7 +230086,7 @@ _0808803C:
 	adds r0, r6, #0
 	mov r1, sb
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -230096,14 +230096,14 @@ _0808804C:
 	ldr r5, _080880C0 @ =0x080FFFFC
 	mov r8, r5
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x7f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08088082
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08088072
@@ -230112,7 +230112,7 @@ _08088072:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -231263,7 +231263,7 @@ _080889B6:
 	adds r0, r4, #0
 	mov r1, sb
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x11
@@ -231374,7 +231374,7 @@ _08088AD0:
 	adds r0, r4, #0
 	mov r1, sb
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x11
@@ -231965,7 +231965,7 @@ _08088FF6:
 	adds r0, r4, #0
 	adds r1, r5, #0
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x15
@@ -232075,7 +232075,7 @@ _080890FC:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x15
@@ -232208,7 +232208,7 @@ _08089228:
 	adds r0, r5, #0
 	add r1, sp, #0xc
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r5]
 	movs r2, #0x19
 	add r2, sp
@@ -232241,7 +232241,7 @@ _08089228:
 	adds r0, r5, #0
 	add r1, sp, #0x10
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r5]
 	mov r2, r8
 	ldrb r0, [r2]
@@ -232707,7 +232707,7 @@ _08089678:
 	adds r0, r5, #0
 	add r1, sp, #0xc
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r5]
 	movs r2, #0x19
 	add r2, sp
@@ -232740,7 +232740,7 @@ _08089678:
 	adds r0, r5, #0
 	add r1, sp, #0x10
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r5]
 	mov r2, r8
 	ldrb r0, [r2]
@@ -233277,7 +233277,7 @@ _08089B92:
 	adds r0, r4, #0
 	add r1, sp, #4
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x15
@@ -233302,7 +233302,7 @@ _08089B92:
 	adds r0, r5, #0
 	mov r1, sb
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r5]
 	mov r0, sp
 	adds r0, #0x11
@@ -233356,7 +233356,7 @@ _08089C44:
 	adds r0, r4, #0
 	add r1, sp, #4
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x11
@@ -233489,7 +233489,7 @@ _08089D78:
 	adds r0, r4, #0
 	add r1, sp, #4
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x19
@@ -233520,7 +233520,7 @@ _08089D78:
 	adds r0, r4, #0
 	mov r1, sb
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x15
@@ -233583,7 +233583,7 @@ _08089E4C:
 	adds r0, r4, #0
 	add r1, sp, #4
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x11
@@ -233720,7 +233720,7 @@ _08089F7A:
 	adds r0, r5, #0
 	mov r1, sb
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r5]
 	mov r0, sp
 	adds r0, #0x11
@@ -233743,7 +233743,7 @@ _08089F7A:
 	adds r0, r4, #0
 	ldr r1, [sp, #0x28]
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x15
@@ -233814,7 +233814,7 @@ _0808A048:
 	adds r0, r4, #0
 	ldr r1, [sp, #0x28]
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x11
@@ -233929,7 +233929,7 @@ _0808A13C:
 	adds r0, r4, #0
 	ldr r1, [sp, #0x30]
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r4]
 	mov r6, sp
 	adds r6, #0x15
@@ -233954,7 +233954,7 @@ _0808A13C:
 	adds r0, r4, #0
 	ldr r1, [sp, #0x2c]
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r4]
 	ldrb r0, [r6]
 	lsls r0, r0, #8
@@ -234027,7 +234027,7 @@ _0808A228:
 	adds r0, r4, #0
 	ldr r1, [sp, #0x2c]
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x11
@@ -235331,7 +235331,7 @@ _0808ACE2:
 	ldr r1, [r3]
 	adds r0, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r4, #0
 	bl sub_800DC10
 	adds r1, r0, #0
@@ -235389,7 +235389,7 @@ _0808AD6A:
 	adds r1, r0, #0
 	adds r0, r6, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r5, sp, #0x20
 	adds r0, r5, #0
 	bl sub_800DC10
@@ -235541,7 +235541,7 @@ _0808AE96:
 	adds r0, r6, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r1, [sp, #0x38]
 	ldr r4, [r1]
 	adds r0, r7, #0
@@ -235587,7 +235587,7 @@ _0808AF18:
 	mov r4, sl
 	ldr r1, [r4]
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r5, [r4]
 	add r4, sp, #0x24
 	adds r0, r4, #0
@@ -235596,7 +235596,7 @@ _0808AF18:
 	adds r1, r4, #0
 _0808AF78:
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	b _0808B158
 _0808AF80:
 	movs r0, #0x80
@@ -235940,7 +235940,7 @@ _0808B22E:
 	ldr r1, [r3]
 	adds r0, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r4, #0
 	bl sub_800DC10
 	adds r1, r0, #0
@@ -235998,7 +235998,7 @@ _0808B2B6:
 	adds r1, r0, #0
 	adds r0, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r6, sp, #0x20
 	adds r0, r6, #0
 	bl sub_800DC10
@@ -236052,7 +236052,7 @@ _0808B30C:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r6, [r7, #0x78]
 	adds r0, r7, #0
 	mov r1, sb
@@ -236151,7 +236151,7 @@ _0808B3E4:
 	adds r0, r6, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r0, sl
 	ldr r4, [r0]
 	adds r0, r7, #0
@@ -236197,7 +236197,7 @@ _0808B466:
 	ldr r3, [sp, #0x44]
 	ldr r1, [r3]
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r4, [sp, #0x44]
 	ldr r5, [r4]
 	add r4, sp, #0x24
@@ -236207,7 +236207,7 @@ _0808B466:
 	adds r1, r4, #0
 _0808B4C8:
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	b _0808BA4A
 _0808B4D0:
 	mov r0, sl
@@ -236234,7 +236234,7 @@ _0808B4E0:
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r5, sp, #8
 	mov r3, r8
 	ldr r4, [r3]
@@ -236248,7 +236248,7 @@ _0808B4E0:
 	adds r1, r0, #0
 	adds r0, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r4, sp
 	adds r4, #0xc
 	str r4, [sp, #0x3c]
@@ -236305,7 +236305,7 @@ _0808B580:
 	bl sub_800FE18
 	adds r1, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r1, r8
 	ldr r4, [r1]
 	adds r0, r7, #0
@@ -236352,7 +236352,7 @@ _0808B5EE:
 	bl sub_800FE18
 	add r1, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	ldr r4, [r0]
 	adds r0, r7, #0
@@ -236438,7 +236438,7 @@ _0808B67E:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r6, [r7, #0x78]
 	adds r0, r7, #0
 	mov r1, sb
@@ -236545,7 +236545,7 @@ _0808B7C8:
 	bl sub_800FE18
 	adds r1, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	ldr r4, [r2]
 	adds r0, r7, #0
@@ -236557,7 +236557,7 @@ _0808B7C8:
 	bl sub_800FE18
 	add r1, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r3, [r7, #0x78]
 	mov r8, r3
 	adds r0, r7, #0
@@ -237143,7 +237143,7 @@ _0808BCE2:
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #4
 	bl sub_800DC34
 	lsls r0, r0, #0x18
@@ -238513,7 +238513,7 @@ _0808C84A:
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #4
 	bl sub_800E07C
 	lsls r0, r0, #0x18
@@ -238929,7 +238929,7 @@ _0808CBBE:
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	adds r4, r7, #0
 	adds r4, #0xfc
 	ldr r0, [r4]
@@ -239089,7 +239089,7 @@ _0808CD0C:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r4, [r7, #0x78]
 	ldr r6, _0808CDBC @ =0x086678A0
 	add r0, sp, #4
@@ -239196,7 +239196,7 @@ _0808CE08:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r0, [r7, #0x78]
 	bl sub_80CC0B4
 	adds r0, r7, #0
@@ -239348,7 +239348,7 @@ _0808CF40:
 	adds r1, r0, #0
 	adds r0, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r5, #0
 	bl sub_800E07C
 	lsls r0, r0, #0x18
@@ -239376,7 +239376,7 @@ _0808CF40:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r0, [r7, #0x78]
 	bl sub_80CC0B4
 	ldr r5, [r7, #0x7c]
@@ -239721,7 +239721,7 @@ _0808D296:
 	adds r1, r0, #0
 	adds r0, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #4
 	bl sub_800F06C
 	lsls r0, r0, #0x18
@@ -239852,7 +239852,7 @@ _0808D3E8:
 	adds r0, r4, #0
 	adds r1, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r2, [sp, #0x48]
 	ldr r4, [r2]
 	adds r0, r7, #0
@@ -239961,7 +239961,7 @@ _0808D4E8:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	movs r1, #0x80
 	lsls r1, r1, #1
 	adds r0, r7, r1
@@ -240118,7 +240118,7 @@ _0808D65A:
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	movs r3, #0x80
 	lsls r3, r3, #1
 	adds r6, r7, r3
@@ -240285,7 +240285,7 @@ _0808D7AC:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r4, [r7, #0x78]
 	adds r0, r7, #0
 	mov r1, sb
@@ -240422,7 +240422,7 @@ _0808D8F8:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	movs r1, #0x80
 	lsls r1, r1, #1
 	adds r0, r7, r1
@@ -240510,7 +240510,7 @@ _0808D9B8:
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #8
 	mov r8, r0
 	ldr r0, [r6]
@@ -240519,7 +240519,7 @@ _0808D9B8:
 	adds r1, r0, #0
 	mov r0, r8
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #4
 	bl sub_800E07C
 	lsls r0, r0, #0x18
@@ -240542,7 +240542,7 @@ _0808DA16:
 	bl sub_800BAA0
 	mov r1, r8
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r0, [r6]
 	mov r1, sl
 	bl sub_800BAA0
@@ -240553,7 +240553,7 @@ _0808DA16:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r4, [r7, #0x7c]
 	adds r0, r7, #0
 	mov r1, sb
@@ -240616,13 +240616,13 @@ _0808DAB8:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r0, [r6]
 	mov r1, sl
 	bl sub_800BAA0
 	add r1, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r6, [r7, #0x7c]
 	adds r0, r7, #0
 	mov r1, sb
@@ -240693,7 +240693,7 @@ _0808DB62:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r0, [r6]
 	mov r1, sl
 	bl sub_800BAA0
@@ -240806,13 +240806,13 @@ _0808DC8E:
 	bl sub_800BAA0
 	mov r1, r8
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r0, [r6]
 	mov r1, sl
 	bl sub_800BAA0
 	add r1, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r6, [r7, #0x7c]
 	adds r0, r7, #0
 	mov r1, sb
@@ -240927,7 +240927,7 @@ _0808DD6C:
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #4
 	bl sub_800E07C
 	lsls r0, r0, #0x18
@@ -240985,7 +240985,7 @@ _0808DE18:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sl
 	ldr r0, [r1]
 	bl sub_800F390
@@ -241038,7 +241038,7 @@ _0808DE94:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sl
 	ldr r0, [r1]
 	bl sub_800F390
@@ -241086,7 +241086,7 @@ _0808DECE:
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #4
 	bl sub_800E07C
 	lsls r0, r0, #0x18
@@ -241164,7 +241164,7 @@ _0808DFBC:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sl
 	ldr r5, [r1]
 	adds r0, r7, #0
@@ -241233,7 +241233,7 @@ _0808E05C:
 	adds r0, r4, #0
 	adds r1, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r0, sl
 	ldr r4, [r0]
 	adds r0, r7, #0
@@ -241308,7 +241308,7 @@ _0808E0F4:
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	str r4, [sp, #0x20]
 	ldr r2, [sp, #0x1c]
 	cmp r2, #0
@@ -241366,7 +241366,7 @@ _0808E174:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r4, [r7, #0x78]
 	ldr r1, _0808E200 @ =0x086678A0
 	mov r8, r1
@@ -241422,7 +241422,7 @@ _0808E204:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r2, sb
 	ldr r0, [r2]
 	bl sub_800F390
@@ -241529,7 +241529,7 @@ _0808E2D8:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r5, [r7, #0x78]
 	adds r0, r7, #0
 	ldr r1, [sp, #0x1c]
@@ -241594,7 +241594,7 @@ _0808E390:
 	adds r0, r4, #0
 	adds r1, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r0, sb
 	ldr r4, [r0]
 	adds r0, r7, #0
@@ -241830,7 +241830,7 @@ _0808E588:
 	adds r1, r0, #0
 	add r0, sp, #0xc
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r4, [r5, #0x7c]
 	adds r0, r5, #0
 	adds r1, r7, #0
@@ -241971,7 +241971,7 @@ _0808E6AE:
 	adds r0, r4, #0
 	mov r1, sp
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r4, [r5, #0x7c]
 	adds r0, r5, #0
 	adds r1, r6, #0
@@ -242823,7 +242823,7 @@ _0808EDDE:
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #4
 	bl sub_800DC34
 	lsls r0, r0, #0x18
@@ -242918,7 +242918,7 @@ _0808EEAA:
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #4
 	bl sub_800DC34
 	lsls r0, r0, #0x18
@@ -243243,7 +243243,7 @@ _0808F136:
 	ldr r1, [r3]
 	adds r0, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r4, #0
 	bl sub_800DC10
 	adds r1, r0, #0
@@ -243301,7 +243301,7 @@ _0808F1BE:
 	adds r1, r0, #0
 	adds r0, r6, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r5, sp, #0x20
 	adds r0, r5, #0
 	bl sub_800DC10
@@ -243453,7 +243453,7 @@ _0808F2EA:
 	adds r0, r6, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r1, [sp, #0x3c]
 	ldr r4, [r1]
 	adds r0, r7, #0
@@ -243499,7 +243499,7 @@ _0808F36C:
 	mov r4, sl
 	ldr r1, [r4]
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r5, [r4]
 	add r4, sp, #0x24
 	adds r0, r4, #0
@@ -243523,7 +243523,7 @@ _0808F3CE:
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	movs r1, #0xfc
 	adds r1, r1, r7
 	mov r8, r1
@@ -243546,7 +243546,7 @@ _0808F414:
 	ldr r0, [r2]
 	add r1, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r3, sl
 	ldr r0, [r3]
 	ldr r1, [sp, #0x40]
@@ -243558,7 +243558,7 @@ _0808F414:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r0, [r7, #8]
 	ldr r4, _0808F490 @ =0x00001BD8
 	adds r0, r0, r4
@@ -243679,7 +243679,7 @@ _0808F510:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r4, [r7, #0x78]
 	mov r1, r8
 	ldr r0, [r1]
@@ -243832,13 +243832,13 @@ _0808F6A8:
 	mov r2, r8
 	ldr r1, [r2]
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r3, r8
 	ldr r0, [r3]
 	add r1, sp, #4
 _0808F6C2:
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	b _0808F766
 	.align 2, 0
 _0808F6CC: .4byte 0x00001BD8
@@ -243897,7 +243897,7 @@ _0808F73E:
 	mov r4, r8
 	ldr r1, [r4]
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r5, [r4]
 	add r4, sp, #8
 	adds r0, r4, #0
@@ -243905,7 +243905,7 @@ _0808F73E:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 _0808F766:
 	add r1, sp, #0x38
 	ldrb r0, [r1]
@@ -243987,7 +243987,7 @@ _0808F7D2:
 	ldr r1, [r4]
 	adds r0, r6, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r7, #0
 	adds r0, #0x94
 	str r0, [sp, #0x50]
@@ -244008,7 +244008,7 @@ _0808F7D2:
 	adds r1, r0, #0
 	adds r0, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r0, [r4]
 	bl sub_800DC34
 	lsls r0, r0, #0x18
@@ -244114,7 +244114,7 @@ _0808F8DC:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r5, [r7, #0x7c]
 	adds r0, r7, #0
 	mov r1, sb
@@ -244166,7 +244166,7 @@ _0808F99C:
 	ldr r0, [r3]
 	adds r1, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	movs r4, #0x82
 	lsls r4, r4, #1
 	adds r0, r7, r4
@@ -244175,7 +244175,7 @@ _0808F99C:
 	bl sub_800B5A0
 	add r1, sp, #0x1c
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r4, [r7, #0x78]
 	ldr r5, [sp, #0x14]
 	ldr r6, [sp, #0x18]
@@ -244206,7 +244206,7 @@ _0808F9EE:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	movs r2, #0x82
 	lsls r2, r2, #1
 	adds r0, r7, r2
@@ -244215,7 +244215,7 @@ _0808F9EE:
 	bl sub_800B5A0
 	add r1, sp, #0x1c
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r0, [r7, #0x78]
 	bl sub_80CC0B4
 	ldr r3, [r7, #0x7c]
@@ -244255,7 +244255,7 @@ _0808FA48:
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r5, sp, #8
 	mov r2, r8
 	ldr r4, [r2]
@@ -244269,7 +244269,7 @@ _0808FA48:
 	adds r1, r0, #0
 	adds r0, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r3, sp
 	adds r3, #0xc
 	str r3, [sp, #0x54]
@@ -244325,7 +244325,7 @@ _0808FAEA:
 	bl sub_800FE18
 	adds r1, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r1, r8
 	ldr r4, [r1]
 	adds r0, r7, #0
@@ -244372,7 +244372,7 @@ _0808FB58:
 	bl sub_800FE18
 	add r1, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	ldr r4, [r0]
 	adds r0, r7, #0
@@ -244466,7 +244466,7 @@ _0808FBFA:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r6, [r7, #0x78]
 	adds r0, r7, #0
 	mov r1, sb
@@ -244564,7 +244564,7 @@ _0808FD32:
 	bl sub_800FE18
 	adds r1, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	ldr r4, [r2]
 	adds r0, r7, #0
@@ -244576,7 +244576,7 @@ _0808FD32:
 	bl sub_800FE18
 	add r1, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r3, [r7, #0x78]
 	mov r8, r3
 	adds r0, r7, #0
@@ -244630,7 +244630,7 @@ _0808FDAE:
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r5, sp, #8
 	movs r1, #0x82
 	lsls r1, r1, #1
@@ -244642,7 +244642,7 @@ _0808FDAE:
 	adds r1, r0, #0
 	adds r0, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r2, sp
 	adds r2, #0xc
 	str r2, [sp, #0x5c]
@@ -244699,7 +244699,7 @@ _0808FE60:
 	bl sub_800FE18
 	adds r1, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r1, sl
 	ldr r0, [r1]
 	ldr r1, [sp, #0x58]
@@ -244711,7 +244711,7 @@ _0808FE60:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r4, [r7, #0x7c]
 	adds r0, r7, #0
 	mov r1, sb
@@ -244751,7 +244751,7 @@ _0808FEE8:
 	bl sub_800B5A0
 	add r1, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	ldr r4, [r0]
 	adds r0, r7, #0
@@ -244831,7 +244831,7 @@ _0808FF6A:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r5, [r7, #0x7c]
 	adds r0, r7, #0
 	mov r1, sb
@@ -244917,14 +244917,14 @@ _08090074:
 	bl sub_800FE18
 	adds r1, r5, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r3, sl
 	ldr r0, [r3]
 	ldr r1, [sp, #0x58]
 	bl sub_800B5A0
 	add r1, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r4, [r7, #0x78]
 	mov r8, r4
 	adds r0, r7, #0
@@ -244988,7 +244988,7 @@ _08090116:
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r4, sp, #8
 	mov sl, r4
 	movs r0, #0x80
@@ -245006,7 +245006,7 @@ _08090116:
 	adds r1, r0, #0
 	mov r0, sl
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #4
 	bl sub_800DC34
 	lsls r0, r0, #0x18
@@ -245030,7 +245030,7 @@ _08090174:
 	bl sub_800B5A0
 	mov r1, sl
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	ldr r4, [r2]
 	adds r0, r7, #0
@@ -245047,7 +245047,7 @@ _08090174:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r0, sl
 	bl sub_800DC10
 	adds r5, r0, #0
@@ -245111,7 +245111,7 @@ _08090224:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	ldr r4, [r2]
 	adds r0, r7, #0
@@ -245123,7 +245123,7 @@ _08090224:
 	bl sub_800FE18
 	add r1, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #4
 	bl sub_800DC10
 	adds r1, r0, #0
@@ -245222,7 +245222,7 @@ _080902FE:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r6, [r7, #0x78]
 	adds r0, r7, #0
 	mov r1, sb
@@ -245322,14 +245322,14 @@ _08090422:
 	bl sub_800FE18
 	add r1, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r4, [sp, #0x6c]
 	ldr r0, [r4]
 	ldr r1, [sp, #0x64]
 	bl sub_800B5A0
 	mov r1, sl
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #4
 	bl sub_800DC10
 	adds r4, r0, #0
@@ -245425,7 +245425,7 @@ _08090500:
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r2, sp, #8
 	mov r8, r2
 	ldr r0, [r6]
@@ -245434,7 +245434,7 @@ _08090500:
 	adds r1, r0, #0
 	mov r0, r8
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #4
 	bl sub_800DC34
 	lsls r0, r0, #0x18
@@ -245457,7 +245457,7 @@ _0809055E:
 	bl sub_800B5A0
 	mov r1, r8
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r0, [r6]
 	mov r1, sl
 	bl sub_800B5A0
@@ -245468,7 +245468,7 @@ _0809055E:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	bl sub_800DC10
 	adds r5, r0, #0
@@ -245534,7 +245534,7 @@ _08090610:
 	bl sub_800B5A0
 	add r1, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r0, [r6]
 	ldr r1, [sp, #0x64]
 	bl sub_800B5A0
@@ -245545,7 +245545,7 @@ _08090610:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #4
 	bl sub_800DC10
 	adds r1, r0, #0
@@ -245637,7 +245637,7 @@ _080906D8:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r5, [r7, #0x7c]
 	adds r0, r7, #0
 	mov r1, sb
@@ -245730,13 +245730,13 @@ _080907EA:
 	bl sub_800B5A0
 	mov r1, r8
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	ldr r0, [r6]
 	mov r1, sl
 	bl sub_800B5A0
 	add r1, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #4
 	bl sub_800DC10
 	adds r4, r0, #0
@@ -246681,7 +246681,7 @@ _08090FDA:
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #4
 	bl sub_800DC34
 	lsls r0, r0, #0x18
@@ -248659,14 +248659,14 @@ _080920C0:
 	ldr r0, _0809230C @ =0x08100350
 	mov r8, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r4, r0
 	movs r1, #0x9f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _08092100
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080920F0
@@ -248675,7 +248675,7 @@ _080920F0:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	mov r1, sb
 	strb r1, [r0]
@@ -248690,7 +248690,7 @@ _08092100:
 	adds r2, r2, r7
 	mov r8, r2
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	mov r1, r8
 	adds r1, r1, r0
 	mov sb, r1
@@ -248700,7 +248700,7 @@ _08092100:
 	cmp r6, #0
 	beq _0809214A
 	mov r0, sl
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _08092138
@@ -248709,7 +248709,7 @@ _08092138:
 	mov r0, sb
 	mov r1, sl
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, sb
 	adds r1, r2, r5
 	movs r0, #0
@@ -248719,7 +248719,7 @@ _0809214A:
 	ldr r0, _08092310 @ =0x08100360
 	mov sb, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r1, r4, r0
 	mov r8, r1
 	movs r1, #0x9f
@@ -248727,7 +248727,7 @@ _0809214A:
 	cmp r6, #0
 	beq _08092182
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _08092170
@@ -248736,7 +248736,7 @@ _08092170:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r2, r8
 	adds r1, r2, r5
 	movs r0, #0
@@ -248745,14 +248745,14 @@ _08092182:
 	ldr r0, _08092314 @ =0x08100368
 	mov r8, r0
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r4, r0
 	movs r1, #0x9f
 	subs r6, r1, r0
 	cmp r6, #0
 	beq _080921B4
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _080921A4
@@ -248761,7 +248761,7 @@ _080921A4:
 	adds r0, r4, #0
 	mov r1, r8
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r4, r5
 	movs r0, #0
 	strb r0, [r1]
@@ -248779,7 +248779,7 @@ _080921B4:
 	lsls r1, r1, #1
 	adds r4, r7, r1
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r2, r4, r0
 	mov r8, r2
 	movs r1, #0x9f
@@ -248787,7 +248787,7 @@ _080921B4:
 	cmp r6, #0
 	beq _08092202
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r5, r0, #0
 	cmp r5, r6
 	bls _080921F0
@@ -248796,7 +248796,7 @@ _080921F0:
 	mov r0, r8
 	mov r1, sl
 	adds r2, r5, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	adds r1, r0, r5
 	movs r0, #0
@@ -248806,7 +248806,7 @@ _08092202:
 	ldr r1, _08092318 @ =0x0810037C
 	mov sb, r1
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r2, r6, r0
 	mov r8, r2
 	movs r1, #0x9f
@@ -248814,7 +248814,7 @@ _08092202:
 	cmp r5, #0
 	beq _0809223A
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _08092228
@@ -248823,7 +248823,7 @@ _08092228:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	adds r1, r0, r4
 	movs r0, #0
@@ -248832,14 +248832,14 @@ _0809223A:
 	ldr r1, _0809231C @ =0x08100388
 	mov r8, r1
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r6, r0
 	movs r1, #0x9f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _0809226C
 	mov r0, r8
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0809225C
@@ -248848,7 +248848,7 @@ _0809225C:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -248871,7 +248871,7 @@ _0809227E:
 	ldr r1, _08092324 @ =0x08100398
 	mov sb, r1
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r2, r6, r0
 	mov r8, r2
 	movs r1, #0x9f
@@ -248879,7 +248879,7 @@ _0809227E:
 	cmp r5, #0
 	beq _080922BE
 	mov r0, sb
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080922AC
@@ -248888,7 +248888,7 @@ _080922AC:
 	mov r0, r8
 	mov r1, sb
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r0, r8
 	adds r1, r0, r4
 	movs r0, #0
@@ -248898,14 +248898,14 @@ _080922BE:
 	mov r8, r1
 	mov r4, r8
 	adds r0, r6, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r6, r6, r0
 	movs r1, #0x9f
 	subs r5, r1, r0
 	cmp r5, #0
 	beq _080922F2
 	adds r0, r4, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _080922E2
@@ -248914,7 +248914,7 @@ _080922E2:
 	adds r0, r6, #0
 	mov r1, r8
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -249392,7 +249392,7 @@ _080926B2:
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #4
 	bl sub_800DC34
 	lsls r0, r0, #0x18
@@ -249863,7 +249863,7 @@ _08092A8C:
 	adds r1, r0, #0
 	add r0, sp, #0xc
 	movs r2, #2
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #0xc
 	bl sub_800DC34
 	lsls r0, r0, #0x18
@@ -251462,7 +251462,7 @@ _08093862:
 	str r0, [sp, #0x1c]
 	adds r0, r1, #0
 	movs r2, #8
-	bl sub_80D3994
+	bl memcpy
 	movs r0, #0xe4
 	lsls r0, r0, #1
 	adds r0, r0, r7
@@ -251479,7 +251479,7 @@ _08093862:
 	ldr r2, _08093924 @ =0x000021E0
 	adds r6, r0, r2
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, #0xe
 	bls _0809389E
@@ -251488,7 +251488,7 @@ _0809389E:
 	adds r0, r6, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	movs r3, #0
 	mov sl, r3
@@ -251503,7 +251503,7 @@ _0809389E:
 	ldr r3, _08093928 @ =0x000021F0
 	adds r6, r0, r3
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, #0xe
 	bls _080938D2
@@ -251512,7 +251512,7 @@ _080938D2:
 	adds r0, r6, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	mov r1, sl
 	strb r1, [r0]
@@ -251527,7 +251527,7 @@ _080938D2:
 	lsls r1, r1, #6
 	adds r6, r0, r1
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, #0xe
 	bls _08093906
@@ -251536,7 +251536,7 @@ _08093906:
 	adds r0, r6, #0
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, r4
 	mov r2, sl
 	strb r2, [r0]
@@ -256999,7 +256999,7 @@ _080966AC:
 	beq _08096772
 	ldr r5, _08096708 @ =0x08100E28
 	adds r0, r5, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, #7
 	bls _080966D6
@@ -257008,7 +257008,7 @@ _080966D6:
 	add r0, sp, #0x84
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r0, sp
 	adds r0, r0, r4
 	adds r0, #0x84
@@ -257036,7 +257036,7 @@ _0809670C:
 	bl sub_800DF58
 _0809671C:
 	adds r5, r0, #0
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, #0x7f
 	bls _0809672A
@@ -257045,13 +257045,13 @@ _0809672A:
 	add r0, sp, #4
 	adds r1, r5, #0
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	mov r0, sp
 	adds r0, r0, r4
 	adds r0, #4
 	strb r6, [r0]
 	add r0, sp, #0x84
-	bl sub_80D3B78
+	bl strlen
 	mov r6, sp
 	adds r6, r6, r0
 	adds r6, #0x84
@@ -257060,7 +257060,7 @@ _0809672A:
 	cmp r5, #0
 	beq _0809676E
 	add r0, sp, #4
-	bl sub_80D3B78
+	bl strlen
 	adds r4, r0, #0
 	cmp r4, r5
 	bls _0809675E
@@ -257069,7 +257069,7 @@ _0809675E:
 	adds r0, r6, #0
 	add r1, sp, #4
 	adds r2, r4, #0
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, r4
 	movs r0, #0
 	strb r0, [r1]
@@ -258979,7 +258979,7 @@ _08097686:
 	adds r0, r4, #0
 	adds r1, r6, #0
 	movs r2, #3
-	bl sub_80D3994
+	bl memcpy
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x19
@@ -260399,7 +260399,7 @@ _08098192:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	ldm r4!, {r0, r1, r2}
 	stm r5!, {r0, r1, r2}
 	ldm r4!, {r0, r1, r3}
@@ -260869,7 +260869,7 @@ _080985D0:
 	ldr r0, [sp, #0x80]
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x1c
 	ldr r0, [sp, #0x80]
 	ldm r0!, {r2, r3, r4}
@@ -261128,7 +261128,7 @@ _080987E4:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #0x1c
 	ldm r4!, {r1, r6, r7}
 	stm r0!, {r1, r6, r7}
@@ -261688,7 +261688,7 @@ _08098C4E:
 	ldr r0, [sp, #0x80]
 	adds r1, r0, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	ldr r1, [sp, #0x6c]
 	ldr r0, [sp, #0x80]
 	ldm r0!, {r2, r3, r4}
@@ -261897,7 +261897,7 @@ _08098E06:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #0xc
 	ldm r4!, {r1, r2, r3}
 	stm r0!, {r1, r2, r3}
@@ -262318,7 +262318,7 @@ sub_8099144: @ 0x08099144
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r5, #0
 	adds r0, r4, #0
 	ldm r0!, {r2, r3, r7}
@@ -262665,7 +262665,7 @@ _08099432:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #0x1c
 	ldm r4!, {r1, r2, r3}
 	stm r0!, {r1, r2, r3}
@@ -263160,7 +263160,7 @@ _080997E2:
 	adds r0, r5, #0
 	adds r1, r5, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, #0
 	adds r0, r5, #0
 	ldm r0!, {r2, r3, r4}
@@ -263205,7 +263205,7 @@ _08099882:
 	adds r0, r5, #0
 	adds r1, r5, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	adds r1, r6, #0
 	adds r0, r5, #0
 	ldm r0!, {r2, r3, r4}
@@ -263809,7 +263809,7 @@ _08099D7C:
 	mov r0, sl
 	mov r1, sl
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x1c
 	mov r0, sl
 	ldm r0!, {r2, r3, r6}
@@ -264129,7 +264129,7 @@ _08099FEC:
 	mov r0, sl
 	mov r1, sl
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r1, sp, #0x1c
 	mov r0, sl
 	ldm r0!, {r2, r3, r6}
@@ -264384,7 +264384,7 @@ _0809A1DE:
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	add r0, sp, #0x1c
 	ldm r4!, {r1, r2, r6}
 	stm r0!, {r1, r2, r6}
@@ -264673,7 +264673,7 @@ sub_809A3E0: @ 0x0809A3E0
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
-	bl sub_80D3994
+	bl memcpy
 	adds r0, r6, #0
 	ldm r4!, {r1, r2, r3}
 	stm r0!, {r1, r2, r3}

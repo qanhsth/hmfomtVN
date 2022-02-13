@@ -1,4 +1,7 @@
-#include "dog.h"
+#include "dog.hh"
+
+extern "C"
+{
 
 NAKED
 //Initializes a Dog struct
@@ -48,14 +51,14 @@ void sub_809B9D4(struct Dog *dog, u8 *name){
         mov r8, r0\n\
         mov r0, sp\n\
         movs r2, #6\n\
-        bl sub_80D3994\n\
+        bl memcpy\n\
         mov r1, r8\n\
         strb r1, [r5, #6]\n\
         adds r0, r6, #0\n\
         mov r1, sb\n\
         mov r2, sp\n\
         movs r3, #1\n\
-        bl sub_809B32C\n\
+        bl __3PetPcPUiUi\n\
         mov r0, r8\n\
         str r0, [r6, #0x20]\n\
         ldrh r0, [r6, #0x2c]\n\
@@ -159,15 +162,17 @@ void sub_809BB9C(struct Dog *dog, u32 *param){
 
 //Checks if you talked to or played catch/frisbee your dog
 void sub_809BBA8(struct Dog *dog){
-    sub_809B3C8(&dog->pet, (((u8 *)dog)[0x2D] & 0x1C) != 0);
+    sub_809B3C8(dog, (((u8 *)dog)[0x2D] & 0x1C) != 0);
     dog->unk_0x2D_2 = 0;
 }
 
+}
+
 //Initializes a dog struct with a name
-struct Dog * _0809BBD0(struct Dog *dog, u8 *name, u32 *param, u32 age){
-    sub_809B32C(&dog->pet, name, param, age);
-    dog->unk_0x20 = 0;
-    dog->unk_0x24 = 0;
-    dog->unk_0x26 = 0;
-    return dog;
+Dog::Dog(u8 * name, u32 * param, u32 age)
+    : Pet(name, param, age)
+{
+    unk_0x20 = 0;
+    unk_0x24 = 0;
+    unk_0x26 = 0;
 }

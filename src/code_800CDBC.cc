@@ -1,18 +1,25 @@
-#include "barn_animal.h"
+#include "barn_animal.hh"
+#include "cow.hh"
+#include "sheep.hh"
+
+struct BarnSlotData
+{
+    u8 data[MAX(sizeof(Cow), sizeof(Sheep))];
+};
 
 typedef struct BarnSlot {
     u32 occupied:1;
     u32 type:1;     // 0 = Sheep, 1 = Cow
-    union {
-        Cow cow;
-        Sheep sheep;
-    } animal;
+    BarnSlotData animal;
 } BarnSlot;
 
-extern u8 sub_800DA08();
-extern Cow * sub_800DA2C();
-extern Sheep * sub_800DA48();
-extern void * sub_800DA14();
+extern "C"
+{
+
+extern bool sub_800DA08(BarnSlot * slot);
+extern Cow * sub_800DA2C(BarnSlot * slot);
+extern Sheep * sub_800DA48(BarnSlot * slot);
+extern void * sub_800DA14(BarnSlot * slot);
 
 typedef struct UnkStruct_8 {
     u32 _0;
@@ -26,7 +33,7 @@ typedef struct Barn {
     u32 unk_1_4:1;
     u32 unk_1_5:16;
     u32 unk_3_5:2;
-    u32 unk_3_7:1;
+    bool unk_3_7:1;
     u32 unk_4_0:4;
     u32 padding[9];
     BarnSlot slots[16];
@@ -186,7 +193,7 @@ Cow * sub_800CF10(Barn *barn, u32 idx) {
     if(idx < sub_800CE74(barn))
         return sub_800DA2C(&barn->slots[idx]);
     else
-        return NULL;
+        return nullptr;
 }
 
 // Returns a sheep at index
@@ -194,7 +201,7 @@ Sheep * sub_800CF38(Barn *barn, u32 idx) {
     if(idx < sub_800CE74(barn))
         return sub_800DA48(&barn->slots[idx]);
     else
-        return NULL;
+        return nullptr;
 }
 
 // Returns an animal at index
@@ -202,11 +209,11 @@ void * sub_800CF60(Barn *barn, u32 idx) {
     if(idx < sub_800CE74(barn))
         return sub_800DA14(&barn->slots[idx]);
     else
-        return NULL;
+        return nullptr;
 }
 
 // Returns the next free index
-u32 sub_800CF88(Barn *barn, u32 idx) {
+int sub_800CF88(Barn *barn, u32 idx) {
     u32 temp = sub_800CE74(barn);
 
     while(idx < temp) {
@@ -264,9 +271,11 @@ u32 sub_800D024(Barn *barn) {
     return val;
 }
 
-u32 sub_800D058(Barn *barn) {
+int sub_800D058(Barn *barn) {
     if(barn->unk_3_7)
         return barn->unk_4_0;
     else
         return -1;
+}
+
 }

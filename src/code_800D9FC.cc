@@ -1,18 +1,25 @@
-#include "barn_animal.h"
+#include "barn_animal.hh"
+#include "cow.hh"
+#include "sheep.hh"
+
+struct BarnSlotData
+{
+    u8 data[MAX(sizeof(Cow), sizeof(Sheep))];
+};
 
 typedef struct BarnSlot {
-    u32 occupied:1;
+    bool occupied:1;
     u32 type:1;     // 0 = Sheep, 1 = Cow
-    union {
-        Cow cow;
-        Sheep sheep;
-    } animal;
+    BarnSlotData animal;
 } BarnSlot;
 
+extern "C"
+{
+
 // Copies one sheep's data to another
-extern void sub_80D7B50();
+extern void sub_80D7B50(BarnSlotData * slot_data, Sheep * sheep);
 // Copies one cow's data to another
-extern void sub_80D7BC4();
+extern void sub_80D7BC4(BarnSlotData * slot_data, Cow * cow);
 
 // Initializes a slot
 BarnSlot * sub_800D9FC(BarnSlot *slot) {
@@ -21,8 +28,8 @@ BarnSlot * sub_800D9FC(BarnSlot *slot) {
 }
 
 // Returns whether the slot is occupied
-u32 sub_800DA08(BarnSlot *slot) {
-    return slot->occupied ^ 1;
+bool sub_800DA08(BarnSlot *slot) {
+    return !slot->occupied;
 }
 
 // Returns the slot's animal
@@ -225,4 +232,6 @@ u8 sub_800DAE4(BarnSlot *slot, Sheep *sheep) {
 void sub_800DB14(BarnSlot *slot) {
     if(slot->occupied)
         slot->occupied = FALSE;
+}
+
 }

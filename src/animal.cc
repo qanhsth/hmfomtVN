@@ -1,64 +1,64 @@
-#include "animal.h"
+#include "animal.hh"
 
-//Calculates array length
-extern u32 sub_80D3B78(u8 *arr);
-//Copies one array to another
-extern void sub_80D3994(u8 *dest, u8 *src, u32 length);
+// TODO: cstring
+#include <string.h>
 
+extern "C"
+{
 extern u8 gUnk_8103658[];
-
-//Copies the first 8 bytes of one animal to another and returns a pointer
-void * sub_809B104(u32 *dest, u32 *src){
-    memcpy(dest, src, 8);
 }
 
-//Copies the first 8 bytes of one animal to another and returns a pointer
-void * sub_809B114(u32 *dest, u32 *src){
-    memcpy(dest, src, 8);
+Located::Located(Location const * loc)
+{
+    memcpy(&location, loc, sizeof(Location));
 }
 
-//Copies the first 8 bytes of one animal to another
-void sub_809B124(u32 *dest, u32 *src){
-    memcpy(dest, src, 8);
+Located::Located(Located const & other)
+{
+    memcpy(&location, &other.location, sizeof(Location));
+}
+
+void Located::SetLocation(Location const * loc)
+{
+    memcpy(&location, loc, sizeof(Location));
 }
 
 //Initializes an animal struct with a name
-struct Animal * sub_809B12C(struct Animal *animal, u8 *name, u32* param, u32 age){
+Animal::Animal(u8 * name, u32 * param, u32 age)
+    : Located((Location const *) param)
+{
     u8* temp;
     u32 length;
 
-    sub_809B104(&animal->unk_0x00, param);
-
-    temp = animal->name;
-    length = sub_80D3B78(name);
+    temp = this->name;
+    length = strlen(name);
     if (0xc < length)
         length = 0xc;
     
-    sub_80D3994(temp, name, length);
-    animal->name[length] = 0;
+    memcpy(temp, name, length);
+    temp[length] = 0;
 
-    animal->age = age;
-    animal->festivalWinner = 0;
-    animal->brushed = 0;
-    animal->talked = 0;
-    animal->affection = 0;
-
-    return animal;
+    this->age = age;
+    festivalWinner = 0;
+    brushed = 0;
+    talked = 0;
+    affection = 0;
 }
 
 //Initializes an animal struct without a name
-struct Animal * sub_809B1A4(struct Animal *animal, u32* param, u32 age){
-    sub_809B104(&animal->unk_0x00, param);
-
-    animal->name[0] = 0;
-    animal->age = age;
-    animal->festivalWinner = 0;
-    animal->brushed = 0;
-    animal->talked = 0;
-    animal->affection = 0;
-
-    return animal;
+Animal::Animal(u32 * param, u32 age)
+    : Located((Location const *) param)
+{
+    name[0] = 0;
+    this->age = age;
+    festivalWinner = 0;
+    brushed = 0;
+    talked = 0;
+    affection = 0;
 }
+
+extern "C"
+{
 
 //Returns a pointer to an animal's name if it isn't empty, otherwise returns gUnk_8103658
 u8 * sub_809B1F4(struct Animal *animal){
@@ -100,11 +100,11 @@ bool8 sub_809B238(struct Animal *animal){
 void sub_809B240(struct Animal *animal, u8 *arr) {
   u8 *temp = animal->name;
   
-  u32 length = sub_80D3B78(arr);
+  u32 length = strlen(arr);
   if (0xc < length)
     length = 0xc;
 
-  sub_80D3994(temp, arr, length);
+  memcpy(temp, arr, length);
   animal->name[length] = 0;
 }
 
@@ -151,3 +151,6 @@ void sub_809B2E8(struct Animal *animal){
     animal->brushed = FALSE;
     animal->talked = FALSE;
 }
+
+}
+// extern "C"
