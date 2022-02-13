@@ -3573,7 +3573,7 @@ sub_8010E68: @ 0x08010E68
 	movs r7, #1
 	ldr r1, _08010E9C @ =0x00001C70
 	adds r0, r6, r1
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	cmp r0, #0xc7
 	bhi _08010E7C
 	movs r7, #0
@@ -3583,7 +3583,7 @@ _08010E7C:
 	bl sub_8009B00
 	cmp r0, #0
 	beq _08010E92
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	cmp r0, #0xc7
 	bhi _08010E92
 	movs r7, #0
@@ -3601,7 +3601,7 @@ _08010EA0:
 	bl sub_800C5CC
 	cmp r0, #0
 	beq _08010EB6
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	cmp r0, #0xc7
 	bhi _08010EB6
 	movs r7, #0
@@ -3629,7 +3629,7 @@ _08010ECC:
 	cmp r0, #0
 	beq _08010EEE
 _08010EE4:
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	cmp r0, #0xc7
 	bhi _08010EEE
 	movs r7, #0
@@ -5007,7 +5007,7 @@ _0801197E:
 	adds r7, r0, #0
 	cmp r7, #0
 	beq _08011A64
-	bl method_0809B514__9Livestock
+	bl method_0809B514__C9Livestock
 	ldr r1, [sp, #0xc]
 	cmp r0, r1
 	bne _08011A64
@@ -5048,7 +5048,7 @@ _080119D8:
 	strb r2, [r0]
 _080119EA:
 	adds r0, r7, #0
-	bl GetName__6Animal
+	bl GetName__C6Animal
 	adds r7, r0, #0
 	adds r4, r7, #0
 	mov r0, sb
@@ -5138,7 +5138,7 @@ _08011A8E:
 	adds r7, r0, #0
 	cmp r7, #0
 	beq _08011B78
-	bl method_0809B514__9Livestock
+	bl method_0809B514__C9Livestock
 	ldr r2, [sp, #0xc]
 	cmp r0, r2
 	bne _08011B78
@@ -5180,7 +5180,7 @@ _08011AEC:
 	strb r1, [r0]
 _08011AFE:
 	adds r0, r7, #0
-	bl GetName__6Animal
+	bl GetName__C6Animal
 	mov r8, r0
 	mov r6, r8
 	mov r0, sb
@@ -5261,7 +5261,7 @@ _08011B8E:
 	adds r7, r0, #0
 	cmp r7, #0
 	beq _08011C78
-	bl method_0809B514__9Livestock
+	bl method_0809B514__C9Livestock
 	ldr r2, [sp, #0xc]
 	cmp r0, r2
 	bne _08011C78
@@ -5303,7 +5303,7 @@ _08011BEC:
 	strb r1, [r0]
 _08011BFE:
 	adds r0, r7, #0
-	bl GetName__6Animal
+	bl GetName__C6Animal
 	mov r8, r0
 	mov r6, r8
 	mov r0, sb
@@ -12275,7 +12275,7 @@ _08015236:
 	bl sub_800C894
 	cmp r0, #0
 	beq _0801526C
-	bl method_0809B514__9Livestock
+	bl method_0809B514__C9Livestock
 	cmp r0, #2
 	bne _0801526C
 	ldr r0, [r7]
@@ -12347,7 +12347,7 @@ _080152D2:
 	bl sub_800D420
 	cmp r0, #0
 	beq _08015308
-	bl method_0809B514__9Livestock
+	bl method_0809B514__C9Livestock
 	cmp r0, #2
 	bne _08015308
 	ldr r0, [r6]
@@ -12941,7 +12941,7 @@ _080157B6:
 	bl sub_800C894
 	cmp r0, #0
 	beq _080157EC
-	bl method_0809B514__9Livestock
+	bl method_0809B514__C9Livestock
 	cmp r0, #1
 	bne _080157EC
 	ldr r0, [r7]
@@ -13013,7 +13013,7 @@ _08015852:
 	bl sub_800D420
 	cmp r0, #0
 	beq _08015888
-	bl method_0809B514__9Livestock
+	bl method_0809B514__C9Livestock
 	cmp r0, #1
 	bne _08015888
 	ldr r0, [r6]
@@ -29592,7 +29592,7 @@ sub_80204CC: @ 0x080204CC
 	ldr r1, [r6, #0x34]
 	mov sl, r1
 	mov r0, sl
-	bl GetGrowthStage__3Dog
+	bl GetGrowthStage__C3Dog
 	adds r5, r0, #0
 	ldrh r2, [r6, #4]
 	str r2, [sp, #0xdc]
@@ -30188,7 +30188,7 @@ _08020968:
 	cmp r0, #0
 	beq _08020A48
 	mov r0, sl
-	bl GetGrowthStage__3Dog
+	bl GetGrowthStage__C3Dog
 	cmp r0, #1
 	bne _080209C8
 	ldr r4, [sp, #0xd8]
@@ -30238,7 +30238,7 @@ _080209C8:
 	movs r4, #1
 _080209EA:
 	mov r0, sl
-	bl GetGrowthStage__3Dog
+	bl GetGrowthStage__C3Dog
 	movs r1, #0x68
 	muls r4, r1, r4
 	movs r1, #0x34
@@ -30697,7 +30697,7 @@ _08020D52:
 	movs r1, #0xa9
 	bl sub_80200C4
 	mov r0, sl
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	adds r1, r0, #0
 	lsls r0, r1, #4
 	subs r0, r0, r1
@@ -30987,7 +30987,7 @@ _08020FA0:
 	bl sub_80AB788
 	adds r4, r0, #0
 	mov r0, sl
-	bl GetAdequacy__3Pet
+	bl GetAdequacy__C3Pet
 	movs r1, #0xfb
 	subs r1, r1, r0
 	cmp r4, r1
@@ -31171,7 +31171,7 @@ sub_802110C: @ 0x0802110C
 	ldr r5, _0802112C @ =0x080F0908
 	lsls r4, r4, #1
 	ldr r0, [r0, #0x34]
-	bl GetGrowthStage__3Dog
+	bl GetGrowthStage__C3Dog
 	cmp r0, #1
 	bne _08021120
 	adds r4, #0x1a
@@ -31541,7 +31541,7 @@ sub_8021444: @ 0x08021444
 	cmp r0, #5
 	beq _0802150A
 	adds r0, r1, #0
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	mov r8, r0
 	bl sub_8020018
 	movs r1, #0xa
@@ -31636,7 +31636,7 @@ sub_802151C: @ 0x0802151C
 	adds r6, r0, #0
 	adds r7, r1, #0
 	ldr r0, [r6, #0x34]
-	bl GetGrowthStage__3Dog
+	bl GetGrowthStage__C3Dog
 	cmp r0, #1
 	bne _080215EC
 	ldrh r0, [r7]
@@ -31646,7 +31646,7 @@ sub_802151C: @ 0x0802151C
 	cmp r0, r1
 	bne _080215EC
 	ldr r0, [r6, #0x34]
-	bl GetAdequacy__3Pet
+	bl GetAdequacy__C3Pet
 	mov r8, r0
 	bl sub_8020018
 	movs r1, #0xa
@@ -31960,7 +31960,7 @@ sub_8021EE0: @ 0x08021EE0
 	sub sp, #4
 	adds r4, r0, #0
 	ldr r0, [r4, #0x34]
-	bl GetGrowthStage__5Horse
+	bl GetGrowthStage__C5Horse
 	adds r5, r0, #0
 	cmp r5, #1
 	bne _08021F2A
@@ -32039,7 +32039,7 @@ sub_8021F88: @ 0x08021F88
 	adds r4, r1, #0
 	ldr r5, _08021FA8 @ =0x080F09AC
 	ldr r0, [r0, #0x34]
-	bl GetGrowthStage__5Horse
+	bl GetGrowthStage__C5Horse
 	lsls r1, r0, #3
 	subs r1, r1, r0
 	adds r1, r1, r4
@@ -32266,7 +32266,7 @@ sub_80221F0: @ 0x080221F0
 	cmp r0, r1
 	bne _0802229A
 	ldr r0, [r6, #0x34]
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	bl sub_8020018
 	movs r1, #0xa
 	ldrsh r3, [r6, r1]
@@ -32304,7 +32304,7 @@ sub_80221F0: @ 0x080221F0
 	cmp r2, r0
 	bgt _0802229A
 	ldr r0, [r6, #0x34]
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	lsls r1, r0, #4
 	subs r1, r1, r0
 	lsls r1, r1, #6
@@ -32496,13 +32496,13 @@ sub_80224E4: @ 0x080224E4
 	cmp r0, #0
 	beq _080225A6
 	adds r0, r7, #0
-	bl GetCurrentOutdoorMinutes__9Livestock
+	bl GetCurrentOutdoorMinutes__C9Livestock
 	adds r5, r0, #0
 	adds r0, r7, #0
 	movs r1, #1
 	bl AddOutdoorMinutes__9LivestockUi
 	adds r0, r7, #0
-	bl GetCurrentOutdoorMinutes__9Livestock
+	bl GetCurrentOutdoorMinutes__C9Livestock
 	adds r4, r0, #0
 	cmp r5, #0xb3
 	bhi _08022552
@@ -32520,7 +32520,7 @@ sub_80224E4: @ 0x080224E4
 	cmp r0, #0
 	beq _08022552
 	adds r0, r7, #0
-	bl IsUnhappy__9Livestock
+	bl IsUnhappy__C9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08022552
@@ -32551,7 +32551,7 @@ _08022560:
 	cmp r0, #0
 	bne _080225A6
 	adds r0, r7, #0
-	bl IsUnhappy__9Livestock
+	bl IsUnhappy__C9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0802259E
@@ -32770,10 +32770,10 @@ _08022706:
 	movs r6, #1
 _08022734:
 	adds r0, r7, #0
-	bl GetGrowthStage__7Chicken
+	bl GetGrowthStage__C7Chicken
 	adds r5, r0, #0
 	adds r0, r7, #0
-	bl IsSick__9Livestock
+	bl IsSick__C9Livestock
 	lsls r4, r6, #2
 	adds r4, r4, r6
 	lsls r4, r4, #4
@@ -32996,7 +32996,7 @@ _080228E0:
 	movs r6, #1
 	rsbs r6, r6, #0
 	ldr r0, [r4, #0x34]
-	bl GetGrowthStage__7Chicken
+	bl GetGrowthStage__C7Chicken
 	movs r1, #0
 	cmp r0, #0
 	beq _0802290E
@@ -33073,7 +33073,7 @@ sub_8022980: @ 0x08022980
 	adds r4, r1, #0
 	ldr r5, _080229A0 @ =0x080F0A68
 	ldr r0, [r0, #0x34]
-	bl GetGrowthStage__7Chicken
+	bl GetGrowthStage__C7Chicken
 	lsls r1, r0, #2
 	adds r1, r1, r0
 	adds r1, r1, r4
@@ -33409,12 +33409,12 @@ sub_80233B4: @ 0x080233B4
 	adds r5, r1, #0
 	movs r6, #0
 	ldr r0, [r4, #0x34]
-	bl IsPregnant__10BarnAnimal
+	bl IsPregnant__C10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080233D4
 	ldr r0, [r4, #0x34]
-	bl GetDaysPregnant__10BarnAnimal
+	bl GetDaysPregnant__C10BarnAnimal
 	rsbs r1, r0, #0
 	orrs r1, r0
 	lsrs r6, r1, #0x1f
@@ -33430,7 +33430,7 @@ _080233D4:
 _080233E4: .4byte 0x080F0C3C
 _080233E8:
 	ldr r0, [r4, #0x34]
-	bl GetGrowthStage__3Cow
+	bl GetGrowthStage__C3Cow
 	lsls r1, r0, #3
 	subs r1, r1, r0
 	lsls r1, r1, #1
@@ -33815,12 +33815,12 @@ sub_802405C: @ 0x0802405C
 	adds r4, r1, #0
 	movs r6, #0
 	ldr r0, [r5, #0x34]
-	bl IsPregnant__10BarnAnimal
+	bl IsPregnant__C10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0802407C
 	ldr r0, [r5, #0x34]
-	bl GetDaysPregnant__10BarnAnimal
+	bl GetDaysPregnant__C10BarnAnimal
 	rsbs r1, r0, #0
 	orrs r1, r0
 	lsrs r6, r1, #0x1f
@@ -33836,7 +33836,7 @@ _0802407C:
 _0802408C: .4byte 0x080F0E34
 _08024090:
 	ldr r0, [r5, #0x34]
-	bl IsSheared__5Sheep
+	bl IsSheared__C5Sheep
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080240A2
@@ -33845,7 +33845,7 @@ _08024090:
 	b _080240B0
 _080240A2:
 	ldr r0, [r5, #0x34]
-	bl GetGrowthStage__5Sheep
+	bl GetGrowthStage__C5Sheep
 	lsls r1, r0, #3
 	subs r1, r1, r0
 	lsls r1, r1, #1
@@ -46128,7 +46128,7 @@ _0802A6BE:
 	ldr r0, [r6, #0x34]
 	ldr r2, _0802A6F4 @ =0x00001C70
 	adds r0, r0, r2
-	bl GetGrowthStage__3Dog
+	bl GetGrowthStage__C3Dog
 	adds r4, r0, #0
 	cmp r4, #0
 	bne _0802A6FC
@@ -46173,7 +46173,7 @@ _0802A714:
 	lsls r2, r2, #3
 	adds r0, r0, r2
 	bl sub_800C894
-	bl GetGrowthStage__7Chicken
+	bl GetGrowthStage__C7Chicken
 	adds r4, r0, #0
 	cmp r4, #0
 	bne _0802A75C
@@ -53050,7 +53050,7 @@ _0802E30C:
 	ldr r0, [r7, #0x34]
 	adds r0, #0x14
 	bl sub_8009C3C
-	bl GetGrowthStage__5Horse
+	bl GetGrowthStage__C5Horse
 	cmp r0, #1
 	beq _0802E31E
 	b _0802E510
@@ -55387,7 +55387,7 @@ _0802F500:
 	adds r1, r4, #0
 	bl SetLocation__5ActorRC13ActorLocation
 	ldr r0, [sp, #0xf4]
-	bl HasBeenTalkedTo__6Animal
+	bl HasBeenTalkedTo__C6Animal
 	movs r1, #1
 	eors r0, r1
 	lsls r0, r0, #0x18
@@ -55549,7 +55549,7 @@ _0802F648:
 	mov r1, sp
 	bl SetLocation__5ActorRC13ActorLocation
 	ldr r0, [sp, #0xf8]
-	bl HasBeenTalkedTo__6Animal
+	bl HasBeenTalkedTo__C6Animal
 	movs r1, #1
 	eors r0, r1
 	lsls r0, r0, #0x18
@@ -55606,7 +55606,7 @@ _0802F758:
 	movs r1, #0x3c
 	bl sub_80D3914
 	ldr r0, [sp, #0xf8]
-	bl IsSick__9Livestock
+	bl IsSick__C9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0802F778
@@ -55615,7 +55615,7 @@ _0802F758:
 	b _0802F788
 _0802F778:
 	ldr r0, [sp, #0xf8]
-	bl IsUnhappy__9Livestock
+	bl IsUnhappy__C9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0802F796
@@ -55661,7 +55661,7 @@ _0802F7CE:
 	ldr r4, [r0]
 _0802F7D2:
 	ldr r0, [sp, #0xf8]
-	bl GetGrowthStage__7Chicken
+	bl GetGrowthStage__C7Chicken
 	movs r1, #0xa5
 	cmp r0, #1
 	bne _0802F7E0
@@ -62185,12 +62185,12 @@ _08032CBC:
 	cmp r0, #0x25
 	bne _08032D00
 	adds r0, r4, #0
-	bl HasBeenFed__9Livestock
+	bl HasBeenFed__C9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08032D00
 	adds r0, r4, #0
-	bl IsPregnant__10BarnAnimal
+	bl IsPregnant__C10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08032D00
@@ -62393,7 +62393,7 @@ _08032E4A:
 	cmp r0, #0x11
 	bne _08032E82
 	adds r0, r4, #0
-	bl HasBeenFed__9Livestock
+	bl HasBeenFed__C9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08032E82
@@ -96138,7 +96138,7 @@ _08044456:
 	bl _08045572
 _08044466:
 	adds r0, r1, #0
-	bl GetName__6Animal
+	bl GetName__C6Animal
 	adds r2, r0, #0
 	bl sub_08044D86
 _08044472:
@@ -96186,7 +96186,7 @@ _080444BA:
 	bne _080444CA
 	bl _08045166
 _080444CA:
-	bl HasBeenTalkedTo__6Animal
+	bl HasBeenTalkedTo__C6Animal
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -96257,7 +96257,7 @@ _08044548:
 	bne _08044558
 	bl _08045166
 _08044558:
-	bl GetAge__6Animal
+	bl GetAge__C6Animal
 	adds r2, r0, #0
 	bl _08045166
 _08044562:
@@ -96338,7 +96338,7 @@ _080445E8:
 	bne _080445F8
 	bl _08045166
 _080445F8:
-	bl IsUnhappy__9Livestock
+	bl IsUnhappy__C9Livestock
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -96375,7 +96375,7 @@ _08044632:
 	bne _08044642
 	bl _08045166
 _08044642:
-	bl IsSick__9Livestock
+	bl IsSick__C9Livestock
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -96412,7 +96412,7 @@ _0804467C:
 	bne _0804468C
 	bl _08045166
 _0804468C:
-	bl IsPregnant__10BarnAnimal
+	bl IsPregnant__C10BarnAnimal
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -96449,7 +96449,7 @@ _080446C6:
 	bne _080446D6
 	bl _08045166
 _080446D6:
-	bl GetDaysPregnantHealthy__10BarnAnimal
+	bl GetDaysPregnantHealthy__C10BarnAnimal
 	adds r2, r0, #0
 	bl _08045166
 _080446E0:
@@ -96485,7 +96485,7 @@ _0804470E:
 	bne _0804471E
 	bl _08045166
 _0804471E:
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	adds r2, r0, #0
 	bl _08045166
 _08044728:
@@ -96545,7 +96545,7 @@ _08044784:
 	bne _08044798
 	b _08044A1C
 _08044798:
-	bl GetGrowthStage__5Horse
+	bl GetGrowthStage__C5Horse
 	b _08044812
 _0804479E:
 	movs r1, #0xd4
@@ -96554,7 +96554,7 @@ _0804479E:
 	ldr r0, [r0]
 	ldr r2, _080447B0 @ =0x00001C70
 	adds r0, r0, r2
-	bl GetGrowthStage__3Dog
+	bl GetGrowthStage__C3Dog
 	b _08044812
 	.align 2, 0
 _080447B0: .4byte 0x00001C70
@@ -96572,7 +96572,7 @@ _080447B4:
 	bne _080447CE
 	b _08044A1C
 _080447CE:
-	bl GetGrowthStage__3Cow
+	bl GetGrowthStage__C3Cow
 	b _08044812
 _080447D4:
 	movs r2, #0xd4
@@ -96588,7 +96588,7 @@ _080447D4:
 	bne _080447EE
 	b _08044A1C
 _080447EE:
-	bl GetGrowthStage__5Sheep
+	bl GetGrowthStage__C5Sheep
 	b _08044812
 _080447F4:
 	movs r1, #0xd4
@@ -96604,7 +96604,7 @@ _080447F4:
 	bne _0804480E
 	b _08044A1C
 _0804480E:
-	bl GetGrowthStage__7Chicken
+	bl GetGrowthStage__C7Chicken
 _08044812:
 	adds r7, r0, #0
 	b _08044A1C
@@ -96632,7 +96632,7 @@ _08044832:
 	bne _08044844
 	bl _08045166
 _08044844:
-	bl IsSheared__5Sheep
+	bl IsSheared__C5Sheep
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -96794,7 +96794,7 @@ _0804497A:
 	bl sub_800D3D0
 	cmp r0, #0
 	beq _08044996
-	bl method_0809B514__9Livestock
+	bl method_0809B514__C9Livestock
 	cmp r0, sb
 	bne _08044996
 	adds r7, #1
@@ -96824,7 +96824,7 @@ _080449B4:
 	bl sub_800D3F8
 	cmp r0, #0
 	beq _080449D0
-	bl method_0809B514__9Livestock
+	bl method_0809B514__C9Livestock
 	cmp r0, sb
 	bne _080449D0
 	adds r7, #1
@@ -96854,7 +96854,7 @@ _080449EE:
 	bl sub_800C894
 	cmp r0, #0
 	beq _08044A0A
-	bl method_0809B514__9Livestock
+	bl method_0809B514__C9Livestock
 	cmp r0, sb
 	bne _08044A0A
 	adds r7, #1
@@ -99909,7 +99909,7 @@ _0804661C:
 	ldr r0, [r0]
 	ldr r2, _08046630 @ =0x00001C70
 	adds r0, r0, r2
-	bl GetGrowthStage__3Dog
+	bl GetGrowthStage__C3Dog
 	bl _08048FEE
 	.align 2, 0
 _08046630: .4byte 0x00001C70
@@ -99920,7 +99920,7 @@ _08046634:
 	ldr r0, [r0]
 	ldr r2, _08046648 @ =0x00001C70
 	adds r0, r0, r2
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	bl _08048FEE
 	.align 2, 0
 _08046648: .4byte 0x00001C70
@@ -100183,7 +100183,7 @@ _08046848:
 	bne _0804685E
 	bl sub_08048FEC
 _0804685E:
-	bl GetGrowthStage__5Horse
+	bl GetGrowthStage__C5Horse
 	bl _08048FEE
 _08046866:
 	movs r1, #0xd4
@@ -100196,7 +100196,7 @@ _08046866:
 	bne _0804687C
 	bl sub_08048FEC
 _0804687C:
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	bl _08048FEE
 _08046884:
 	ldr r0, _08046894 @ =0x0300040C
@@ -121179,7 +121179,7 @@ _0805194E:
 	ldr r0, [r2, #8]
 	ldr r3, _08051A40 @ =0x00001C70
 	adds r0, r0, r3
-	bl GetName__6Animal
+	bl GetName__C6Animal
 	movs r2, #0xc
 	mov r1, sb
 	strh r2, [r1]
@@ -122998,7 +122998,7 @@ _08052864:
 	ldr r0, [r7, #8]
 	ldr r1, _08052954 @ =0x00001C70
 	adds r0, r0, r1
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	ldr r2, _08052958 @ =0x00002266
 	adds r1, r7, r2
 	strh r0, [r1]
@@ -135865,7 +135865,7 @@ _080590A0:
 	subs r3, #0x10
 	adds r0, r6, r3
 	ldr r0, [r0]
-	bl GetName__6Animal
+	bl GetName__C6Animal
 	adds r4, #0x54
 	adds r1, r6, r4
 	str r0, [r1]
@@ -137850,7 +137850,7 @@ _0805A1D0:
 	ldr r0, _0805A2B8 @ =0x000014DC
 	add r0, r8
 	ldr r0, [r0]
-	bl GetName__6Animal
+	bl GetName__C6Animal
 	movs r3, #0xc
 	strh r3, [r5]
 	mov r1, sl
@@ -142665,12 +142665,12 @@ sub_805C80C: @ 0x0805C80C
 	ldr r4, _0805C918 @ =0x000014DC
 	add r4, r8
 	ldr r0, [r4]
-	bl GetAdequacy__3Pet
+	bl GetAdequacy__C3Pet
 	ldr r5, _0805C91C @ =0x000014A1
 	add r5, r8
 	strb r0, [r5]
 	ldr r0, [r4]
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	ldr r1, _0805C920 @ =0x000014A2
 	add r1, r8
 	strb r0, [r1]
@@ -153768,7 +153768,7 @@ _08061F30:
 	ldr r0, [r6]
 	ldr r7, _08061FDC @ =0x00001C70
 	adds r0, r0, r7
-	bl IsFestivalWinner__6Animal
+	bl IsFestivalWinner__C6Animal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08061F64
@@ -153799,7 +153799,7 @@ _08061F64:
 	bl sub_804E7A0
 	ldr r0, [r6]
 	adds r0, r0, r7
-	bl GetName__6Animal
+	bl GetName__C6Animal
 	adds r1, r0, #0
 	add r0, sp, #0x158
 	strh r4, [r0]
@@ -153984,7 +153984,7 @@ _080620B2:
 	ldr r0, [r0]
 	ldr r1, _080621AC @ =0x00001C70
 	adds r0, r0, r1
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	movs r1, #0x19
 	bl sub_80D0EDA
 	add r1, sp, #0x168
@@ -154235,7 +154235,7 @@ _080622B4:
 	str r0, [r6, #0xc]
 _080622C0:
 	ldr r0, [sp, #0x1e0]
-	bl IsFestivalWinner__6Animal
+	bl IsFestivalWinner__C6Animal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080622EC
@@ -154266,7 +154266,7 @@ _080622EC:
 	movs r2, #0
 	bl sub_804E7A0
 	ldr r0, [sp, #0x1e0]
-	bl GetName__6Animal
+	bl GetName__C6Animal
 	adds r1, r0, #0
 	add r0, sp, #0x178
 	strh r4, [r0]
@@ -154444,7 +154444,7 @@ _0806242E:
 	add r4, sp, #0x184
 	str r0, [r4]
 	ldr r0, [sp, #0x1e0]
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	movs r1, #0x19
 	bl sub_80D0EDA
 	add r1, sp, #0x188
@@ -158002,7 +158002,7 @@ sub_8063E64: @ 0x08063E64
 	sub sp, #8
 	movs r1, #0xa
 	str r1, [sp]
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	movs r1, #0x19
 	bl sub_80D0EDA
 	str r0, [sp, #4]
@@ -158022,7 +158022,7 @@ _08063E84:
 sub_8063E8C: @ 0x08063E8C
 	push {r4, lr}
 	adds r4, r0, #0
-	bl IsSick__9Livestock
+	bl IsSick__C9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08063E9E
@@ -158030,7 +158030,7 @@ sub_8063E8C: @ 0x08063E8C
 	b _08063EB0
 _08063E9E:
 	adds r0, r4, #0
-	bl IsUnhappy__9Livestock
+	bl IsUnhappy__C9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08063EAE
@@ -158238,7 +158238,7 @@ _08064012:
 	ldr r2, [r2, #4]
 	str r2, [sp, #0x4c]
 	ldr r0, [sp, #0x44]
-	bl IsFestivalWinner__6Animal
+	bl IsFestivalWinner__C6Animal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08064044
@@ -158291,7 +158291,7 @@ _0806407A:
 	mov r3, r8
 	strh r4, [r3]
 	ldr r0, [sp, #0x44]
-	bl GetName__6Animal
+	bl GetName__C6Animal
 	adds r2, r0, #0
 	ldr r0, [sp, #0x3c]
 	ldr r1, [sp, #0x40]
@@ -158483,7 +158483,7 @@ _080641C6:
 	movs r3, #2
 	bl sub_804E9F4
 	ldr r0, [sp, #0x44]
-	bl GetAge__6Animal
+	bl GetAge__C6Animal
 	movs r1, #0x78
 	bl sub_80D0EDA
 	ldr r4, [sp, #0x4c]
@@ -158518,7 +158518,7 @@ _080641C6:
 	movs r5, #1
 _0806423A:
 	ldr r0, [sp, #0x44]
-	bl GetAge__6Animal
+	bl GetAge__C6Animal
 	ldr r1, [r4]
 	adds r4, r0, r5
 	ldrb r0, [r1, #0x11]
@@ -158670,7 +158670,7 @@ _08064358:
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _080643AE
-	bl GetGrowthStage__7Chicken
+	bl GetGrowthStage__C7Chicken
 	cmp r0, #0
 	beq _0806439C
 	cmp r0, #1
@@ -158761,7 +158761,7 @@ _0806441A:
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _080644BA
-	bl GetGrowthStage__3Cow
+	bl GetGrowthStage__C3Cow
 	cmp r0, #1
 	beq _08064494
 	cmp r0, #1
@@ -158771,7 +158771,7 @@ _0806441A:
 	ldr r6, _08064468 @ =0x08751B4C
 	ldr r5, _0806446C @ =0x08751BCC
 	adds r0, r4, #0
-	bl IsPregnant__10BarnAnimal
+	bl IsPregnant__C10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08064478
@@ -158789,7 +158789,7 @@ _08064470: .4byte 0x08751C8C
 _08064474: .4byte 0x08751D0C
 _08064478:
 	adds r0, r4, #0
-	bl HasBeenMilked__3Cow
+	bl HasBeenMilked__C3Cow
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080644A8
@@ -158888,7 +158888,7 @@ _0806452E:
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _080645BA
-	bl GetGrowthStage__5Sheep
+	bl GetGrowthStage__C5Sheep
 	cmp r0, #0
 	beq _080645A4
 	cmp r0, #1
@@ -158896,7 +158896,7 @@ _0806452E:
 	ldr r6, _08064578 @ =0x0875320C
 	ldr r5, _0806457C @ =0x0875328C
 	adds r0, r4, #0
-	bl IsPregnant__10BarnAnimal
+	bl IsPregnant__C10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08064588
@@ -158914,7 +158914,7 @@ _08064580: .4byte 0x0875334C
 _08064584: .4byte 0x087533CC
 _08064588:
 	adds r0, r4, #0
-	bl IsSheared__5Sheep
+	bl IsSheared__C5Sheep
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080645A8
@@ -173960,7 +173960,7 @@ _0806B626:
 	movs r0, #8
 	str r0, [r1, #4]
 	mov r0, sb
-	bl GetGrowthStage__7Chicken
+	bl GetGrowthStage__C7Chicken
 	cmp r0, #0
 	beq _0806B664
 	cmp r0, #1
@@ -174003,7 +174003,7 @@ _0806B68C:
 	str r0, [r2]
 _0806B692:
 	mov r0, sb
-	bl IsFestivalWinner__6Animal
+	bl IsFestivalWinner__C6Animal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806B6C2
@@ -174084,7 +174084,7 @@ _0806B710:
 	adds r4, #1
 _0806B738:
 	mov r0, sb
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	movs r1, #0x19
 	bl sub_80D0EDA
 	cmp r4, r0
@@ -174112,7 +174112,7 @@ _0806B738:
 	movs r2, #0
 	bl sub_804E7A0
 	mov r0, sb
-	bl GetName__6Animal
+	bl GetName__C6Animal
 	adds r2, r0, #0
 	adds r1, r4, r7
 	movs r3, #0xe6
@@ -174192,7 +174192,7 @@ _0806B80C:
 	adds r5, #0x20
 	ldr r4, [sp, #0x2b8]
 	mov r0, sb
-	bl IsSick__9Livestock
+	bl IsSick__C9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806B82C
@@ -174202,7 +174202,7 @@ _0806B80C:
 _0806B828: .4byte 0x00003FA4
 _0806B82C:
 	mov r0, sb
-	bl IsUnhappy__9Livestock
+	bl IsUnhappy__C9Livestock
 	lsls r0, r0, #0x18
 	lsrs r0, r0, #0x18
 	rsbs r1, r0, #0
@@ -174221,7 +174221,7 @@ _0806B83C:
 	movs r3, #2
 	bl sub_804E9F4
 	mov r0, sb
-	bl GetAge__6Animal
+	bl GetAge__C6Animal
 	movs r1, #0x78
 	bl sub_80D0EDA
 	ldr r1, [r7, #0x1c]
@@ -174244,7 +174244,7 @@ _0806B83C:
 	movs r3, #2
 	bl sub_804E9F4
 	mov r0, sb
-	bl GetAge__6Animal
+	bl GetAge__C6Animal
 	adds r4, r0, #0
 	ldr r0, [r7, #0xc]
 	ldrb r1, [r0, #0x11]
@@ -174426,7 +174426,7 @@ _0806B9DA:
 	movs r0, #8
 	str r0, [r1, #4]
 	mov r0, sb
-	bl GetGrowthStage__3Cow
+	bl GetGrowthStage__C3Cow
 	cmp r0, #1
 	beq _0806BA38
 	cmp r0, #1
@@ -174439,7 +174439,7 @@ _0806B9DA:
 	ldr r0, _0806BA2C @ =0x08751BCC
 	str r0, [r2, #0xc]
 	mov r0, sb
-	bl IsPregnant__10BarnAnimal
+	bl IsPregnant__C10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806BA56
@@ -174493,7 +174493,7 @@ _0806BA74:
 	str r0, [r2]
 _0806BA7A:
 	mov r0, sb
-	bl IsFestivalWinner__6Animal
+	bl IsFestivalWinner__C6Animal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806BAAA
@@ -174574,7 +174574,7 @@ _0806BAF8:
 	adds r5, #1
 _0806BB20:
 	mov r0, sb
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	movs r1, #0x19
 	bl sub_80D0EDA
 	cmp r5, r0
@@ -174601,7 +174601,7 @@ _0806BB20:
 	movs r2, #0
 	bl sub_804E7A0
 	mov r0, sb
-	bl GetName__6Animal
+	bl GetName__C6Animal
 	adds r2, r0, #0
 	adds r1, r4, r7
 	movs r3, #0xe6
@@ -174681,7 +174681,7 @@ _0806BBF2:
 	adds r5, #0x20
 	ldr r4, [sp, #0x2b8]
 	mov r0, sb
-	bl IsSick__9Livestock
+	bl IsSick__C9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806BC14
@@ -174691,7 +174691,7 @@ _0806BBF2:
 _0806BC10: .4byte 0x00003FA4
 _0806BC14:
 	mov r0, sb
-	bl IsUnhappy__9Livestock
+	bl IsUnhappy__C9Livestock
 	lsls r0, r0, #0x18
 	lsrs r0, r0, #0x18
 	rsbs r1, r0, #0
@@ -174710,7 +174710,7 @@ _0806BC24:
 	movs r3, #2
 	bl sub_804E9F4
 	mov r0, sb
-	bl GetAge__6Animal
+	bl GetAge__C6Animal
 	movs r1, #0x78
 	bl sub_80D0EDA
 	ldr r1, [r7, #0x1c]
@@ -174733,7 +174733,7 @@ _0806BC24:
 	movs r3, #2
 	bl sub_804E9F4
 	mov r0, sb
-	bl GetAge__6Animal
+	bl GetAge__C6Animal
 	adds r4, r0, #0
 	ldr r0, [r7, #0xc]
 	ldrb r1, [r0, #0x11]
@@ -174915,7 +174915,7 @@ _0806BDC2:
 	movs r0, #8
 	str r0, [r1, #4]
 	mov r0, sb
-	bl GetGrowthStage__5Sheep
+	bl GetGrowthStage__C5Sheep
 	cmp r0, #0
 	beq _0806BE3C
 	cmp r0, #1
@@ -174926,7 +174926,7 @@ _0806BDC2:
 	ldr r0, _0806BE28 @ =0x0875328C
 	str r0, [r2, #0xc]
 	mov r0, sb
-	bl IsPregnant__10BarnAnimal
+	bl IsPregnant__C10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806BE06
@@ -174937,7 +174937,7 @@ _0806BDC2:
 	str r0, [r3, #0xc]
 _0806BE06:
 	mov r0, sb
-	bl IsSheared__5Sheep
+	bl IsSheared__C5Sheep
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806BE46
@@ -174983,7 +174983,7 @@ _0806BE64:
 	str r0, [r2]
 _0806BE6A:
 	mov r0, sb
-	bl IsFestivalWinner__6Animal
+	bl IsFestivalWinner__C6Animal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806BE9A
@@ -175064,7 +175064,7 @@ _0806BEE8:
 	adds r5, #1
 _0806BF10:
 	mov r0, sb
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	movs r1, #0x19
 	bl sub_80D0EDA
 	cmp r5, r0
@@ -175091,7 +175091,7 @@ _0806BF10:
 	movs r2, #0
 	bl sub_804E7A0
 	mov r0, sb
-	bl GetName__6Animal
+	bl GetName__C6Animal
 	adds r2, r0, #0
 	adds r1, r4, r7
 	movs r3, #0xe6
@@ -175171,7 +175171,7 @@ _0806BFE2:
 	adds r5, #0x20
 	ldr r4, [sp, #0x2b8]
 	mov r0, sb
-	bl IsSick__9Livestock
+	bl IsSick__C9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806C004
@@ -175181,7 +175181,7 @@ _0806BFE2:
 _0806C000: .4byte 0x00003FA4
 _0806C004:
 	mov r0, sb
-	bl IsUnhappy__9Livestock
+	bl IsUnhappy__C9Livestock
 	lsls r0, r0, #0x18
 	lsrs r0, r0, #0x18
 	rsbs r1, r0, #0
@@ -175200,7 +175200,7 @@ _0806C014:
 	movs r3, #2
 	bl sub_804E9F4
 	mov r0, sb
-	bl GetAge__6Animal
+	bl GetAge__C6Animal
 	movs r1, #0x78
 	bl sub_80D0EDA
 	ldr r1, [r7, #0x1c]
@@ -175223,7 +175223,7 @@ _0806C014:
 	movs r3, #2
 	bl sub_804E9F4
 	mov r0, sb
-	bl GetAge__6Animal
+	bl GetAge__C6Animal
 	adds r4, r0, #0
 	ldr r0, [r7, #0xc]
 	ldrb r1, [r0, #0x11]
@@ -176135,7 +176135,7 @@ _0806C74E:
 	bne _0806C772
 	b _0806C870
 _0806C772:
-	bl GetGrowthStage__7Chicken
+	bl GetGrowthStage__C7Chicken
 	cmp r0, #0
 	bne _0806C788
 	movs r1, #2
@@ -176145,7 +176145,7 @@ _0806C780: .4byte 0x000040AC
 _0806C784: .4byte 0x0000406C
 _0806C788:
 	adds r0, r4, #0
-	bl IsSick__9Livestock
+	bl IsSick__C9Livestock
 	lsls r0, r0, #0x18
 	movs r1, #1
 	cmp r0, #0
@@ -176173,7 +176173,7 @@ _0806C7A0:
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _0806C870
-	bl GetGrowthStage__3Cow
+	bl GetGrowthStage__C3Cow
 	cmp r0, #1
 	bhi _0806C7D8
 	movs r1, #2
@@ -176183,7 +176183,7 @@ _0806C7D0: .4byte 0x000040AC
 _0806C7D4: .4byte 0x0000406C
 _0806C7D8:
 	adds r0, r4, #0
-	bl IsSick__9Livestock
+	bl IsSick__C9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806C7E8
@@ -176191,7 +176191,7 @@ _0806C7D8:
 	b _0806C7F8
 _0806C7E8:
 	adds r0, r4, #0
-	bl IsPregnant__10BarnAnimal
+	bl IsPregnant__C10BarnAnimal
 	lsls r0, r0, #0x18
 	movs r1, #1
 	cmp r0, #0
@@ -176219,7 +176219,7 @@ _0806C800:
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _0806C870
-	bl GetGrowthStage__5Sheep
+	bl GetGrowthStage__C5Sheep
 	cmp r0, #0
 	bne _0806C838
 	movs r1, #2
@@ -176229,7 +176229,7 @@ _0806C830: .4byte 0x000040AC
 _0806C834: .4byte 0x0000406C
 _0806C838:
 	adds r0, r4, #0
-	bl IsSick__9Livestock
+	bl IsSick__C9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806C848
@@ -176237,7 +176237,7 @@ _0806C838:
 	b _0806C868
 _0806C848:
 	adds r0, r4, #0
-	bl IsPregnant__10BarnAnimal
+	bl IsPregnant__C10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806C858
@@ -176245,7 +176245,7 @@ _0806C848:
 	b _0806C868
 _0806C858:
 	adds r0, r4, #0
-	bl IsSheared__5Sheep
+	bl IsSheared__C5Sheep
 	lsls r0, r0, #0x18
 	movs r1, #1
 	cmp r0, #0
@@ -184363,7 +184363,7 @@ _080707F0:
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _08070852
-	bl GetGrowthStage__7Chicken
+	bl GetGrowthStage__C7Chicken
 	movs r2, #6
 	mov sb, r2
 	cmp r0, #1
@@ -205999,7 +205999,7 @@ _0807B43C:
 	str r0, [r5, #0x20]
 _0807B444:
 	ldr r0, [sp, #0x50]
-	bl IsFestivalWinner__6Animal
+	bl IsFestivalWinner__C6Animal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0807B480
@@ -206050,7 +206050,7 @@ _0807B480:
 	movs r2, #0
 	bl sub_804E7A0
 	ldr r0, [sp, #0x50]
-	bl GetName__6Animal
+	bl GetName__C6Animal
 	adds r2, r0, #0
 	mov r3, r8
 	adds r1, r4, r3
@@ -206638,7 +206638,7 @@ sub_807B8F4: @ 0x0807B8F4
 	adds r0, r1, #0
 	movs r1, #0xa
 	str r1, [sp]
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	movs r1, #0x19
 	bl sub_80D0EDA
 	str r0, [sp, #4]
@@ -206751,7 +206751,7 @@ _0807B9D0:
 	ldr r1, [r1]
 	bl sub_800C894
 	mov sl, r0
-	bl IsSick__9Livestock
+	bl IsSick__C9Livestock
 	lsls r0, r0, #0x18
 	lsrs r0, r0, #0x18
 	mov sb, r0
@@ -206788,7 +206788,7 @@ _0807BA34: .4byte 0x00002234
 _0807BA38: .4byte 0x080FD9F0
 _0807BA3C:
 	mov r0, sl
-	bl IsUnhappy__9Livestock
+	bl IsUnhappy__C9Livestock
 	lsls r0, r0, #0x18
 	lsrs r7, r0, #0x18
 	cmp r7, #0
@@ -206848,7 +206848,7 @@ _0807BAAE:
 	strb r7, [r0]
 _0807BABC:
 	mov r0, sl
-	bl GetAge__6Animal
+	bl GetAge__C6Animal
 	movs r1, #0x78
 	bl sub_80D0EDA
 	adds r6, r0, #0
@@ -206933,7 +206933,7 @@ _0807BB62:
 	strb r0, [r1]
 _0807BB72:
 	mov r0, sl
-	bl GetAge__6Animal
+	bl GetAge__C6Animal
 	adds r4, r0, #0
 	mov r1, r8
 	ldr r0, [r1, #8]
@@ -207310,7 +207310,7 @@ sub_807BE74: @ 0x0807BE74
 	bl sub_800C894
 	movs r4, #0xfa
 	lsls r4, r4, #1
-	bl GetProductRank__9Livestock
+	bl GetProductRank__C9Livestock
 	cmp r0, #4
 	bhi _0807BEC0
 	lsls r0, r0, #2
@@ -208496,7 +208496,7 @@ _0807C84A:
 	bl sub_800C894
 	cmp r0, #0
 	beq _0807C830
-	bl GetGrowthStage__7Chicken
+	bl GetGrowthStage__C7Chicken
 	cmp r0, #1
 	bne _0807C830
 _0807C860:
@@ -208549,7 +208549,7 @@ _0807C8B8:
 	bl sub_800C894
 	cmp r0, #0
 	beq _0807C90E
-	bl GetGrowthStage__7Chicken
+	bl GetGrowthStage__C7Chicken
 	cmp r0, #1
 	bne _0807C90E
 	movs r2, #4
@@ -225254,7 +225254,7 @@ _0808592C:
 	cmp r3, #0x1e
 	bne _08085974
 	ldr r0, [sp, #0x5c]
-	bl IsFestivalWinner__6Animal
+	bl IsFestivalWinner__C6Animal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080859AC
@@ -225283,7 +225283,7 @@ _0808596C: .4byte 0x0875196C
 _08085970: .4byte 0x087519EC
 _08085974:
 	ldr r0, [sp, #0x60]
-	bl IsFestivalWinner__6Animal
+	bl IsFestivalWinner__C6Animal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080859AC
@@ -225337,7 +225337,7 @@ _080859AC:
 	cmp r0, #0x1e
 	bne _08085A18
 	ldr r0, [sp, #0x5c]
-	bl GetName__6Animal
+	bl GetName__C6Animal
 	adds r2, r0, #0
 	adds r1, r5, r7
 	add r0, sp, #0x30
@@ -225362,7 +225362,7 @@ _08085A10: .4byte 0x087519EC
 _08085A14: .4byte 0x00000774
 _08085A18:
 	ldr r0, [sp, #0x60]
-	bl GetName__6Animal
+	bl GetName__C6Animal
 	adds r2, r0, #0
 	adds r1, r5, r7
 	add r0, sp, #0x34
@@ -225921,7 +225921,7 @@ _08085E0C:
 	adds r5, #1
 _08085E2A:
 	ldr r0, [sp, #0x5c]
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	adds r1, r0, #0
 	adds r0, r7, #0
 	bl sub_8085EC4
@@ -225955,7 +225955,7 @@ _08085E52:
 	adds r5, #1
 _08085E6E:
 	ldr r0, [sp, #0x60]
-	bl GetAffection__6Animal
+	bl GetAffection__C6Animal
 	adds r1, r0, #0
 	adds r0, r7, #0
 	bl sub_8085EC4
@@ -226161,7 +226161,7 @@ _08085FF6:
 	ldr r1, [r1]
 	bl sub_800D3D0
 	str r0, [sp, #0x30]
-	bl IsSick__9Livestock
+	bl IsSick__C9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08086060
@@ -226197,7 +226197,7 @@ _08086058: .4byte 0x080FFB60
 _0808605C: .4byte 0x080FFC70
 _08086060:
 	ldr r0, [sp, #0x30]
-	bl IsUnhappy__9Livestock
+	bl IsUnhappy__C9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080860A4
@@ -226253,7 +226253,7 @@ _080860C4:
 	strb r3, [r0]
 _080860D6:
 	ldr r0, [sp, #0x30]
-	bl GetAge__6Animal
+	bl GetAge__C6Animal
 	movs r1, #0x78
 	bl sub_80D0EDA
 	adds r6, r0, #0
@@ -226347,7 +226347,7 @@ _0808618E:
 	strb r0, [r1]
 _0808619E:
 	ldr r0, [sp, #0x30]
-	bl GetAge__6Animal
+	bl GetAge__C6Animal
 	adds r4, r0, #0
 	mov r3, r8
 	ldr r0, [r3, #8]
@@ -226673,7 +226673,7 @@ _08086430:
 	ldr r1, [r1]
 	bl sub_800D3F8
 	str r0, [sp, #0x3c]
-	bl IsSick__9Livestock
+	bl IsSick__C9Livestock
 	lsls r0, r0, #0x18
 	lsrs r0, r0, #0x18
 	mov sb, r0
@@ -226707,7 +226707,7 @@ _08086474:
 _08086488: .4byte 0x080FFCF8
 _0808648C:
 	ldr r0, [sp, #0x3c]
-	bl IsUnhappy__9Livestock
+	bl IsUnhappy__C9Livestock
 	lsls r0, r0, #0x18
 	lsrs r7, r0, #0x18
 	cmp r7, #0
@@ -226762,7 +226762,7 @@ _080864F2:
 	strb r7, [r0]
 _08086500:
 	ldr r0, [sp, #0x3c]
-	bl GetAge__6Animal
+	bl GetAge__C6Animal
 	movs r1, #0x78
 	bl sub_80D0EDA
 	adds r6, r0, #0
@@ -226857,7 +226857,7 @@ _080865BA:
 	strb r0, [r1]
 _080865CA:
 	ldr r0, [sp, #0x3c]
-	bl GetAge__6Animal
+	bl GetAge__C6Animal
 	adds r4, r0, #0
 	mov r3, r8
 	ldr r0, [r3, #8]
@@ -227255,7 +227255,7 @@ sub_80868E4: @ 0x080868E4
 	lsls r2, r2, #3
 	adds r0, r0, r2
 	bl sub_800D3D0
-	bl GetProductRank__9Livestock
+	bl GetProductRank__C9Livestock
 	cmp r0, #4
 	bhi _08086994
 	lsls r0, r0, #2
@@ -227290,7 +227290,7 @@ _08086938:
 	lsls r2, r2, #3
 	adds r0, r0, r2
 	bl sub_800D3F8
-	bl GetProductRank__9Livestock
+	bl GetProductRank__C9Livestock
 	cmp r0, #4
 	bhi _08086994
 	lsls r0, r0, #2
@@ -227369,7 +227369,7 @@ _080869CC:
 	adds r1, r5, #0
 	bl sub_800D3F8
 _080869E4:
-	bl IsPregnant__10BarnAnimal
+	bl IsPregnant__C10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080869F0
@@ -228663,12 +228663,12 @@ _08087468:
 	adds r5, r0, #0
 	cmp r5, #0
 	beq _0808748C
-	bl IsPregnant__10BarnAnimal
+	bl IsPregnant__C10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0808748C
 	adds r0, r5, #0
-	bl GetGrowthStage__3Cow
+	bl GetGrowthStage__C3Cow
 	cmp r0, #2
 	beq _0808749A
 _0808748C:
@@ -228733,12 +228733,12 @@ _080874FC:
 	adds r5, r0, #0
 	cmp r5, #0
 	beq _08087562
-	bl IsPregnant__10BarnAnimal
+	bl IsPregnant__C10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08087562
 	adds r0, r5, #0
-	bl GetGrowthStage__3Cow
+	bl GetGrowthStage__C3Cow
 	cmp r0, #2
 	bne _08087562
 	movs r2, #9
@@ -228815,12 +228815,12 @@ _080875A2:
 	adds r5, r0, #0
 	cmp r5, #0
 	beq _080875C6
-	bl IsPregnant__10BarnAnimal
+	bl IsPregnant__C10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080875C6
 	adds r0, r5, #0
-	bl GetGrowthStage__5Sheep
+	bl GetGrowthStage__C5Sheep
 	cmp r0, #1
 	beq _080875D4
 _080875C6:
@@ -228891,12 +228891,12 @@ _08087644:
 	adds r5, r0, #0
 	cmp r5, #0
 	beq _080876AA
-	bl IsPregnant__10BarnAnimal
+	bl IsPregnant__C10BarnAnimal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080876AA
 	adds r0, r5, #0
-	bl GetGrowthStage__5Sheep
+	bl GetGrowthStage__C5Sheep
 	cmp r0, #1
 	bne _080876AA
 	movs r2, #0xa
@@ -230596,7 +230596,7 @@ _08088460:
 	ldr r0, [r6, #8]
 	ldr r2, _08088478 @ =0x00001C70
 	adds r0, r0, r2
-	bl GetGrowthStage__3Dog
+	bl GetGrowthStage__C3Dog
 	cmp r0, #0
 	bne _08088484
 	ldr r0, [r6, #0x78]
@@ -230626,7 +230626,7 @@ _08088494:
 	bl sub_800C894
 	cmp r0, #0
 	beq _080884E8
-	bl GetGrowthStage__7Chicken
+	bl GetGrowthStage__C7Chicken
 	cmp r0, #0
 	bne _080884C4
 	ldr r0, [r6, #0x78]
@@ -237380,7 +237380,7 @@ _0808BEF0:
 	ldr r0, [r5, #8]
 	ldr r2, _0808BF08 @ =0x00001C70
 	adds r0, r0, r2
-	bl GetGrowthStage__3Dog
+	bl GetGrowthStage__C3Dog
 	cmp r0, #0
 	bne _0808BF14
 	ldr r0, [r5, #0x7c]
@@ -237413,7 +237413,7 @@ _0808BF24:
 	bl sub_800C894
 	cmp r0, #0
 	beq _0808BF80
-	bl GetGrowthStage__7Chicken
+	bl GetGrowthStage__C7Chicken
 	cmp r0, #0
 	bne _0808BF5C
 	ldr r0, [r5, #0x7c]
@@ -238430,7 +238430,7 @@ _0808C7AC:
 	ldr r0, [r6, #8]
 	ldr r2, _0808C7C4 @ =0x00001C70
 	adds r0, r0, r2
-	bl GetGrowthStage__3Dog
+	bl GetGrowthStage__C3Dog
 	cmp r0, #0
 	bne _0808C7D0
 	ldr r0, [r6, #0x78]
@@ -238460,7 +238460,7 @@ _0808C7E0:
 	bl sub_800C894
 	cmp r0, #0
 	beq _0808C834
-	bl GetGrowthStage__7Chicken
+	bl GetGrowthStage__C7Chicken
 	cmp r0, #0
 	bne _0808C810
 	ldr r0, [r6, #0x78]
@@ -246916,7 +246916,7 @@ _080911E4:
 	ldr r0, [r5, #8]
 	ldr r2, _080911FC @ =0x00001C70
 	adds r0, r0, r2
-	bl GetGrowthStage__3Dog
+	bl GetGrowthStage__C3Dog
 	cmp r0, #0
 	bne _08091208
 	ldr r0, [r5, #0x7c]
@@ -246949,7 +246949,7 @@ _08091218:
 	bl sub_800C894
 	cmp r0, #0
 	beq _08091274
-	bl GetGrowthStage__7Chicken
+	bl GetGrowthStage__C7Chicken
 	cmp r0, #0
 	bne _08091250
 	ldr r0, [r5, #0x7c]
@@ -249618,7 +249618,7 @@ _080928A4:
 	ldr r0, [r5, #8]
 	ldr r2, _080928BC @ =0x00001C70
 	adds r0, r0, r2
-	bl GetGrowthStage__3Dog
+	bl GetGrowthStage__C3Dog
 	cmp r0, #0
 	bne _080928C8
 	ldr r0, [r5, #0x7c]
@@ -249651,7 +249651,7 @@ _080928D8:
 	bl sub_800C894
 	cmp r0, #0
 	beq _08092934
-	bl GetGrowthStage__7Chicken
+	bl GetGrowthStage__C7Chicken
 	cmp r0, #0
 	bne _08092910
 	ldr r0, [r5, #0x7c]
