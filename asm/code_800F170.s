@@ -5007,7 +5007,7 @@ _0801197E:
 	adds r7, r0, #0
 	cmp r7, #0
 	beq _08011A64
-	bl sub_809B514
+	bl method_0809B514__9Livestock
 	ldr r1, [sp, #0xc]
 	cmp r0, r1
 	bne _08011A64
@@ -5138,7 +5138,7 @@ _08011A8E:
 	adds r7, r0, #0
 	cmp r7, #0
 	beq _08011B78
-	bl sub_809B514
+	bl method_0809B514__9Livestock
 	ldr r2, [sp, #0xc]
 	cmp r0, r2
 	bne _08011B78
@@ -5261,7 +5261,7 @@ _08011B8E:
 	adds r7, r0, #0
 	cmp r7, #0
 	beq _08011C78
-	bl sub_809B514
+	bl method_0809B514__9Livestock
 	ldr r2, [sp, #0xc]
 	cmp r0, r2
 	bne _08011C78
@@ -12275,7 +12275,7 @@ _08015236:
 	bl sub_800C894
 	cmp r0, #0
 	beq _0801526C
-	bl sub_809B514
+	bl method_0809B514__9Livestock
 	cmp r0, #2
 	bne _0801526C
 	ldr r0, [r7]
@@ -12347,7 +12347,7 @@ _080152D2:
 	bl sub_800D420
 	cmp r0, #0
 	beq _08015308
-	bl sub_809B514
+	bl method_0809B514__9Livestock
 	cmp r0, #2
 	bne _08015308
 	ldr r0, [r6]
@@ -12941,7 +12941,7 @@ _080157B6:
 	bl sub_800C894
 	cmp r0, #0
 	beq _080157EC
-	bl sub_809B514
+	bl method_0809B514__9Livestock
 	cmp r0, #1
 	bne _080157EC
 	ldr r0, [r7]
@@ -13013,7 +13013,7 @@ _08015852:
 	bl sub_800D420
 	cmp r0, #0
 	beq _08015888
-	bl sub_809B514
+	bl method_0809B514__9Livestock
 	cmp r0, #1
 	bne _08015888
 	ldr r0, [r6]
@@ -32496,13 +32496,13 @@ sub_80224E4: @ 0x080224E4
 	cmp r0, #0
 	beq _080225A6
 	adds r0, r7, #0
-	bl sub_809B51C
+	bl GetCurrentOutdoorMinutes__9Livestock
 	adds r5, r0, #0
 	adds r0, r7, #0
 	movs r1, #1
-	bl sub_809B57C
+	bl AddOutdoorMinutes__9LivestockUi
 	adds r0, r7, #0
-	bl sub_809B51C
+	bl GetCurrentOutdoorMinutes__9Livestock
 	adds r4, r0, #0
 	cmp r5, #0xb3
 	bhi _08022552
@@ -32520,19 +32520,19 @@ sub_80224E4: @ 0x080224E4
 	cmp r0, #0
 	beq _08022552
 	adds r0, r7, #0
-	bl sub_809B504
+	bl IsUnhappy__9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08022552
 	adds r0, r7, #0
-	bl sub_809B638
+	bl SetUnhappy__9Livestock
 _08022552:
 	cmp r5, #0xef
 	bhi _08022560
 	cmp r4, #0xef
 	bls _08022560
 	adds r0, r7, #0
-	bl method_0809BCF0__7Chicken
+	bl SetFed__7Chicken
 _08022560:
 	ldr r0, _08022670 @ =0x0000012B
 	cmp r5, r0
@@ -32551,7 +32551,7 @@ _08022560:
 	cmp r0, #0
 	bne _080225A6
 	adds r0, r7, #0
-	bl sub_809B504
+	bl IsUnhappy__9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0802259E
@@ -32560,7 +32560,7 @@ _08022560:
 	cmp r0, #0x1d
 	bhi _0802259E
 	adds r0, r7, #0
-	bl sub_809B644
+	bl ResetUnhappy__9Livestock
 _0802259E:
 	adds r0, r7, #0
 	movs r1, #1
@@ -32773,7 +32773,7 @@ _08022734:
 	bl GetGrowthStage__7Chicken
 	adds r5, r0, #0
 	adds r0, r7, #0
-	bl sub_809B50C
+	bl IsSick__9Livestock
 	lsls r4, r6, #2
 	adds r4, r4, r6
 	lsls r4, r4, #4
@@ -55606,7 +55606,7 @@ _0802F758:
 	movs r1, #0x3c
 	bl sub_80D3914
 	ldr r0, [sp, #0xf8]
-	bl sub_809B50C
+	bl IsSick__9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0802F778
@@ -55615,7 +55615,7 @@ _0802F758:
 	b _0802F788
 _0802F778:
 	ldr r0, [sp, #0xf8]
-	bl sub_809B504
+	bl IsUnhappy__9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0802F796
@@ -62185,7 +62185,7 @@ _08032CBC:
 	cmp r0, #0x25
 	bne _08032D00
 	adds r0, r4, #0
-	bl sub_809B4FC
+	bl HasBeenFed__9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08032D00
@@ -62393,7 +62393,7 @@ _08032E4A:
 	cmp r0, #0x11
 	bne _08032E82
 	adds r0, r4, #0
-	bl sub_809B4FC
+	bl HasBeenFed__9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08032E82
@@ -96338,7 +96338,7 @@ _080445E8:
 	bne _080445F8
 	bl _08045166
 _080445F8:
-	bl sub_809B504
+	bl IsUnhappy__9Livestock
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -96375,7 +96375,7 @@ _08044632:
 	bne _08044642
 	bl _08045166
 _08044642:
-	bl sub_809B50C
+	bl IsSick__9Livestock
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -96794,7 +96794,7 @@ _0804497A:
 	bl sub_800D3D0
 	cmp r0, #0
 	beq _08044996
-	bl sub_809B514
+	bl method_0809B514__9Livestock
 	cmp r0, sb
 	bne _08044996
 	adds r7, #1
@@ -96824,7 +96824,7 @@ _080449B4:
 	bl sub_800D3F8
 	cmp r0, #0
 	beq _080449D0
-	bl sub_809B514
+	bl method_0809B514__9Livestock
 	cmp r0, sb
 	bne _080449D0
 	adds r7, #1
@@ -96854,7 +96854,7 @@ _080449EE:
 	bl sub_800C894
 	cmp r0, #0
 	beq _08044A0A
-	bl sub_809B514
+	bl method_0809B514__9Livestock
 	cmp r0, sb
 	bne _08044A0A
 	adds r7, #1
@@ -158022,7 +158022,7 @@ _08063E84:
 sub_8063E8C: @ 0x08063E8C
 	push {r4, lr}
 	adds r4, r0, #0
-	bl sub_809B50C
+	bl IsSick__9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08063E9E
@@ -158030,7 +158030,7 @@ sub_8063E8C: @ 0x08063E8C
 	b _08063EB0
 _08063E9E:
 	adds r0, r4, #0
-	bl sub_809B504
+	bl IsUnhappy__9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08063EAE
@@ -174192,7 +174192,7 @@ _0806B80C:
 	adds r5, #0x20
 	ldr r4, [sp, #0x2b8]
 	mov r0, sb
-	bl sub_809B50C
+	bl IsSick__9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806B82C
@@ -174202,7 +174202,7 @@ _0806B80C:
 _0806B828: .4byte 0x00003FA4
 _0806B82C:
 	mov r0, sb
-	bl sub_809B504
+	bl IsUnhappy__9Livestock
 	lsls r0, r0, #0x18
 	lsrs r0, r0, #0x18
 	rsbs r1, r0, #0
@@ -174681,7 +174681,7 @@ _0806BBF2:
 	adds r5, #0x20
 	ldr r4, [sp, #0x2b8]
 	mov r0, sb
-	bl sub_809B50C
+	bl IsSick__9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806BC14
@@ -174691,7 +174691,7 @@ _0806BBF2:
 _0806BC10: .4byte 0x00003FA4
 _0806BC14:
 	mov r0, sb
-	bl sub_809B504
+	bl IsUnhappy__9Livestock
 	lsls r0, r0, #0x18
 	lsrs r0, r0, #0x18
 	rsbs r1, r0, #0
@@ -175171,7 +175171,7 @@ _0806BFE2:
 	adds r5, #0x20
 	ldr r4, [sp, #0x2b8]
 	mov r0, sb
-	bl sub_809B50C
+	bl IsSick__9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806C004
@@ -175181,7 +175181,7 @@ _0806BFE2:
 _0806C000: .4byte 0x00003FA4
 _0806C004:
 	mov r0, sb
-	bl sub_809B504
+	bl IsUnhappy__9Livestock
 	lsls r0, r0, #0x18
 	lsrs r0, r0, #0x18
 	rsbs r1, r0, #0
@@ -176145,7 +176145,7 @@ _0806C780: .4byte 0x000040AC
 _0806C784: .4byte 0x0000406C
 _0806C788:
 	adds r0, r4, #0
-	bl sub_809B50C
+	bl IsSick__9Livestock
 	lsls r0, r0, #0x18
 	movs r1, #1
 	cmp r0, #0
@@ -176183,7 +176183,7 @@ _0806C7D0: .4byte 0x000040AC
 _0806C7D4: .4byte 0x0000406C
 _0806C7D8:
 	adds r0, r4, #0
-	bl sub_809B50C
+	bl IsSick__9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806C7E8
@@ -176229,7 +176229,7 @@ _0806C830: .4byte 0x000040AC
 _0806C834: .4byte 0x0000406C
 _0806C838:
 	adds r0, r4, #0
-	bl sub_809B50C
+	bl IsSick__9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806C848
@@ -206751,7 +206751,7 @@ _0807B9D0:
 	ldr r1, [r1]
 	bl sub_800C894
 	mov sl, r0
-	bl sub_809B50C
+	bl IsSick__9Livestock
 	lsls r0, r0, #0x18
 	lsrs r0, r0, #0x18
 	mov sb, r0
@@ -206788,7 +206788,7 @@ _0807BA34: .4byte 0x00002234
 _0807BA38: .4byte 0x080FD9F0
 _0807BA3C:
 	mov r0, sl
-	bl sub_809B504
+	bl IsUnhappy__9Livestock
 	lsls r0, r0, #0x18
 	lsrs r7, r0, #0x18
 	cmp r7, #0
@@ -207310,7 +207310,7 @@ sub_807BE74: @ 0x0807BE74
 	bl sub_800C894
 	movs r4, #0xfa
 	lsls r4, r4, #1
-	bl sub_809B538
+	bl GetProductRank__9Livestock
 	cmp r0, #4
 	bhi _0807BEC0
 	lsls r0, r0, #2
@@ -226161,7 +226161,7 @@ _08085FF6:
 	ldr r1, [r1]
 	bl sub_800D3D0
 	str r0, [sp, #0x30]
-	bl sub_809B50C
+	bl IsSick__9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08086060
@@ -226197,7 +226197,7 @@ _08086058: .4byte 0x080FFB60
 _0808605C: .4byte 0x080FFC70
 _08086060:
 	ldr r0, [sp, #0x30]
-	bl sub_809B504
+	bl IsUnhappy__9Livestock
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080860A4
@@ -226673,7 +226673,7 @@ _08086430:
 	ldr r1, [r1]
 	bl sub_800D3F8
 	str r0, [sp, #0x3c]
-	bl sub_809B50C
+	bl IsSick__9Livestock
 	lsls r0, r0, #0x18
 	lsrs r0, r0, #0x18
 	mov sb, r0
@@ -226707,7 +226707,7 @@ _08086474:
 _08086488: .4byte 0x080FFCF8
 _0808648C:
 	ldr r0, [sp, #0x3c]
-	bl sub_809B504
+	bl IsUnhappy__9Livestock
 	lsls r0, r0, #0x18
 	lsrs r7, r0, #0x18
 	cmp r7, #0
@@ -227255,7 +227255,7 @@ sub_80868E4: @ 0x080868E4
 	lsls r2, r2, #3
 	adds r0, r0, r2
 	bl sub_800D3D0
-	bl sub_809B538
+	bl GetProductRank__9Livestock
 	cmp r0, #4
 	bhi _08086994
 	lsls r0, r0, #2
@@ -227290,7 +227290,7 @@ _08086938:
 	lsls r2, r2, #3
 	adds r0, r0, r2
 	bl sub_800D3F8
-	bl sub_809B538
+	bl GetProductRank__9Livestock
 	cmp r0, #4
 	bhi _08086994
 	lsls r0, r0, #2
