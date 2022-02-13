@@ -30987,7 +30987,7 @@ _08020FA0:
 	bl sub_80AB788
 	adds r4, r0, #0
 	mov r0, sl
-	bl sub_809B374
+	bl GetAdequacy__3Pet
 	movs r1, #0xfb
 	subs r1, r1, r0
 	cmp r4, r1
@@ -31616,7 +31616,7 @@ _080214C4:
 	bl sub_80211E4
 _08021504:
 	ldr r0, [r6, #0x34]
-	bl sub_809B3BC
+	bl SetHasTalkedToday__3Pet
 _0802150A:
 	add sp, #8
 	pop {r3}
@@ -31646,7 +31646,7 @@ sub_802151C: @ 0x0802151C
 	cmp r0, r1
 	bne _080215EC
 	ldr r0, [r6, #0x34]
-	bl sub_809B374
+	bl GetAdequacy__3Pet
 	mov r8, r0
 	bl sub_8020018
 	movs r1, #0xa
@@ -31724,7 +31724,7 @@ _080215A6:
 	bl sub_80211E4
 _080215E6:
 	ldr r0, [r6, #0x34]
-	bl sub_809B3B0
+	bl SetHasPlayedToday__3Pet
 _080215EC:
 	add sp, #8
 	pop {r3}
@@ -31987,7 +31987,7 @@ sub_8021EE0: @ 0x08021EE0
 	adds r0, #0x3e
 	strb r5, [r0]
 	ldr r0, [r4, #0x34]
-	bl sub_809B3B0
+	bl SetHasPlayedToday__3Pet
 _08021F2A:
 	add sp, #4
 	pop {r4, r5}
@@ -32333,7 +32333,7 @@ sub_80221F0: @ 0x080221F0
 	bl sub_8022048
 _08022294:
 	ldr r0, [r6, #0x34]
-	bl sub_809B3BC
+	bl SetHasTalkedToday__3Pet
 _0802229A:
 	add sp, #8
 	pop {r4, r5, r6, r7}
@@ -142665,7 +142665,7 @@ sub_805C80C: @ 0x0805C80C
 	ldr r4, _0805C918 @ =0x000014DC
 	add r4, r8
 	ldr r0, [r4]
-	bl sub_809B374
+	bl GetAdequacy__3Pet
 	ldr r5, _0805C91C @ =0x000014A1
 	add r5, r8
 	strb r0, [r5]
