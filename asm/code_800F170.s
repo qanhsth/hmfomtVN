@@ -2497,7 +2497,7 @@ _0801057C:
 	ldr r2, _08010608 @ =0x00001C70
 	adds r0, r6, r2
 	movs r1, #0x32
-	bl sub_809B2A8
+	bl AddAffection__6Animali
 	movs r0, #0
 	ldr r3, _08010660 @ =0x000009DC
 	adds r6, r6, r3
@@ -3573,7 +3573,7 @@ sub_8010E68: @ 0x08010E68
 	movs r7, #1
 	ldr r1, _08010E9C @ =0x00001C70
 	adds r0, r6, r1
-	bl sub_809B228
+	bl GetAffection__6Animal
 	cmp r0, #0xc7
 	bhi _08010E7C
 	movs r7, #0
@@ -3583,7 +3583,7 @@ _08010E7C:
 	bl sub_8009B00
 	cmp r0, #0
 	beq _08010E92
-	bl sub_809B228
+	bl GetAffection__6Animal
 	cmp r0, #0xc7
 	bhi _08010E92
 	movs r7, #0
@@ -3601,7 +3601,7 @@ _08010EA0:
 	bl sub_800C5CC
 	cmp r0, #0
 	beq _08010EB6
-	bl sub_809B228
+	bl GetAffection__6Animal
 	cmp r0, #0xc7
 	bhi _08010EB6
 	movs r7, #0
@@ -3629,7 +3629,7 @@ _08010ECC:
 	cmp r0, #0
 	beq _08010EEE
 _08010EE4:
-	bl sub_809B228
+	bl GetAffection__6Animal
 	cmp r0, #0xc7
 	bhi _08010EEE
 	movs r7, #0
@@ -5048,7 +5048,7 @@ _080119D8:
 	strb r2, [r0]
 _080119EA:
 	adds r0, r7, #0
-	bl sub_809B1F4
+	bl GetName__6Animal
 	adds r7, r0, #0
 	adds r4, r7, #0
 	mov r0, sb
@@ -5180,7 +5180,7 @@ _08011AEC:
 	strb r1, [r0]
 _08011AFE:
 	adds r0, r7, #0
-	bl sub_809B1F4
+	bl GetName__6Animal
 	mov r8, r0
 	mov r6, r8
 	mov r0, sb
@@ -5303,7 +5303,7 @@ _08011BEC:
 	strb r1, [r0]
 _08011BFE:
 	adds r0, r7, #0
-	bl sub_809B1F4
+	bl GetName__6Animal
 	mov r8, r0
 	mov r6, r8
 	mov r0, sb
@@ -11608,7 +11608,7 @@ sub_8014C34: @ 0x08014C34
 	lsls r2, r2, #3
 	mov r0, sp
 	adds r1, r4, #0
-	bl __5HorsePUiUi
+	bl __5HorsePC13ActorLocationUi
 	mov r0, sl
 	mov r1, sp
 	bl sub_8009BE4
@@ -29448,7 +29448,7 @@ sub_8020310: @ 0x08020310
 	adds r5, r3, #0
 	add r0, sp, #4
 	adds r1, r4, #0
-	bl __7LocatedRC7Located
+	bl __5ActorRC5Actor
 	movs r3, #0xd0
 	lsls r3, r3, #2
 	adds r0, r6, #0
@@ -30697,7 +30697,7 @@ _08020D52:
 	movs r1, #0xa9
 	bl sub_80200C4
 	mov r0, sl
-	bl sub_809B228
+	bl GetAffection__6Animal
 	adds r1, r0, #0
 	lsls r0, r1, #4
 	subs r0, r0, r1
@@ -31541,7 +31541,7 @@ sub_8021444: @ 0x08021444
 	cmp r0, #5
 	beq _0802150A
 	adds r0, r1, #0
-	bl sub_809B228
+	bl GetAffection__6Animal
 	mov r8, r0
 	bl sub_8020018
 	movs r1, #0xa
@@ -31779,7 +31779,7 @@ sub_80216BC: @ 0x080216BC
 	adds r5, r2, #0
 	mov r0, sp
 	adds r1, r5, #0
-	bl __7LocatedRC7Located
+	bl __5ActorRC5Actor
 	ldr r3, _08021734 @ =0x00000782
 	adds r0, r6, #0
 	adds r1, r4, #0
@@ -32266,7 +32266,7 @@ sub_80221F0: @ 0x080221F0
 	cmp r0, r1
 	bne _0802229A
 	ldr r0, [r6, #0x34]
-	bl sub_809B228
+	bl GetAffection__6Animal
 	bl sub_8020018
 	movs r1, #0xa
 	ldrsh r3, [r6, r1]
@@ -32304,7 +32304,7 @@ sub_80221F0: @ 0x080221F0
 	cmp r2, r0
 	bgt _0802229A
 	ldr r0, [r6, #0x34]
-	bl sub_809B228
+	bl GetAffection__6Animal
 	lsls r1, r0, #4
 	subs r1, r1, r0
 	lsls r1, r1, #6
@@ -32432,7 +32432,7 @@ sub_80223A8: @ 0x080223A8
 	adds r6, r2, #0
 	mov r0, sp
 	adds r1, r6, #0
-	bl __7LocatedRC7Located
+	bl __5ActorRC5Actor
 	movs r3, #0xe4
 	lsls r3, r3, #3
 	adds r0, r4, #0
@@ -32564,7 +32564,7 @@ _08022560:
 _0802259E:
 	adds r0, r7, #0
 	movs r1, #1
-	bl sub_809B2A8
+	bl AddAffection__6Animali
 _080225A6:
 	mov r3, r8
 	ldr r1, [r3]
@@ -33171,7 +33171,7 @@ sub_8022C18: @ 0x08022C18
 	adds r6, r2, #0
 	mov r0, sp
 	adds r1, r6, #0
-	bl __7LocatedRC7Located
+	bl __5ActorRC5Actor
 	movs r3, #0xac
 	lsls r3, r3, #2
 	adds r0, r4, #0
@@ -33576,7 +33576,7 @@ sub_80238A8: @ 0x080238A8
 	adds r6, r2, #0
 	mov r0, sp
 	adds r1, r6, #0
-	bl __7LocatedRC7Located
+	bl __5ActorRC5Actor
 	ldr r3, _080238EC @ =0x00000921
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -34676,7 +34676,7 @@ _08024B40:
 	bl sub_8032170
 	adds r0, r4, #0
 	mov r1, sp
-	bl SetLocation__7LocatedPC8Location
+	bl SetLocation__5ActorPC13ActorLocation
 	b _08024B6A
 _08024B52:
 	ldr r4, [r5, #0x34]
@@ -55385,9 +55385,9 @@ _0802F500:
 	strb r5, [r4, #6]
 	ldr r0, [sp, #0xf4]
 	adds r1, r4, #0
-	bl SetLocation__7LocatedPC8Location
+	bl SetLocation__5ActorPC13ActorLocation
 	ldr r0, [sp, #0xf4]
-	bl sub_809B238
+	bl HasBeenTalkedTo__6Animal
 	movs r1, #1
 	eors r0, r1
 	lsls r0, r0, #0x18
@@ -55395,10 +55395,10 @@ _0802F500:
 	cmp r6, #0
 	beq _0802F5AC
 	ldr r0, [sp, #0xf4]
-	bl sub_809B290
+	bl SetTalkedTo__6Animal
 	ldr r0, [sp, #0xf4]
 	movs r1, #1
-	bl sub_809B2A8
+	bl AddAffection__6Animali
 _0802F5AC:
 	mov r4, sl
 	ldr r5, [r4]
@@ -55547,9 +55547,9 @@ _0802F648:
 	strb r4, [r5, #6]
 	ldr r0, [sp, #0xf8]
 	mov r1, sp
-	bl SetLocation__7LocatedPC8Location
+	bl SetLocation__5ActorPC13ActorLocation
 	ldr r0, [sp, #0xf8]
-	bl sub_809B238
+	bl HasBeenTalkedTo__6Animal
 	movs r1, #1
 	eors r0, r1
 	lsls r0, r0, #0x18
@@ -55557,10 +55557,10 @@ _0802F648:
 	cmp r6, #0
 	beq _0802F706
 	ldr r0, [sp, #0xf8]
-	bl sub_809B290
+	bl SetTalkedTo__6Animal
 	ldr r0, [sp, #0xf8]
 	movs r1, #1
-	bl sub_809B2A8
+	bl AddAffection__6Animali
 _0802F706:
 	mov r0, sl
 	ldr r5, [r0]
@@ -74954,7 +74954,7 @@ sub_80398A4: @ 0x080398A4
 	adds r5, r2, #0
 	mov r0, sp
 	adds r1, r5, #0
-	bl __7LocatedRC7Located
+	bl __5ActorRC5Actor
 	ldr r3, _080399A4 @ =0x000009C7
 	adds r0, r6, #0
 	adds r1, r4, #0
@@ -75088,7 +75088,7 @@ sub_80399C0: @ 0x080399C0
 	bl sub_8032170
 	adds r0, r4, #0
 	mov r1, sp
-	bl SetLocation__7LocatedPC8Location
+	bl SetLocation__5ActorPC13ActorLocation
 	adds r0, r5, #0
 	adds r0, #0x38
 	cmp r0, #0
@@ -96138,7 +96138,7 @@ _08044456:
 	bl _08045572
 _08044466:
 	adds r0, r1, #0
-	bl sub_809B1F4
+	bl GetName__6Animal
 	adds r2, r0, #0
 	bl sub_08044D86
 _08044472:
@@ -96186,7 +96186,7 @@ _080444BA:
 	bne _080444CA
 	bl _08045166
 _080444CA:
-	bl sub_809B238
+	bl HasBeenTalkedTo__6Animal
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -96222,7 +96222,7 @@ _08044504:
 	bne _08044512
 	bl _08045572
 _08044512:
-	bl sub_809B290
+	bl SetTalkedTo__6Animal
 	bl _08045572
 _0804451A:
 	adds r6, r5, #0
@@ -96257,7 +96257,7 @@ _08044548:
 	bne _08044558
 	bl _08045166
 _08044558:
-	bl sub_809B220
+	bl GetAge__6Animal
 	adds r2, r0, #0
 	bl _08045166
 _08044562:
@@ -96303,7 +96303,7 @@ _080445A2:
 	bl _08045572
 _080445B0:
 	adds r1, r7, #0
-	bl sub_809B2A8
+	bl AddAffection__6Animali
 	bl _08045572
 _080445BA:
 	adds r6, r5, #0
@@ -96485,7 +96485,7 @@ _0804470E:
 	bne _0804471E
 	bl _08045166
 _0804471E:
-	bl sub_809B228
+	bl GetAffection__6Animal
 	adds r2, r0, #0
 	bl _08045166
 _08044728:
@@ -98066,7 +98066,7 @@ _08045340:
 	ldr r1, _08045378 @ =0x00001C70
 	adds r0, r0, r1
 	adds r1, r7, #0
-	bl sub_809B2A8
+	bl AddAffection__6Animali
 	ldr r0, [r4]
 	adds r0, #0x14
 	bl sub_8009C3C
@@ -98076,7 +98076,7 @@ _08045340:
 	adds r0, #0x14
 	bl sub_8009C3C
 	adds r1, r7, #0
-	bl sub_809B2A8
+	bl AddAffection__6Animali
 _0804536C:
 	ldr r0, [r4]
 	movs r2, #0x82
@@ -98093,7 +98093,7 @@ _0804537C:
 	cmp r0, #0
 	beq _0804538E
 	adds r1, r7, #0
-	bl sub_809B2A8
+	bl AddAffection__6Animali
 _0804538E:
 	adds r4, #1
 _08045390:
@@ -98117,7 +98117,7 @@ _080453AC:
 	cmp r0, #0
 	beq _080453BE
 	adds r1, r7, #0
-	bl sub_809B2A8
+	bl AddAffection__6Animali
 _080453BE:
 	adds r4, #1
 _080453C0:
@@ -99920,7 +99920,7 @@ _08046634:
 	ldr r0, [r0]
 	ldr r2, _08046648 @ =0x00001C70
 	adds r0, r0, r2
-	bl sub_809B228
+	bl GetAffection__6Animal
 	bl _08048FEE
 	.align 2, 0
 _08046648: .4byte 0x00001C70
@@ -100196,7 +100196,7 @@ _08046866:
 	bne _0804687C
 	bl sub_08048FEC
 _0804687C:
-	bl sub_809B228
+	bl GetAffection__6Animal
 	bl _08048FEE
 _08046884:
 	ldr r0, _08046894 @ =0x0300040C
@@ -106258,7 +106258,7 @@ _08049D4C:
 	bne _08049D58
 	bl _0804DA2E
 _08049D58:
-	bl sub_809B26C
+	bl SetFestivalWinner__6Animal
 	bl _0804DA2E
 	.align 2, 0
 _08049D60: .4byte 0x000021A2
@@ -121179,7 +121179,7 @@ _0805194E:
 	ldr r0, [r2, #8]
 	ldr r3, _08051A40 @ =0x00001C70
 	adds r0, r0, r3
-	bl sub_809B1F4
+	bl GetName__6Animal
 	movs r2, #0xc
 	mov r1, sb
 	strh r2, [r1]
@@ -122998,7 +122998,7 @@ _08052864:
 	ldr r0, [r7, #8]
 	ldr r1, _08052954 @ =0x00001C70
 	adds r0, r0, r1
-	bl sub_809B228
+	bl GetAffection__6Animal
 	ldr r2, _08052958 @ =0x00002266
 	adds r1, r7, r2
 	strh r0, [r1]
@@ -124370,7 +124370,7 @@ _08053432:
 	ldr r0, [r5, #8]
 	ldr r4, _08053498 @ =0x00001C70
 	adds r0, r0, r4
-	bl sub_809B26C
+	bl SetFestivalWinner__6Animal
 _0805345E:
 	movs r6, #1
 	str r6, [sp, #0x34]
@@ -135865,7 +135865,7 @@ _080590A0:
 	subs r3, #0x10
 	adds r0, r6, r3
 	ldr r0, [r0]
-	bl sub_809B1F4
+	bl GetName__6Animal
 	adds r4, #0x54
 	adds r1, r6, r4
 	str r0, [r1]
@@ -136018,7 +136018,7 @@ _08059202:
 	ldr r1, _0805925C @ =0x000014DC
 	adds r0, r6, r1
 	ldr r0, [r0]
-	bl sub_809B26C
+	bl SetFestivalWinner__6Animal
 _08059230:
 	ldr r3, _08059260 @ =0x00001427
 	adds r2, r6, r3
@@ -137850,7 +137850,7 @@ _0805A1D0:
 	ldr r0, _0805A2B8 @ =0x000014DC
 	add r0, r8
 	ldr r0, [r0]
-	bl sub_809B1F4
+	bl GetName__6Animal
 	movs r3, #0xc
 	strh r3, [r5]
 	mov r1, sl
@@ -142670,7 +142670,7 @@ sub_805C80C: @ 0x0805C80C
 	add r5, r8
 	strb r0, [r5]
 	ldr r0, [r4]
-	bl sub_809B228
+	bl GetAffection__6Animal
 	ldr r1, _0805C920 @ =0x000014A2
 	add r1, r8
 	strb r0, [r1]
@@ -153768,7 +153768,7 @@ _08061F30:
 	ldr r0, [r6]
 	ldr r7, _08061FDC @ =0x00001C70
 	adds r0, r0, r7
-	bl sub_809B218
+	bl IsFestivalWinner__6Animal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08061F64
@@ -153799,7 +153799,7 @@ _08061F64:
 	bl sub_804E7A0
 	ldr r0, [r6]
 	adds r0, r0, r7
-	bl sub_809B1F4
+	bl GetName__6Animal
 	adds r1, r0, #0
 	add r0, sp, #0x158
 	strh r4, [r0]
@@ -153984,7 +153984,7 @@ _080620B2:
 	ldr r0, [r0]
 	ldr r1, _080621AC @ =0x00001C70
 	adds r0, r0, r1
-	bl sub_809B228
+	bl GetAffection__6Animal
 	movs r1, #0x19
 	bl sub_80D0EDA
 	add r1, sp, #0x168
@@ -154235,7 +154235,7 @@ _080622B4:
 	str r0, [r6, #0xc]
 _080622C0:
 	ldr r0, [sp, #0x1e0]
-	bl sub_809B218
+	bl IsFestivalWinner__6Animal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080622EC
@@ -154266,7 +154266,7 @@ _080622EC:
 	movs r2, #0
 	bl sub_804E7A0
 	ldr r0, [sp, #0x1e0]
-	bl sub_809B1F4
+	bl GetName__6Animal
 	adds r1, r0, #0
 	add r0, sp, #0x178
 	strh r4, [r0]
@@ -154444,7 +154444,7 @@ _0806242E:
 	add r4, sp, #0x184
 	str r0, [r4]
 	ldr r0, [sp, #0x1e0]
-	bl sub_809B228
+	bl GetAffection__6Animal
 	movs r1, #0x19
 	bl sub_80D0EDA
 	add r1, sp, #0x188
@@ -158002,7 +158002,7 @@ sub_8063E64: @ 0x08063E64
 	sub sp, #8
 	movs r1, #0xa
 	str r1, [sp]
-	bl sub_809B228
+	bl GetAffection__6Animal
 	movs r1, #0x19
 	bl sub_80D0EDA
 	str r0, [sp, #4]
@@ -158238,7 +158238,7 @@ _08064012:
 	ldr r2, [r2, #4]
 	str r2, [sp, #0x4c]
 	ldr r0, [sp, #0x44]
-	bl sub_809B218
+	bl IsFestivalWinner__6Animal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08064044
@@ -158291,7 +158291,7 @@ _0806407A:
 	mov r3, r8
 	strh r4, [r3]
 	ldr r0, [sp, #0x44]
-	bl sub_809B1F4
+	bl GetName__6Animal
 	adds r2, r0, #0
 	ldr r0, [sp, #0x3c]
 	ldr r1, [sp, #0x40]
@@ -158483,7 +158483,7 @@ _080641C6:
 	movs r3, #2
 	bl sub_804E9F4
 	ldr r0, [sp, #0x44]
-	bl sub_809B220
+	bl GetAge__6Animal
 	movs r1, #0x78
 	bl sub_80D0EDA
 	ldr r4, [sp, #0x4c]
@@ -158518,7 +158518,7 @@ _080641C6:
 	movs r5, #1
 _0806423A:
 	ldr r0, [sp, #0x44]
-	bl sub_809B220
+	bl GetAge__6Animal
 	ldr r1, [r4]
 	adds r4, r0, r5
 	ldrb r0, [r1, #0x11]
@@ -174003,7 +174003,7 @@ _0806B68C:
 	str r0, [r2]
 _0806B692:
 	mov r0, sb
-	bl sub_809B218
+	bl IsFestivalWinner__6Animal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806B6C2
@@ -174084,7 +174084,7 @@ _0806B710:
 	adds r4, #1
 _0806B738:
 	mov r0, sb
-	bl sub_809B228
+	bl GetAffection__6Animal
 	movs r1, #0x19
 	bl sub_80D0EDA
 	cmp r4, r0
@@ -174112,7 +174112,7 @@ _0806B738:
 	movs r2, #0
 	bl sub_804E7A0
 	mov r0, sb
-	bl sub_809B1F4
+	bl GetName__6Animal
 	adds r2, r0, #0
 	adds r1, r4, r7
 	movs r3, #0xe6
@@ -174221,7 +174221,7 @@ _0806B83C:
 	movs r3, #2
 	bl sub_804E9F4
 	mov r0, sb
-	bl sub_809B220
+	bl GetAge__6Animal
 	movs r1, #0x78
 	bl sub_80D0EDA
 	ldr r1, [r7, #0x1c]
@@ -174244,7 +174244,7 @@ _0806B83C:
 	movs r3, #2
 	bl sub_804E9F4
 	mov r0, sb
-	bl sub_809B220
+	bl GetAge__6Animal
 	adds r4, r0, #0
 	ldr r0, [r7, #0xc]
 	ldrb r1, [r0, #0x11]
@@ -174493,7 +174493,7 @@ _0806BA74:
 	str r0, [r2]
 _0806BA7A:
 	mov r0, sb
-	bl sub_809B218
+	bl IsFestivalWinner__6Animal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806BAAA
@@ -174574,7 +174574,7 @@ _0806BAF8:
 	adds r5, #1
 _0806BB20:
 	mov r0, sb
-	bl sub_809B228
+	bl GetAffection__6Animal
 	movs r1, #0x19
 	bl sub_80D0EDA
 	cmp r5, r0
@@ -174601,7 +174601,7 @@ _0806BB20:
 	movs r2, #0
 	bl sub_804E7A0
 	mov r0, sb
-	bl sub_809B1F4
+	bl GetName__6Animal
 	adds r2, r0, #0
 	adds r1, r4, r7
 	movs r3, #0xe6
@@ -174710,7 +174710,7 @@ _0806BC24:
 	movs r3, #2
 	bl sub_804E9F4
 	mov r0, sb
-	bl sub_809B220
+	bl GetAge__6Animal
 	movs r1, #0x78
 	bl sub_80D0EDA
 	ldr r1, [r7, #0x1c]
@@ -174733,7 +174733,7 @@ _0806BC24:
 	movs r3, #2
 	bl sub_804E9F4
 	mov r0, sb
-	bl sub_809B220
+	bl GetAge__6Animal
 	adds r4, r0, #0
 	ldr r0, [r7, #0xc]
 	ldrb r1, [r0, #0x11]
@@ -174983,7 +174983,7 @@ _0806BE64:
 	str r0, [r2]
 _0806BE6A:
 	mov r0, sb
-	bl sub_809B218
+	bl IsFestivalWinner__6Animal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0806BE9A
@@ -175064,7 +175064,7 @@ _0806BEE8:
 	adds r5, #1
 _0806BF10:
 	mov r0, sb
-	bl sub_809B228
+	bl GetAffection__6Animal
 	movs r1, #0x19
 	bl sub_80D0EDA
 	cmp r5, r0
@@ -175091,7 +175091,7 @@ _0806BF10:
 	movs r2, #0
 	bl sub_804E7A0
 	mov r0, sb
-	bl sub_809B1F4
+	bl GetName__6Animal
 	adds r2, r0, #0
 	adds r1, r4, r7
 	movs r3, #0xe6
@@ -175200,7 +175200,7 @@ _0806C014:
 	movs r3, #2
 	bl sub_804E9F4
 	mov r0, sb
-	bl sub_809B220
+	bl GetAge__6Animal
 	movs r1, #0x78
 	bl sub_80D0EDA
 	ldr r1, [r7, #0x1c]
@@ -175223,7 +175223,7 @@ _0806C014:
 	movs r3, #2
 	bl sub_804E9F4
 	mov r0, sb
-	bl sub_809B220
+	bl GetAge__6Animal
 	adds r4, r0, #0
 	ldr r0, [r7, #0xc]
 	ldrb r1, [r0, #0x11]
@@ -183801,7 +183801,7 @@ _080702D2:
 	ldr r0, _08070508 @ =0x00001C70
 	adds r1, r2, r0
 	add r0, sp, #0x14
-	bl __7LocatedRC7Located
+	bl __5ActorRC5Actor
 	adds r0, r6, #0
 	add r1, sp, #0x14
 	movs r2, #6
@@ -183853,7 +183853,7 @@ _08070372:
 	bne _080703E0
 	add r0, sp, #0x14
 	adds r1, r3, #0
-	bl __7LocatedRC7Located
+	bl __5ActorRC5Actor
 	adds r0, r6, #0
 	add r1, sp, #0x14
 	movs r2, #6
@@ -184293,7 +184293,7 @@ _08070748:
 	beq _080707B4
 _0807076C:
 	add r0, sp, #0x14
-	bl __7LocatedRC7Located
+	bl __5ActorRC5Actor
 	add r0, sp, #0xc
 	add r1, sp, #0x14
 	movs r2, #6
@@ -184373,7 +184373,7 @@ _080707F0:
 _0807080E:
 	add r0, sp, #0x14
 	adds r1, r4, #0
-	bl __7LocatedRC7Located
+	bl __5ActorRC5Actor
 	add r0, sp, #0xc
 	add r1, sp, #0x14
 	movs r2, #6
@@ -184449,7 +184449,7 @@ _080708A6:
 	ldr r3, _08070904 @ =0x000034DC
 	adds r1, r1, r3
 	add r0, sp, #0x14
-	bl __7LocatedRC7Located
+	bl __5ActorRC5Actor
 	add r0, sp, #0xc
 	add r1, sp, #0x14
 	movs r2, #6
@@ -201088,7 +201088,7 @@ _0807894C:
 	ldr r3, _08078A20 @ =0x00001C70
 	adds r1, r1, r3
 	add r0, sp, #0x2c
-	bl __7LocatedRC7Located
+	bl __5ActorRC5Actor
 	adds r0, r7, #0
 	add r1, sp, #0x2c
 	movs r2, #1
@@ -205999,7 +205999,7 @@ _0807B43C:
 	str r0, [r5, #0x20]
 _0807B444:
 	ldr r0, [sp, #0x50]
-	bl sub_809B218
+	bl IsFestivalWinner__6Animal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0807B480
@@ -206050,7 +206050,7 @@ _0807B480:
 	movs r2, #0
 	bl sub_804E7A0
 	ldr r0, [sp, #0x50]
-	bl sub_809B1F4
+	bl GetName__6Animal
 	adds r2, r0, #0
 	mov r3, r8
 	adds r1, r4, r3
@@ -206638,7 +206638,7 @@ sub_807B8F4: @ 0x0807B8F4
 	adds r0, r1, #0
 	movs r1, #0xa
 	str r1, [sp]
-	bl sub_809B228
+	bl GetAffection__6Animal
 	movs r1, #0x19
 	bl sub_80D0EDA
 	str r0, [sp, #4]
@@ -206848,7 +206848,7 @@ _0807BAAE:
 	strb r7, [r0]
 _0807BABC:
 	mov r0, sl
-	bl sub_809B220
+	bl GetAge__6Animal
 	movs r1, #0x78
 	bl sub_80D0EDA
 	adds r6, r0, #0
@@ -206933,7 +206933,7 @@ _0807BB62:
 	strb r0, [r1]
 _0807BB72:
 	mov r0, sl
-	bl sub_809B220
+	bl GetAge__6Animal
 	adds r4, r0, #0
 	mov r1, r8
 	ldr r0, [r1, #8]
@@ -209164,7 +209164,7 @@ _0807CD5E:
 	adds r0, r5, #0
 	adds r2, r4, #0
 	movs r3, #7
-	bl __7ChickenPcPUiUiUi
+	bl __7ChickenPCcPC13ActorLocationUiUi
 	ldr r0, [r7, #8]
 	movs r2, #0x82
 	lsls r2, r2, #3
@@ -225254,7 +225254,7 @@ _0808592C:
 	cmp r3, #0x1e
 	bne _08085974
 	ldr r0, [sp, #0x5c]
-	bl sub_809B218
+	bl IsFestivalWinner__6Animal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080859AC
@@ -225283,7 +225283,7 @@ _0808596C: .4byte 0x0875196C
 _08085970: .4byte 0x087519EC
 _08085974:
 	ldr r0, [sp, #0x60]
-	bl sub_809B218
+	bl IsFestivalWinner__6Animal
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080859AC
@@ -225337,7 +225337,7 @@ _080859AC:
 	cmp r0, #0x1e
 	bne _08085A18
 	ldr r0, [sp, #0x5c]
-	bl sub_809B1F4
+	bl GetName__6Animal
 	adds r2, r0, #0
 	adds r1, r5, r7
 	add r0, sp, #0x30
@@ -225362,7 +225362,7 @@ _08085A10: .4byte 0x087519EC
 _08085A14: .4byte 0x00000774
 _08085A18:
 	ldr r0, [sp, #0x60]
-	bl sub_809B1F4
+	bl GetName__6Animal
 	adds r2, r0, #0
 	adds r1, r5, r7
 	add r0, sp, #0x34
@@ -225921,7 +225921,7 @@ _08085E0C:
 	adds r5, #1
 _08085E2A:
 	ldr r0, [sp, #0x5c]
-	bl sub_809B228
+	bl GetAffection__6Animal
 	adds r1, r0, #0
 	adds r0, r7, #0
 	bl sub_8085EC4
@@ -225955,7 +225955,7 @@ _08085E52:
 	adds r5, #1
 _08085E6E:
 	ldr r0, [sp, #0x60]
-	bl sub_809B228
+	bl GetAffection__6Animal
 	adds r1, r0, #0
 	adds r0, r7, #0
 	bl sub_8085EC4
@@ -226253,7 +226253,7 @@ _080860C4:
 	strb r3, [r0]
 _080860D6:
 	ldr r0, [sp, #0x30]
-	bl sub_809B220
+	bl GetAge__6Animal
 	movs r1, #0x78
 	bl sub_80D0EDA
 	adds r6, r0, #0
@@ -226347,7 +226347,7 @@ _0808618E:
 	strb r0, [r1]
 _0808619E:
 	ldr r0, [sp, #0x30]
-	bl sub_809B220
+	bl GetAge__6Animal
 	adds r4, r0, #0
 	mov r3, r8
 	ldr r0, [r3, #8]
@@ -226762,7 +226762,7 @@ _080864F2:
 	strb r7, [r0]
 _08086500:
 	ldr r0, [sp, #0x3c]
-	bl sub_809B220
+	bl GetAge__6Animal
 	movs r1, #0x78
 	bl sub_80D0EDA
 	adds r6, r0, #0
@@ -226857,7 +226857,7 @@ _080865BA:
 	strb r0, [r1]
 _080865CA:
 	ldr r0, [sp, #0x3c]
-	bl sub_809B220
+	bl GetAge__6Animal
 	adds r4, r0, #0
 	mov r3, r8
 	ldr r0, [r3, #8]
@@ -229729,7 +229729,7 @@ _08087CBE:
 	adds r0, r5, #0
 	adds r2, r4, #0
 	movs r3, #0xe
-	bl __3CowPcPUiUiUi
+	bl __3CowPCcPC13ActorLocationUiUi
 	ldr r0, [r7, #8]
 	movs r1, #0xbe
 	lsls r1, r1, #3
@@ -229803,7 +229803,7 @@ _08087D96:
 	adds r0, r5, #0
 	adds r2, r4, #0
 	movs r3, #0xe
-	bl __5SheepPcPUiUiUi
+	bl __5SheepPCcPC13ActorLocationUiUi
 	ldr r0, [r7, #8]
 	movs r1, #0xbe
 	lsls r1, r1, #3
