@@ -63878,10 +63878,10 @@ _080339EC:
 	movs r5, #1
 	ldr r4, [r7, #0x34]
 	adds r0, r4, #0
-	bl sub_809E65C
+	bl GetCurrentTask__C13HarvestSprite
 	adds r1, r0, #0
 	adds r0, r4, #0
-	bl sub_809E66C
+	bl GetTaskExp__C13HarvestSpriteQ213HarvestSprite4Task
 	bl sub_8033914
 	mov r8, r0
 	b _08033A08
@@ -63947,7 +63947,7 @@ _08033B40:
 	adds r1, r6, #0
 	bl sub_801FE94
 	ldr r0, [r6, #0x34]
-	bl sub_809E65C
+	bl GetCurrentTask__C13HarvestSprite
 	ldr r1, [r6, #0x3c]
 	str r0, [sp]
 	ldr r0, [r6, #0x38]
@@ -64236,7 +64236,7 @@ _08034274:
 	adds r1, r6, #0
 	bl sub_801FE94
 	ldr r0, [r6, #0x34]
-	bl sub_809E65C
+	bl GetCurrentTask__C13HarvestSprite
 	ldr r1, [r6, #0x3c]
 	str r0, [sp]
 	ldr r0, [r6, #0x38]
@@ -64267,7 +64267,7 @@ _080342AA:
 	str r0, [sp, #0x18]
 	ldr r0, [r6, #0x34]
 	add r1, sp, #0x18
-	bl sub_809E7E4
+	bl method_0809E7E4__13HarvestSpritePC15UnkBarnAnimal2C
 	movs r0, #1
 _080342CA:
 	add sp, #0x1c
@@ -64283,7 +64283,7 @@ sub_80342D8: @ 0x080342D8
 	sub sp, #4
 	adds r5, r0, #0
 	ldr r0, [r5, #0x34]
-	bl sub_809E33C
+	bl GetFriendship__C3Npc
 	bl sub_80338F0
 	lsls r0, r0, #0x18
 	cmp r0, #0
@@ -64307,10 +64307,10 @@ _080342FA:
 	str r1, [sp]
 	ldr r4, [r5, #0x34]
 	adds r0, r4, #0
-	bl sub_809E65C
+	bl GetCurrentTask__C13HarvestSprite
 	adds r1, r0, #0
 	adds r0, r4, #0
-	bl sub_809E66C
+	bl GetTaskExp__C13HarvestSpriteQ213HarvestSprite4Task
 	adds r1, r0, #0
 	movs r0, #0x80
 	lsls r0, r0, #1
@@ -64326,7 +64326,7 @@ _080342FA:
 	str r1, [sp]
 	ldr r0, [r5, #0x34]
 	mov r1, sp
-	bl sub_809E7D8
+	bl method_0809E7D8__13HarvestSpritePC15UnkBarnAnimal2C
 	adds r0, r5, #0
 	adds r0, #0x20
 	ldrb r2, [r0]
@@ -65053,7 +65053,7 @@ _080348FE:
 	ldr r0, [r4, #0x34]
 	adds r1, r6, #0
 	movs r2, #1
-	bl sub_809E69C
+	bl AddTaskExp__13HarvestSpriteQ213HarvestSprite4Taski
 _08034928:
 	movs r0, #1
 _0803492A:
@@ -65140,7 +65140,7 @@ _080349C4:
 	bl sub_809E994
 	ldr r0, [r5, #0x34]
 	add r1, sp, #8
-	bl sub_809E7FC
+	bl method_0809E7FC__13HarvestSprite
 	movs r2, #0xa
 	ldrsh r1, [r5, r2]
 	movs r0, #0xb4
@@ -65386,7 +65386,7 @@ sub_8034CEC: @ 0x08034CEC
 	adds r7, r3, #0
 	add r0, sp, #4
 	adds r1, r5, #0
-	bl sub_809E32C
+	bl GetLocation__C3Npc
 	ldrh r1, [r5, #0x12]
 	ldr r0, _08034D0C @ =0x0000FFFF
 	cmp r1, r0
@@ -65489,7 +65489,7 @@ sub_8034DB0: @ 0x08034DB0
 	bl sub_8032170
 	adds r0, r4, #0
 	mov r1, sp
-	bl sub_809E368
+	bl SetLocation__3NpcRC13ActorLocation
 	ldrb r0, [r5, #6]
 	cmp r0, #0
 	beq _08034DE0
@@ -65591,7 +65591,7 @@ sub_8034E8C: @ 0x08034E8C
 	adds r4, r0, #0
 	bl sub_801FE20
 	ldr r0, [r4, #0x30]
-	bl sub_809E3DC
+	bl SetChangedLocation__3Npc
 	pop {r4}
 	pop {r0}
 	bx r0
@@ -66203,7 +66203,7 @@ _080352CA:
 	bl sub_8032170
 	adds r0, r4, #0
 	add r1, sp, #4
-	bl sub_809E368
+	bl SetLocation__3NpcRC13ActorLocation
 _080352E2:
 	ldr r3, [sp, #0x1c]
 	cmp r3, #0
@@ -66244,7 +66244,7 @@ _08035312:
 	bl sub_8032170
 	adds r0, r4, #0
 	add r1, sp, #4
-	bl sub_809E368
+	bl SetLocation__3NpcRC13ActorLocation
 _08035334:
 	adds r0, r6, #0
 	adds r0, #0x20
@@ -82714,7 +82714,7 @@ _0803D750:
 _0803D78E:
 	adds r0, r7, #0
 	mov r1, sp
-	bl sub_809E368
+	bl SetLocation__3NpcRC13ActorLocation
 	movs r0, #0x1f
 	mov r1, sl
 	ands r1, r0
@@ -91230,7 +91230,7 @@ _08041BE8:
 	bne _08041C02
 	bl _08045166
 _08041C02:
-	bl sub_809E33C
+	bl GetFriendship__C3Npc
 	adds r2, r0, #0
 	bl _08045166
 	.align 2, 0
@@ -91273,7 +91273,7 @@ _08041C3E:
 	bl _08045572
 _08041C56:
 	adds r1, r4, #0
-	bl sub_809E370
+	bl AddFriendship__3Npci
 	bl _08045572
 	.align 2, 0
 _08041C60: .4byte 0x00001CD4
@@ -91315,7 +91315,7 @@ _08041C92:
 	bl _08045572
 _08041CAA:
 	adds r1, r4, #0
-	bl sub_809E398
+	bl SetFriendship__3Npci
 	bl _08045572
 	.align 2, 0
 _08041CB4: .4byte 0x00001CD4
@@ -91347,7 +91347,7 @@ _08041CD4:
 	bne _08041CEE
 	bl _08045166
 _08041CEE:
-	bl sub_809E340
+	bl GetDaysSinceLastSpoken__C3Npc
 	adds r2, r0, #0
 	bl _08045166
 	.align 2, 0
@@ -91376,7 +91376,7 @@ _08041D12:
 	bne _08041D2A
 	bl _08045572
 _08041D2A:
-	bl sub_809E39C
+	bl SetSpokenTo__3Npc
 	bl _08045572
 	.align 2, 0
 _08041D34: .4byte 0x00001CD4
@@ -91408,7 +91408,7 @@ _08041D54:
 	bne _08041D6E
 	bl _08045166
 _08041D6E:
-	bl sub_809E350
+	bl HasBeenSpokenToToday__C3Npc
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -91442,7 +91442,7 @@ _08041D9C:
 	bne _08041DB6
 	bl _08045166
 _08041DB6:
-	bl sub_809E358
+	bl HasBeenSpokenToJustNow__C3Npc
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -91476,7 +91476,7 @@ _08041DE4:
 	bne _08041DFE
 	bl _08045166
 _08041DFE:
-	bl sub_809E360
+	bl HasBeenMet__C3Npc
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -91506,7 +91506,7 @@ _08041E26:
 	bne _08041E3E
 	bl _08045572
 _08041E3E:
-	bl sub_809E3CC
+	bl SetGifted__3Npc
 	bl _08045572
 	.align 2, 0
 _08041E48: .4byte 0x00001CD4
@@ -91538,7 +91538,7 @@ _08041E68:
 	bne _08041E82
 	bl _08045166
 _08041E82:
-	bl sub_809E348
+	bl HasBeenGiftedToday__C3Npc
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -92492,7 +92492,7 @@ _0804262C:
 	bne _08042646
 	bl _08045166
 _08042646:
-	bl sub_809E65C
+	bl GetCurrentTask__C13HarvestSprite
 	adds r2, r0, #0
 	bl _08045166
 	.align 2, 0
@@ -92525,7 +92525,7 @@ _08042670:
 	bne _0804268A
 	bl _08045166
 _0804268A:
-	bl sub_809E664
+	bl GetWorkDaysLeft__C13HarvestSprite
 	adds r2, r0, #0
 	bl _08045166
 	.align 2, 0
@@ -92569,7 +92569,7 @@ _080426C6:
 	bl _08045166
 _080426E0:
 	adds r1, r7, #0
-	bl sub_809E66C
+	bl GetTaskExp__C13HarvestSpriteQ213HarvestSprite4Task
 	adds r2, r0, #0
 	bl _08045166
 	.align 2, 0
@@ -92602,7 +92602,7 @@ _0804270C:
 	bne _08042726
 	bl _08045166
 _08042726:
-	bl sub_809E680
+	bl HasPlayedMinigameToday__C13HarvestSprite
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -92645,7 +92645,7 @@ _08042766:
 	cmp r0, #0
 	beq _08042788
 	adds r1, r7, #0
-	bl sub_809E688
+	bl GetMinigameExp__C13HarvestSpriteQ213HarvestSprite4Task
 	rsbs r1, r0, #0
 	orrs r1, r0
 	lsrs r1, r1, #0x1f
@@ -92709,7 +92709,7 @@ _080427E0:
 _080427F8:
 	adds r1, r6, #0
 	adds r2, r7, #0
-	bl sub_809E6C4
+	bl StartTask__13HarvestSpriteQ213HarvestSprite4Taski
 	bl _08045572
 	.align 2, 0
 _08042804: .4byte 0x00001CD4
@@ -92737,7 +92737,7 @@ _0804281E:
 	bne _08042836
 	bl _08045572
 _08042836:
-	bl sub_809E6EC
+	bl method_0809E6EC__13HarvestSprite
 	bl _08045572
 	.align 2, 0
 _08042840: .4byte 0x00001CD4
@@ -153551,7 +153551,7 @@ _08061D86:
 	add r4, sp, #0x144
 	str r0, [r4]
 	ldr r0, [sp, #0x1dc]
-	bl sub_809E33C
+	bl GetFriendship__C3Npc
 	movs r1, #0x19
 	bl sub_80D0EDA
 	add r1, sp, #0x148
@@ -162492,7 +162492,7 @@ _08065F9E:
 	ldr r1, [sp, #0x124]
 	str r0, [r1]
 	ldr r0, [sp, #0xfc]
-	bl sub_809E33C
+	bl GetFriendship__C3Npc
 	movs r1, #0x19
 	bl sub_80D0EDA
 	ldr r2, [sp, #0x128]
@@ -162556,7 +162556,7 @@ _08065FF6:
 	bl sub_804E9F4
 	ldr r0, [sp, #0xfc]
 	movs r1, #1
-	bl sub_809E66C
+	bl GetTaskExp__C13HarvestSpriteQ213HarvestSprite4Task
 	adds r1, r0, #0
 	lsls r0, r1, #2
 	adds r0, r0, r1
@@ -162692,7 +162692,7 @@ _08066114:
 	bl sub_804E9F4
 	ldr r0, [sp, #0xfc]
 	movs r1, #0
-	bl sub_809E66C
+	bl GetTaskExp__C13HarvestSpriteQ213HarvestSprite4Task
 	adds r1, r0, #0
 	lsls r0, r1, #2
 	adds r0, r0, r1
@@ -162827,7 +162827,7 @@ _08066220:
 	bl sub_804E9F4
 	ldr r0, [sp, #0xfc]
 	movs r1, #2
-	bl sub_809E66C
+	bl GetTaskExp__C13HarvestSpriteQ213HarvestSprite4Task
 	adds r1, r0, #0
 	lsls r0, r1, #2
 	adds r0, r0, r1
@@ -162960,7 +162960,7 @@ _0806632C:
 	movs r3, #2
 	bl sub_804E9F4
 	ldr r0, [sp, #0xfc]
-	bl sub_809E65C
+	bl GetCurrentTask__C13HarvestSprite
 	adds r2, r0, #0
 	cmp r2, #1
 	beq _08066372
@@ -163026,7 +163026,7 @@ _080663B2:
 	movs r3, #2
 	bl sub_804E9F4
 	ldr r0, [sp, #0xfc]
-	bl sub_809E664
+	bl GetWorkDaysLeft__C13HarvestSprite
 	ldr r2, [sp, #0xf4]
 	ldr r1, [r2, #0x18]
 	adds r1, r1, r4
@@ -184029,7 +184029,7 @@ _08070528:
 	ldr r3, _080708E4 @ =0x00002010
 	adds r1, r1, r3
 	add r0, sp, #0x14
-	bl sub_809E32C
+	bl GetLocation__C3Npc
 	add r0, sp, #0xc
 	add r1, sp, #0x14
 	movs r2, #6
@@ -184063,7 +184063,7 @@ _08070528:
 	ldr r0, _080708EC @ =0x00002034
 	adds r1, r1, r0
 	add r0, sp, #0x14
-	bl sub_809E32C
+	bl GetLocation__C3Npc
 	adds r0, r6, #0
 	add r1, sp, #0x14
 	movs r2, #6
@@ -184095,7 +184095,7 @@ _08070528:
 	ldr r2, _080708F0 @ =0x00002058
 	adds r1, r1, r2
 	add r0, sp, #0x14
-	bl sub_809E32C
+	bl GetLocation__C3Npc
 	adds r0, r6, #0
 	add r1, sp, #0x14
 	movs r2, #6
@@ -184127,7 +184127,7 @@ _08070528:
 	ldr r3, _080708F4 @ =0x0000207C
 	adds r1, r1, r3
 	add r0, sp, #0x14
-	bl sub_809E32C
+	bl GetLocation__C3Npc
 	adds r0, r6, #0
 	add r1, sp, #0x14
 	movs r2, #6
@@ -184159,7 +184159,7 @@ _08070528:
 	ldr r5, _080708F8 @ =0x000020A0
 	adds r1, r1, r5
 	add r0, sp, #0x14
-	bl sub_809E32C
+	bl GetLocation__C3Npc
 	adds r0, r6, #0
 	add r1, sp, #0x14
 	movs r2, #6
@@ -184193,7 +184193,7 @@ _08070528:
 	ldr r0, _080708FC @ =0x000020C4
 	adds r1, r1, r0
 	add r0, sp, #0x14
-	bl sub_809E32C
+	bl GetLocation__C3Npc
 	adds r0, r6, #0
 	add r1, sp, #0x14
 	movs r2, #6
@@ -184225,7 +184225,7 @@ _08070528:
 	ldr r2, _08070900 @ =0x000020E8
 	adds r1, r1, r2
 	add r0, sp, #0x14
-	bl sub_809E32C
+	bl GetLocation__C3Npc
 	adds r0, r6, #0
 	add r1, sp, #0x14
 	movs r2, #6
@@ -194408,7 +194408,7 @@ _08075460:
 	cmp r0, #0
 	beq _08075482
 	adds r1, r7, #0
-	bl sub_809E688
+	bl GetMinigameExp__C13HarvestSpriteQ213HarvestSprite4Task
 	cmp r5, r0
 	bhs _08075482
 	adds r6, r4, #0
