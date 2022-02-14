@@ -3843,11 +3843,11 @@ _08011056:
 	ldr r5, _080110F4 @ =0x00001D6C
 	adds r4, r6, r5
 	adds r0, r4, #0
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 	cmp r0, #4
 	bne _08011072
 	adds r0, r4, #0
-	bl sub_809E4B4
+	bl GetDaysSinceRivalEvent__C12Bachelorette
 	cmp r0, #5
 	bne _08011072
 	movs r0, #1
@@ -3856,11 +3856,11 @@ _08011072:
 	ldr r1, _080110F8 @ =0x00001E28
 	adds r4, r6, r1
 	adds r0, r4, #0
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 	cmp r0, #4
 	bne _0801108E
 	adds r0, r4, #0
-	bl sub_809E4B4
+	bl GetDaysSinceRivalEvent__C12Bachelorette
 	cmp r0, #5
 	bne _0801108E
 	movs r5, #1
@@ -3869,11 +3869,11 @@ _0801108E:
 	ldr r0, _080110FC @ =0x00001EB8
 	adds r4, r6, r0
 	adds r0, r4, #0
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 	cmp r0, #4
 	bne _080110AA
 	adds r0, r4, #0
-	bl sub_809E4B4
+	bl GetDaysSinceRivalEvent__C12Bachelorette
 	cmp r0, #5
 	bne _080110AA
 	movs r1, #1
@@ -3882,11 +3882,11 @@ _080110AA:
 	ldr r5, _08011100 @ =0x00001EE4
 	adds r4, r6, r5
 	adds r0, r4, #0
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 	cmp r0, #4
 	bne _080110C6
 	adds r0, r4, #0
-	bl sub_809E4B4
+	bl GetDaysSinceRivalEvent__C12Bachelorette
 	cmp r0, #5
 	bne _080110C6
 	movs r0, #1
@@ -3895,11 +3895,11 @@ _080110C6:
 	ldr r1, _08011104 @ =0x00001F38
 	adds r4, r6, r1
 	adds r0, r4, #0
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 	cmp r0, #4
 	bne _080110E2
 	adds r0, r4, #0
-	bl sub_809E4B4
+	bl GetDaysSinceRivalEvent__C12Bachelorette
 	cmp r0, #5
 	bne _080110E2
 	movs r5, #1
@@ -6740,7 +6740,7 @@ sub_80127A0: @ 0x080127A0
 	bl sub_80A0878
 	cmp r0, #0
 	beq _08012840
-	bl sub_809E498
+	bl GetLove__C12Bachelorette
 	adds r2, r0, #0
 	ldr r0, _080127E8 @ =0x0000EA5F
 	cmp r2, r0
@@ -83160,7 +83160,7 @@ _0803DB66:
 _0803DB6A:
 	ldr r1, _0803DB8C @ =0x00001D6C
 	adds r0, r5, r1
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 	cmp r0, #4
 	bls _0803DB9E
 	cmp r7, #1
@@ -83215,7 +83215,7 @@ _0803DBC0:
 	bne _0803DC04
 	cmp r0, #0
 	beq _0803DC04
-	bl sub_809E498
+	bl GetLove__C12Bachelorette
 	ldr r1, _0803DBFC @ =0x0000270F
 	cmp r0, r1
 	bls _0803DC04
@@ -83774,7 +83774,7 @@ _0803E0E6:
 _0803E0EA:
 	ldr r1, _0803E108 @ =0x00001EB8
 	adds r0, r5, r1
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 	cmp r0, #4
 	bls _0803E11A
 	mov r0, r8
@@ -83809,7 +83809,7 @@ _0803E11A:
 	bne _0803E158
 	cmp r0, #0
 	beq _0803E158
-	bl sub_809E498
+	bl GetLove__C12Bachelorette
 	ldr r1, _0803E150 @ =0x0000270F
 	cmp r0, r1
 	bls _0803E158
@@ -84114,7 +84114,7 @@ _0803E360:
 _0803E364:
 	ldr r1, _0803E388 @ =0x00001F38
 	adds r0, r5, r1
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 	cmp r0, #4
 	bls _0803E390
 	mov r0, r8
@@ -84147,7 +84147,7 @@ _0803E390:
 	bne _0803E3E0
 	cmp r0, #0
 	beq _0803E3E0
-	bl sub_809E498
+	bl GetLove__C12Bachelorette
 	ldr r1, _0803E3D8 @ =0x0000270F
 	cmp r0, r1
 	bls _0803E3E0
@@ -84391,7 +84391,7 @@ _0803E56A:
 _0803E56E:
 	ldr r1, _0803E58C @ =0x00001E28
 	adds r0, r5, r1
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 	cmp r0, #4
 	bls _0803E5A8
 	adds r0, r7, #0
@@ -84432,7 +84432,7 @@ _0803E5A8:
 	bne _0803E5E8
 	cmp r0, #0
 	beq _0803E5E8
-	bl sub_809E498
+	bl GetLove__C12Bachelorette
 	ldr r1, _0803E5E0 @ =0x0000270F
 	cmp r0, r1
 	bls _0803E5E8
@@ -84787,7 +84787,7 @@ _0803E84A:
 _0803E84E:
 	ldr r1, _0803E86C @ =0x00001EE4
 	adds r0, r5, r1
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 	cmp r0, #4
 	bls _0803E87E
 	adds r0, r7, #0
@@ -84822,7 +84822,7 @@ _0803E87E:
 	bne _0803E8BC
 	cmp r0, #0
 	beq _0803E8BC
-	bl sub_809E498
+	bl GetLove__C12Bachelorette
 	ldr r1, _0803E8B4 @ =0x0000270F
 	cmp r0, r1
 	bls _0803E8BC
@@ -85279,7 +85279,7 @@ _0803EBBC:
 	ldrb r4, [r4, #3]
 	ldr r1, _0803EBF0 @ =0x00001E28
 	adds r0, r5, r1
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 	adds r7, r0, #0
 	cmp r7, #4
 	bls _0803EC0A
@@ -91572,7 +91572,7 @@ _08041EB0:
 	bne _08041ECA
 	bl _08045166
 _08041ECA:
-	bl sub_809E498
+	bl GetLove__C12Bachelorette
 	adds r2, r0, #0
 	bl _08045166
 	.align 2, 0
@@ -91615,7 +91615,7 @@ _08041F06:
 	bl _08045572
 _08041F1E:
 	adds r1, r4, #0
-	bl sub_809E4C4
+	bl AddLove__12Bachelorettei
 	bl _08045572
 	.align 2, 0
 _08041F28: .4byte 0x00001CD4
@@ -91657,7 +91657,7 @@ _08041F5A:
 	bl _08045572
 _08041F72:
 	adds r1, r4, #0
-	bl sub_809E4F4
+	bl SetLove__12Bachelorettei
 	bl _08045572
 	.align 2, 0
 _08041F7C: .4byte 0x00001CD4
@@ -93478,13 +93478,13 @@ _08042E50:
 	ldr r0, [r4]
 	ldr r2, _08042E74 @ =0x00001D6C
 	adds r0, r0, r2
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 	cmp r0, #4
 	bhi _08042E78
 	ldr r0, [r4]
 	ldr r3, _08042E74 @ =0x00001D6C
 	adds r0, r0, r3
-	bl sub_809E498
+	bl GetLove__C12Bachelorette
 	add r1, sp, #0xc
 	strh r0, [r1]
 	b _08042E7C
@@ -93501,13 +93501,13 @@ _08042E7C:
 	ldr r0, [r4]
 	ldr r1, _08042EA0 @ =0x00001E28
 	adds r0, r0, r1
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 	cmp r0, #4
 	bhi _08042EA4
 	ldr r0, [r4]
 	ldr r2, _08042EA0 @ =0x00001E28
 	adds r0, r0, r2
-	bl sub_809E498
+	bl GetLove__C12Bachelorette
 	add r1, sp, #0xc
 	b _08042EA8
 	.align 2, 0
@@ -93523,12 +93523,12 @@ _08042EA8:
 	ldr r0, [r4]
 	ldr r6, _08042ECC @ =0x00001EB8
 	adds r0, r0, r6
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 	cmp r0, #4
 	bhi _08042ED0
 	ldr r0, [r4]
 	adds r0, r0, r6
-	bl sub_809E498
+	bl GetLove__C12Bachelorette
 	add r1, sp, #0xc
 	b _08042ED4
 	.align 2, 0
@@ -93544,13 +93544,13 @@ _08042ED4:
 	ldr r0, [r4]
 	ldr r1, _08042EF8 @ =0x00001EE4
 	adds r0, r0, r1
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 	cmp r0, #4
 	bhi _08042EFC
 	ldr r0, [r4]
 	ldr r2, _08042EF8 @ =0x00001EE4
 	adds r0, r0, r2
-	bl sub_809E498
+	bl GetLove__C12Bachelorette
 	add r1, sp, #0xc
 	b _08042F00
 	.align 2, 0
@@ -93566,12 +93566,12 @@ _08042F00:
 	ldr r0, [r4]
 	ldr r6, _08042F24 @ =0x00001F38
 	adds r0, r0, r6
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 	cmp r0, #4
 	bhi _08042F28
 	ldr r0, [r4]
 	adds r0, r0, r6
-	bl sub_809E498
+	bl GetLove__C12Bachelorette
 	add r1, sp, #0xc
 	b _08042F2C
 	.align 2, 0
@@ -98381,21 +98381,21 @@ sub_8045584: @ 0x08045584
 	cmp r5, #0
 	bne _080455BC
 	adds r0, r4, #0
-	bl sub_809E49C
+	bl GetPlayerEventCount__C12Bachelorette
 	cmp r0, #5
 	bne _080455CE
 	adds r0, r4, #0
-	bl sub_809E4A4
+	bl GetDaysSincePlayerEvent_bugged__C12Bachelorette
 	b _080455D0
 	.align 2, 0
 _080455B8: .4byte 0x00001CD4
 _080455BC:
 	adds r0, r4, #0
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 	cmp r0, #4
 	bne _080455CE
 	adds r0, r4, #0
-	bl sub_809E4B4
+	bl GetDaysSinceRivalEvent__C12Bachelorette
 	b _080455D0
 _080455CE:
 	movs r0, #0
@@ -98438,12 +98438,12 @@ _08045604:
 	beq _0804562C
 	cmp r5, #0
 	bne _08045624
-	bl sub_809E49C
+	bl GetPlayerEventCount__C12Bachelorette
 	b _08045628
 	.align 2, 0
 _08045620: .4byte 0x00001CD4
 _08045624:
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 _08045628:
 	cmp r0, r7
 	bhs _08045630
@@ -98521,11 +98521,11 @@ _080456AC:
 	cmp r6, #0
 	bne _080456B8
 	adds r0, r4, #0
-	bl sub_809E49C
+	bl GetPlayerEventCount__C12Bachelorette
 	b _080456BE
 _080456B8:
 	adds r0, r4, #0
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 _080456BE:
 	cmp r0, sb
 	blo _080456C4
@@ -98539,20 +98539,20 @@ _080456CE:
 	cmp r6, #0
 	bne _080456DA
 	adds r0, r4, #0
-	bl sub_809E4F8
+	bl PlayerEventUpdate__12Bachelorette
 	b _080456E0
 _080456DA:
 	adds r0, r4, #0
-	bl sub_809E520
+	bl RivalEventUpdate__12Bachelorette
 _080456E0:
 	cmp r6, #0
 	bne _080456EC
 	adds r0, r4, #0
-	bl sub_809E49C
+	bl GetPlayerEventCount__C12Bachelorette
 	b _080456F2
 _080456EC:
 	adds r0, r4, #0
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 _080456F2:
 	cmp r0, sb
 	blo _080456CE
@@ -98571,7 +98571,7 @@ _0804570C:
 	b _080458F8
 _08045712:
 	adds r0, r4, #0
-	bl sub_809E49C
+	bl GetPlayerEventCount__C12Bachelorette
 	cmp r0, #5
 	beq _0804571E
 	b _080458F8
@@ -153104,7 +153104,7 @@ _08061A2E:
 	add r4, sp, #0x124
 	str r0, [r4]
 	ldr r0, [sp, #0x1d8]
-	bl sub_809E498
+	bl GetLove__C12Bachelorette
 	ldr r1, _08061B28 @ =0x00001999
 	bl sub_80D0EDA
 	add r1, sp, #0x128
@@ -200142,7 +200142,7 @@ _08078228:
 	ldr r0, [r7, #8]
 	ldr r1, _08078240 @ =0x00001E28
 	adds r0, r0, r1
-	bl sub_809E4AC
+	bl GetRivalEventCount__C12Bachelorette
 	cmp r0, #4
 	bls _08078248
 	ldr r4, _08078244 @ =0x080FD550
