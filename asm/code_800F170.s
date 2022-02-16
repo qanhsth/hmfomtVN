@@ -107,7 +107,7 @@ sub_800F20C: @ 0x0800F20C
 	bhi _0800F244
 	adds r1, r0, #0
 	mov r0, sp
-	bl __4Foodc
+	bl __4FoodUi
 	movs r1, #3
 	ldrsb r1, [r4, r1]
 	movs r2, #4
@@ -122,7 +122,7 @@ sub_800F20C: @ 0x0800F20C
 _0800F244:
 	adds r0, r5, #0
 	movs r1, #0xab
-	bl __4Foodc
+	bl __4FoodUi
 _0800F24C:
 	adds r0, r5, #0
 	add sp, #4
@@ -146,7 +146,7 @@ sub_800F258: @ 0x0800F258
 	bhi _0800F27C
 	adds r1, r0, #0
 	mov r0, sp
-	bl __7Articlec
+	bl __7ArticleUi
 	mov r0, sp
 	ldrb r0, [r0]
 	b _0800F28A
@@ -155,7 +155,7 @@ _0800F27C:
 	adds r4, #1
 	adds r0, r4, #0
 	movs r1, #0x5f
-	bl __7Articlec
+	bl __7ArticleUi
 	ldrb r0, [r4]
 _0800F28A:
 	add sp, #4
@@ -179,7 +179,7 @@ sub_800F294: @ 0x0800F294
 	bhi _0800F2FE
 	adds r1, r0, #0
 	mov r0, sp
-	bl __4Foodc
+	bl __4FoodUi
 	movs r1, #3
 	ldrsb r1, [r5, r1]
 	movs r2, #4
@@ -227,7 +227,7 @@ _0800F2FE:
 	add r4, sp, #0xc
 	adds r1, r0, #0
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	ldrb r1, [r4]
 	mov r0, sp
 	bl sub_800F040
@@ -538,7 +538,7 @@ _0800F540:
 _0800F544:
 	ldrb r1, [r4, #2]
 	mov r0, sp
-	bl __7Articlec
+	bl __7ArticleUi
 	mov r0, sp
 	bl CanBeDiscarded__C7Article
 	lsls r0, r0, #0x18
@@ -1057,7 +1057,7 @@ _0800F94C:
 	cmp r0, #0
 	bne _0800F976
 	adds r0, r4, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	strb r0, [r7]
 	mov r0, sp
 	bl GetId__C4Tool
@@ -1115,7 +1115,7 @@ _0800F9B0:
 	b _0800F9E6
 _0800F9C0:
 	adds r0, r4, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	strb r0, [r7]
 	mov r0, sp
 	bl GetId__C4Tool
@@ -1170,7 +1170,7 @@ _0800FA1C:
 	cmp r0, #0
 	bne _0800FA4A
 	adds r0, r4, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	strb r0, [r7]
 	mov r0, sp
 	bl GetId__C4Tool
@@ -1643,7 +1643,7 @@ _0800FD76:
 	beq _0800FDAA
 	adds r0, r6, #0
 	mov r1, r8
-	bl __4Foodc
+	bl __4FoodUi
 	ldrb r1, [r6]
 	mov r0, sp
 	adds r0, #5
@@ -1698,7 +1698,7 @@ _0800FDDE:
 	beq _0800FE02
 	add r0, sp, #4
 	adds r1, r7, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	add r0, sp, #4
 	ldrb r1, [r0]
 	mov r0, sp
@@ -1855,7 +1855,7 @@ _0800FF0E:
 	ldr r4, [r4]
 	add r0, sp, #0xc
 	adds r1, r6, #0
-	bl __4Toolc
+	bl __4ToolUi
 	add r0, sp, #0xc
 	ldrb r1, [r0]
 	mov r0, sp
@@ -1868,7 +1868,7 @@ _0800FF0E:
 	b _0800FF70
 _0800FF30:
 	adds r0, r5, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	mov r1, sp
 	adds r1, #0xd
 	strb r0, [r1]
@@ -15926,7 +15926,7 @@ sub_8016DB0: @ 0x08016DB0
 	adds r1, r0, #0
 	subs r1, #1
 	add r0, sp, #0x18
-	bl __4Foodc
+	bl __4FoodUi
 	ldrh r1, [r4, #2]
 	lsls r1, r1, #0x18
 	asrs r1, r1, #0x18
@@ -15944,17 +15944,17 @@ _08016E30: .4byte 0x00002214
 _08016E34:
 	mov r0, sp
 	movs r1, #0x3f
-	bl __4Foodc
+	bl __4FoodUi
 	b _08016E50
 _08016E3E:
 	mov r0, sp
 	movs r1, #0x40
-	bl __4Foodc
+	bl __4FoodUi
 	b _08016E50
 _08016E48:
 	mov r0, sp
 	movs r1, #0x40
-	bl __4Foodc
+	bl __4FoodUi
 _08016E50:
 	mov r0, sp
 	mov r1, sp
@@ -27208,7 +27208,7 @@ _0801EF34:
 	add r4, sp, #0x18
 	adds r0, r4, #0
 	movs r1, #0x15
-	bl __4Foodc
+	bl __4FoodUi
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x19
@@ -27783,7 +27783,7 @@ sub_801F3E4: @ 0x0801F3E4
 	beq _0801F506
 	add r4, sp, #0x34
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	adds r0, r4, #0
 	bl GetIconId__C7Article
 	lsls r0, r0, #0x10
@@ -28324,7 +28324,7 @@ sub_801F924: @ 0x0801F924
 	adds r0, #0x54
 	mov r8, r0
 	adds r0, r7, #0
-	bl sub_800E194
+	bl GetId__C7Product
 	adds r5, r0, #0
 	mov r0, r8
 	adds r1, r5, #0
@@ -35276,7 +35276,7 @@ _08024F7E:
 	cmp r0, #0
 	bne _08024FBA
 	adds r0, r4, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	add r0, sp, #0x58
 	strb r1, [r0]
@@ -35296,7 +35296,7 @@ _08024FBA:
 	cmp r0, #0
 	bne _08024FFC
 	adds r0, r4, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x59
@@ -36586,7 +36586,7 @@ sub_8025944: @ 0x08025944
 	bne _08025A34
 	ldr r4, [r4, #0x38]
 	adds r0, r5, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -36916,7 +36916,7 @@ _08025C4E:
 	adds r0, r4, #0
 	movs r1, #0x2d
 _08025C56:
-	bl __4Toolc
+	bl __4ToolUi
 	adds r0, r6, #0
 	adds r1, r4, #0
 	bl sub_802720C
@@ -36929,7 +36929,7 @@ _08025C68:
 	adds r4, #0xe
 	adds r0, r4, #0
 	movs r1, #0x4d
-	bl __4Toolc
+	bl __4ToolUi
 	adds r0, r6, #0
 	adds r1, r4, #0
 	bl sub_802720C
@@ -36979,7 +36979,7 @@ _08025CCE:
 	add r4, sp, #4
 	adds r0, r4, #0
 	movs r1, #0x36
-	bl __4Foodc
+	bl __4FoodUi
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #5
@@ -37142,7 +37142,7 @@ _08025DEA:
 	adds r0, r4, #0
 	movs r1, #0x26
 _08025DF2:
-	bl __7Articlec
+	bl __7ArticleUi
 	ldrb r1, [r4]
 	mov r0, sp
 	bl sub_800F040
@@ -37159,7 +37159,7 @@ _08025E0C:
 	adds r4, #0x25
 	adds r0, r4, #0
 	movs r1, #0x33
-	bl __7Articlec
+	bl __7ArticleUi
 	ldrb r1, [r4]
 	mov r0, sp
 	bl sub_800F040
@@ -37525,7 +37525,7 @@ sub_8026150: @ 0x08026150
 	mov r8, r2
 	add r4, sp, #8
 	adds r0, r4, #0
-	bl sub_800E0F0
+	bl __7Product
 	adds r0, r6, #0
 	bl sub_800F09C
 	adds r7, r4, #0
@@ -37552,7 +37552,7 @@ _0802617C:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	adds r0, r4, #0
-	bl sub_800E0FC
+	bl __7ProductG4Food
 	b _080261B8
 _080261A6:
 	mov r4, sp
@@ -37561,7 +37561,7 @@ _080261A6:
 	bl sub_800F0E8
 	adds r1, r0, #0
 	adds r0, r4, #0
-	bl sub_800E148
+	bl __7ProductG7Article
 _080261B8:
 	ldrb r0, [r4]
 	strb r0, [r7]
@@ -37570,11 +37570,11 @@ _080261BC:
 	adds r4, r0, #0
 	adds r4, #0x54
 	adds r0, r7, #0
-	bl sub_800E198
+	bl GetPrice__C7Product
 	cmp r0, #0
 	beq _080261EE
 	adds r0, r7, #0
-	bl sub_800E194
+	bl GetId__C7Product
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800B124
@@ -37582,7 +37582,7 @@ _080261BC:
 	cmp r0, #0
 	bne _080261EE
 	adds r0, r7, #0
-	bl sub_800E194
+	bl GetId__C7Product
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800B254
@@ -37745,7 +37745,7 @@ _080262FC:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	adds r0, r4, #0
-	bl sub_800E0FC
+	bl __7ProductG4Food
 	b _08026342
 _08026324:
 	mov r4, sp
@@ -37754,13 +37754,13 @@ _08026324:
 	bl sub_800F258
 	adds r1, r0, #0
 	adds r0, r4, #0
-	bl sub_800E148
+	bl __7ProductG7Article
 	b _08026342
 _08026338:
 	mov r4, sp
 	adds r4, #6
 	adds r0, r4, #0
-	bl sub_800E0F0
+	bl __7Product
 _08026342:
 	ldrb r0, [r4]
 	add sp, #8
@@ -37994,7 +37994,7 @@ _08026548:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -38058,7 +38058,7 @@ _080265D6:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -38072,7 +38072,7 @@ _080265F6:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -38106,7 +38106,7 @@ _0802663A:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -38119,7 +38119,7 @@ _08026654:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -38131,7 +38131,7 @@ _0802666E:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -38144,7 +38144,7 @@ _0802668A:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -38597,7 +38597,7 @@ _08026A2C:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -38661,7 +38661,7 @@ _08026ABA:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -38675,7 +38675,7 @@ _08026ADA:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -38709,7 +38709,7 @@ _08026B1E:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -38722,7 +38722,7 @@ _08026B38:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -38734,7 +38734,7 @@ _08026B52:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -38747,7 +38747,7 @@ _08026B6E:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -39244,7 +39244,7 @@ _08026F54:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -39308,7 +39308,7 @@ _08026FE2:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -39322,7 +39322,7 @@ _08027002:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -39356,7 +39356,7 @@ _08027046:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -39369,7 +39369,7 @@ _08027060:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -39381,7 +39381,7 @@ _0802707A:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -39394,7 +39394,7 @@ _08027096:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -39838,7 +39838,7 @@ _0802742C:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -39902,7 +39902,7 @@ _080274BA:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -39916,7 +39916,7 @@ _080274DA:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -39950,7 +39950,7 @@ _0802751E:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -39963,7 +39963,7 @@ _08027538:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -39975,7 +39975,7 @@ _08027552:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -39988,7 +39988,7 @@ _0802756E:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -40441,7 +40441,7 @@ _08027910:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -40505,7 +40505,7 @@ _0802799E:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -40519,7 +40519,7 @@ _080279BE:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -40553,7 +40553,7 @@ _08027A02:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -40566,7 +40566,7 @@ _08027A1C:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -40578,7 +40578,7 @@ _08027A36:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -40591,7 +40591,7 @@ _08027A52:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -41110,7 +41110,7 @@ _08027E78:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -41174,7 +41174,7 @@ _08027F06:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -41188,7 +41188,7 @@ _08027F26:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -41222,7 +41222,7 @@ _08027F6A:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -41235,7 +41235,7 @@ _08027F84:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -41252,7 +41252,7 @@ _08027FA8:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -41270,7 +41270,7 @@ _08027FCE:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -41498,7 +41498,7 @@ _0802816C:
 	adds r4, #7
 	strb r0, [r4]
 	adds r0, r4, #0
-	bl sub_800E198
+	bl GetPrice__C7Product
 	cmp r0, #0
 	bne _08028186
 _08028182:
@@ -41696,7 +41696,7 @@ _0802833C:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -41759,7 +41759,7 @@ _080283CA:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -41773,7 +41773,7 @@ _080283EA:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -41807,7 +41807,7 @@ _0802842E:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -41820,7 +41820,7 @@ _08028448:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -41837,7 +41837,7 @@ _0802846C:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -41855,7 +41855,7 @@ _08028492:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -42341,7 +42341,7 @@ _08028868:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -42405,7 +42405,7 @@ _080288F6:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -42419,7 +42419,7 @@ _08028916:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -42453,7 +42453,7 @@ _0802895A:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -42466,7 +42466,7 @@ _08028974:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -42478,7 +42478,7 @@ _0802898E:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -42491,7 +42491,7 @@ _080289AA:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -42989,7 +42989,7 @@ _08028D94:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -43053,7 +43053,7 @@ _08028E22:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -43067,7 +43067,7 @@ _08028E42:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -43101,7 +43101,7 @@ _08028E86:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -43114,7 +43114,7 @@ _08028EA0:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -43126,7 +43126,7 @@ _08028EBA:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -43139,7 +43139,7 @@ _08028ED6:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -43615,7 +43615,7 @@ _080292A8:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -43679,7 +43679,7 @@ _08029336:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -43693,7 +43693,7 @@ _08029356:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -43727,7 +43727,7 @@ _0802939A:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -43740,7 +43740,7 @@ _080293B4:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -43752,7 +43752,7 @@ _080293CE:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -43765,7 +43765,7 @@ _080293EA:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -44167,7 +44167,7 @@ _08029720:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -44231,7 +44231,7 @@ _080297AE:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -44245,7 +44245,7 @@ _080297CE:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -44279,7 +44279,7 @@ _08029812:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -44292,7 +44292,7 @@ _0802982C:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -44304,7 +44304,7 @@ _08029846:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -44317,7 +44317,7 @@ _08029862:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -44839,7 +44839,7 @@ _08029C74:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -44903,7 +44903,7 @@ _08029D02:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -44917,7 +44917,7 @@ _08029D22:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -44951,7 +44951,7 @@ _08029D66:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -44964,7 +44964,7 @@ _08029D80:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -44976,7 +44976,7 @@ _08029D9A:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -44989,7 +44989,7 @@ _08029DB6:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -45222,7 +45222,7 @@ sub_8029F30: @ 0x08029F30
 	beq _08029F9E
 	mov r0, sp
 	adds r1, r3, #0
-	bl __4Toolc
+	bl __4ToolUi
 	mov r0, sp
 	bl GetIconId__C4Tool
 	adds r4, r0, #0
@@ -45432,7 +45432,7 @@ _0802A148:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -45496,7 +45496,7 @@ _0802A1D6:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -45510,7 +45510,7 @@ _0802A1F6:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -45544,7 +45544,7 @@ _0802A23A:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -45556,7 +45556,7 @@ _0802A252:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -45569,7 +45569,7 @@ _0802A26E:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -45582,7 +45582,7 @@ _0802A28A:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -45943,7 +45943,7 @@ sub_802A510: @ 0x0802A510
 	ldr r4, [r3, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -46600,7 +46600,7 @@ sub_802AA84: @ 0x0802AA84
 	ldr r1, _0802AADC @ =0x00001BD8
 	adds r4, r4, r1
 	adds r0, r5, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -46634,7 +46634,7 @@ _0802AAE4:
 	ldr r1, _0802AB90 @ =0x00001BD8
 	adds r4, r4, r1
 	adds r0, r5, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -46671,7 +46671,7 @@ _0802AB34:
 	ldr r1, _0802AB90 @ =0x00001BD8
 	adds r4, r4, r1
 	adds r0, r5, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -49781,7 +49781,7 @@ _0802C8A8:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -49911,7 +49911,7 @@ _0802C9AA:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -50225,7 +50225,7 @@ _0802CC90:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -50986,7 +50986,7 @@ _0802D2F0:
 	ldr r4, [r5, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -51050,7 +51050,7 @@ _0802D37E:
 	ldr r4, [r5, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -51064,7 +51064,7 @@ _0802D39E:
 	ldr r4, [r5, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -51098,7 +51098,7 @@ _0802D3E2:
 	ldr r4, [r5, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -51111,7 +51111,7 @@ _0802D3FC:
 	ldr r4, [r5, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -51123,7 +51123,7 @@ _0802D416:
 	ldr r4, [r5, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -51136,7 +51136,7 @@ _0802D432:
 	ldr r4, [r5, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -53236,7 +53236,7 @@ _0802E486:
 	add r4, sp, #0x5c
 	strb r0, [r4]
 	adds r0, r4, #0
-	bl sub_800E198
+	bl GetPrice__C7Product
 	cmp r0, #0
 	bne _0802E49C
 	b _0802E7BA
@@ -53357,7 +53357,7 @@ _0802E582:
 	adds r4, #0x5d
 	strb r0, [r4]
 	adds r0, r4, #0
-	bl sub_800E198
+	bl GetPrice__C7Product
 	cmp r0, #0
 	bne _0802E59A
 	b _0802E7BA
@@ -53556,7 +53556,7 @@ _0802E6FC:
 	add r4, sp, #0xc
 	adds r0, r4, #0
 	mov r1, r8
-	bl __4Foodc
+	bl __4FoodUi
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0xd
@@ -53597,7 +53597,7 @@ _0802E740:
 	adds r4, #0x5e
 	adds r0, r4, #0
 	movs r1, #0x35
-	bl __7Articlec
+	bl __7ArticleUi
 	ldrb r1, [r4]
 	adds r0, r5, #0
 	bl sub_800F040
@@ -55981,7 +55981,7 @@ _0802FA46:
 	ldr r4, [r6, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -56289,7 +56289,7 @@ _0802FCBC:
 	ldr r4, [r2, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -56319,7 +56319,7 @@ _0802FCE4:
 	adds r4, #0x6d
 	adds r0, r4, #0
 	movs r1, #0x16
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r1, [r4]
 	mov r0, sp
 	movs r2, #1
@@ -56361,7 +56361,7 @@ _0802FD44:
 	add r4, sp, #0x78
 	adds r0, r4, #0
 	movs r1, #0x2e
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r1, [r4]
 	mov r0, sp
 	movs r2, #1
@@ -57748,7 +57748,7 @@ _0803080C:
 	ldr r4, [r3, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -57775,7 +57775,7 @@ _08030844:
 	ldr r4, [r0, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -57868,7 +57868,7 @@ _08030908:
 	ldr r4, [r2, #0x38]
 	adds r0, r4, #0
 	adds r0, #0x5c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -58328,7 +58328,7 @@ _08030CB6:
 	ldr r5, [r3, #0x14]
 	add r4, sp, #4
 	adds r0, r4, #0
-	bl __4Foodc
+	bl __4FoodUi
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #5
@@ -58437,7 +58437,7 @@ _08030D92:
 	ldr r5, [r0, #0x14]
 	add r4, sp, #0xc0
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	ldrb r1, [r4]
 	mov r0, sp
 	bl sub_800F040
@@ -62875,7 +62875,7 @@ _080331F8:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	ldr r0, [sp, #0x54]
-	bl sub_800E0FC
+	bl __7ProductG4Food
 	ldr r0, [sp, #0x54]
 	b _08033234
 _08033220:
@@ -62885,10 +62885,10 @@ _08033220:
 	bl sub_800F0E8
 	adds r1, r0, #0
 	adds r0, r4, #0
-	bl sub_800E148
+	bl __7ProductG7Article
 	adds r0, r4, #0
 _08033234:
-	bl sub_800E198
+	bl GetPrice__C7Product
 	rsbs r1, r0, #0
 	orrs r1, r0
 	lsrs r1, r1, #0x1f
@@ -63432,9 +63432,9 @@ _08033650:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	adds r0, r4, #0
-	bl sub_800E0FC
+	bl __7ProductG4Food
 	adds r0, r4, #0
-	bl sub_800E198
+	bl GetPrice__C7Product
 	rsbs r1, r0, #0
 	orrs r1, r0
 	lsrs r0, r1, #0x1f
@@ -63446,9 +63446,9 @@ _08033684:
 	bl sub_800F0E8
 	adds r1, r0, #0
 	adds r0, r4, #0
-	bl sub_800E148
+	bl __7ProductG7Article
 	adds r0, r4, #0
-	bl sub_800E198
+	bl GetPrice__C7Product
 	rsbs r1, r0, #0
 	orrs r1, r0
 	lsrs r0, r1, #0x1f
@@ -64629,7 +64629,7 @@ _08034584:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	adds r0, r5, #0
-	bl sub_800E0FC
+	bl __7ProductG4Food
 	ldr r2, [r4]
 	ldr r0, [sp, #0x28]
 	adds r1, r5, #0
@@ -64647,7 +64647,7 @@ _080345C0:
 	bl sub_800F0E8
 	adds r1, r0, #0
 	adds r0, r5, #0
-	bl sub_800E148
+	bl __7ProductG7Article
 	ldr r2, [r4]
 	ldr r0, [sp, #0x28]
 	adds r1, r5, #0
@@ -64810,7 +64810,7 @@ _08034716:
 	adds r6, #0x1e
 	add r5, sp, #8
 	adds r0, r5, #0
-	bl __4Foodc
+	bl __4FoodUi
 	ldrb r1, [r5]
 	mov r0, sp
 	adds r0, #9
@@ -64823,7 +64823,7 @@ _08034716:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	adds r0, r6, #0
-	bl sub_800E0FC
+	bl __7ProductG4Food
 	ldr r2, [r4]
 	ldr r0, [sp, #0x28]
 	adds r1, r6, #0
@@ -64885,10 +64885,10 @@ _080347B2:
 	adds r6, #0x1f
 	add r4, sp, #0x20
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	ldrb r1, [r4]
 	adds r0, r6, #0
-	bl sub_800E148
+	bl __7ProductG7Article
 	ldr r2, [r5]
 	ldr r0, [sp, #0x28]
 	adds r1, r6, #0
@@ -65011,7 +65011,7 @@ _08034896:
 	add r5, sp, #8
 	adds r0, r5, #0
 	adds r1, r7, #0
-	bl __4Foodc
+	bl __4FoodUi
 	ldrb r1, [r5]
 	mov r0, sp
 	adds r0, #9
@@ -65024,7 +65024,7 @@ _08034896:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	adds r0, r6, #0
-	bl sub_800E0FC
+	bl __7ProductG4Food
 	ldr r2, [r4]
 	ldr r0, [sp, #0x28]
 	adds r1, r6, #0
@@ -90395,7 +90395,7 @@ _08041542:
 _08041550:
 	add r4, sp, #0x10
 	adds r0, r4, #0
-	bl __4Foodc
+	bl __4FoodUi
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x11
@@ -90436,7 +90436,7 @@ _08041596:
 	mov r4, sp
 	adds r4, #0x1a
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	ldrb r1, [r4]
 	add r0, sp, #0xc
 	bl sub_800F040
@@ -90466,7 +90466,7 @@ _080415D6:
 	beq _0804168A
 	add r4, sp, #0x10
 	adds r0, r4, #0
-	bl __4Foodc
+	bl __4FoodUi
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x11
@@ -90507,7 +90507,7 @@ _08041628:
 	mov r4, sp
 	adds r4, #0x1b
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	ldrb r1, [r4]
 	add r0, sp, #0xc
 	bl sub_800F040
@@ -90572,7 +90572,7 @@ _080416A2:
 	cmp r0, #0
 	bne _080416D0
 	adds r0, r4, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	add r0, sp, #0x1c
 	strb r1, [r0]
@@ -90664,7 +90664,7 @@ _0804176A:
 	mov r4, sp
 	adds r4, #0x1d
 	adds r0, r4, #0
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r1, [r4]
 	add r0, sp, #0xc
 	adds r2, r6, #0
@@ -90686,7 +90686,7 @@ _08041794:
 _080417A4: .4byte 0x00001BD8
 _080417A8:
 	adds r0, r4, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x1e
@@ -90695,7 +90695,7 @@ _080417A8:
 	cmp r0, #5
 	beq _0804182E
 	adds r0, r4, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x1f
@@ -90704,7 +90704,7 @@ _080417A8:
 	cmp r0, #0xd
 	beq _0804182E
 	adds r0, r4, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	add r0, sp, #0x20
 	strb r1, [r0]
@@ -90712,7 +90712,7 @@ _080417A8:
 	cmp r0, #0x15
 	beq _0804182E
 	adds r0, r4, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x21
@@ -90721,7 +90721,7 @@ _080417A8:
 	cmp r0, #0x1d
 	beq _0804182E
 	adds r0, r4, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x22
@@ -90730,7 +90730,7 @@ _080417A8:
 	cmp r0, #0x25
 	beq _0804182E
 	adds r0, r4, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x23
@@ -95071,7 +95071,7 @@ _08043BB0:
 	add r4, sp, #0x30
 	adds r0, r4, #0
 	adds r1, r6, #0
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r1, [r4]
 	add r0, sp, #0xc
 	movs r2, #1
@@ -95090,7 +95090,7 @@ _08043BF0: .4byte 0x00001C34
 _08043BF4:
 	movs r4, #0
 	adds r0, r7, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x31
@@ -95217,7 +95217,7 @@ _08043D06:
 	adds r4, #0x32
 	adds r0, r4, #0
 	adds r1, r7, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	ldrb r1, [r4]
 	adds r0, r6, #0
 	bl sub_800F3E8
@@ -97797,7 +97797,7 @@ _08045128:
 	mov r4, sp
 	adds r4, #0x36
 	adds r0, r4, #0
-	bl __4Toolc
+	bl __4ToolUi
 	adds r0, r4, #0
 	bl GetIconId__C4Tool
 	b _080451A6
@@ -97818,7 +97818,7 @@ _0804513A:
 	str r0, [r4]
 _08045156:
 	add r0, sp, #0xc
-	bl __4Foodc
+	bl __4FoodUi
 	add r0, sp, #0xc
 	bl GetIconId__C4Food
 	lsls r0, r0, #0x10
@@ -97855,7 +97855,7 @@ _08045196:
 	mov r4, sp
 	adds r4, #0x37
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	adds r0, r4, #0
 	bl GetIconId__C7Article
 _080451A6:
@@ -98022,7 +98022,7 @@ _080452DE:
 	cmp r0, #0
 	bne _08045322
 	adds r0, r4, #0
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	mov r1, sp
 	adds r1, #0x3a
 	strb r0, [r1]
@@ -98344,9 +98344,9 @@ _0804554C:
 	mov r4, sp
 	adds r4, #0x3b
 	adds r0, r4, #0
-	bl sub_800E0F8
+	bl __7ProductUi
 	adds r0, r4, #0
-	bl sub_800E1C0
+	bl GetName__C7Product
 	adds r2, r0, #0
 	adds r0, r5, #0
 	adds r1, r6, #0
@@ -114467,7 +114467,7 @@ sub_804E0F8: @ 0x0804E0F8
 	bne _0804E170
 	movs r7, #0
 	adds r0, r4, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	mov r1, sp
 	strb r0, [r1]
 	mov r0, sp
@@ -114766,7 +114766,7 @@ sub_804E354: @ 0x0804E354
 	cmp r0, #0
 	bne _0804E390
 	adds r0, r4, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	mov r1, sp
 	strb r0, [r1]
 	mov r0, sp
@@ -126821,7 +126821,7 @@ _08054918:
 	adds r5, r6, r3
 	adds r0, r7, #0
 	adds r1, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	adds r0, r7, #0
 	bl GetIconId__C7Article
 	adds r1, r0, #0
@@ -144338,7 +144338,7 @@ _0805D588:
 	ldr r0, _0805D5C0 @ =0x080FB0F0
 	ldrh r1, [r0, #0x10]
 	adds r0, r7, #0
-	bl __4Foodc
+	bl __4FoodUi
 	ldr r5, [r6, #8]
 	ldr r0, _0805D5C4 @ =0x00001C2C
 	adds r5, r5, r0
@@ -144403,7 +144403,7 @@ _0805D600:
 	adds r0, r0, r1
 	ldrh r1, [r0]
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	ldr r0, [r6, #8]
 	ldr r1, _0805D680 @ =0x00001C2C
 	adds r0, r0, r1
@@ -185344,9 +185344,9 @@ _08070F88:
 	add r4, sp, #0xb0
 	adds r0, r4, #0
 	ldr r1, [sp, #0xe0]
-	bl sub_800E0F8
+	bl __7ProductUi
 	adds r0, r4, #0
-	bl sub_800E214
+	bl GetIconId__C7Product
 	adds r2, r0, #0
 	lsls r2, r2, #0x10
 	lsrs r2, r2, #0x10
@@ -185581,9 +185581,9 @@ _08071142:
 	strh r1, [r0]
 	ldr r0, [sp, #0xf4]
 	ldr r1, [sp, #0xe4]
-	bl sub_800E0F8
+	bl __7ProductUi
 	ldr r0, [sp, #0xf4]
-	bl sub_800E1C0
+	bl GetName__C7Product
 	adds r5, r0, #0
 	bl strlen
 	adds r4, r0, #0
@@ -205772,7 +205772,7 @@ _0807B212:
 	add r4, sp, #0xd4
 	ldr r1, [sp, #8]
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	adds r0, r4, #0
 	bl GetIconId__C7Article
 	b _0807B2AA
@@ -205784,7 +205784,7 @@ _0807B298:
 	adds r4, #0xd5
 	ldr r1, [sp, #8]
 	adds r0, r4, #0
-	bl __4Toolc
+	bl __4ToolUi
 	adds r0, r4, #0
 	bl GetIconId__C4Tool
 _0807B2AA:
@@ -206716,7 +206716,7 @@ _0807B99C:
 	add r4, sp, #0x28
 	ldr r1, [sp]
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	adds r0, r4, #0
 	bl GetDesc__C7Article
 	adds r1, r0, #0
@@ -206726,7 +206726,7 @@ _0807B9B0:
 	adds r4, #0x29
 	ldr r1, [sp]
 	adds r0, r4, #0
-	bl __4Toolc
+	bl __4ToolUi
 	adds r0, r4, #0
 	bl GetDesc__C4Tool
 	adds r1, r0, #0
@@ -207903,7 +207903,7 @@ _0807C308:
 	add r5, sp, #0x7c
 	ldr r1, [sp, #0x10]
 	adds r0, r5, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	ldr r6, _0807C474 @ =0x000022B4
 	adds r4, r7, r6
 	mov r0, sl
@@ -208101,7 +208101,7 @@ _0807C4F0:
 	ldr r0, [r7, #8]
 	ldr r2, _0807C558 @ =0x00001C34
 	adds r0, r0, r2
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x7d
@@ -208171,7 +208171,7 @@ _0807C564:
 	bne _0807C5C2
 	ldr r0, [r7, #8]
 	adds r0, r0, r5
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x7e
@@ -208200,7 +208200,7 @@ _0807C5C2:
 	adds r5, #0x7f
 	ldr r1, [sp, #0x10]
 	adds r0, r5, #0
-	bl __4Toolc
+	bl __4ToolUi
 	ldr r3, _0807C724 @ =0x000022B4
 	adds r4, r7, r3
 	movs r6, #0
@@ -208949,7 +208949,7 @@ _0807CC04:
 	add r4, sp, #0x80
 	adds r0, r4, #0
 	movs r1, #0x4a
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r1, [r4]
 	adds r0, r6, #0
 	mov r2, r8
@@ -208967,7 +208967,7 @@ _0807CC48:
 	ldr r0, [r7, #8]
 	ldr r1, _0807CCC8 @ =0x00001C34
 	adds r0, r0, r1
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x81
@@ -209556,7 +209556,7 @@ sub_807D1DC: @ 0x0807D1DC
 	adds r0, r0, r2
 	ldr r1, [r0]
 	mov r0, sp
-	bl __4Toolc
+	bl __4ToolUi
 	mov r0, sp
 	bl GetDesc__C4Tool
 	adds r1, r0, #0
@@ -210051,7 +210051,7 @@ _0807D58E:
 	add r4, sp, #0xc0
 	ldr r1, [r2]
 	adds r0, r4, #0
-	bl __4Toolc
+	bl __4ToolUi
 	adds r0, r4, #0
 	bl GetIconId__C4Tool
 	adds r1, r0, #0
@@ -210298,7 +210298,7 @@ _0807D7C4:
 	ldr r0, [r7, #8]
 	ldr r3, _0807D898 @ =0x00001C34
 	adds r0, r0, r3
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	add r0, sp, #0xcc
 	strb r1, [r0]
@@ -210345,7 +210345,7 @@ _0807D7F6:
 	bne _0807D85A
 	ldr r0, [r7, #8]
 	adds r0, r0, r6
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0xcd
@@ -210418,7 +210418,7 @@ _0807D8A8:
 	mov r3, sb
 	ldr r1, [r3]
 	adds r0, r5, #0
-	bl __4Toolc
+	bl __4ToolUi
 	ldr r0, _0807D9FC @ =0x000006A4
 	adds r4, r7, r0
 	movs r1, #0
@@ -210741,7 +210741,7 @@ _0807DB0E:
 	mov r0, sb
 	ldr r1, [r0]
 	adds r0, r4, #0
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r1, [r4]
 	adds r0, r6, #0
 	mov r2, r8
@@ -210760,7 +210760,7 @@ _0807DBA8:
 	ldr r0, [r7, #8]
 	ldr r1, _0807DBF4 @ =0x00001C34
 	adds r0, r0, r1
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	add r0, sp, #0xd0
 	strb r1, [r0]
@@ -211129,7 +211129,7 @@ sub_807DE3C: @ 0x0807DE3C
 	add r6, sp, #0xa0
 	ldr r1, [r4]
 	adds r0, r6, #0
-	bl __4Foodc
+	bl __4FoodUi
 	adds r0, r6, #0
 	bl GetIconId__C4Food
 	adds r1, r0, #0
@@ -211363,7 +211363,7 @@ _0807E0C0:
 	mov r2, sl
 	ldr r1, [r2]
 	adds r0, r5, #0
-	bl __4Foodc
+	bl __4FoodUi
 	movs r3, #0xd5
 	lsls r3, r3, #3
 	adds r4, r7, r3
@@ -211595,7 +211595,7 @@ _0807E286:
 	mov r2, sl
 	ldr r1, [r2]
 	adds r0, r4, #0
-	bl __4Foodc
+	bl __4FoodUi
 	ldrb r1, [r4]
 	ldrb r0, [r4, #1]
 	lsls r0, r0, #8
@@ -211870,7 +211870,7 @@ sub_807E51C: @ 0x0807E51C
 	adds r0, r0, r2
 	ldr r1, [r0]
 	mov r0, sp
-	bl __4Foodc
+	bl __4FoodUi
 	mov r0, sp
 	bl GetDesc__C4Food
 	adds r1, r0, #0
@@ -212075,7 +212075,7 @@ _0807E6B4:
 	str r1, [r2, #4]
 	ldr r1, [r2]
 	ldr r0, [sp, #0xe8]
-	bl __4Foodc
+	bl __4FoodUi
 	ldr r0, [sp, #0xe8]
 	bl GetIconId__C4Food
 	adds r1, r0, #0
@@ -212445,7 +212445,7 @@ _0807E9D8:
 	mov r0, r8
 	ldr r1, [r0]
 	adds r0, r5, #0
-	bl __4Foodc
+	bl __4FoodUi
 	ldr r1, _0807EB28 @ =0x000006A4
 	adds r4, r7, r1
 	movs r2, #0
@@ -212759,7 +212759,7 @@ _0807EC2E:
 	mov r0, r8
 	ldr r1, [r0]
 	adds r0, r4, #0
-	bl __4Foodc
+	bl __4FoodUi
 	ldrb r1, [r4]
 	ldrb r0, [r4, #1]
 	lsls r0, r0, #8
@@ -213102,7 +213102,7 @@ sub_807EF14: @ 0x0807EF14
 	adds r0, r0, r5
 	ldr r1, [r0]
 	mov r0, sp
-	bl __4Foodc
+	bl __4FoodUi
 	mov r0, sp
 	bl GetDesc__C4Food
 	adds r1, r0, #0
@@ -213399,7 +213399,7 @@ _0807F156:
 	bne _0807F19C
 	ldr r1, [sp, #0x18]
 	adds r0, r6, #0
-	bl __4Foodc
+	bl __4FoodUi
 	adds r0, r6, #0
 	bl GetIconId__C4Food
 	lsls r0, r0, #0x10
@@ -213663,7 +213663,7 @@ _0807F39A:
 	add r4, sp, #0xc0
 	ldr r1, [sp, #0x18]
 	adds r0, r4, #0
-	bl __4Foodc
+	bl __4FoodUi
 	adds r0, r4, #0
 	bl GetIconId__C4Food
 	lsls r0, r0, #0x10
@@ -214018,7 +214018,7 @@ _0807F69E:
 	adds r1, r1, r0
 	ldr r1, [r1]
 	mov r0, sp
-	bl __4Toolc
+	bl __4ToolUi
 	mov r0, sp
 	bl GetDesc__C4Tool
 	b _0807F6D4
@@ -214032,7 +214032,7 @@ _0807F6BC:
 	adds r0, r0, r1
 	ldr r1, [r0]
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	adds r0, r4, #0
 	bl GetDesc__C7Article
 _0807F6D4:
@@ -214169,7 +214169,7 @@ _0807F7CC:
 	add r4, sp, #0xc0
 	ldr r1, [r5]
 	adds r0, r4, #0
-	bl __4Toolc
+	bl __4ToolUi
 	adds r0, r4, #0
 	bl GetIconId__C4Tool
 	b _0807F7FE
@@ -214181,7 +214181,7 @@ _0807F7EC:
 	adds r4, #0xc1
 	ldr r1, [r5]
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	adds r0, r4, #0
 	bl GetIconId__C7Article
 _0807F7FE:
@@ -214793,7 +214793,7 @@ _0807FCC4:
 	ldr r0, [r6, #8]
 	ldr r1, _0807FD88 @ =0x00001C34
 	adds r0, r0, r1
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	add r0, sp, #0x34
 	strb r1, [r0]
@@ -214854,7 +214854,7 @@ _0807FD1A:
 	ldr r0, [r6, #8]
 	adds r3, r7, #0
 	adds r0, r0, r3
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x35
@@ -214985,7 +214985,7 @@ _0807FE3C:
 	adds r5, #0x36
 	ldr r1, [sp, #0x2c]
 	adds r0, r5, #0
-	bl __4Toolc
+	bl __4ToolUi
 	ldr r0, _0807FF98 @ =0x000006A4
 	adds r4, r6, r0
 	mov r1, sl
@@ -215165,7 +215165,7 @@ _0807FFC8:
 	adds r5, #0x37
 	ldr r1, [sp, #0x2c]
 	adds r0, r5, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	ldrb r1, [r5]
 	adds r0, r4, #0
 	bl sub_800F3E8
@@ -215493,7 +215493,7 @@ _0808023E:
 	add r4, sp, #0x38
 	ldr r1, [sp, #0x2c]
 	adds r0, r4, #0
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r2, r7, #0
@@ -215512,7 +215512,7 @@ _080802CC:
 	ldr r0, [r6, #8]
 	ldr r3, _08080318 @ =0x00001C34
 	adds r0, r0, r3
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x39
@@ -215943,7 +215943,7 @@ _08080620:
 	str r1, [r2, #4]
 	ldr r1, [r2]
 	ldr r0, [sp, #0xe8]
-	bl __4Foodc
+	bl __4FoodUi
 	ldr r0, [sp, #0xe8]
 	bl GetIconId__C4Food
 	adds r1, r0, #0
@@ -216053,7 +216053,7 @@ _080806F6:
 	adds r0, r0, r1
 	ldr r1, [r0]
 	ldr r0, [sp, #0xe8]
-	bl __4Foodc
+	bl __4FoodUi
 	ldr r0, [sp, #0xe8]
 	bl GetDesc__C4Food
 	adds r1, r0, #0
@@ -216158,7 +216158,7 @@ _080807F8:
 	adds r0, r0, r1
 	ldr r1, [r0]
 	adds r0, r4, #0
-	bl __4Foodc
+	bl __4FoodUi
 	adds r0, r4, #0
 	bl GetDesc__C4Food
 	adds r1, r0, #0
@@ -216330,7 +216330,7 @@ _0808097A:
 	mov r2, r8
 	ldr r1, [r2]
 	adds r0, r5, #0
-	bl __4Foodc
+	bl __4FoodUi
 	ldr r3, _08080AD4 @ =0x000006AC
 	adds r4, r7, r3
 	movs r0, #0
@@ -216628,7 +216628,7 @@ _08080BAE:
 	mov r3, r8
 	ldr r1, [r3]
 	adds r0, r4, #0
-	bl __4Foodc
+	bl __4FoodUi
 	ldrb r1, [r4]
 	ldrb r0, [r4, #1]
 	lsls r0, r0, #8
@@ -217038,7 +217038,7 @@ _08080F2C:
 	beq _08080FD0
 	add r4, sp, #0x128
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	adds r0, r4, #0
 	bl GetIconId__C7Article
 	adds r1, r0, #0
@@ -217261,7 +217261,7 @@ sub_8081108: @ 0x08081108
 	adds r0, r0, r1
 	ldr r1, [r0]
 	mov r0, sp
-	bl __7Articlec
+	bl __7ArticleUi
 	mov r0, sp
 	bl GetDesc__C7Article
 	adds r1, r0, #0
@@ -217712,7 +217712,7 @@ _080814B8:
 	adds r5, #0x21
 	ldr r1, [sp, #0x18]
 	adds r0, r5, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	ldr r2, _08081610 @ =0x000006AC
 	adds r4, r6, r2
 	movs r0, #0
@@ -218061,7 +218061,7 @@ _080817A0:
 	adds r5, #0x22
 	ldr r1, [sp, #0x18]
 	adds r0, r5, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	ldrb r1, [r5]
 	adds r0, r4, #0
 	bl sub_800F3E8
@@ -218214,7 +218214,7 @@ _080818A4:
 	adds r5, #0x23
 	ldr r1, [sp, #0x18]
 	adds r0, r5, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	ldrb r1, [r5]
 	adds r0, r4, #0
 	bl sub_800F3E8
@@ -218519,7 +218519,7 @@ sub_8081B40: @ 0x08081B40
 	adds r0, r0, r5
 	ldr r1, [r0]
 	mov r0, sp
-	bl __4Foodc
+	bl __4FoodUi
 	mov r0, sp
 	bl GetDesc__C4Food
 	adds r1, r0, #0
@@ -218740,7 +218740,7 @@ _08081CFA:
 	bne _08081D40
 	ldr r1, [sp, #0x18]
 	adds r0, r6, #0
-	bl __4Foodc
+	bl __4FoodUi
 	adds r0, r6, #0
 	bl GetIconId__C4Food
 	lsls r0, r0, #0x10
@@ -219006,7 +219006,7 @@ _08081F42:
 	add r4, sp, #0xc0
 	ldr r1, [sp, #0x18]
 	adds r0, r4, #0
-	bl __4Foodc
+	bl __4FoodUi
 	adds r0, r4, #0
 	bl GetIconId__C4Food
 	lsls r0, r0, #0x10
@@ -219535,7 +219535,7 @@ sub_808234C: @ 0x0808234C
 	add r4, sp, #0xb0
 	adds r0, r4, #0
 	mov r1, r8
-	bl __4Toolc
+	bl __4ToolUi
 	adds r0, r4, #0
 	bl GetIconId__C4Tool
 	adds r1, r0, #0
@@ -220296,7 +220296,7 @@ _08082960:
 	add r4, sp, #0x40
 	ldr r1, [sp, #0xc]
 	adds r0, r4, #0
-	bl __4Toolc
+	bl __4ToolUi
 	adds r0, r4, #0
 	bl GetIconId__C4Tool
 	adds r1, r0, #0
@@ -220315,7 +220315,7 @@ _08082988:
 	adds r4, #0x41
 	ldr r1, [sp, #0xc]
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	adds r0, r4, #0
 	bl GetIconId__C7Article
 	adds r1, r0, #0
@@ -220650,7 +220650,7 @@ _08082C4A:
 	add r4, sp, #0x14
 	ldr r1, [r2]
 	adds r0, r4, #0
-	bl __4Toolc
+	bl __4ToolUi
 	adds r0, r4, #0
 	bl GetDesc__C4Tool
 	adds r1, r0, #0
@@ -220705,7 +220705,7 @@ _08082CA8:
 	ldr r0, [r4, #8]
 	ldr r1, _08082CE8 @ =0x00001C34
 	adds r0, r0, r1
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	mov r1, sp
 	strb r0, [r1]
 	mov r0, sp
@@ -221250,7 +221250,7 @@ _080831BC:
 	add r4, sp, #0x40
 	ldr r1, [sp, #0x10]
 	adds r0, r4, #0
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r1, [r4]
 	mov r0, sb
 	movs r2, #1
@@ -221636,7 +221636,7 @@ _08083536:
 	ldr r0, [r7, #8]
 	ldr r4, _08083568 @ =0x00001C34
 	adds r0, r0, r4
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x41
@@ -221665,7 +221665,7 @@ _08083570:
 	adds r0, r0, r5
 	adds r1, r4, #0
 	bl sub_800FE18
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x42
@@ -222883,7 +222883,7 @@ _08083F74:
 	adds r0, r4, #0
 	movs r1, #0x5a
 _08083F7C:
-	bl __7Articlec
+	bl __7ArticleUi
 	adds r0, r4, #0
 	bl GetIconId__C7Article
 	lsls r0, r0, #0x10
@@ -224083,7 +224083,7 @@ _08084FB8:
 	adds r5, #0x55
 	adds r0, r5, #0
 	movs r1, #0x5a
-	bl __7Articlec
+	bl __7ArticleUi
 	ldrb r1, [r5]
 	adds r0, r4, #0
 	bl sub_800F3E8
@@ -225001,7 +225001,7 @@ _080856CE:
 	add r4, sp, #0xd4
 	ldr r1, [sp, #8]
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	adds r0, r4, #0
 	bl GetIconId__C7Article
 	b _08085766
@@ -225013,7 +225013,7 @@ _08085754:
 	adds r4, #0xd5
 	ldr r1, [sp, #8]
 	adds r0, r4, #0
-	bl __4Toolc
+	bl __4ToolUi
 	adds r0, r4, #0
 	bl GetIconId__C4Tool
 _08085766:
@@ -226079,7 +226079,7 @@ _08085F5C:
 	add r4, sp, #0x28
 	ldr r1, [sp]
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	adds r0, r4, #0
 	bl GetDesc__C7Article
 	adds r1, r0, #0
@@ -226089,7 +226089,7 @@ _08085F70:
 	adds r4, #0x29
 	ldr r1, [sp]
 	adds r0, r4, #0
-	bl __4Toolc
+	bl __4ToolUi
 	adds r0, r4, #0
 	bl GetDesc__C4Tool
 	adds r1, r0, #0
@@ -227527,7 +227527,7 @@ _08086AE0:
 	ldr r0, [r7, #8]
 	ldr r3, _08086C7C @ =0x00001C34
 	adds r0, r0, r3
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	add r0, sp, #0x78
 	strb r1, [r0]
@@ -228103,7 +228103,7 @@ _08086F84:
 	add r5, sp, #0x8c
 	ldr r1, [sp, #0x10]
 	adds r0, r5, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	ldr r3, _08087094 @ =0x00003B34
 	adds r4, r7, r3
 	mov r6, sl
@@ -228277,7 +228277,7 @@ _08087120:
 	ldr r0, [r7, #8]
 	ldr r2, _08087190 @ =0x00001C34
 	adds r0, r0, r2
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x8d
@@ -228353,7 +228353,7 @@ _0808719C:
 	bne _080871FA
 	ldr r0, [r7, #8]
 	adds r0, r0, r5
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x8e
@@ -228382,7 +228382,7 @@ _080871FA:
 	adds r5, #0x8f
 	ldr r1, [sp, #0x10]
 	adds r0, r5, #0
-	bl __4Toolc
+	bl __4ToolUi
 	ldr r3, _0808735C @ =0x00003B34
 	adds r4, r7, r3
 	movs r6, #0
@@ -229302,7 +229302,7 @@ _080879BC:
 	add r4, sp, #0x90
 	ldr r1, [sp, #0x10]
 	adds r0, r4, #0
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r1, [r4]
 	adds r0, r6, #0
 	mov r2, r8
@@ -229320,7 +229320,7 @@ _080879EC:
 	ldr r0, [r7, #8]
 	ldr r2, _08087A78 @ =0x00001C34
 	adds r0, r0, r2
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x91
@@ -229478,7 +229478,7 @@ _08087AF8:
 	adds r4, #0x92
 	adds r0, r4, #0
 	movs r1, #0x49
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r1, [r4]
 	adds r0, r6, #0
 	movs r2, #1
@@ -235333,7 +235333,7 @@ _0808ACE2:
 	movs r2, #2
 	bl memcpy
 	adds r0, r4, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r7, #0
 	bl sub_80CE1C4
@@ -235392,14 +235392,14 @@ _0808AD6A:
 	bl memcpy
 	add r5, sp, #0x20
 	adds r0, r5, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	add r0, sp, #0x30
 	strb r1, [r0]
 	bl GetId__C4Tool
 	adds r4, r0, #0
 	adds r0, r6, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x31
@@ -235942,7 +235942,7 @@ _0808B22E:
 	movs r2, #2
 	bl memcpy
 	adds r0, r4, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r7, #0
 	bl sub_80CE1C4
@@ -236001,14 +236001,14 @@ _0808B2B6:
 	bl memcpy
 	add r6, sp, #0x20
 	adds r0, r6, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	add r0, sp, #0x34
 	strb r1, [r0]
 	bl GetId__C4Tool
 	adds r4, r0, #0
 	adds r0, r5, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x35
@@ -236376,7 +236376,7 @@ _0808B5EE:
 	b _0808B830
 _0808B64A:
 	add r0, sp, #4
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x36
@@ -236384,7 +236384,7 @@ _0808B64A:
 	bl GetId__C4Tool
 	adds r4, r0, #0
 	adds r0, r5, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x37
@@ -237150,7 +237150,7 @@ _0808BCE2:
 	cmp r0, #0
 	bne _0808BD3C
 	add r0, sp, #4
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	ldr r0, [r5, #8]
 	ldr r2, _0808BD98 @ =0x00001BD8
@@ -237184,7 +237184,7 @@ _0808BD42:
 	cmp r0, #0
 	bne _0808BD8A
 	ldr r0, [r7]
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	ldr r0, [r5, #8]
 	ldr r2, _0808BD98 @ =0x00001BD8
@@ -237495,7 +237495,7 @@ _0808BFDA:
 	cmp r0, #0
 	bne _0808C086
 	ldr r0, [r4]
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	add r2, sp, #8
 	strb r0, [r2]
 	adds r0, r6, #0
@@ -237529,7 +237529,7 @@ _0808C01E:
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800FE18
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	mov r2, sp
 	adds r2, #9
 	strb r0, [r2]
@@ -238520,7 +238520,7 @@ _0808C84A:
 	cmp r0, #0
 	bne _0808C8A4
 	add r0, sp, #4
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	add r0, sp, #8
 	strb r1, [r0]
@@ -238657,7 +238657,7 @@ _0808C95C:
 	ldr r0, [r4]
 	adds r1, r6, #0
 	bl sub_800BAA0
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	add r0, sp, #8
 	strb r1, [r0]
@@ -238947,7 +238947,7 @@ _0808CBBE:
 _0808CC02:
 	ldr r4, [r4]
 	add r0, sp, #4
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800F3E8
@@ -238959,7 +238959,7 @@ _0808CC02:
 	ldr r4, [r7, #0x78]
 	ldr r5, _0808CC80 @ =0x086678A0
 	add r0, sp, #4
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	add r0, sp, #0x28
 	strb r1, [r0]
@@ -239068,7 +239068,7 @@ _0808CD0C:
 	bl sub_800F390
 	ldr r4, [r4]
 	add r0, sp, #4
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800F3E8
@@ -239093,7 +239093,7 @@ _0808CD0C:
 	ldr r4, [r7, #0x78]
 	ldr r6, _0808CDBC @ =0x086678A0
 	add r0, sp, #4
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x29
@@ -239143,7 +239143,7 @@ _0808CDC0:
 	bl GetId__C7Article
 	adds r4, r0, #0
 	add r0, sp, #4
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x2b
@@ -239407,7 +239407,7 @@ _0808D004:
 	bl GetId__C7Article
 	adds r4, r0, #0
 	adds r0, r5, #0
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x2d
@@ -239735,7 +239735,7 @@ _0808D296:
 	bl _0808DD3A
 _0808D302:
 	add r0, sp, #8
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	mov r5, sp
 	adds r5, #0x2e
 	strb r0, [r5]
@@ -239895,7 +239895,7 @@ _0808D46A:
 	add r5, sp, #0x30
 	strb r0, [r5]
 	add r0, sp, #8
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	mov r4, sp
 	adds r4, #0x31
 	strb r0, [r4]
@@ -240160,7 +240160,7 @@ _0808D6AC:
 	adds r5, r0, #0
 	add r4, sp, #0xc
 	add r0, sp, #4
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800F040
@@ -240179,7 +240179,7 @@ _0808D6AC:
 	bl sub_80CE184
 	adds r4, r0, #0
 	add r0, sp, #4
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x32
@@ -240347,7 +240347,7 @@ _0808D862:
 	adds r5, #0x35
 	strb r0, [r5]
 	add r0, sp, #4
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	add r4, sp, #0x34
 	strb r0, [r4]
 	adds r0, r4, #0
@@ -240580,7 +240580,7 @@ _0808DA78:
 	bl sub_80CE184
 	adds r5, r0, #0
 	mov r0, r8
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x36
@@ -240630,7 +240630,7 @@ _0808DAB8:
 	bl sub_80CE184
 	adds r5, r0, #0
 	add r0, sp, #4
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x37
@@ -240652,14 +240652,14 @@ _0808DAB8:
 _0808DB2C: .4byte 0x086678A0
 _0808DB30:
 	add r0, sp, #4
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	add r0, sp, #0x38
 	strb r1, [r0]
 	bl GetId__C7Article
 	adds r4, r0, #0
 	mov r0, r8
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x39
@@ -240820,7 +240820,7 @@ _0808DC8E:
 	bl sub_80CE184
 	adds r5, r0, #0
 	add r0, sp, #4
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x3a
@@ -240855,7 +240855,7 @@ _0808DC8E:
 	bl sub_80CE184
 	adds r5, r0, #0
 	mov r0, r8
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x3b
@@ -240934,7 +240934,7 @@ _0808DD6C:
 	cmp r0, #0
 	bne _0808DE94
 	add r0, sp, #4
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	movs r1, #0x11
 	add r1, sp
 	mov r8, r1
@@ -241095,7 +241095,7 @@ _0808DECE:
 	b _0808E05C
 _0808DF30:
 	add r0, sp, #4
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	movs r1, #0x13
 	add r1, sp
 	mov r8, r1
@@ -241332,7 +241332,7 @@ _0808E12E:
 	ldr r0, [r1]
 	mov r1, sl
 	bl sub_800BAA0
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	add r6, sp, #0x14
 	strb r0, [r6]
 	adds r0, r6, #0
@@ -241486,7 +241486,7 @@ _0808E27C:
 	ldr r0, [r1]
 	mov r1, sl
 	bl sub_800BAA0
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	mov r6, sp
 	adds r6, #0x16
 	strb r0, [r6]
@@ -241853,7 +241853,7 @@ _0808E5DA:
 	cmp r2, #0
 	bne _0808E648
 	add r0, sp, #0xc
-	bl GetArticleId__C12ArticleStack
+	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x12
@@ -242830,7 +242830,7 @@ _0808EDDE:
 	cmp r0, #0
 	bne _0808EE38
 	add r0, sp, #4
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	ldr r0, [r5, #8]
 	ldr r2, _0808EE94 @ =0x00001BD8
@@ -242864,7 +242864,7 @@ _0808EE3E:
 	cmp r0, #0
 	bne _0808EE86
 	ldr r0, [r7]
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	ldr r0, [r5, #8]
 	ldr r2, _0808EE94 @ =0x00001BD8
@@ -242925,7 +242925,7 @@ _0808EEAA:
 	cmp r0, #0
 	bne _0808EF14
 	add r0, sp, #4
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	ldr r0, [r6, #8]
 	ldr r2, _0808EF0C @ =0x00001BD8
@@ -243020,7 +243020,7 @@ sub_808EF68: @ 0x0808EF68
 	adds r4, r6, #0
 	adds r4, #0x98
 	ldr r0, [r5]
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	mov r1, sp
 	strb r0, [r1]
 	adds r0, r6, #0
@@ -243060,7 +243060,7 @@ _0808EFA6:
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800FE18
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	mov r2, sp
 	adds r2, #1
 	strb r0, [r2]
@@ -243091,7 +243091,7 @@ _0808EFFE:
 	adds r4, r6, #0
 	adds r4, #0x98
 	adds r0, r5, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	mov r2, sp
 	adds r2, #2
 	strb r0, [r2]
@@ -243245,7 +243245,7 @@ _0808F136:
 	movs r2, #2
 	bl memcpy
 	adds r0, r4, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r7, #0
 	bl sub_80CE1C4
@@ -243304,14 +243304,14 @@ _0808F1BE:
 	bl memcpy
 	add r5, sp, #0x20
 	adds r0, r5, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	add r0, sp, #0x2c
 	strb r1, [r0]
 	bl GetId__C4Tool
 	adds r4, r0, #0
 	adds r0, r6, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x2d
@@ -243540,7 +243540,7 @@ _0808F3CE:
 	b _0808F766
 _0808F414:
 	add r0, sp, #4
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r6, r0, #0
 	mov r2, r8
 	ldr r0, [r2]
@@ -243598,7 +243598,7 @@ _0808F494: .4byte 0x086678A0
 _0808F498:
 	mov r2, r8
 	ldr r0, [r2]
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r7, #0
 	bl sub_80CE1C4
@@ -243631,7 +243631,7 @@ _0808F4D4:
 	b _0808F6D4
 _0808F4E2:
 	add r0, sp, #4
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x2f
@@ -243640,7 +243640,7 @@ _0808F4E2:
 	adds r4, r0, #0
 	mov r1, r8
 	ldr r0, [r1]
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	add r0, sp, #0x30
 	strb r1, [r0]
@@ -243758,11 +243758,11 @@ _0808F5E2:
 	b _0808F766
 _0808F60A:
 	add r0, sp, #4
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r4, r0, #0
 	mov r3, r8
 	ldr r0, [r3]
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r6, r0, #0
 	ldr r0, [r7, #8]
 	ldr r1, _0808F6CC @ =0x00001BD8
@@ -243846,7 +243846,7 @@ _0808F6D0: .4byte 0x086678A0
 _0808F6D4:
 	mov r4, r8
 	ldr r0, [r4]
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r5, r0, #0
 	ldr r0, [r7, #0x78]
 	bl sub_80CC0B4
@@ -244025,7 +244025,7 @@ _0808F7D2:
 	bl _080908B0
 _0808F85E:
 	add r0, sp, #0x1c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r7, #0
 	bl sub_80CE1C4
@@ -244065,7 +244065,7 @@ _0808F8A8:
 	b _0808F9EE
 _0808F8AE:
 	add r0, sp, #0x1c
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	add r0, sp, #0x34
 	strb r1, [r0]
@@ -244073,7 +244073,7 @@ _0808F8AE:
 	adds r4, r0, #0
 	adds r6, r5, #0
 	adds r0, r6, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x35
@@ -244404,7 +244404,7 @@ _0808FB58:
 	b _0808FED2
 _0808FBC6:
 	add r0, sp, #4
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x36
@@ -244412,7 +244412,7 @@ _0808FBC6:
 	bl GetId__C4Tool
 	adds r4, r0, #0
 	adds r0, r5, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x37
@@ -244775,14 +244775,14 @@ _0808FEE8:
 	b _080900D0
 _0808FF38:
 	add r0, sp, #4
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	add r0, sp, #0x38
 	strb r1, [r0]
 	bl GetId__C4Tool
 	adds r4, r0, #0
 	adds r0, r5, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x39
@@ -245049,7 +245049,7 @@ _08090174:
 	movs r2, #2
 	bl memcpy
 	mov r0, sl
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r5, r0, #0
 	ldr r4, [r7, #0x78]
 	adds r0, r7, #0
@@ -245125,7 +245125,7 @@ _08090224:
 	movs r2, #2
 	bl memcpy
 	add r0, sp, #4
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	ldr r0, [r7, #8]
 	ldr r3, _080902C4 @ =0x00001BD8
@@ -245166,14 +245166,14 @@ _080902C4: .4byte 0x00001BD8
 _080902C8: .4byte 0x086678A0
 _080902CC:
 	add r0, sp, #4
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	add r0, sp, #0x3c
 	strb r1, [r0]
 	bl GetId__C4Tool
 	adds r4, r0, #0
 	mov r0, sl
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x3d
@@ -245331,10 +245331,10 @@ _08090422:
 	movs r2, #2
 	bl memcpy
 	add r0, sp, #4
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r4, r0, #0
 	mov r0, sl
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	mov r8, r0
 	ldr r0, [r7, #8]
 	ldr r1, _080904F8 @ =0x00001BD8
@@ -245470,7 +245470,7 @@ _0809055E:
 	movs r2, #2
 	bl memcpy
 	mov r0, r8
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r5, r0, #0
 	ldr r4, [r7, #0x7c]
 	adds r0, r7, #0
@@ -245547,7 +245547,7 @@ _08090610:
 	movs r2, #2
 	bl memcpy
 	add r0, sp, #4
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	ldr r0, [r7, #8]
 	ldr r3, _0809069C @ =0x00001BD8
@@ -245587,7 +245587,7 @@ _0809069C: .4byte 0x00001BD8
 _080906A0: .4byte 0x086678A0
 _080906A4:
 	add r0, sp, #4
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x42
@@ -245595,7 +245595,7 @@ _080906A4:
 	bl GetId__C4Tool
 	adds r4, r0, #0
 	mov r0, r8
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x43
@@ -245738,10 +245738,10 @@ _080907EA:
 	movs r2, #2
 	bl memcpy
 	add r0, sp, #4
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r4, r0, #0
 	mov r0, r8
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	mov sl, r0
 	ldr r0, [r7, #8]
 	ldr r2, _080908C4 @ =0x00001BD8
@@ -246688,7 +246688,7 @@ _08090FDA:
 	cmp r0, #0
 	bne _08091034
 	add r0, sp, #4
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	ldr r0, [r4, #8]
 	ldr r2, _0809108C @ =0x00001BD8
@@ -246722,7 +246722,7 @@ _0809103A:
 	cmp r0, #0
 	bne _08091082
 	ldr r0, [r7]
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	ldr r0, [r4, #8]
 	ldr r2, _0809108C @ =0x00001BD8
@@ -247031,7 +247031,7 @@ _080912CE:
 	cmp r0, #0
 	bne _0809137A
 	ldr r0, [r4]
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	add r2, sp, #8
 	strb r0, [r2]
 	adds r0, r6, #0
@@ -247065,7 +247065,7 @@ _08091312:
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800FE18
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	mov r2, sp
 	adds r2, #9
 	strb r0, [r2]
@@ -247839,7 +247839,7 @@ _08091996:
 	b _08091EE8
 _080919A8:
 	ldr r0, [r5]
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	add r0, sp, #0x34
 	strb r1, [r0]
@@ -247847,7 +247847,7 @@ _080919A8:
 	cmp r0, #0x2f
 	bgt _08091A94
 	ldr r0, [r5]
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r7, #0
 	bl sub_80913B0
@@ -247882,7 +247882,7 @@ _080919FC:
 	movs r2, #0
 	bl sub_80CEC84
 	ldr r0, [r5]
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x35
@@ -247896,7 +247896,7 @@ _080919FC:
 	ldr r0, _08091A50 @ =0x00001BD8
 	adds r4, r4, r0
 	ldr r0, [r5]
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -247913,7 +247913,7 @@ _080919FC:
 _08091A50: .4byte 0x00001BD8
 _08091A54:
 	ldr r0, [r5]
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x37
@@ -247988,7 +247988,7 @@ _08091AE4:
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800FE18
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	add r0, sp, #0x38
 	strb r1, [r0]
@@ -248005,7 +248005,7 @@ _08091B12:
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800FE18
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r7, #0
 	bl sub_80913B0
@@ -248047,7 +248047,7 @@ _08091B64:
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800FE18
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x39
@@ -248068,7 +248068,7 @@ _08091B64:
 	adds r1, r0, #0
 	adds r0, r5, #0
 	bl sub_800FE18
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800E550
@@ -248092,7 +248092,7 @@ _08091BE0:
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800FE18
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x3b
@@ -249399,7 +249399,7 @@ _080926B2:
 	cmp r0, #0
 	bne _08092702
 	add r0, sp, #4
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	add r0, sp, #8
 	strb r1, [r0]
@@ -249429,7 +249429,7 @@ _08092708:
 	cmp r0, #0
 	bne _08092746
 	ldr r0, [r7]
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #9
@@ -249733,7 +249733,7 @@ _0809298E:
 	cmp r0, #0
 	bne _08092A3A
 	ldr r0, [r4]
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	add r2, sp, #8
 	strb r0, [r2]
 	adds r0, r6, #0
@@ -249767,7 +249767,7 @@ _080929D2:
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800FE18
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	mov r2, sp
 	adds r2, #9
 	strb r0, [r2]
@@ -254935,7 +254935,7 @@ _080955D4:
 	ldrh r1, [r0]
 	subs r1, #1
 	ldr r0, [sp, #0x5c]
-	bl __4Foodc
+	bl __4FoodUi
 	ldr r0, [sp, #0x5c]
 	bl GetName__C4Food
 	b _08095660
@@ -254950,7 +254950,7 @@ _0809564C:
 	ldrh r1, [r0]
 	subs r1, #0xac
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	adds r0, r4, #0
 	bl GetName__C7Article
 _08095660:
@@ -258963,7 +258963,7 @@ _08097686:
 	adds r1, r0, #0
 	subs r1, #1
 	adds r0, r6, #0
-	bl __4Foodc
+	bl __4FoodUi
 	mov r0, sp
 	ldrh r1, [r0, #2]
 	lsls r1, r1, #0x18
@@ -259001,7 +259001,7 @@ _080976F4:
 	ldrh r1, [r1]
 	subs r1, #0xac
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	ldr r0, [r5]
 	ldr r1, _0809773C @ =0x00001C2C
 	adds r0, r0, r1
@@ -261559,7 +261559,7 @@ _08098B68:
 	adds r1, r0, #0
 	subs r1, #1
 	adds r0, r4, #0
-	bl __4Foodc
+	bl __4FoodUi
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x11
@@ -261577,7 +261577,7 @@ _08098B68:
 	ldrh r1, [r5]
 	subs r1, #1
 	mov r0, sb
-	bl __4Foodc
+	bl __4FoodUi
 	mov r0, sb
 	bl GetIconId__C4Food
 	b _08098BF4
@@ -261592,7 +261592,7 @@ _08098BC8:
 	ldrh r1, [r5]
 	subs r1, #0xac
 	add r0, sp, #0x54
-	bl __7Articlec
+	bl __7ArticleUi
 	add r0, sp, #0x54
 	ldrb r1, [r0]
 	mov r0, sl
@@ -261604,7 +261604,7 @@ _08098BC8:
 	ldrh r1, [r5]
 	subs r1, #0xac
 	adds r0, r4, #0
-	bl __7Articlec
+	bl __7ArticleUi
 	adds r0, r4, #0
 	bl GetIconId__C7Article
 _08098BF4:

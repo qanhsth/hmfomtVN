@@ -1,17 +1,6 @@
     .INCLUDE "asm/macro.inc"
     .SYNTAX UNIFIED
 
-_0800E268:
-	.byte 0x00, 0xB5, 0x81, 0xB0, 0x01, 0x88, 0x88, 0x07
-	.byte 0x00, 0x28, 0x04, 0xD1, 0x89, 0x08, 0x68, 0x46, 0xFF, 0xF7, 0x58, 0xFC, 0x03, 0xE0, 0x68, 0x46
-	.byte 0x51, 0x21, 0xFF, 0xF7, 0x53, 0xFC, 0x68, 0x46, 0x00, 0x78, 0x01, 0xB0, 0x02, 0xBC, 0x08, 0x47
-	.byte 0x10, 0xB5, 0x04, 0x1C, 0x09, 0x88, 0x88, 0x07, 0x80, 0x0F, 0x01, 0x28, 0x04, 0xD1, 0x89, 0x08
-	.byte 0x20, 0x1C, 0xFF, 0xF7, 0x01, 0xFD, 0x03, 0xE0, 0x20, 0x1C, 0xAB, 0x21, 0xFF, 0xF7, 0xFC, 0xFC
-	.byte 0x20, 0x1C, 0x10, 0xBC, 0x02, 0xBC, 0x08, 0x47, 0x00, 0xB5, 0x81, 0xB0, 0x01, 0x88, 0x88, 0x07
-	.byte 0x80, 0x0F, 0x02, 0x28, 0x04, 0xD1, 0x89, 0x08, 0x68, 0x46, 0xFF, 0xF7, 0x41, 0xFE, 0x03, 0xE0
-	.byte 0x68, 0x46, 0x5F, 0x21, 0xFF, 0xF7, 0x3C, 0xFE, 0x68, 0x46, 0x00, 0x78, 0x01, 0xB0, 0x02, 0xBC
-	.byte 0x08, 0x47, 0x00, 0x00
-
 	thumb_func_start sub_800E2E4
 sub_800E2E4: @ 0x0800E2E4
 	push {lr}
@@ -437,7 +426,7 @@ _0800E64C:
 	adds r4, #1
 	adds r0, r4, #0
 	movs r1, #1
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E65C:
@@ -445,7 +434,7 @@ _0800E65C:
 	adds r4, #2
 	adds r0, r4, #0
 	movs r1, #2
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E66C:
@@ -453,14 +442,14 @@ _0800E66C:
 	adds r4, #3
 	adds r0, r4, #0
 	movs r1, #3
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E67C:
 	add r4, sp, #4
 	adds r0, r4, #0
 	movs r1, #4
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E68A:
@@ -468,7 +457,7 @@ _0800E68A:
 	adds r4, #5
 	adds r0, r4, #0
 	movs r1, #7
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E69A:
@@ -498,7 +487,7 @@ _0800E6CC:
 	adds r4, #6
 	adds r0, r4, #0
 	movs r1, #9
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E6DC:
@@ -506,14 +495,14 @@ _0800E6DC:
 	adds r4, #7
 	adds r0, r4, #0
 	movs r1, #0xa
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E6EC:
 	add r4, sp, #8
 	adds r0, r4, #0
 	movs r1, #0xb
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E6FA:
@@ -521,7 +510,7 @@ _0800E6FA:
 	adds r4, #9
 	adds r0, r4, #0
 	movs r1, #0xc
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E70A:
@@ -529,7 +518,7 @@ _0800E70A:
 	adds r4, #0xa
 	adds r0, r4, #0
 	movs r1, #0xf
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E71A:
@@ -559,14 +548,14 @@ _0800E74C:
 	adds r4, #0xb
 	adds r0, r4, #0
 	movs r1, #0x11
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E75C:
 	add r4, sp, #0xc
 	adds r0, r4, #0
 	movs r1, #0x12
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E76A:
@@ -574,7 +563,7 @@ _0800E76A:
 	adds r4, #0xd
 	adds r0, r4, #0
 	movs r1, #0x13
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E77A:
@@ -582,7 +571,7 @@ _0800E77A:
 	adds r4, #0xe
 	adds r0, r4, #0
 	movs r1, #0x14
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E78A:
@@ -590,7 +579,7 @@ _0800E78A:
 	adds r4, #0xf
 	adds r0, r4, #0
 	movs r1, #0x17
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E79A:
@@ -619,7 +608,7 @@ _0800E7CC:
 	add r4, sp, #0x10
 	adds r0, r4, #0
 	movs r1, #0x19
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E7DA:
@@ -627,7 +616,7 @@ _0800E7DA:
 	adds r4, #0x11
 	adds r0, r4, #0
 	movs r1, #0x1a
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E7EA:
@@ -635,7 +624,7 @@ _0800E7EA:
 	adds r4, #0x12
 	adds r0, r4, #0
 	movs r1, #0x1b
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E7FA:
@@ -643,14 +632,14 @@ _0800E7FA:
 	adds r4, #0x13
 	adds r0, r4, #0
 	movs r1, #0x1c
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E80A:
 	add r4, sp, #0x14
 	adds r0, r4, #0
 	movs r1, #0x1f
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E818:
@@ -678,7 +667,7 @@ _0800E848:
 	adds r4, #0x15
 	adds r0, r4, #0
 	movs r1, #0x21
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E858:
@@ -686,7 +675,7 @@ _0800E858:
 	adds r4, #0x16
 	adds r0, r4, #0
 	movs r1, #0x22
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E868:
@@ -694,14 +683,14 @@ _0800E868:
 	adds r4, #0x17
 	adds r0, r4, #0
 	movs r1, #0x23
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E878:
 	add r4, sp, #0x18
 	adds r0, r4, #0
 	movs r1, #0x24
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E886:
@@ -709,7 +698,7 @@ _0800E886:
 	adds r4, #0x19
 	adds r0, r4, #0
 	movs r1, #0x27
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E896:
@@ -737,7 +726,7 @@ _0800E8C8:
 	adds r4, #0x1a
 	adds r0, r4, #0
 	movs r1, #0x29
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E8D8:
@@ -745,14 +734,14 @@ _0800E8D8:
 	adds r4, #0x1b
 	adds r0, r4, #0
 	movs r1, #0x2a
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E8E8:
 	add r4, sp, #0x1c
 	adds r0, r4, #0
 	movs r1, #0x2b
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E8F6:
@@ -760,7 +749,7 @@ _0800E8F6:
 	adds r4, #0x1d
 	adds r0, r4, #0
 	movs r1, #0x2c
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E906:
@@ -768,7 +757,7 @@ _0800E906:
 	adds r4, #0x1e
 	adds r0, r4, #0
 	movs r1, #0x2f
-	bl __4Toolc
+	bl __4ToolUi
 	ldrb r0, [r4]
 	b _0800E91A
 _0800E916:
@@ -1407,7 +1396,7 @@ sub_800ED8C: @ 0x0800ED8C
 	cmp r0, #0
 	bne _0800EDCE
 	adds r0, r4, #0
-	bl GetId__C9ToolStack
+	bl GetTool__C9ToolStack
 	mov r1, sp
 	strb r0, [r1]
 	mov r0, sp
