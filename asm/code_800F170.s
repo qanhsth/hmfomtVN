@@ -92245,7 +92245,7 @@ _08042436:
 	lsls r1, r1, #1
 	adds r0, r0, r1
 	bl sub_800C07C
-	bl sub_800BB74
+	bl HasAlbum__C12RecordPlayer
 	lsls r0, r0, #0x18
 	lsrs r4, r0, #0x18
 	adds r2, r5, #0
