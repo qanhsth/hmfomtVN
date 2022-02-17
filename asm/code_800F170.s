@@ -46660,7 +46660,7 @@ _0802AB1E:
 _0802AB34:
 	adds r0, r7, #0
 	adds r1, r6, #0
-	bl sub_800B408
+	bl GetToolStackAt__C9ToolChestUi
 	adds r5, r0, #0
 	bl IsEmpty__C9ToolStack
 	lsls r0, r0, #0x18
@@ -95139,7 +95139,7 @@ _08043C54:
 	adds r0, r0, r4
 	adds r1, r6, #0
 	movs r2, #1
-	bl sub_800B5A8
+	bl AddAmountOf__9ToolChestUiUi
 	cmp r0, #0
 	bne _08043C70
 	movs r6, #2
@@ -114496,7 +114496,7 @@ _0804E13C:
 	lsls r1, r1, #2
 	adds r0, r0, r1
 	adds r1, r6, #0
-	bl sub_800B410
+	bl GetAvailableSpaceFor__C9ToolChestUi
 	cmp r0, #0
 	bne _0804E170
 	movs r0, #0
@@ -114541,7 +114541,7 @@ sub_804E17C: @ 0x0804E17C
 	cmp r0, #0
 	beq _0804E1CC
 	adds r1, r5, #0
-	bl sub_800B68C
+	bl GetAvailableSpaceFor__C6FridgeUi
 	cmp r0, #0
 	beq _0804E1CC
 _0804E1BE:
@@ -114730,7 +114730,7 @@ _0804E304:
 	cmp r0, #0
 	beq _0804E348
 	adds r1, r6, #0
-	bl sub_800B7B8
+	bl GetFirstSlotWith__C6FridgeUi
 	cmp r0, r5
 	beq _0804E348
 _0804E33A:
@@ -114797,7 +114797,7 @@ _0804E390:
 	lsls r1, r1, #2
 	adds r0, r0, r1
 	adds r1, r6, #0
-	bl sub_800B544
+	bl GetFirstSlotWith__C9ToolChestUi
 	cmp r0, r5
 	bne _0804E3CC
 	movs r0, #0
@@ -208125,7 +208125,7 @@ _0807C522:
 	lsls r3, r3, #2
 	adds r0, r0, r3
 	movs r1, #0x4a
-	bl sub_800B410
+	bl GetAvailableSpaceFor__C9ToolChestUi
 	adds r1, r6, r5
 	adds r1, r1, r0
 	str r1, [sp, #0x94]
@@ -208160,7 +208160,7 @@ _0807C564:
 	lsls r1, r1, #2
 	adds r0, r0, r1
 	ldr r1, [sp, #0x10]
-	bl sub_800B474
+	bl GetAmountOf__C9ToolChestUi
 	adds r4, r0, #0
 	ldr r0, [r7, #8]
 	ldr r5, _0807C720 @ =0x00001C34
@@ -209020,7 +209020,7 @@ _0807CCAE:
 	lsls r6, r6, #2
 	adds r0, r0, r6
 	movs r1, #0x4a
-	bl sub_800B5A8
+	bl AddAmountOf__9ToolChestUiUi
 	cmp r4, #0
 	beq _0807CCD4
 	ldr r1, _0807CCD0 @ =0x080FDC58
@@ -210277,7 +210277,7 @@ _0807D75E:
 	lsls r2, r2, #2
 	adds r0, r0, r2
 	ldr r1, [r4]
-	bl sub_800B410
+	bl GetAvailableSpaceFor__C9ToolChestUi
 	adds r5, r5, r0
 	ldr r0, [r7, #8]
 	ldr r6, _0807D7C0 @ =0x00001C34
@@ -210334,7 +210334,7 @@ _0807D7F6:
 	adds r0, r0, r4
 	add r1, sp, #0xc4
 	ldr r1, [r1]
-	bl sub_800B474
+	bl GetAmountOf__C9ToolChestUi
 	adds r4, r0, #0
 	ldr r0, [r7, #8]
 	ldr r6, _0807D898 @ =0x00001C34
@@ -210824,7 +210824,7 @@ _0807DC22:
 	adds r0, r0, r1
 	mov r3, sb
 	ldr r1, [r3]
-	bl sub_800B5A8
+	bl AddAmountOf__9ToolChestUiUi
 	cmp r6, #0
 	beq _0807DC48
 	ldr r1, _0807DC44 @ =0x080FDEF8
@@ -211280,7 +211280,7 @@ _0807DF50:
 	bl sub_800C048
 	mov r2, sl
 	ldr r1, [r2]
-	bl sub_800B68C
+	bl GetAvailableSpaceFor__C6FridgeUi
 	mov r8, r0
 _0807E028:
 	ldr r0, [r7, #8]
@@ -211321,7 +211321,7 @@ _0807E03C:
 	bl sub_800C048
 	mov r3, sl
 	ldr r1, [r3]
-	bl sub_800B6E8
+	bl GetAmountOf__C6FridgeUi
 	mov r8, r0
 _0807E082:
 	ldr r0, [r7, #8]
@@ -211653,7 +211653,7 @@ _0807E338:
 	mov r2, sl
 	ldr r1, [r2]
 	adds r2, r4, #0
-	bl sub_800B814
+	bl AddAmountOf__6FridgeUiUi
 	cmp r5, #0
 	beq _0807E360
 	adds r0, r7, #0
@@ -212314,7 +212314,7 @@ _0807E882:
 	bl sub_800C048
 	mov r2, r8
 	ldr r1, [r2]
-	bl sub_800B68C
+	bl GetAvailableSpaceFor__C6FridgeUi
 	mov sl, r0
 _0807E8E0:
 	ldr r0, [r7, #8]
@@ -212351,7 +212351,7 @@ _0807E8F4:
 	bl sub_800C048
 	mov r4, r8
 	ldr r1, [r4]
-	bl sub_800B6E8
+	bl GetAmountOf__C6FridgeUi
 	str r0, [sp, #0xe4]
 _0807E930:
 	ldr r0, [r7, #8]
@@ -212795,7 +212795,7 @@ _0807ECCC:
 	mov r2, r8
 	ldr r1, [r2]
 	adds r2, r4, #0
-	bl sub_800B814
+	bl AddAmountOf__6FridgeUiUi
 	cmp r5, #0
 	beq _0807ED0C
 	ldr r1, _0807ED08 @ =0x080FE19C
@@ -214773,7 +214773,7 @@ _0807FC88:
 	lsls r4, r4, #2
 	adds r0, r0, r4
 	ldr r1, [sp, #0x2c]
-	bl sub_800B410
+	bl GetAvailableSpaceFor__C9ToolChestUi
 	adds r4, r0, #0
 	ldr r0, [r6, #8]
 	ldr r5, _0807FCC0 @ =0x00001C34
@@ -214842,7 +214842,7 @@ _0807FD1A:
 	lsls r2, r2, #2
 	adds r0, r0, r2
 	ldr r1, [sp, #0x2c]
-	bl sub_800B474
+	bl GetAmountOf__C9ToolChestUi
 	adds r5, r0, #0
 	ldr r0, [r6, #8]
 	ldr r7, _0807FD88 @ =0x00001C34
@@ -215573,7 +215573,7 @@ _08080344:
 	lsls r1, r1, #2
 	adds r0, r0, r1
 	ldr r1, [sp, #0x2c]
-	bl sub_800B5A8
+	bl AddAmountOf__9ToolChestUiUi
 	mov r2, r8
 	cmp r2, #0
 	beq _08080368
@@ -216212,7 +216212,7 @@ _08080836:
 	adds r0, r0, r3
 	bl sub_800C048
 	ldr r1, [r4]
-	bl sub_800B68C
+	bl GetAvailableSpaceFor__C6FridgeUi
 	mov sb, r0
 _08080892:
 	ldr r0, [r7, #8]
@@ -216287,7 +216287,7 @@ _08080908:
 	bl sub_800C048
 	mov r3, r8
 	ldr r1, [r3]
-	bl sub_800B6E8
+	bl GetAmountOf__C6FridgeUi
 	mov sb, r0
 _0808093A:
 	ldr r0, [r7, #8]
@@ -216664,7 +216664,7 @@ _08080C44:
 	mov r2, r8
 	ldr r1, [r2]
 	adds r2, r4, #0
-	bl sub_800B814
+	bl AddAmountOf__6FridgeUiUi
 	ldr r1, _08080C7C @ =0x080FE82C
 	adds r0, r7, #0
 	bl sub_80CABA0
@@ -220679,7 +220679,7 @@ sub_8082C74: @ 0x08082C74
 	lsls r1, r1, #2
 	adds r0, r0, r1
 	adds r1, r6, #0
-	bl sub_800B544
+	bl GetFirstSlotWith__C9ToolChestUi
 	adds r5, r0, #0
 	movs r0, #1
 	rsbs r0, r0, #0
@@ -221293,7 +221293,7 @@ _08083264:
 	adds r0, r0, r5
 	ldr r1, [sp, #0x10]
 	movs r2, #1
-	bl sub_800B5A8
+	bl AddAmountOf__9ToolChestUiUi
 	ldr r1, _080832E0 @ =0x080FF1B0
 	adds r0, r7, #0
 	bl sub_80CABA0
@@ -227541,7 +227541,7 @@ _08086B1E:
 	lsls r5, r5, #2
 	adds r0, r0, r5
 	movs r1, #0x49
-	bl sub_800B544
+	bl GetFirstSlotWith__C9ToolChestUi
 	movs r1, #1
 	rsbs r1, r1, #0
 	cmp r0, r1
@@ -228307,7 +228307,7 @@ _0808715C:
 	lsls r3, r3, #2
 	adds r0, r0, r3
 	ldr r1, [sp, #0x10]
-	bl sub_800B410
+	bl GetAvailableSpaceFor__C9ToolChestUi
 	adds r1, r6, r5
 	adds r1, r1, r0
 	str r1, [sp, #0xa4]
@@ -228342,7 +228342,7 @@ _0808719C:
 	lsls r1, r1, #2
 	adds r0, r0, r1
 	ldr r1, [sp, #0x10]
-	bl sub_800B474
+	bl GetAmountOf__C9ToolChestUi
 	adds r4, r0, #0
 	ldr r0, [r7, #8]
 	ldr r5, _08087358 @ =0x00001C34
@@ -229379,7 +229379,7 @@ _08087A5C:
 	lsls r1, r1, #2
 	adds r0, r0, r1
 	ldr r1, [sp, #0x10]
-	bl sub_800B5A8
+	bl AddAmountOf__9ToolChestUiUi
 	cmp r4, #0
 	beq _08087A84
 	ldr r1, _08087A80 @ =0x080FFEEC
@@ -229518,7 +229518,7 @@ _08087B90:
 	lsls r6, r6, #2
 	adds r0, r0, r6
 	movs r1, #0x49
-	bl sub_800B410
+	bl GetAvailableSpaceFor__C9ToolChestUi
 	cmp r0, #0
 	bne _08087BC4
 	ldr r1, _08087BBC @ =0x080FFD98
@@ -229542,7 +229542,7 @@ _08087BC4:
 	adds r0, r0, r3
 	movs r1, #0x49
 	movs r2, #1
-	bl sub_800B5A8
+	bl AddAmountOf__9ToolChestUiUi
 	ldr r1, _08087CA4 @ =0x080FFF38
 	adds r0, r7, #0
 	bl sub_80CABA0
@@ -230679,7 +230679,7 @@ _08088504:
 	mov r2, r8
 	lsls r1, r2, #3
 	adds r1, r1, r5
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	ldr r0, [r0]
 	str r0, [sp, #4]
 	add r0, sp, #4
@@ -230818,14 +230818,14 @@ _08088614:
 	adds r4, r5, r0
 	ldr r0, [r4]
 	adds r1, r6, #0
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	bl IsEmpty__C9FoodStack
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0808865A
 	ldr r0, [r4]
 	adds r1, r6, #0
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r1, r0, #0
 	mov r0, sp
 	bl GetFood__C9FoodStack
@@ -231095,7 +231095,7 @@ _08088876:
 	mov sl, r1
 	ldr r0, [r1]
 	ldr r1, [sp, #0x30]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	ldr r0, [r0]
 	str r0, [sp, #4]
 	adds r4, r7, #0
@@ -231133,7 +231133,7 @@ _080888B4:
 	mov r2, sl
 	ldr r0, [r2]
 	ldr r1, [sp, #0x30]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	movs r1, #1
 	bl SubtractAmount__9FoodStackUi
 	ldr r5, [r7, #0x78]
@@ -231163,7 +231163,7 @@ _08088920:
 	mov r4, sl
 	ldr r0, [r4]
 	ldr r1, [sp, #0x30]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	bl IsEmpty__C9FoodStack
 	lsls r0, r0, #0x18
 	cmp r0, #0
@@ -231189,7 +231189,7 @@ _08088950:
 	mov r1, sl
 	ldr r0, [r1]
 	ldr r1, [sp, #0x30]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	bl GetAmount__C9FoodStack
 	adds r2, r0, #0
 	adds r0, r5, #0
@@ -231257,7 +231257,7 @@ _080889B6:
 	mov r4, sl
 	ldr r0, [r4]
 	ldr r1, [sp, #0x30]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r6, r0, #0
 	add r4, sp, #0x10
 	adds r0, r4, #0
@@ -231367,7 +231367,7 @@ _08088AD0:
 	mov r1, sl
 	ldr r0, [r1]
 	ldr r1, [sp, #0x30]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r6, r0, #0
 	add r5, sp, #0xc
 	add r4, sp, #0x10
@@ -231544,7 +231544,7 @@ _08088C1E:
 	mov sb, r0
 	ldr r0, [r0]
 	ldr r1, [sp, #0x38]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	ldr r0, [r0]
 	str r0, [sp, #0xc]
 	adds r0, r6, #0
@@ -231563,7 +231563,7 @@ _08088C1E:
 	mov r2, sb
 	ldr r0, [r2]
 	ldr r1, [sp, #0x38]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r6, r0, #0
 	add r5, sp, #0x10
 	add r4, sp, #0x14
@@ -231664,7 +231664,7 @@ _08088D54:
 	mov r3, sb
 	ldr r0, [r3]
 	ldr r1, [sp, #0x38]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	movs r1, #1
 	bl AddAmount__9FoodStackUi
 	ldr r0, [r7, #0x78]
@@ -231930,7 +231930,7 @@ _08088F8E:
 	str r2, [sp, #0x44]
 	ldr r0, [r2]
 	mov r1, sb
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	ldr r0, [r0]
 	str r0, [sp, #8]
 	add r0, sp, #4
@@ -231985,7 +231985,7 @@ _08088FF6:
 	ldr r1, [sp, #0x44]
 	ldr r0, [r1]
 	mov r1, sb
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	movs r1, #1
 	bl SubtractAmount__9FoodStackUi
 	ldr r6, [r7, #0x78]
@@ -232008,7 +232008,7 @@ _08088FF6:
 	ldr r1, [sp, #0x44]
 	ldr r0, [r1]
 	mov r1, sb
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	bl IsEmpty__C9FoodStack
 	lsls r0, r0, #0x18
 	cmp r0, #0
@@ -232068,7 +232068,7 @@ _080890FC:
 	ldr r3, [sp, #0x44]
 	ldr r0, [r3]
 	mov r1, sb
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	mov r8, r0
 	add r5, sp, #0x10
 	add r4, sp, #0x14
@@ -232200,7 +232200,7 @@ _08089228:
 	adds r0, r7, r3
 	ldr r0, [r0]
 	mov r1, sb
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r4, r0, #0
 	add r0, sp, #0x14
 	mov sb, r0
@@ -232323,7 +232323,7 @@ _08089338:
 	adds r6, r7, r0
 	ldr r0, [r6]
 	mov r1, sb
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	movs r1, #1
 	bl AddAmount__9FoodStackUi
 	movs r1, #0x80
@@ -232383,7 +232383,7 @@ _080893BE:
 	mov sb, r0
 	ldr r0, [r0]
 	ldr r1, [sp, #0x4c]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	ldr r0, [r0]
 	str r0, [sp, #4]
 	add r5, sp, #8
@@ -232450,7 +232450,7 @@ _0808940E:
 	mov r2, sb
 	ldr r0, [r2]
 	ldr r1, [sp, #0x4c]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	movs r1, #1
 	bl SubtractAmount__9FoodStackUi
 	ldr r6, [r7, #0x78]
@@ -232488,7 +232488,7 @@ _080894B4:
 	mov r2, sb
 	ldr r0, [r2]
 	ldr r1, [sp, #0x4c]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	bl IsEmpty__C9FoodStack
 	lsls r0, r0, #0x18
 	cmp r0, #0
@@ -232552,7 +232552,7 @@ _08089524:
 	mov r3, sb
 	ldr r0, [r3]
 	ldr r1, [sp, #0x4c]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r5, r0, #0
 	add r4, sp, #0x10
 	adds r0, r4, #0
@@ -232699,7 +232699,7 @@ _08089678:
 	adds r0, r7, r3
 	ldr r0, [r0]
 	ldr r1, [sp, #0x4c]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r4, r0, #0
 	add r0, sp, #0x14
 	mov sb, r0
@@ -232820,14 +232820,14 @@ _0808976C:
 	adds r6, r7, r4
 	ldr r0, [r6]
 	ldr r1, [sp, #0x4c]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	ldr r0, [r0]
 	str r0, [sp, #4]
 	add r0, sp, #8
 	mov sb, r0
 	ldr r0, [r6]
 	mov r1, r8
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	ldr r0, [r0]
 	str r0, [sp, #8]
 	add r0, sp, #4
@@ -232849,12 +232849,12 @@ _080897BE:
 	beq _08089854
 	ldr r0, [r6]
 	ldr r1, [sp, #0x4c]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	ldr r1, [sp, #8]
 	str r1, [r0]
 	ldr r0, [r6]
 	mov r1, r8
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r4, r0, #0
 	add r1, sp, #0xc
 	mov r8, r1
@@ -232914,7 +232914,7 @@ _08089854:
 	beq _080898CC
 	ldr r0, [r6]
 	ldr r1, [sp, #0x4c]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r4, r0, #0
 	add r5, sp, #0xc
 	adds r0, r5, #0
@@ -232923,7 +232923,7 @@ _08089854:
 	str r0, [r4]
 	ldr r0, [r6]
 	mov r1, r8
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	ldr r1, [sp, #4]
 	str r1, [r0]
 	ldr r4, [r7, #0x7c]
@@ -232991,7 +232991,7 @@ _080898FC:
 	blo _0808998E
 	ldr r0, [r6]
 	ldr r1, [sp, #0x4c]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r4, r0, #0
 	add r0, sp, #0x14
 	bl __9FoodStack
@@ -232999,7 +232999,7 @@ _080898FC:
 	str r0, [r4]
 	ldr r0, [r6]
 	mov r1, r8
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r4, r0, #0
 	add r0, sp, #4
 	bl GetAmount__C9FoodStack
@@ -233014,7 +233014,7 @@ _080898FC:
 	adds r4, r0, #0
 	ldr r0, [r6]
 	mov r1, r8
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	bl GetAmount__C9FoodStack
 	adds r2, r0, #0
 	adds r0, r5, #0
@@ -233045,7 +233045,7 @@ _0808997E:
 _0808998E:
 	ldr r0, [r6]
 	ldr r1, [sp, #0x4c]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r4, r0, #0
 	mov r0, sb
 	bl GetAmount__C9FoodStack
@@ -233055,7 +233055,7 @@ _0808998E:
 	bl SubtractAmount__9FoodStackUi
 	ldr r0, [r6]
 	mov r1, r8
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r4, r0, #0
 	mov r0, sb
 	bl GetAmount__C9FoodStack
@@ -233071,7 +233071,7 @@ _0808998E:
 	adds r4, r0, #0
 	ldr r0, [r6]
 	mov r1, r8
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	bl GetAmount__C9FoodStack
 	adds r2, r0, #0
 	adds r0, r5, #0
@@ -233096,7 +233096,7 @@ _0808998E:
 _08089A0A:
 	ldr r1, [sp, #0x4c]
 _08089A0C:
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	bl GetAmount__C9FoodStack
 	adds r2, r0, #0
 	adds r0, r5, #0
@@ -233106,12 +233106,12 @@ _08089A0C:
 _08089A20:
 	ldr r0, [r6]
 	ldr r1, [sp, #0x4c]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	ldr r1, [sp, #8]
 	str r1, [r0]
 	ldr r0, [r6]
 	mov r1, r8
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	ldr r1, [sp, #4]
 	str r1, [r0]
 	ldr r6, [r7, #0x7c]
@@ -233221,7 +233221,7 @@ _08089AF0:
 	adds r6, r7, r1
 	ldr r0, [r6]
 	mov r1, r8
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	ldr r0, [r0]
 	str r0, [sp, #8]
 	adds r0, r4, #0
@@ -233244,7 +233244,7 @@ _08089B34:
 	bne _08089B92
 	ldr r0, [r6]
 	mov r1, r8
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	movs r1, #1
 	bl AddAmount__9FoodStackUi
 	mov r1, sl
@@ -233260,7 +233260,7 @@ _08089B34:
 	adds r4, r0, #0
 	ldr r0, [r6]
 	mov r1, r8
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	bl GetAmount__C9FoodStack
 	adds r2, r0, #0
 	adds r0, r5, #0
@@ -233270,7 +233270,7 @@ _08089B34:
 _08089B92:
 	ldr r0, [r6]
 	mov r1, r8
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r6, r0, #0
 	add r5, sp, #0x10
 	add r4, sp, #0x14
@@ -233349,7 +233349,7 @@ _08089C40: .4byte 0x086678A0
 _08089C44:
 	ldr r0, [r6]
 	mov r1, r8
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r6, r0, #0
 	add r5, sp, #0xc
 	add r4, sp, #0x10
@@ -233415,7 +233415,7 @@ _08089C96:
 	adds r6, r7, r0
 	ldr r0, [r6]
 	mov r1, r8
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	ldr r0, [r0]
 	str r0, [sp, #8]
 	adds r0, r4, #0
@@ -233439,7 +233439,7 @@ _08089CF0:
 	bne _08089D78
 	ldr r0, [r6]
 	mov r1, r8
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	movs r1, #1
 	bl AddAmount__9FoodStackUi
 	mov r0, sl
@@ -233472,7 +233472,7 @@ _08089CF0:
 	adds r4, r0, #0
 	ldr r0, [r6]
 	mov r1, r8
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	bl GetAmount__C9FoodStack
 	adds r2, r0, #0
 	adds r0, r5, #0
@@ -233482,7 +233482,7 @@ _08089CF0:
 _08089D78:
 	ldr r0, [r6]
 	mov r1, r8
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r5, r0, #0
 	add r6, sp, #0x10
 	add r4, sp, #0x18
@@ -233576,7 +233576,7 @@ _08089E48: .4byte 0x086678A0
 _08089E4C:
 	ldr r0, [r6]
 	mov r1, r8
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r6, r0, #0
 	add r5, sp, #0xc
 	add r4, sp, #0x10
@@ -233670,7 +233670,7 @@ _08089EFC:
 	mov sl, r1
 	ldr r0, [r1]
 	ldr r1, [sp, #0x24]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	ldr r0, [r0]
 	str r0, [sp, #4]
 	str r4, [sp, #0x34]
@@ -233698,7 +233698,7 @@ _08089F30:
 	mov r1, sl
 	ldr r0, [r1]
 	ldr r1, [sp, #0x24]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r1, r0, #0
 	mov r0, sb
 	bl GetFood__C9FoodStack
@@ -233737,7 +233737,7 @@ _08089F7A:
 	mov r1, sl
 	ldr r0, [r1]
 	ldr r1, [sp, #0x24]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r6, r0, #0
 	add r4, sp, #0x14
 	adds r0, r4, #0
@@ -233807,7 +233807,7 @@ _0808A048:
 	mov r1, sl
 	ldr r0, [r1]
 	ldr r1, [sp, #0x24]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r6, r0, #0
 	add r5, sp, #0xc
 	add r4, sp, #0x10
@@ -233900,7 +233900,7 @@ _0808A110:
 	mov r1, sl
 	ldr r0, [r1]
 	ldr r1, [sp, #0x24]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r1, r0, #0
 	ldr r0, [sp, #0x30]
 	bl GetFood__C9FoodStack
@@ -233949,7 +233949,7 @@ _0808A13C:
 	mov r1, sl
 	ldr r0, [r1]
 	ldr r1, [sp, #0x24]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	mov r8, r0
 	adds r0, r4, #0
 	ldr r1, [sp, #0x2c]
@@ -234020,7 +234020,7 @@ _0808A228:
 	mov r1, sl
 	ldr r0, [r1]
 	ldr r1, [sp, #0x24]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r6, r0, #0
 	add r5, sp, #0xc
 	add r4, sp, #0x10
@@ -234380,7 +234380,7 @@ _0808A512:
 	lsls r2, r2, #1
 	adds r0, r5, r2
 	ldr r0, [r0]
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	adds r4, r0, #0
 	mov r0, sp
 	bl __9FoodStack
@@ -242914,7 +242914,7 @@ _0808EEAA:
 	mov r2, r8
 	lsls r1, r2, #3
 	adds r1, r1, r7
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
@@ -243082,7 +243082,7 @@ _0808EFFE:
 	bl sub_80CE184
 	adds r1, r0, #0
 	adds r0, r4, #0
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r5, r0, #0
 	bl IsEmpty__C9ToolStack
 	lsls r0, r0, #0x18
@@ -243519,7 +243519,7 @@ _0808F3CE:
 	mov sl, r0
 	ldr r0, [r0]
 	ldr r1, [sp, #0x40]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
@@ -243550,7 +243550,7 @@ _0808F414:
 	mov r3, sl
 	ldr r0, [r3]
 	ldr r1, [sp, #0x40]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r5, r0, #0
 	add r4, sp, #8
 	adds r0, r4, #0
@@ -243671,7 +243671,7 @@ _0808F510:
 	mov r4, sl
 	ldr r0, [r4]
 	ldr r1, [sp, #0x40]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r5, r0, #0
 	add r4, sp, #8
 	adds r0, r4, #0
@@ -243717,7 +243717,7 @@ _0808F59C:
 	mov r3, sl
 	ldr r0, [r3]
 	ldr r1, [sp, #0x40]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r1, r4, #0
 	bl SubtractAmount__9ToolStackUi
 	ldr r4, [r7, #0x78]
@@ -243749,7 +243749,7 @@ _0808F5E2:
 	mov r2, sl
 	ldr r0, [r2]
 	ldr r1, [sp, #0x40]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	bl GetAmount__C9ToolStack
 	adds r2, r0, #0
 	adds r0, r5, #0
@@ -243828,7 +243828,7 @@ _0808F6A8:
 	mov r4, sl
 	ldr r0, [r4]
 	ldr r1, [sp, #0x40]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	mov r2, r8
 	ldr r1, [r2]
 	movs r2, #2
@@ -243893,7 +243893,7 @@ _0808F73E:
 	mov r3, sl
 	ldr r0, [r3]
 	ldr r1, [sp, #0x40]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	mov r4, r8
 	ldr r1, [r4]
 	movs r2, #2
@@ -244004,7 +244004,7 @@ _0808F7D2:
 	adds r0, r7, r1
 	ldr r0, [r0]
 	mov r1, sl
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r1, r0, #0
 	adds r0, r5, #0
 	movs r2, #2
@@ -244099,7 +244099,7 @@ _0808F8DC:
 	adds r6, r7, r1
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r4, r0, #0
 	add r0, sp, #0x1c
 	bl GetAmount__C9ToolStack
@@ -244123,7 +244123,7 @@ _0808F8DC:
 	adds r4, r0, #0
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	bl GetAmount__C9ToolStack
 	adds r2, r0, #0
 	adds r0, r5, #0
@@ -244138,7 +244138,7 @@ _0808F956:
 	adds r6, r7, r3
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r1, r4, #0
 	bl AddAmount__9ToolStackUi
 	mov r1, r8
@@ -244172,7 +244172,7 @@ _0808F99C:
 	adds r0, r7, r4
 	ldr r0, [r0]
 	mov r1, sl
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	add r1, sp, #0x1c
 	movs r2, #2
 	bl memcpy
@@ -244212,7 +244212,7 @@ _0808F9EE:
 	adds r0, r7, r2
 	ldr r0, [r0]
 	mov r1, sl
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	add r1, sp, #0x1c
 	movs r2, #2
 	bl memcpy
@@ -244638,7 +244638,7 @@ _0808FDAE:
 	mov sl, r1
 	ldr r0, [r1]
 	ldr r1, [sp, #0x58]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r1, r0, #0
 	adds r0, r5, #0
 	movs r2, #2
@@ -244703,7 +244703,7 @@ _0808FE60:
 	mov r1, sl
 	ldr r0, [r1]
 	ldr r1, [sp, #0x58]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r5, r0, #0
 	add r4, sp, #0x24
 	adds r0, r4, #0
@@ -244748,7 +244748,7 @@ _0808FEE8:
 	mov r3, sl
 	ldr r0, [r3]
 	ldr r1, [sp, #0x58]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	add r1, sp, #4
 	movs r2, #2
 	bl memcpy
@@ -244808,7 +244808,7 @@ _0808FF6A:
 	mov r2, sl
 	ldr r0, [r2]
 	ldr r1, [sp, #0x58]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r4, r0, #0
 	add r0, sp, #4
 	bl GetAmount__C9ToolStack
@@ -244841,7 +244841,7 @@ _0808FF6A:
 	mov r1, sl
 	ldr r0, [r1]
 	ldr r1, [sp, #0x58]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	bl GetAmount__C9ToolStack
 	adds r2, r0, #0
 	adds r0, r5, #0
@@ -244872,7 +244872,7 @@ _08090000:
 	mov r3, sl
 	ldr r0, [r3]
 	ldr r1, [sp, #0x58]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r1, r5, #0
 	bl AddAmount__9ToolStackUi
 	ldr r6, [r7, #0x78]
@@ -244921,7 +244921,7 @@ _08090074:
 	mov r3, sl
 	ldr r0, [r3]
 	ldr r1, [sp, #0x58]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	add r1, sp, #4
 	movs r2, #2
 	bl memcpy
@@ -244984,7 +244984,7 @@ _08090116:
 	str r3, [sp, #0x6c]
 	ldr r0, [r3]
 	ldr r1, [sp, #0x64]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
@@ -245027,7 +245027,7 @@ _08090174:
 	ldr r1, [sp, #0x6c]
 	ldr r0, [r1]
 	ldr r1, [sp, #0x64]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	mov r1, sl
 	movs r2, #2
 	bl memcpy
@@ -245103,7 +245103,7 @@ _08090224:
 	ldr r1, [sp, #0x6c]
 	ldr r0, [r1]
 	ldr r1, [sp, #0x64]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r5, r0, #0
 	add r4, sp, #0xc
 	adds r0, r4, #0
@@ -245214,7 +245214,7 @@ _080902FE:
 	ldr r3, [sp, #0x6c]
 	ldr r0, [r3]
 	ldr r1, [sp, #0x64]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r5, r0, #0
 	add r4, sp, #0xc
 	adds r0, r4, #0
@@ -245266,7 +245266,7 @@ _08090398:
 	ldr r3, [sp, #0x6c]
 	ldr r0, [r3]
 	ldr r1, [sp, #0x64]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r1, r5, #0
 	bl SubtractAmount__9ToolStackUi
 	ldr r6, [r7, #0x78]
@@ -245326,7 +245326,7 @@ _08090422:
 	ldr r4, [sp, #0x6c]
 	ldr r0, [r4]
 	ldr r1, [sp, #0x64]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	mov r1, sl
 	movs r2, #2
 	bl memcpy
@@ -245421,7 +245421,7 @@ _08090500:
 	adds r6, r7, r1
 	ldr r0, [r6]
 	ldr r1, [sp, #0x64]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
@@ -245430,7 +245430,7 @@ _08090500:
 	mov r8, r2
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r1, r0, #0
 	mov r0, r8
 	movs r2, #2
@@ -245454,13 +245454,13 @@ _0809055E:
 	beq _08090610
 	ldr r0, [r6]
 	ldr r1, [sp, #0x64]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	mov r1, r8
 	movs r2, #2
 	bl memcpy
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r5, r0, #0
 	add r4, sp, #0xc
 	adds r0, r4, #0
@@ -245531,13 +245531,13 @@ _08090610:
 	beq _080906A4
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	add r1, sp, #4
 	movs r2, #2
 	bl memcpy
 	ldr r0, [r6]
 	ldr r1, [sp, #0x64]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r5, r0, #0
 	add r4, sp, #0xc
 	adds r0, r4, #0
@@ -245620,7 +245620,7 @@ _080906D8:
 	bls _08090770
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r4, r0, #0
 	add r0, sp, #4
 	bl GetAmount__C9ToolStack
@@ -245629,7 +245629,7 @@ _080906D8:
 	bl AddAmount__9ToolStackUi
 	ldr r0, [r6]
 	ldr r1, [sp, #0x64]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r5, r0, #0
 	add r4, sp, #0xc
 	adds r0, r4, #0
@@ -245646,7 +245646,7 @@ _080906D8:
 	adds r4, r0, #0
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	bl GetAmount__C9ToolStack
 	adds r2, r0, #0
 	adds r0, r5, #0
@@ -245676,12 +245676,12 @@ _0809075A:
 _08090770:
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r1, r4, #0
 	bl AddAmount__9ToolStackUi
 	ldr r0, [r6]
 	ldr r1, [sp, #0x64]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	adds r1, r4, #0
 	bl SubtractAmount__9ToolStackUi
 	ldr r5, [r7, #0x7c]
@@ -245692,7 +245692,7 @@ _08090770:
 	adds r4, r0, #0
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	bl GetAmount__C9ToolStack
 	adds r2, r0, #0
 	adds r0, r5, #0
@@ -245717,7 +245717,7 @@ _08090770:
 _080907D4:
 	ldr r1, [sp, #0x64]
 _080907D6:
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	bl GetAmount__C9ToolStack
 	adds r2, r0, #0
 	adds r0, r5, #0
@@ -245727,13 +245727,13 @@ _080907D6:
 _080907EA:
 	ldr r0, [r6]
 	ldr r1, [sp, #0x64]
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	mov r1, r8
 	movs r2, #2
 	bl memcpy
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800B5A0
+	bl GetToolStackAt__9ToolChestUi
 	add r1, sp, #4
 	movs r2, #2
 	bl memcpy
@@ -258065,7 +258065,7 @@ _08096F36:
 	subs r1, r6, #1
 	lsls r1, r1, #3
 	adds r1, r1, r5
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	ldr r0, [r0]
 	str r0, [sp]
 	mov r0, sp
@@ -258942,7 +258942,7 @@ _08097674: .4byte 0x00001C38
 _08097678:
 	subs r1, #8
 	mov r0, sb
-	bl sub_800B80C
+	bl GetFoodStackAt__6FridgeUi
 	movs r1, #1
 	bl SubtractAmount__9FoodStackUi
 _08097686:
