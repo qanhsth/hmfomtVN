@@ -95250,7 +95250,7 @@ _08043D5C:
 	beq _08043D82
 	adds r1, r7, #0
 	movs r2, #1
-	bl sub_800BAA8
+	bl AddAmountOf__5ShelfUiUi
 	cmp r0, #0
 	bne _08043D82
 	movs r0, #2
@@ -98014,7 +98014,7 @@ _080452CE:
 _080452DE:
 	adds r0, r7, #0
 	adds r1, r5, #0
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r4, r0, #0
 	adds r6, r4, #0
 	bl IsEmpty__C12ArticleStack
@@ -114585,7 +114585,7 @@ sub_804E1D4: @ 0x0804E1D4
 	cmp r0, #0
 	beq _0804E224
 	adds r1, r5, #0
-	bl sub_800B910
+	bl GetAvailableSpaceFor__C5ShelfUi
 	cmp r0, #0
 	beq _0804E224
 _0804E216:
@@ -114657,7 +114657,7 @@ _0804E272:
 	cmp r0, #0
 	beq _0804E2B4
 	adds r1, r6, #0
-	bl sub_800BA44
+	bl GetFirstSlotWith__C5ShelfUi
 	cmp r0, r5
 	beq _0804E2B4
 _0804E2A8:
@@ -183968,7 +183968,7 @@ _08070480:
 	cmp r0, #0
 	beq _080704A8
 	movs r1, #0x35
-	bl sub_800BA44
+	bl GetFirstSlotWith__C5ShelfUi
 	cmp r0, #0
 	bge _08070518
 _080704A8:
@@ -201176,7 +201176,7 @@ _08078A32:
 	cmp r0, #0
 	beq _08078A5A
 	movs r1, #0x35
-	bl sub_800BA44
+	bl GetFirstSlotWith__C5ShelfUi
 	cmp r0, #0
 	bge _08078A70
 _08078A5A:
@@ -214429,7 +214429,7 @@ _0807F9C8:
 	adds r0, r0, r2
 	bl sub_800C060
 	movs r1, #0x5e
-	bl sub_800BA44
+	bl GetFirstSlotWith__C5ShelfUi
 	cmp r0, r4
 	beq _0807F9F0
 	movs r5, #0
@@ -214900,7 +214900,7 @@ _0807FD94:
 	adds r0, r0, r2
 	bl sub_800C060
 	ldr r1, [sp, #0x2c]
-	bl sub_800B910
+	bl GetAvailableSpaceFor__C5ShelfUi
 	adds r5, r0, #0
 _0807FDBE:
 	ldr r0, [r6, #8]
@@ -215193,7 +215193,7 @@ _08080010:
 	bl sub_800C060
 	ldr r1, [sp, #0x2c]
 	adds r2, r4, #0
-	bl sub_800BAA8
+	bl AddAmountOf__5ShelfUiUi
 	cmp r5, #0
 	beq _08080040
 	ldr r1, _0808003C @ =0x080FE548
@@ -217616,7 +217616,7 @@ _080813CC:
 	adds r0, r0, r2
 	bl sub_800C060
 	ldr r1, [sp, #0x18]
-	bl sub_800B910
+	bl GetAvailableSpaceFor__C5ShelfUi
 	mov r8, r0
 _08081400:
 	ldr r0, [r6, #8]
@@ -217670,7 +217670,7 @@ _0808144C:
 	adds r0, r0, r7
 	bl sub_800C060
 	ldr r1, [sp, #0x18]
-	bl sub_800B974
+	bl GetAmountOf__C5ShelfUi
 	mov r8, r0
 _0808147A:
 	ldr r0, [r6, #8]
@@ -217892,7 +217892,7 @@ _08081628:
 	adds r0, r0, r1
 	bl sub_800C060
 	ldr r1, [sp, #0x18]
-	bl sub_800B910
+	bl GetAvailableSpaceFor__C5ShelfUi
 	adds r5, r0, #0
 _0808165C:
 	ldr r0, [r6, #8]
@@ -218106,7 +218106,7 @@ _08081804:
 	bl sub_800C060
 	ldr r1, [sp, #0x18]
 	movs r2, #1
-	bl sub_800BAA8
+	bl AddAmountOf__5ShelfUiUi
 	ldr r1, _08081848 @ =0x080FEA5C
 	adds r0, r6, #0
 	bl sub_80CABA0
@@ -218237,7 +218237,7 @@ _0808191A:
 	bl sub_800C060
 	ldr r1, [sp, #0x18]
 	adds r2, r7, #0
-	bl sub_800BAA8
+	bl AddAmountOf__5ShelfUiUi
 	ldr r1, _08081964 @ =0x080FEA5C
 	adds r0, r6, #0
 	bl sub_80CABA0
@@ -224112,7 +224112,7 @@ _08085000:
 	bl sub_800C060
 	movs r1, #0x5a
 	adds r2, r4, #0
-	bl sub_800BAA8
+	bl AddAmountOf__5ShelfUiUi
 	cmp r5, #0
 	beq _0808502C
 	ldr r1, _08085028 @ =0x080FFA24
@@ -238509,7 +238509,7 @@ _0808C84A:
 	ldr r0, [r0]
 	lsls r1, r7, #3
 	adds r1, r1, r5
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
@@ -238649,14 +238649,14 @@ _0808C95C:
 	adds r4, r5, r0
 	ldr r0, [r4]
 	adds r1, r6, #0
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	bl IsEmpty__C12ArticleStack
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0808C9A2
 	ldr r0, [r4]
 	adds r1, r6, #0
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	add r0, sp, #8
@@ -238925,7 +238925,7 @@ _0808CBBE:
 	adds r6, r7, r1
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
@@ -238953,7 +238953,7 @@ _0808CC02:
 	bl sub_800F3E8
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	movs r1, #1
 	bl SubtractAmount__12ArticleStackUi
 	ldr r4, [r7, #0x78]
@@ -238983,7 +238983,7 @@ _0808CC02:
 _0808CC56:
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	bl IsEmpty__C12ArticleStack
 	lsls r0, r0, #0x18
 	cmp r0, #0
@@ -239008,7 +239008,7 @@ _0808CC84:
 	adds r4, r0, #0
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	bl GetAmount__C12ArticleStack
 	adds r2, r0, #0
 	adds r0, r5, #0
@@ -239077,7 +239077,7 @@ _0808CD0C:
 	adds r0, r7, r1
 	ldr r0, [r0]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r5, r0, #0
 	add r4, sp, #8
 	movs r2, #0x2a
@@ -239186,7 +239186,7 @@ _0808CE08:
 	adds r0, r7, r3
 	ldr r0, [r0]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r5, r0, #0
 	add r4, sp, #8
 	ldrb r1, [r6]
@@ -239344,7 +239344,7 @@ _0808CF40:
 	mov r8, r1
 	ldr r0, [r1]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r1, r0, #0
 	adds r0, r5, #0
 	movs r2, #2
@@ -239364,7 +239364,7 @@ _0808CF40:
 	mov r2, r8
 	ldr r0, [r2]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r5, r0, #0
 	add r4, sp, #0xc
 	add r0, sp, #4
@@ -239453,7 +239453,7 @@ _0808D05E:
 	mov r1, r8
 	ldr r0, [r1]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	movs r1, #1
 	bl AddAmount__12ArticleStackUi
 	ldr r0, [r7, #0x78]
@@ -239717,7 +239717,7 @@ _0808D296:
 	mov r8, r2
 	ldr r0, [r2]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r1, r0, #0
 	adds r0, r4, #0
 	movs r2, #2
@@ -239757,7 +239757,7 @@ _0808D302:
 	mov r1, r8
 	ldr r0, [r1]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	movs r1, #1
 	bl SubtractAmount__12ArticleStackUi
 	ldr r6, [r7, #0x78]
@@ -239780,7 +239780,7 @@ _0808D302:
 	mov r1, r8
 	ldr r0, [r1]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	bl IsEmpty__C12ArticleStack
 	lsls r0, r0, #0x18
 	cmp r0, #0
@@ -239842,7 +239842,7 @@ _0808D3E8:
 	mov r1, r8
 	ldr r0, [r1]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r4, r0, #0
 	add r5, sp, #0xc
 	ldrb r1, [r6]
@@ -239950,7 +239950,7 @@ _0808D4E8:
 	adds r0, r7, r3
 	ldr r0, [r0]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r5, r0, #0
 	add r4, sp, #0xc
 	add r0, sp, #0x30
@@ -240054,7 +240054,7 @@ _0808D5D4:
 	adds r6, r7, r1
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	movs r1, #1
 	bl AddAmount__12ArticleStackUi
 	movs r2, #0x80
@@ -240114,7 +240114,7 @@ _0808D65A:
 	mov r8, r2
 	ldr r0, [r2]
 	ldr r1, [sp, #0x4c]
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
@@ -240169,7 +240169,7 @@ _0808D6AC:
 	mov r1, r8
 	ldr r0, [r1]
 	ldr r1, [sp, #0x4c]
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	movs r1, #1
 	bl SubtractAmount__12ArticleStackUi
 	ldr r5, [r7, #0x78]
@@ -240209,7 +240209,7 @@ _0808D73E:
 	mov r2, r8
 	ldr r0, [r2]
 	ldr r1, [sp, #0x4c]
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	bl IsEmpty__C12ArticleStack
 	lsls r0, r0, #0x18
 	cmp r0, #0
@@ -240274,7 +240274,7 @@ _0808D7AC:
 	mov r1, r8
 	ldr r0, [r1]
 	ldr r1, [sp, #0x4c]
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r5, r0, #0
 	add r0, sp, #8
 	bl sub_800F0E8
@@ -240411,7 +240411,7 @@ _0808D8F8:
 	adds r0, r7, r3
 	ldr r0, [r0]
 	ldr r1, [sp, #0x4c]
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r5, r0, #0
 	add r4, sp, #0xc
 	mov r0, sl
@@ -240506,7 +240506,7 @@ _0808D9B8:
 	adds r6, r7, r3
 	ldr r0, [r6]
 	ldr r1, [sp, #0x4c]
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
@@ -240515,7 +240515,7 @@ _0808D9B8:
 	mov r8, r0
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r1, r0, #0
 	mov r0, r8
 	movs r2, #2
@@ -240539,13 +240539,13 @@ _0808DA16:
 	beq _0808DAB8
 	ldr r0, [r6]
 	ldr r1, [sp, #0x4c]
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	mov r1, r8
 	movs r2, #2
 	bl memcpy
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r5, r0, #0
 	add r4, sp, #0xc
 	adds r0, r4, #0
@@ -240608,7 +240608,7 @@ _0808DAB8:
 	beq _0808DB30
 	ldr r0, [r6]
 	ldr r1, [sp, #0x4c]
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r5, r0, #0
 	add r4, sp, #0xc
 	adds r0, r4, #0
@@ -240619,7 +240619,7 @@ _0808DAB8:
 	bl memcpy
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	add r1, sp, #4
 	movs r2, #2
 	bl memcpy
@@ -240685,7 +240685,7 @@ _0808DB62:
 	blo _0808DBFC
 	ldr r0, [r6]
 	ldr r1, [sp, #0x4c]
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r5, r0, #0
 	add r4, sp, #0xc
 	adds r0, r4, #0
@@ -240696,7 +240696,7 @@ _0808DB62:
 	bl memcpy
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r4, r0, #0
 	add r0, sp, #4
 	bl GetAmount__C12ArticleStack
@@ -240711,7 +240711,7 @@ _0808DB62:
 	adds r4, r0, #0
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	bl GetAmount__C12ArticleStack
 	adds r2, r0, #0
 	adds r0, r5, #0
@@ -240742,7 +240742,7 @@ _0808DBEC:
 _0808DBFC:
 	ldr r0, [r6]
 	ldr r1, [sp, #0x4c]
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r4, r0, #0
 	mov r0, r8
 	bl GetAmount__C12ArticleStack
@@ -240752,7 +240752,7 @@ _0808DBFC:
 	bl SubtractAmount__12ArticleStackUi
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r4, r0, #0
 	mov r0, r8
 	bl GetAmount__C12ArticleStack
@@ -240768,7 +240768,7 @@ _0808DBFC:
 	adds r4, r0, #0
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	bl GetAmount__C12ArticleStack
 	adds r2, r0, #0
 	adds r0, r5, #0
@@ -240793,7 +240793,7 @@ _0808DBFC:
 _0808DC78:
 	ldr r1, [sp, #0x4c]
 _0808DC7A:
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	bl GetAmount__C12ArticleStack
 	adds r2, r0, #0
 	adds r0, r5, #0
@@ -240803,13 +240803,13 @@ _0808DC7A:
 _0808DC8E:
 	ldr r0, [r6]
 	ldr r1, [sp, #0x4c]
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	mov r1, r8
 	movs r2, #2
 	bl memcpy
 	ldr r0, [r6]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	add r1, sp, #4
 	movs r2, #2
 	bl memcpy
@@ -240923,7 +240923,7 @@ _0808DD6C:
 	adds r6, r7, r2
 	ldr r0, [r6]
 	mov r1, sb
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
@@ -240948,7 +240948,7 @@ _0808DD6C:
 	bne _0808DE18
 	ldr r0, [r6]
 	mov r1, sb
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	movs r1, #1
 	bl AddAmount__12ArticleStackUi
 	mov r2, sl
@@ -240964,7 +240964,7 @@ _0808DD6C:
 	adds r4, r0, #0
 	ldr r0, [r6]
 	mov r1, sb
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	bl GetAmount__C12ArticleStack
 	adds r2, r0, #0
 	adds r0, r5, #0
@@ -240974,7 +240974,7 @@ _0808DD6C:
 _0808DE18:
 	ldr r0, [r6]
 	mov r1, sb
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r5, r0, #0
 	add r4, sp, #8
 	mov r0, sp
@@ -241027,7 +241027,7 @@ _0808DE90: .4byte 0x086678A0
 _0808DE94:
 	ldr r0, [r6]
 	mov r1, sb
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r5, r0, #0
 	add r4, sp, #8
 	mov r0, r8
@@ -241082,7 +241082,7 @@ _0808DECE:
 	adds r6, r7, r2
 	ldr r0, [r6]
 	mov r1, sb
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
@@ -241110,7 +241110,7 @@ _0808DF30:
 	bne _0808DFBC
 	ldr r0, [r6]
 	mov r1, sb
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	movs r1, #1
 	bl AddAmount__12ArticleStackUi
 	mov r2, sl
@@ -241143,7 +241143,7 @@ _0808DF30:
 	adds r4, r0, #0
 	ldr r0, [r6]
 	mov r1, sb
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	bl GetAmount__C12ArticleStack
 	adds r2, r0, #0
 	adds r0, r5, #0
@@ -241153,7 +241153,7 @@ _0808DF30:
 _0808DFBC:
 	ldr r0, [r6]
 	mov r1, sb
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r5, r0, #0
 	add r4, sp, #0xc
 	mov r0, sp
@@ -241222,7 +241222,7 @@ _0808E058: .4byte 0x086678A0
 _0808E05C:
 	ldr r0, [r6]
 	mov r1, sb
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r4, r0, #0
 	add r5, sp, #0xc
 	mov r2, r8
@@ -241304,7 +241304,7 @@ _0808E0F4:
 	mov r8, r1
 	ldr r0, [r1]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r1, r0, #0
 	add r0, sp, #4
 	movs r2, #2
@@ -241331,7 +241331,7 @@ _0808E12E:
 	mov r1, r8
 	ldr r0, [r1]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	bl GetArticle__C12ArticleStack
 	add r6, sp, #0x14
 	strb r0, [r6]
@@ -241355,7 +241355,7 @@ _0808E174:
 	mov r2, r8
 	ldr r0, [r2]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r5, r0, #0
 	add r4, sp, #8
 	mov r0, sp
@@ -241412,7 +241412,7 @@ _0808E204:
 	mov r1, r8
 	ldr r0, [r1]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r5, r0, #0
 	add r4, sp, #8
 	ldrb r1, [r6]
@@ -241485,7 +241485,7 @@ _0808E27C:
 	mov r1, r8
 	ldr r0, [r1]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	bl GetArticle__C12ArticleStack
 	mov r6, sp
 	adds r6, #0x16
@@ -241519,7 +241519,7 @@ _0808E2D8:
 	mov r1, r8
 	ldr r0, [r1]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r5, r0, #0
 	mov r2, sp
 	ldrb r1, [r2, #0x17]
@@ -241584,7 +241584,7 @@ _0808E390:
 	mov r2, r8
 	ldr r0, [r2]
 	mov r1, sl
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r4, r0, #0
 	add r5, sp, #8
 	ldrb r1, [r6]
@@ -241826,7 +241826,7 @@ _0808E588:
 	bl sub_80CE184
 	adds r1, r0, #0
 	adds r0, r4, #0
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r1, r0, #0
 	add r0, sp, #0xc
 	movs r2, #2
@@ -241964,7 +241964,7 @@ _0808E6AE:
 	lsls r2, r2, #1
 	adds r0, r5, r2
 	ldr r0, [r0]
-	bl sub_800BAA0
+	bl GetArticleStackAt__5ShelfUi
 	adds r4, r0, #0
 	mov r0, sp
 	bl __12ArticleStack
