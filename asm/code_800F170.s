@@ -4286,7 +4286,7 @@ sub_801140C: @ 0x0801140C
 	adds r7, r4, #0
 	adds r7, #0x54
 	adds r0, r7, #0
-	bl sub_800B120
+	bl GetValueShipped__C11ShippingBin
 	adds r5, r0, #0
 	ldr r0, _08011450 @ =0x00001AA8
 	adds r6, r4, r0
@@ -4305,7 +4305,7 @@ sub_801140C: @ 0x0801140C
 	strb r0, [r4]
 _0801143E:
 	adds r0, r7, #0
-	bl sub_800B24C
+	bl ResetValueShipped__11ShippingBin
 	rsbs r0, r5, #0
 	orrs r0, r5
 	lsrs r0, r0, #0x1f
@@ -25653,7 +25653,7 @@ sub_801DCD4: @ 0x0801DCD4
 	adds r5, r4, r0
 	ldr r0, [r5]
 	adds r0, #0x54
-	bl sub_800B120
+	bl GetValueShipped__C11ShippingBin
 	adds r6, r0, #0
 	ldr r0, [r5]
 	bl sub_801140C
@@ -28328,13 +28328,13 @@ sub_801F924: @ 0x0801F924
 	adds r5, r0, #0
 	mov r0, r8
 	adds r1, r5, #0
-	bl sub_800B124
+	bl IsDisplayEnabled__C11ShippingBini
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0801F960
 	mov r0, r8
 	adds r1, r5, #0
-	bl sub_800B140
+	bl GetAmountShipped__C11ShippingBini
 	adds r6, r0, #0
 	b _0801F962
 	.align 2, 0
@@ -28344,10 +28344,10 @@ _0801F960:
 _0801F962:
 	mov r0, r8
 	adds r1, r7, #0
-	bl sub_800B20C
+	bl Ship__11ShippingBinRC7Product
 	mov r0, r8
 	adds r1, r5, #0
-	bl sub_800B140
+	bl GetAmountShipped__C11ShippingBini
 	adds r1, r0, #0
 	cmp r6, r1
 	bhs _0801FA50
@@ -28475,7 +28475,7 @@ _0801FA50:
 	cmp r5, #0
 	bne _0801FA8A
 	mov r0, r8
-	bl sub_800B15C
+	bl HasShippedOneOfEachProduct__C11ShippingBin
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0801FA8A
@@ -37577,7 +37577,7 @@ _080261BC:
 	bl GetId__C7Product
 	adds r1, r0, #0
 	adds r0, r4, #0
-	bl sub_800B124
+	bl IsDisplayEnabled__C11ShippingBini
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080261EE
@@ -37585,7 +37585,7 @@ _080261BC:
 	bl GetId__C7Product
 	adds r1, r0, #0
 	adds r0, r4, #0
-	bl sub_800B254
+	bl ForceEnableDisplay__11ShippingBini
 _080261EE:
 	ldr r0, [r5, #0x38]
 	adds r0, #0x54
@@ -47476,7 +47476,7 @@ _0802B14C:
 	ldr r0, [r5, #0x34]
 	adds r0, #0x54
 	ldr r1, [r4]
-	bl sub_800B124
+	bl IsDisplayEnabled__C11ShippingBini
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0802B148
@@ -47549,7 +47549,7 @@ _0802B1E8:
 	ldr r0, [r5, #0x34]
 	adds r0, #0x54
 	ldr r1, [r4]
-	bl sub_800B124
+	bl IsDisplayEnabled__C11ShippingBini
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0802B1E4
@@ -93308,7 +93308,7 @@ _08042CE4:
 	adds r0, r5, r1
 	ldr r0, [r0]
 	adds r0, #0x54
-	bl sub_800B18C
+	bl HasShippedOneOfEachCrop__C11ShippingBin
 	lsls r0, r0, #0x18
 	lsrs r4, r0, #0x18
 	adds r2, r5, #0
@@ -93323,7 +93323,7 @@ _08042D04:
 	adds r0, r5, r4
 	ldr r0, [r0]
 	adds r0, #0x54
-	bl sub_800B15C
+	bl HasShippedOneOfEachProduct__C11ShippingBin
 	lsls r0, r0, #0x18
 	lsrs r4, r0, #0x18
 	bl _080454A8
@@ -93347,7 +93347,7 @@ _08042D38:
 	adds r0, r5, r4
 	ldr r0, [r0]
 	adds r0, #0x54
-	bl sub_800B1CC
+	bl HasShippedOneOfEachMineral__C11ShippingBin
 	lsls r0, r0, #0x18
 	lsrs r4, r0, #0x18
 	bl _080454A8
@@ -95776,7 +95776,7 @@ _08044180:
 	ldr r0, [r5]
 	adds r0, #0x54
 	adds r1, r7, #0
-	bl sub_800B124
+	bl IsDisplayEnabled__C11ShippingBini
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	cmp r2, #0
@@ -95786,7 +95786,7 @@ _0804419C:
 	ldr r0, [r5]
 	adds r0, #0x54
 	adds r1, r7, #0
-	bl sub_800B140
+	bl GetAmountShipped__C11ShippingBini
 	adds r2, r0, #0
 	bl _08045166
 _080441AC:
@@ -185326,7 +185326,7 @@ _08070F66:
 	ldr r0, [r0]
 	adds r0, #0x54
 	adds r1, r4, #0
-	bl sub_800B124
+	bl IsDisplayEnabled__C11ShippingBini
 	lsls r0, r0, #0x18
 	ldr r7, [sp, #0xe0]
 	adds r7, #1
@@ -185816,14 +185816,14 @@ _08071316:
 	ldr r0, [r4]
 	adds r0, #0x54
 	ldr r1, [sp, #0xe4]
-	bl sub_800B124
+	bl IsDisplayEnabled__C11ShippingBini
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0807133A
 	ldr r0, [r4]
 	adds r0, #0x54
 	ldr r1, [sp, #0xe4]
-	bl sub_800B140
+	bl GetAmountShipped__C11ShippingBini
 	adds r5, r0, #0
 _0807133A:
 	ldr r2, [sp, #0xd4]
@@ -209657,39 +209657,39 @@ _0807D2B0:
 	movs r5, #0
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_800B124
+	bl IsDisplayEnabled__C11ShippingBini
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0807D2CE
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_800B140
+	bl GetAmountShipped__C11ShippingBini
 	cmp r0, #0x63
 	bls _0807D2CE
 	movs r5, #1
 _0807D2CE:
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_800B124
+	bl IsDisplayEnabled__C11ShippingBini
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0807D2EA
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_800B140
+	bl GetAmountShipped__C11ShippingBini
 	cmp r0, #0x63
 	bls _0807D2EA
 	adds r5, #1
 _0807D2EA:
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_800B124
+	bl IsDisplayEnabled__C11ShippingBini
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0807D306
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_800B140
+	bl GetAmountShipped__C11ShippingBini
 	cmp r0, #0x63
 	bls _0807D306
 	adds r5, #1
@@ -209773,39 +209773,39 @@ _0807D38A:
 	movs r5, #0
 	adds r0, r4, #0
 	movs r1, #5
-	bl sub_800B124
+	bl IsDisplayEnabled__C11ShippingBini
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0807D3A8
 	adds r0, r4, #0
 	movs r1, #5
-	bl sub_800B140
+	bl GetAmountShipped__C11ShippingBini
 	cmp r0, #0x63
 	bls _0807D3A8
 	movs r5, #1
 _0807D3A8:
 	adds r0, r4, #0
 	movs r1, #6
-	bl sub_800B124
+	bl IsDisplayEnabled__C11ShippingBini
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0807D3C4
 	adds r0, r4, #0
 	movs r1, #6
-	bl sub_800B140
+	bl GetAmountShipped__C11ShippingBini
 	cmp r0, #0x63
 	bls _0807D3C4
 	adds r5, #1
 _0807D3C4:
 	adds r0, r4, #0
 	movs r1, #7
-	bl sub_800B124
+	bl IsDisplayEnabled__C11ShippingBini
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0807D3E0
 	adds r0, r4, #0
 	movs r1, #7
-	bl sub_800B140
+	bl GetAmountShipped__C11ShippingBini
 	cmp r0, #0x63
 	bls _0807D3E0
 	adds r5, #1
@@ -209892,39 +209892,39 @@ _0807D46C:
 	movs r5, #0
 	adds r0, r4, #0
 	movs r1, #0xa
-	bl sub_800B124
+	bl IsDisplayEnabled__C11ShippingBini
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0807D48A
 	adds r0, r4, #0
 	movs r1, #0xa
-	bl sub_800B140
+	bl GetAmountShipped__C11ShippingBini
 	cmp r0, #0x63
 	bls _0807D48A
 	movs r5, #1
 _0807D48A:
 	adds r0, r4, #0
 	movs r1, #0xb
-	bl sub_800B124
+	bl IsDisplayEnabled__C11ShippingBini
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0807D4A6
 	adds r0, r4, #0
 	movs r1, #0xb
-	bl sub_800B140
+	bl GetAmountShipped__C11ShippingBini
 	cmp r0, #0x63
 	bls _0807D4A6
 	adds r5, #1
 _0807D4A6:
 	adds r0, r4, #0
 	movs r1, #0xc
-	bl sub_800B124
+	bl IsDisplayEnabled__C11ShippingBini
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0807D4C2
 	adds r0, r4, #0
 	movs r1, #0xc
-	bl sub_800B140
+	bl GetAmountShipped__C11ShippingBini
 	cmp r0, #0x63
 	bls _0807D4C2
 	adds r5, #1
@@ -211934,14 +211934,14 @@ _0807E5B0:
 	ldr r0, [r7, #8]
 	adds r0, #0x54
 	movs r1, #0x32
-	bl sub_800B124
+	bl IsDisplayEnabled__C11ShippingBini
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0807E5EE
 	ldr r0, [r7, #8]
 	adds r0, #0x54
 	movs r1, #0x32
-	bl sub_800B140
+	bl GetAmountShipped__C11ShippingBini
 	cmp r0, #0x31
 	bls _0807E5EE
 	movs r3, #0xa9
@@ -211965,14 +211965,14 @@ _0807E5EE:
 	ldr r0, [r7, #8]
 	adds r0, #0x54
 	movs r1, #0x33
-	bl sub_800B124
+	bl IsDisplayEnabled__C11ShippingBini
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0807E62C
 	ldr r0, [r7, #8]
 	adds r0, #0x54
 	movs r1, #0x33
-	bl sub_800B140
+	bl GetAmountShipped__C11ShippingBini
 	cmp r0, #0x31
 	bls _0807E62C
 	movs r4, #0xa9
