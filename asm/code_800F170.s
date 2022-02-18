@@ -4078,15 +4078,15 @@ _0801125C:
 	lsls r5, r5, #1
 	adds r4, r6, r5
 	adds r0, r4, #0
-	bl sub_800BF14
+	bl GetUpgradeLevel__C9FarmHouse
 	cmp r0, #1
 	bhi _08011274
 	adds r0, r4, #0
-	bl sub_800C024
+	bl UpgradeHouseLevel__9FarmHouse
 	b _08011318
 _08011274:
 	adds r0, r4, #0
-	bl sub_800C0FC
+	bl AddBathroom__9FarmHouse
 	b _08011318
 _0801127C:
 	movs r1, #0x82
@@ -4109,63 +4109,63 @@ _0801129C:
 	lsls r1, r1, #1
 	adds r0, r6, r1
 	movs r1, #0
-	bl sub_800C098
+	bl SetWindowStyle__9FarmHouseUi
 	b _08011318
 _080112AA:
 	movs r5, #0xfa
 	lsls r5, r5, #1
 	adds r0, r6, r5
 	movs r1, #1
-	bl sub_800C098
+	bl SetWindowStyle__9FarmHouseUi
 	b _08011318
 _080112B8:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r6, r1
 	movs r1, #2
-	bl sub_800C098
+	bl SetWindowStyle__9FarmHouseUi
 	b _08011318
 _080112C6:
 	movs r5, #0xfa
 	lsls r5, r5, #1
 	adds r0, r6, r5
 	movs r1, #0
-	bl sub_800C0BC
+	bl SetMailboxStyle__9FarmHouseUi
 	b _08011318
 _080112D4:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r6, r1
 	movs r1, #1
-	bl sub_800C0BC
+	bl SetMailboxStyle__9FarmHouseUi
 	b _08011318
 _080112E2:
 	movs r5, #0xfa
 	lsls r5, r5, #1
 	adds r0, r6, r5
 	movs r1, #2
-	bl sub_800C0BC
+	bl SetMailboxStyle__9FarmHouseUi
 	b _08011318
 _080112F0:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r6, r1
 	movs r1, #0
-	bl sub_800C0E0
+	bl SetDoghouseStyle__9FarmHouseUi
 	b _08011318
 _080112FE:
 	movs r5, #0xfa
 	lsls r5, r5, #1
 	adds r0, r6, r5
 	movs r1, #1
-	bl sub_800C0E0
+	bl SetDoghouseStyle__9FarmHouseUi
 	b _08011318
 _0801130C:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r6, r1
 	movs r1, #2
-	bl sub_800C0E0
+	bl SetDoghouseStyle__9FarmHouseUi
 _08011318:
 	ldr r5, _08011324 @ =0x00001F64
 	adds r0, r6, r5
@@ -16542,7 +16542,7 @@ _08017268:
 	movs r1, #0xf0
 	lsls r1, r1, #1
 	adds r0, r2, r1
-	bl sub_800BF14
+	bl GetUpgradeLevel__C9FarmHouse
 	cmp r0, #1
 	beq _08017300
 	cmp r0, #1
@@ -19961,7 +19961,7 @@ _08018EA4:
 	movs r3, #0xfa
 	lsls r3, r3, #1
 	adds r0, r0, r3
-	bl sub_800BF14
+	bl GetUpgradeLevel__C9FarmHouse
 	adds r5, r0, #0
 	mov r4, sb
 	ldr r0, [r4]
@@ -20240,7 +20240,7 @@ _080190E0:
 	movs r5, #0xfa
 	lsls r5, r5, #1
 	adds r0, r0, r5
-	bl sub_800BF14
+	bl GetUpgradeLevel__C9FarmHouse
 	cmp r0, #1
 	beq _0801914C
 	cmp r0, #1
@@ -22087,7 +22087,7 @@ sub_8019F7C: @ 0x08019F7C
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800BF14
+	bl GetUpgradeLevel__C9FarmHouse
 	adds r6, r0, #0
 	ldr r0, [r4]
 	movs r1, #0x82
@@ -22138,7 +22138,7 @@ sub_8019FE8: @ 0x08019FE8
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800BF14
+	bl GetUpgradeLevel__C9FarmHouse
 	adds r6, r0, #0
 	ldr r0, [r4]
 	movs r1, #0x82
@@ -22233,7 +22233,7 @@ _0801A0B6:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800BF14
+	bl GetUpgradeLevel__C9FarmHouse
 	adds r6, r0, #0
 	ldr r0, [r4]
 	movs r1, #0x82
@@ -27536,14 +27536,14 @@ _0801F218:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800BF14
+	bl GetUpgradeLevel__C9FarmHouse
 	cmp r0, #2
 	bne _0801F2CA
 	ldr r0, [r4]
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800BFC4
+	bl IsFireplaceLighted__C9FarmHouse
 	lsls r0, r0, #0x18
 	lsrs r0, r0, #0x18
 	rsbs r1, r0, #0
@@ -27777,7 +27777,7 @@ sub_801F3E4: @ 0x0801F3E4
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BFA4
+	bl GetVaseArticleId__C9FarmHouse
 	adds r1, r0, #0
 	cmp r1, #0x5f
 	beq _0801F506
@@ -27928,7 +27928,7 @@ sub_801F5F0: @ 0x0801F5F0
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C1A0
+	bl SetVaseArticleId__9FarmHouseUi
 	adds r0, r4, #0
 	bl sub_801F3E4
 	pop {r4}
@@ -28266,7 +28266,7 @@ _0801F8BC:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800BFC4
+	bl IsFireplaceLighted__C9FarmHouse
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0801F90E
@@ -85478,7 +85478,7 @@ _0803ED68:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r5, r1
-	bl sub_800BF14
+	bl GetUpgradeLevel__C9FarmHouse
 	cmp r0, #1
 	beq _0803ED84
 	cmp r0, #1
@@ -92244,7 +92244,7 @@ _08042436:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800C07C
+	bl GetRecordPlayer__9FarmHouse
 	bl HasAlbum__C12RecordPlayer
 	lsls r0, r0, #0x18
 	lsrs r4, r0, #0x18
@@ -93114,7 +93114,7 @@ _08042B54:
 	movs r4, #0xfa
 	lsls r4, r4, #1
 	adds r0, r0, r4
-	bl sub_800C238
+	bl AddClock__9FarmHouse
 	b _08042C7E
 _08042B68:
 	movs r6, #0xd4
@@ -93124,7 +93124,7 @@ _08042B68:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800C22C
+	bl AddMirror__9FarmHouse
 	b _08042C7E
 _08042B7C:
 	movs r2, #0xd4
@@ -93134,7 +93134,7 @@ _08042B7C:
 	movs r3, #0xfa
 	lsls r3, r3, #1
 	adds r0, r0, r3
-	bl sub_800C118
+	bl AddFridge__9FarmHouse
 	b _08042C7E
 _08042B90:
 	movs r4, #0xd4
@@ -93144,7 +93144,7 @@ _08042B90:
 	movs r6, #0xfa
 	lsls r6, r6, #1
 	adds r0, r0, r6
-	bl sub_800C134
+	bl AddShelf__9FarmHouse
 	b _08042C7E
 _08042BA4:
 	movs r1, #0xd4
@@ -93154,7 +93154,7 @@ _08042BA4:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C27C
+	bl AddKitchen__9FarmHouse
 	b _08042C7E
 _08042BB8:
 	movs r3, #0xd4
@@ -93164,7 +93164,7 @@ _08042BB8:
 	movs r4, #0xfa
 	lsls r4, r4, #1
 	adds r0, r0, r4
-	bl sub_800C178
+	bl AddCarpet__9FarmHouse
 	b _08042C7E
 _08042BCC:
 	movs r6, #0xd4
@@ -93174,7 +93174,7 @@ _08042BCC:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800C15C
+	bl AddLargeBed__9FarmHouse
 	b _08042C7E
 _08042BE0:
 	movs r2, #0xd4
@@ -93184,7 +93184,7 @@ _08042BE0:
 	movs r3, #0xfa
 	lsls r3, r3, #1
 	adds r0, r0, r3
-	bl sub_800C2A4
+	bl AddKitchenKnife__9FarmHouse
 	b _08042C7E
 _08042BF4:
 	movs r4, #0xd4
@@ -93194,7 +93194,7 @@ _08042BF4:
 	movs r6, #0xfa
 	lsls r6, r6, #1
 	adds r0, r0, r6
-	bl sub_800C2BC
+	bl AddKitchenFryingPan__9FarmHouse
 	b _08042C7E
 _08042C08:
 	movs r1, #0xd4
@@ -93204,7 +93204,7 @@ _08042C08:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C2D4
+	bl AddKitchenPot__9FarmHouse
 	b _08042C7E
 _08042C1C:
 	movs r3, #0xd4
@@ -93214,7 +93214,7 @@ _08042C1C:
 	movs r4, #0xfa
 	lsls r4, r4, #1
 	adds r0, r0, r4
-	bl sub_800C2EC
+	bl AddKitchenMixer__9FarmHouse
 	b _08042C7E
 _08042C30:
 	movs r6, #0xd4
@@ -93224,7 +93224,7 @@ _08042C30:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800C304
+	bl AddKitchenWhisk__9FarmHouse
 	b _08042C7E
 _08042C44:
 	movs r2, #0xd4
@@ -93234,7 +93234,7 @@ _08042C44:
 	movs r3, #0xfa
 	lsls r3, r3, #1
 	adds r0, r0, r3
-	bl sub_800C31C
+	bl KitchenRollingPin__9FarmHouse
 	b _08042C7E
 _08042C58:
 	movs r4, #0xd4
@@ -93244,7 +93244,7 @@ _08042C58:
 	movs r6, #0xfa
 	lsls r6, r6, #1
 	adds r0, r0, r6
-	bl sub_800C334
+	bl AddKitchenOven__9FarmHouse
 	b _08042C7E
 _08042C6C:
 	movs r1, #0xd4
@@ -93254,7 +93254,7 @@ _08042C6C:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C34C
+	bl AddKitchenSeasoningSet__9FarmHouse
 _08042C7E:
 	movs r3, #0xd4
 	lsls r3, r3, #2
@@ -94469,7 +94469,7 @@ _080436BA:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BFC4
+	bl IsFireplaceLighted__C9FarmHouse
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	ldr r1, [r6]
@@ -94541,7 +94541,7 @@ _08043746:
 	movs r6, #0xfa
 	lsls r6, r6, #1
 	adds r0, r0, r6
-	bl sub_800BFA4
+	bl GetVaseArticleId__C9FarmHouse
 	cmp r0, #0x5f
 	bne _0804377C
 	adds r1, r5, #0
@@ -94564,7 +94564,7 @@ _0804377C:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800BFA4
+	bl GetVaseArticleId__C9FarmHouse
 	adds r4, r0, #0
 	adds r2, r5, #0
 	adds r2, #0x24
@@ -95245,7 +95245,7 @@ _08043D5C:
 	movs r6, #0xfa
 	lsls r6, r6, #1
 	adds r0, r0, r6
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	cmp r0, #0
 	beq _08043D82
 	adds r1, r7, #0
@@ -95488,7 +95488,7 @@ _08043F3C:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BF14
+	bl GetUpgradeLevel__C9FarmHouse
 	ldr r2, [r6]
 	ldr r1, _08043F78 @ =0x080F9EF4
 	lsls r0, r0, #1
@@ -97999,7 +97999,7 @@ _080452AC:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	cmp r0, #0
 	bne _080452CE
 	b _08045572
@@ -98008,7 +98008,7 @@ _080452CE:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	adds r7, r0, #0
 	movs r5, #0
 _080452DE:
@@ -99652,7 +99652,7 @@ _0804640E:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BF14
+	bl GetUpgradeLevel__C9FarmHouse
 	bl _08048FEE
 _08046424:
 	movs r1, #0xd4
@@ -99703,7 +99703,7 @@ _0804647A:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BF84
+	bl HasBathroom__C9FarmHouse
 	b _080466D4
 _0804648E:
 	movs r1, #0xd4
@@ -99713,7 +99713,7 @@ _0804648E:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 _080464A0:
 	cmp r0, #0
 	bne _080464A8
@@ -99729,7 +99729,7 @@ _080464AE:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	b _080464A0
 _080464C2:
 	movs r1, #0xd4
@@ -99739,7 +99739,7 @@ _080464C2:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BF94
+	bl HasCarpet__C9FarmHouse
 	b _080466D4
 _080464D6:
 	movs r1, #0xd4
@@ -99749,7 +99749,7 @@ _080464D6:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BF8C
+	bl HasLargeBed__C9FarmHouse
 	b _080466D4
 _080464EA:
 	movs r1, #0xd4
@@ -99759,7 +99759,7 @@ _080464EA:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BFAC
+	bl HasMirror__C9FarmHouse
 	b _080466D4
 _080464FE:
 	movs r1, #0xd4
@@ -99769,7 +99769,7 @@ _080464FE:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BFB4
+	bl HasClock__C9FarmHouse
 	b _080466D4
 _08046512:
 	movs r1, #0xd4
@@ -99779,7 +99779,7 @@ _08046512:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BF9C
+	bl HasVase__C9FarmHouse
 	b _080466D4
 _08046526:
 	movs r1, #0xd4
@@ -99789,7 +99789,7 @@ _08046526:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C07C
+	bl GetRecordPlayer__9FarmHouse
 	b _080464A0
 _0804653A:
 	movs r1, #0xd4
@@ -99799,7 +99799,7 @@ _0804653A:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BFCC
+	bl HasKitchen__C9FarmHouse
 	b _080466D4
 _0804654E:
 	movs r1, #0xd4
@@ -99809,7 +99809,7 @@ _0804654E:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BFD4
+	bl HasKitchenKnife__C9FarmHouse
 	b _080466D4
 _08046562:
 	movs r1, #0xd4
@@ -99819,7 +99819,7 @@ _08046562:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BFDC
+	bl HasKitchenFryingPan__C9FarmHouse
 	b _080466D4
 _08046576:
 	movs r1, #0xd4
@@ -99829,7 +99829,7 @@ _08046576:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BFE4
+	bl HasKitchenPot__C9FarmHouse
 	b _080466D4
 _0804658A:
 	movs r1, #0xd4
@@ -99839,7 +99839,7 @@ _0804658A:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BFEC
+	bl HasKitchenMixer__C9FarmHouse
 	b _080466D4
 _0804659E:
 	movs r1, #0xd4
@@ -99849,7 +99849,7 @@ _0804659E:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BFF4
+	bl HasKitchenWhisk__C9FarmHouse
 	b _080466D4
 _080465B2:
 	movs r1, #0xd4
@@ -99859,7 +99859,7 @@ _080465B2:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BFFC
+	bl HasKitchenRollingPin__C9FarmHouse
 	b _080466D4
 _080465C6:
 	movs r1, #0xd4
@@ -99869,7 +99869,7 @@ _080465C6:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C004
+	bl HasKitchenOven__C9FarmHouse
 	b _080466D4
 _080465DA:
 	movs r1, #0xd4
@@ -99879,7 +99879,7 @@ _080465DA:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C00C
+	bl HasKitchenSeasoningSet__C9FarmHouse
 	b _080466D4
 _080465EE:
 	movs r1, #0xd4
@@ -99889,7 +99889,7 @@ _080465EE:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BFBC
+	bl HasStocking__C9FarmHouse
 	b _080466D4
 _08046602:
 	movs r1, #0xd4
@@ -99943,7 +99943,7 @@ _08046664:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C014
+	bl GetStockingArticleId__C9FarmHouse
 	bl _08048FEE
 _0804667A:
 	movs r1, #0xd4
@@ -105865,7 +105865,7 @@ _08049A24:
 	movs r5, #0xfa
 	lsls r5, r5, #1
 	adds r0, r0, r5
-	bl sub_800BF9C
+	bl HasVase__C9FarmHouse
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08049A40
@@ -105877,7 +105877,7 @@ _08049A40:
 _08049A48:
 	ldr r0, [r4]
 	adds r0, r0, r5
-	bl sub_800C194
+	bl AddVase__9FarmHouse
 	bl _0804DA2E
 _08049A54:
 	movs r1, #0xd4
@@ -105999,7 +105999,7 @@ _08049B32:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C244
+	bl AddStocking__9FarmHouse
 	movs r1, #0xd5
 	lsls r1, r1, #2
 	adds r0, r7, r1
@@ -106013,7 +106013,7 @@ _08049B4C:
 	lsls r1, r1, #1
 	adds r0, r0, r1
 	adds r1, r6, #0
-	bl sub_800C364
+	bl SetStockingArticleId__9FarmHouseUi
 	movs r2, #0xd5
 	lsls r2, r2, #2
 	adds r0, r7, r2
@@ -114537,7 +114537,7 @@ sub_804E17C: @ 0x0804E17C
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	cmp r0, #0
 	beq _0804E1CC
 	adds r1, r5, #0
@@ -114581,7 +114581,7 @@ sub_804E1D4: @ 0x0804E1D4
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	cmp r0, #0
 	beq _0804E224
 	adds r1, r5, #0
@@ -114653,7 +114653,7 @@ _0804E272:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	cmp r0, #0
 	beq _0804E2B4
 	adds r1, r6, #0
@@ -114726,7 +114726,7 @@ _0804E304:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	cmp r0, #0
 	beq _0804E348
 	adds r1, r6, #0
@@ -181079,7 +181079,7 @@ _0806EE28:
 	movs r6, #0xfa
 	lsls r6, r6, #1
 	adds r0, r0, r6
-	bl sub_800BF14
+	bl GetUpgradeLevel__C9FarmHouse
 	lsls r0, r0, #4
 	ldr r1, _0806EF8C @ =0x080FBDF4
 	adds r0, r0, r1
@@ -181143,7 +181143,7 @@ _0806EE28:
 	mov r2, sb
 	ldr r0, [r2, #8]
 	adds r0, r0, r6
-	bl sub_800BF7C
+	bl GetDoghouseStyle__C9FarmHouse
 	adds r4, r0, #0
 	ldr r1, _0806EF98 @ =0x08529994
 	ldr r3, [sp, #0xc]
@@ -181175,7 +181175,7 @@ _0806EECE:
 	mov r1, sb
 	ldr r0, [r1, #8]
 	adds r0, r0, r6
-	bl sub_800BF74
+	bl GetMailboxStyle__C9FarmHouse
 	adds r4, r0, #0
 	ldr r1, _0806EFA8 @ =0x08529BA8
 	ldr r2, [sp, #0xc]
@@ -181217,7 +181217,7 @@ _0806EF52:
 	mov r1, sb
 	ldr r0, [r1, #8]
 	adds r0, r0, r6
-	bl sub_800BF6C
+	bl GetWindowStyle__C9FarmHouse
 	adds r1, r0, #0
 	adds r0, r4, #4
 	ldrh r2, [r4]
@@ -183964,7 +183964,7 @@ _08070480:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	cmp r0, #0
 	beq _080704A8
 	movs r1, #0x35
@@ -201172,7 +201172,7 @@ _08078A32:
 	movs r3, #0xfa
 	lsls r3, r3, #1
 	adds r0, r0, r3
-	bl sub_800BF34
+	bl GetShelf__C9FarmHouse
 	cmp r0, #0
 	beq _08078A5A
 	movs r1, #0x35
@@ -202794,7 +202794,7 @@ _08079A9E:
 	movs r4, #0xfa
 	lsls r4, r4, #1
 	adds r0, r0, r4
-	bl sub_800BF9C
+	bl HasVase__C9FarmHouse
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08079AE4
@@ -202815,7 +202815,7 @@ _08079A9E:
 _08079AE4:
 	ldr r0, [r5, #8]
 	adds r0, r0, r4
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	cmp r0, #0
 	beq _08079B0C
 	movs r0, #0x85
@@ -202835,7 +202835,7 @@ _08079AE4:
 _08079B0C:
 	ldr r0, [r5, #8]
 	adds r0, r0, r4
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	cmp r0, #0
 	beq _08079B34
 	movs r0, #0x85
@@ -202855,7 +202855,7 @@ _08079B0C:
 _08079B34:
 	ldr r0, [r5, #8]
 	adds r0, r0, r4
-	bl sub_800BFCC
+	bl HasKitchen__C9FarmHouse
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08079B5E
@@ -202876,7 +202876,7 @@ _08079B34:
 _08079B5E:
 	ldr r0, [r5, #8]
 	adds r0, r0, r4
-	bl sub_800BF84
+	bl HasBathroom__C9FarmHouse
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08079B88
@@ -202897,7 +202897,7 @@ _08079B5E:
 _08079B88:
 	ldr r0, [r5, #8]
 	adds r0, r0, r4
-	bl sub_800C07C
+	bl GetRecordPlayer__9FarmHouse
 	cmp r0, #0
 	beq _08079C02
 	movs r0, #0x85
@@ -211272,12 +211272,12 @@ _0807DF50:
 	movs r5, #0xfa
 	lsls r5, r5, #1
 	adds r0, r0, r5
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	cmp r0, #0
 	beq _0807E028
 	ldr r0, [r7, #8]
 	adds r0, r0, r5
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	mov r2, sl
 	ldr r1, [r2]
 	bl GetAvailableSpaceFor__C6FridgeUi
@@ -211313,12 +211313,12 @@ _0807E03C:
 	adds r6, r0, #0
 	ldr r0, [r7, #8]
 	adds r0, r0, r5
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	cmp r0, #0
 	beq _0807E082
 	ldr r0, [r7, #8]
 	adds r0, r0, r5
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	mov r3, sl
 	ldr r1, [r3]
 	bl GetAmountOf__C6FridgeUi
@@ -211649,7 +211649,7 @@ _0807E338:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	mov r2, sl
 	ldr r1, [r2]
 	adds r2, r4, #0
@@ -212303,7 +212303,7 @@ _0807E882:
 	lsls r3, r3, #1
 	mov sb, r3
 	add r0, sb
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	mov r8, r4
 	cmp r0, #0
 	beq _0807E8E0
@@ -212311,7 +212311,7 @@ _0807E882:
 	movs r4, #0xfa
 	lsls r4, r4, #1
 	adds r0, r0, r4
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	mov r2, r8
 	ldr r1, [r2]
 	bl GetAvailableSpaceFor__C6FridgeUi
@@ -212343,12 +212343,12 @@ _0807E8F4:
 	adds r6, r0, #0
 	ldr r0, [r7, #8]
 	add r0, sb
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	cmp r0, #0
 	beq _0807E930
 	ldr r0, [r7, #8]
 	add r0, sb
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	mov r4, r8
 	ldr r1, [r4]
 	bl GetAmountOf__C6FridgeUi
@@ -212791,7 +212791,7 @@ _0807ECCC:
 	movs r3, #0xfa
 	lsls r3, r3, #1
 	adds r0, r0, r3
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	mov r2, r8
 	ldr r1, [r2]
 	adds r2, r4, #0
@@ -214420,14 +214420,14 @@ _0807F9C8:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	cmp r0, #0
 	beq _0807F9F0
 	ldr r0, [r6, #8]
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	movs r1, #0x5e
 	bl GetFirstSlotWith__C5ShelfUi
 	cmp r0, r4
@@ -214458,7 +214458,7 @@ _0807FA14:
 	movs r4, #0xfa
 	lsls r4, r4, #1
 	adds r0, r0, r4
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	rsbs r1, r0, #0
 	orrs r1, r0
 	lsrs r2, r1, #0x1f
@@ -214891,14 +214891,14 @@ _0807FD94:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	cmp r0, #0
 	beq _0807FDBE
 	ldr r0, [r6, #8]
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	ldr r1, [sp, #0x2c]
 	bl GetAvailableSpaceFor__C5ShelfUi
 	adds r5, r0, #0
@@ -215190,7 +215190,7 @@ _08080010:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	ldr r1, [sp, #0x2c]
 	adds r2, r4, #0
 	bl AddAmountOf__5ShelfUiUi
@@ -216202,7 +216202,7 @@ _08080836:
 	lsls r2, r2, #1
 	mov sl, r2
 	add r0, sl
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	mov r8, r4
 	cmp r0, #0
 	beq _08080892
@@ -216210,7 +216210,7 @@ _08080836:
 	movs r3, #0xfa
 	lsls r3, r3, #1
 	adds r0, r0, r3
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	ldr r1, [r4]
 	bl GetAvailableSpaceFor__C6FridgeUi
 	mov sb, r0
@@ -216279,12 +216279,12 @@ _08080908:
 	adds r5, r0, #0
 	ldr r0, [r7, #8]
 	add r0, sl
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	cmp r0, #0
 	beq _0808093A
 	ldr r0, [r7, #8]
 	add r0, sl
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	mov r3, r8
 	ldr r1, [r3]
 	bl GetAmountOf__C6FridgeUi
@@ -216660,7 +216660,7 @@ _08080C44:
 	movs r3, #0xfa
 	lsls r3, r3, #1
 	adds r0, r0, r3
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	mov r2, r8
 	ldr r1, [r2]
 	adds r2, r4, #0
@@ -217329,7 +217329,7 @@ _08081196:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800C07C
+	bl GetRecordPlayer__9FarmHouse
 	cmp r0, #0
 	bne _080811CE
 	movs r2, #0xa9
@@ -217608,13 +217608,13 @@ _080813CC:
 	movs r7, #0xfa
 	lsls r7, r7, #1
 	adds r0, r0, r7
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	cmp r0, #0
 	beq _08081400
 	ldr r0, [r6, #8]
 	adds r2, r7, #0
 	adds r0, r0, r2
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	ldr r1, [sp, #0x18]
 	bl GetAvailableSpaceFor__C5ShelfUi
 	mov r8, r0
@@ -217663,12 +217663,12 @@ _0808144C:
 	mov r8, r1
 	ldr r0, [r6, #8]
 	adds r0, r0, r7
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	cmp r0, #0
 	beq _0808147A
 	ldr r0, [r6, #8]
 	adds r0, r0, r7
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	ldr r1, [sp, #0x18]
 	bl GetAmountOf__C5ShelfUi
 	mov r8, r0
@@ -217883,14 +217883,14 @@ _08081628:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	cmp r0, #0
 	beq _0808165C
 	ldr r0, [r6, #8]
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	ldr r1, [sp, #0x18]
 	bl GetAvailableSpaceFor__C5ShelfUi
 	adds r5, r0, #0
@@ -218008,7 +218008,7 @@ _0808170C:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C150
+	bl AddRecordPlayer__9FarmHouse
 	ldr r1, _0808179C @ =0x080FEA00
 	adds r0, r6, #0
 	bl sub_80CABA0
@@ -218096,14 +218096,14 @@ _08081804:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	cmp r0, #0
 	beq _08081830
 	ldr r0, [r6, #8]
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	ldr r1, [sp, #0x18]
 	movs r2, #1
 	bl AddAmountOf__5ShelfUiUi
@@ -218234,7 +218234,7 @@ _0808191A:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	ldr r1, [sp, #0x18]
 	adds r2, r7, #0
 	bl AddAmountOf__5ShelfUiUi
@@ -222539,7 +222539,7 @@ _08083CD8:
 	movs r4, #0xfa
 	lsls r4, r4, #1
 	adds r0, r0, r4
-	bl sub_800BF14
+	bl GetUpgradeLevel__C9FarmHouse
 	cmp r0, #0
 	bne _08083D08
 	movs r3, #0xa9
@@ -222562,7 +222562,7 @@ _08083D08:
 	movs r6, #0xfa
 	lsls r6, r6, #1
 	adds r0, r0, r6
-	bl sub_800BF14
+	bl GetUpgradeLevel__C9FarmHouse
 	cmp r0, #1
 	bne _08083D32
 	movs r0, #0xa9
@@ -222581,7 +222581,7 @@ _08083D08:
 _08083D32:
 	ldr r0, [r7, #8]
 	adds r0, r0, r4
-	bl sub_800BF84
+	bl HasBathroom__C9FarmHouse
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08083D60
@@ -222681,7 +222681,7 @@ _08083DEC:
 	movs r3, #0xfa
 	lsls r3, r3, #1
 	adds r0, r0, r3
-	bl sub_800BF14
+	bl GetUpgradeLevel__C9FarmHouse
 	cmp r0, #2
 	bne _08083E5C
 	movs r4, #0xa9
@@ -223789,42 +223789,42 @@ _08084D68:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BF6C
+	bl GetWindowStyle__C9FarmHouse
 	b _08084DCC
 _08084D76:
 	ldr r0, [r6, #8]
 	movs r3, #0xfa
 	lsls r3, r3, #1
 	adds r0, r0, r3
-	bl sub_800BF6C
+	bl GetWindowStyle__C9FarmHouse
 	b _08084DDE
 _08084D84:
 	ldr r0, [r6, #8]
 	movs r5, #0xfa
 	lsls r5, r5, #1
 	adds r0, r0, r5
-	bl sub_800BF6C
+	bl GetWindowStyle__C9FarmHouse
 	b _08084DBA
 _08084D92:
 	ldr r0, [r6, #8]
 	movs r7, #0xfa
 	lsls r7, r7, #1
 	adds r0, r0, r7
-	bl sub_800BF7C
+	bl GetDoghouseStyle__C9FarmHouse
 	b _08084DCC
 _08084DA0:
 	ldr r0, [r6, #8]
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800BF7C
+	bl GetDoghouseStyle__C9FarmHouse
 	b _08084DDE
 _08084DAE:
 	ldr r0, [r6, #8]
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800BF7C
+	bl GetDoghouseStyle__C9FarmHouse
 _08084DBA:
 	cmp r0, #2
 	bne _08084DF6
@@ -223834,7 +223834,7 @@ _08084DC0:
 	movs r3, #0xfa
 	lsls r3, r3, #1
 	adds r0, r0, r3
-	bl sub_800BF74
+	bl GetMailboxStyle__C9FarmHouse
 _08084DCC:
 	cmp r0, #0
 	bne _08084DF6
@@ -223844,7 +223844,7 @@ _08084DD2:
 	movs r5, #0xfa
 	lsls r5, r5, #1
 	adds r0, r0, r5
-	bl sub_800BF74
+	bl GetMailboxStyle__C9FarmHouse
 _08084DDE:
 	cmp r0, #1
 	bne _08084DF6
@@ -223854,7 +223854,7 @@ _08084DE4:
 	movs r7, #0xfa
 	lsls r7, r7, #1
 	adds r0, r0, r7
-	bl sub_800BF74
+	bl GetMailboxStyle__C9FarmHouse
 	cmp r0, #2
 	bne _08084DF6
 	movs r4, #1
@@ -224109,7 +224109,7 @@ _08085000:
 	movs r2, #0xfa
 	lsls r2, r2, #1
 	adds r0, r0, r2
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	movs r1, #0x5a
 	adds r2, r4, #0
 	bl AddAmountOf__5ShelfUiUi
@@ -230415,7 +230415,7 @@ sub_80882AC: @ 0x080882AC
 	movs r3, #0xfa
 	lsls r3, r3, #1
 	adds r0, r0, r3
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	str r0, [r4]
 	movs r1, #0x84
 	lsls r1, r1, #1
@@ -238249,7 +238249,7 @@ sub_808C5F8: @ 0x0808C5F8
 	movs r3, #0xfa
 	lsls r3, r3, #1
 	adds r0, r0, r3
-	bl sub_800C060
+	bl GetShelf__9FarmHouse
 	str r0, [r4]
 	movs r1, #0x84
 	lsls r1, r1, #1
@@ -253925,7 +253925,7 @@ _08094DD2:
 	movs r6, #0xfa
 	lsls r6, r6, #1
 	adds r0, r0, r6
-	bl sub_800BFD4
+	bl HasKitchenKnife__C9FarmHouse
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08094E34
@@ -253936,7 +253936,7 @@ _08094DD2:
 _08094E34:
 	ldr r0, [r5]
 	adds r0, r0, r6
-	bl sub_800BFDC
+	bl HasKitchenFryingPan__C9FarmHouse
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08094E4A
@@ -253947,7 +253947,7 @@ _08094E34:
 _08094E4A:
 	ldr r0, [r5]
 	adds r0, r0, r6
-	bl sub_800BFE4
+	bl HasKitchenPot__C9FarmHouse
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08094E60
@@ -253958,7 +253958,7 @@ _08094E4A:
 _08094E60:
 	ldr r0, [r5]
 	adds r0, r0, r6
-	bl sub_800BFEC
+	bl HasKitchenMixer__C9FarmHouse
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08094E76
@@ -253969,7 +253969,7 @@ _08094E60:
 _08094E76:
 	ldr r0, [r5]
 	adds r0, r0, r6
-	bl sub_800BFF4
+	bl HasKitchenWhisk__C9FarmHouse
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08094E8C
@@ -253980,7 +253980,7 @@ _08094E76:
 _08094E8C:
 	ldr r0, [r5]
 	adds r0, r0, r6
-	bl sub_800BFFC
+	bl HasKitchenRollingPin__C9FarmHouse
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	b _08094EC8
@@ -254005,7 +254005,7 @@ _08094EC8:
 _08094ED2:
 	ldr r0, [r5]
 	adds r0, r0, r6
-	bl sub_800C004
+	bl HasKitchenOven__C9FarmHouse
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08094EE8
@@ -254016,7 +254016,7 @@ _08094ED2:
 _08094EE8:
 	ldr r0, [r5]
 	adds r0, r0, r6
-	bl sub_800C00C
+	bl HasKitchenSeasoningSet__C9FarmHouse
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08094F02
@@ -258061,7 +258061,7 @@ _08096F36:
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	subs r1, r6, #1
 	lsls r1, r1, #3
 	adds r1, r1, r5
@@ -258900,7 +258900,7 @@ sub_80975F4: @ 0x080975F4
 	movs r1, #0xfa
 	lsls r1, r1, #1
 	adds r0, r0, r1
-	bl sub_800C048
+	bl GetFridge__9FarmHouse
 	mov sb, r0
 	movs r2, #1
 	rsbs r2, r2, #0
