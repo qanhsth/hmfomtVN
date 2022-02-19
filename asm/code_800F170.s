@@ -2514,7 +2514,7 @@ _080105D6:
 	beq _08010664
 	bl rand
 	movs r1, #0x2a
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r6, r0, #0
 	bl rand
 	movs r1, #0x18
@@ -2552,12 +2552,12 @@ _08010660: .4byte 0x000009DC
 _08010664:
 	bl rand
 	movs r1, #0x2b
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r6, r0, #0
 	bl rand
 	movs r1, #0x19
 _08010676:
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r7, r0, #0
 	movs r1, #0x2b
 	adds r0, r7, #0
@@ -2727,7 +2727,7 @@ _080107C0:
 	beq _080107E0
 	bl rand
 	movs r1, #0x2a
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r6, r0, #0
 	bl rand
 	movs r1, #0x18
@@ -2737,12 +2737,12 @@ _080107DC: .4byte 0x000009DC
 _080107E0:
 	bl rand
 	movs r1, #0x2b
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r6, r0, #0
 	bl rand
 	movs r1, #0x19
 _080107F2:
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r7, r0, #0
 	movs r1, #0x2b
 	adds r0, r7, #0
@@ -2910,7 +2910,7 @@ _0801093A:
 	beq _08010958
 	bl rand
 	movs r1, #0x2a
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r6, r0, #0
 	bl rand
 	movs r1, #0x18
@@ -2920,12 +2920,12 @@ _08010954: .4byte 0x000009DC
 _08010958:
 	bl rand
 	movs r1, #0x2b
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r6, r0, #0
 	bl rand
 	movs r1, #0x19
 _0801096A:
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r7, r0, #0
 	movs r1, #0x2b
 	adds r0, r7, #0
@@ -3093,7 +3093,7 @@ _08010AB2:
 	beq _08010AD0
 	bl rand
 	movs r1, #0x2a
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r6, r0, #0
 	bl rand
 	movs r1, #0x18
@@ -3103,12 +3103,12 @@ _08010ACC: .4byte 0x000009DC
 _08010AD0:
 	bl rand
 	movs r1, #0x2b
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r6, r0, #0
 	bl rand
 	movs r1, #0x19
 _08010AE2:
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r7, r0, #0
 	movs r1, #0x2b
 	adds r0, r7, #0
@@ -3244,7 +3244,7 @@ _08010BE4:
 	beq _08010C08
 	bl rand
 	movs r1, #0x2a
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r6, r0, #0
 	bl rand
 	movs r1, #0x18
@@ -3255,12 +3255,12 @@ _08010C04: .4byte 0x000009DC
 _08010C08:
 	bl rand
 	movs r1, #0x2b
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r6, r0, #0
 	bl rand
 	movs r1, #0x19
 _08010C1A:
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r7, r0, #0
 	movs r1, #0x2b
 	adds r0, r7, #0
@@ -3395,7 +3395,7 @@ _08010D1A:
 	beq _08010D38
 	bl rand
 	movs r1, #0x2a
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r6, r0, #0
 	bl rand
 	movs r1, #0x18
@@ -3405,12 +3405,12 @@ _08010D34: .4byte 0x000009DC
 _08010D38:
 	bl rand
 	movs r1, #0x2b
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r6, r0, #0
 	bl rand
 	movs r1, #0x19
 _08010D4A:
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r7, r0, #0
 	movs r1, #0x2b
 	adds r0, r7, #0
@@ -12205,7 +12205,7 @@ _080151AE:
 	bl sub_80005D4
 	adds r4, r0, #0
 	mov r1, sp
-	bl sub_80D3B28
+	bl strcpy
 	mov r5, sl
 	adds r5, #0xf0
 	ldr r0, [r5]
@@ -12871,7 +12871,7 @@ _0801572E:
 	bl sub_80005D4
 	adds r4, r0, #0
 	mov r1, sp
-	bl sub_80D3B28
+	bl strcpy
 	mov r5, sl
 	adds r5, #0xf0
 	ldr r0, [r5]
@@ -15908,7 +15908,7 @@ sub_8016DB0: @ 0x08016DB0
 	adds r4, #2
 	bl rand
 	adds r1, r4, #0
-	bl sub_80D0F4E
+	bl __umodsi3
 	cmp r0, #0
 	beq _08016E34
 	cmp r0, #1
@@ -26348,7 +26348,7 @@ _0801E8A0:
 	beq _0801E8EA
 	bl rand
 	mov r1, sl
-	bl sub_80D0F4E
+	bl __umodsi3
 	lsls r0, r0, #2
 	ldr r1, [sp, #0x14]
 	adds r0, r1, r0
@@ -59420,7 +59420,7 @@ _0803150A:
 	subs r5, r0, r6
 	adds r0, r5, #0
 	movs r1, #0xf
-	bl sub_80D0F4E
+	bl __umodsi3
 	subs r6, r0, #7
 	add r4, sp, #0xd4
 	str r6, [r4]
@@ -70559,7 +70559,7 @@ sub_8037568: @ 0x08037568
 	bls _080375C2
 	adds r0, r3, #0
 	movs r1, #7
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r3, r0, #0
 _080375C2:
 	movs r0, #7
@@ -70775,7 +70775,7 @@ sub_8037714: @ 0x08037714
 	bls _0803776E
 	adds r0, r3, #0
 	movs r1, #7
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r3, r0, #0
 _0803776E:
 	movs r0, #7
@@ -76937,7 +76937,7 @@ _0803A8D8:
 _0803A8E4:
 	adds r0, r4, #0
 	movs r1, #5
-	bl sub_80D0F4E
+	bl __umodsi3
 	cmp r0, #0
 	bne _0803A8F4
 	movs r0, #0x39
@@ -76945,7 +76945,7 @@ _0803A8E4:
 _0803A8F4:
 	adds r0, r4, #0
 	movs r1, #3
-	bl sub_80D0F4E
+	bl __umodsi3
 	cmp r0, #0
 	bne _0803A904
 	movs r0, #0x3a
@@ -77311,14 +77311,14 @@ _0803AB54:
 	adds r2, r5, r2
 	ldrb r1, [r3]
 	subs r2, r2, r0
-	bl sub_80D3A84
+	bl memset
 	ldr r2, [r5]
 	adds r0, r2, #4
 	adds r0, r5, r0
 	add r1, sp, #0x20
 	ldrb r1, [r1]
 	subs r2, r4, r2
-	bl sub_80D3A84
+	bl memset
 	str r4, [r5]
 	b _0803ABEA
 _0803ABCA:
@@ -77329,7 +77329,7 @@ _0803ABCA:
 	mov r2, r8
 	ldrb r1, [r2]
 	subs r2, r4, r0
-	bl sub_80D3A84
+	bl memset
 	ldr r0, [r5]
 	adds r0, #4
 	adds r0, r5, r0
@@ -77906,7 +77906,7 @@ _0803B01A:
 	beq _0803B03A
 	bl rand
 	mov r1, r8
-	bl sub_80D0F4E
+	bl __umodsi3
 	b _0803B03C
 _0803B03A:
 	movs r0, #0
@@ -78603,7 +78603,7 @@ _0803B6D0:
 	adds r0, r0, r7
 	adds r0, #8
 	mov r1, sp
-	bl sub_80D3B28
+	bl strcpy
 	add sp, #0x18
 	pop {r4, r5, r6, r7}
 	pop {r0}
@@ -80682,7 +80682,7 @@ sub_803C5B0: @ 0x0803C5B0
 	mov r0, sp
 	movs r1, #0
 	movs r2, #0x20
-	bl sub_80D3A84
+	bl memset
 	movs r1, #0xa2
 	lsls r1, r1, #2
 	adds r0, r7, r1
@@ -81519,7 +81519,7 @@ _0803CD8E:
 	bls _0803CDFA
 	adds r0, r1, #0
 	movs r1, #7
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r1, r0, #0
 _0803CDFA:
 	movs r0, #7
@@ -81531,7 +81531,7 @@ _0803CDFA:
 	adds r4, r0, #0
 	adds r0, r5, #0
 	movs r1, #0xa
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r5, r0, #0
 	cmp r4, #0
 	ble _0803CE34
@@ -81551,7 +81551,7 @@ _0803CE34:
 	mov r0, sp
 	movs r1, #0
 	movs r2, #0x20
-	bl sub_80D3A84
+	bl memset
 	adds r0, r7, #0
 	adds r0, #0xc4
 	mov r1, sp
@@ -81706,7 +81706,7 @@ _0803CF6A:
 	adds r5, r0, #0
 	adds r0, r4, #0
 	movs r1, #0xa
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r4, r0, #0
 	cmp r5, #0
 	ble _0803CF94
@@ -81723,7 +81723,7 @@ _0803CF94:
 	mov r0, sp
 	movs r1, #0
 	movs r2, #0x20
-	bl sub_80D3A84
+	bl memset
 	movs r2, #0xa2
 	lsls r2, r2, #1
 	adds r0, r7, r2
@@ -81765,7 +81765,7 @@ _0803CFA6:
 	adds r5, r0, #0
 	adds r0, r4, #0
 	movs r1, #0xa
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r4, r0, #0
 	lsls r5, r5, #5
 	add r5, sl
@@ -81811,7 +81811,7 @@ _0803D054:
 	mov r0, sp
 	movs r1, #0
 	movs r2, #0x20
-	bl sub_80D3A84
+	bl memset
 	adds r0, r6, #0
 	mov r1, sp
 	movs r2, #0x20
@@ -81905,7 +81905,7 @@ sub_803D0F0: @ 0x0803D0F0
 	adds r5, r0, #0
 	adds r0, r4, #0
 	movs r1, #0xa
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r4, r0, #0
 	cmp r5, #0
 	ble _0803D130
@@ -81926,7 +81926,7 @@ _0803D130:
 	mov r0, sp
 	movs r1, #0
 	movs r2, #0x20
-	bl sub_80D3A84
+	bl memset
 	adds r0, r7, #0
 	adds r0, #0xc4
 	mov r1, sp
@@ -82095,7 +82095,7 @@ _0803D27C:
 	adds r5, r0, #0
 	adds r0, r4, #0
 	movs r1, #0xa
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r4, r0, #0
 	cmp r5, #0
 	ble _0803D2A8
@@ -82112,7 +82112,7 @@ _0803D2A8:
 	mov r0, sp
 	movs r1, #0
 	movs r2, #0x20
-	bl sub_80D3A84
+	bl memset
 	movs r1, #0xa2
 	lsls r1, r1, #1
 	adds r0, r6, r1
@@ -82166,7 +82166,7 @@ _0803D314:
 	mov r0, sp
 	movs r1, #0
 	movs r2, #0x20
-	bl sub_80D3A84
+	bl memset
 	movs r1, #0x8a
 	lsls r1, r1, #2
 	adds r0, r4, r1
@@ -82198,7 +82198,7 @@ sub_803D340: @ 0x0803D340
 	adds r4, r0, #0
 	adds r0, r5, #0
 	movs r1, #0xa
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r5, r0, #0
 	lsls r4, r4, #5
 	ldr r0, _0803D39C @ =0x0875A440
@@ -82427,7 +82427,7 @@ sub_803D52C: @ 0x0803D52C
 	bls _0803D572
 	adds r0, r3, #0
 	movs r1, #7
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r3, r0, #0
 _0803D572:
 	movs r1, #8
@@ -85673,7 +85673,7 @@ sub_803EE94: @ 0x0803EE94
 	movs r1, #0
 	movs r2, #0xc8
 	lsls r2, r2, #1
-	bl sub_80D3A84
+	bl memset
 	adds r0, r4, #0
 	pop {r4}
 	pop {r1}
@@ -85795,7 +85795,7 @@ _0803EF8C:
 	str r4, [r1]
 	movs r1, #0
 	subs r2, #0x24
-	bl sub_80D3A84
+	bl memset
 	movs r1, #0xd2
 	lsls r1, r1, #2
 	adds r0, r5, r1
@@ -85805,7 +85805,7 @@ _0803EF8C:
 	adds r0, r5, r2
 	subs r2, #0x28
 	movs r1, #0
-	bl sub_80D3A84
+	bl memset
 	movs r0, #1
 	str r0, [r5]
 	b _0803EFCA
@@ -99521,7 +99521,7 @@ _080462D0:
 	bls _08046308
 	adds r0, r3, #0
 	movs r1, #7
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r3, r0, #0
 _08046308:
 	movs r0, #7
@@ -116330,7 +116330,7 @@ _0804F024:
 	cmp r0, #0x1b
 	bls _0804F030
 	movs r1, #0x1c
-	bl sub_80D0F4E
+	bl __umodsi3
 _0804F030:
 	strh r0, [r6, #0x14]
 	mov r0, sb
@@ -119390,14 +119390,14 @@ sub_80507F8: @ 0x080507F8
 	cmp r0, #2
 	bls _0805081E
 	movs r1, #3
-	bl sub_80D0F4E
+	bl __umodsi3
 _0805081E:
 	strh r0, [r5, #0x16]
 	adds r0, r6, #0
 	cmp r0, #0x1b
 	bls _0805082C
 	movs r1, #0x1c
-	bl sub_80D0F4E
+	bl __umodsi3
 _0805082C:
 	strh r0, [r5, #0x14]
 	movs r0, #0
@@ -149497,7 +149497,7 @@ _0805FF76:
 _0805FF86:
 	add r0, sp, #8
 	adds r1, r7, #0
-	bl sub_80D3B28
+	bl strcpy
 	add r0, sp, #8
 	adds r1, r0, #0
 	movs r2, #0x18
@@ -158535,7 +158535,7 @@ _08064258: .4byte 0x0000058C
 _0806425C:
 	adds r0, r4, #0
 	movs r1, #0x1e
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r5, r0, #0
 	adds r0, r4, #0
 	movs r1, #0x1e
@@ -166807,7 +166807,7 @@ _08067FC0:
 _08067FD6:
 	adds r0, r7, #0
 	ldr r1, [sp, #0xf8]
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r1, r0, #0
 	lsls r0, r1, #2
 	adds r0, r0, r1
@@ -166940,7 +166940,7 @@ _08068088:
 _080680E2:
 	adds r0, r7, #0
 	ldr r1, [sp, #0xf8]
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r1, r0, #0
 	lsls r0, r1, #2
 	adds r0, r0, r1
@@ -171416,7 +171416,7 @@ _0806A31C:
 	ldr r0, [sp, #0x2b8]
 	movs r1, #0
 	movs r2, #6
-	bl sub_80D3A84
+	bl memset
 	movs r1, #0
 	str r1, [sp, #0x210]
 	movs r0, #0x20
@@ -174260,7 +174260,7 @@ _0806B83C:
 _0806B8A8:
 	adds r0, r4, #0
 	movs r1, #0x1e
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r5, r0, #0
 	adds r0, r4, #0
 	movs r1, #0x1e
@@ -174749,7 +174749,7 @@ _0806BC24:
 _0806BC90:
 	adds r0, r4, #0
 	movs r1, #0x1e
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r5, r0, #0
 	adds r0, r4, #0
 	movs r1, #0x1e
@@ -175239,7 +175239,7 @@ _0806C014:
 _0806C080:
 	adds r0, r4, #0
 	movs r1, #0x1e
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r5, r0, #0
 	adds r0, r4, #0
 	movs r1, #0x1e
@@ -178585,7 +178585,7 @@ sub_806D990: @ 0x0806D990
 	bls _0806DA78
 	adds r0, r2, #0
 	movs r1, #0x1e
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r2, r0, #0
 _0806DA78:
 	movs r0, #0x1f
@@ -178872,7 +178872,7 @@ _0806DCA0:
 	bls _0806DCC8
 	adds r0, r1, #0
 	movs r1, #0x1e
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r1, r0, #0
 _0806DCC8:
 	movs r0, #0x1f
@@ -180121,7 +180121,7 @@ _0806E686:
 _0806E6A8:
 	adds r0, r4, #0
 	movs r1, #0xa
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r3, r0, #0
 	lsls r3, r3, #0x18
 	lsrs r3, r3, #0x18
@@ -181806,7 +181806,7 @@ _0806F44E:
 	beq _0806F462
 	subs r4, r7, r1
 	adds r2, r4, #0
-	bl sub_80D39F8
+	bl memmove
 	adds r0, r0, r4
 	b _0806F464
 _0806F462:
@@ -181885,7 +181885,7 @@ _0806F4DE:
 	beq _0806F4F2
 	subs r4, r7, r1
 	adds r2, r4, #0
-	bl sub_80D39F8
+	bl memmove
 	adds r0, r0, r4
 	b _0806F4F4
 _0806F4F2:
@@ -181957,7 +181957,7 @@ _0806F562:
 	beq _0806F576
 	subs r4, r7, r1
 	adds r2, r4, #0
-	bl sub_80D39F8
+	bl memmove
 	adds r0, r0, r4
 	b _0806F578
 _0806F576:
@@ -182062,7 +182062,7 @@ _0806F646:
 	beq _0806F65A
 	subs r4, r7, r1
 	adds r2, r4, #0
-	bl sub_80D39F8
+	bl memmove
 	adds r0, r0, r4
 	b _0806F65C
 _0806F65A:
@@ -182134,7 +182134,7 @@ _0806F6CA:
 	beq _0806F6DE
 	subs r4, r7, r1
 	adds r2, r4, #0
-	bl sub_80D39F8
+	bl memmove
 	adds r0, r0, r4
 	b _0806F6E0
 _0806F6DE:
@@ -182206,7 +182206,7 @@ _0806F74E:
 	beq _0806F762
 	subs r4, r7, r1
 	adds r2, r4, #0
-	bl sub_80D39F8
+	bl memmove
 	adds r0, r0, r4
 	b _0806F764
 _0806F762:
@@ -182311,7 +182311,7 @@ _0806F832:
 	beq _0806F846
 	subs r4, r7, r1
 	adds r2, r4, #0
-	bl sub_80D39F8
+	bl memmove
 	adds r0, r0, r4
 	b _0806F848
 _0806F846:
@@ -182385,7 +182385,7 @@ _0806F8BA:
 	beq _0806F8CE
 	subs r4, r7, r1
 	adds r2, r4, #0
-	bl sub_80D39F8
+	bl memmove
 	adds r0, r0, r4
 	b _0806F8D0
 _0806F8CE:
@@ -182460,7 +182460,7 @@ _0806F944:
 	beq _0806F958
 	subs r4, r7, r1
 	adds r2, r4, #0
-	bl sub_80D39F8
+	bl memmove
 	adds r0, r0, r4
 	b _0806F95A
 _0806F958:
@@ -182572,7 +182572,7 @@ _0806FA34:
 	beq _0806FA48
 	subs r4, r7, r1
 	adds r2, r4, #0
-	bl sub_80D39F8
+	bl memmove
 	adds r0, r0, r4
 	b _0806FA4A
 _0806FA48:
@@ -182650,7 +182650,7 @@ _0806FAC4:
 	beq _0806FAD8
 	subs r4, r7, r1
 	adds r2, r4, #0
-	bl sub_80D39F8
+	bl memmove
 	adds r0, r0, r4
 	b _0806FADA
 _0806FAD8:
@@ -182728,7 +182728,7 @@ _0806FB50:
 	beq _0806FB64
 	subs r4, r7, r1
 	adds r2, r4, #0
-	bl sub_80D39F8
+	bl memmove
 	adds r0, r0, r4
 	b _0806FB66
 _0806FB64:
@@ -185616,7 +185616,7 @@ _08071178:
 	strh r0, [r4]
 	adds r0, r4, #4
 	mov r1, sl
-	bl sub_80D3B28
+	bl strcpy
 	ldr r2, [sp, #0xec]
 	ldr r0, [r2, #0x24]
 	str r0, [r4, #0x24]
@@ -187533,7 +187533,7 @@ _08071FDE:
 	strh r0, [r4]
 	adds r0, r4, #4
 	add r1, sp, #0x6c
-	bl sub_80D3B28
+	bl strcpy
 	mov r6, sl
 	ldr r0, [r6, #0x24]
 	str r0, [r4, #0x24]
@@ -187753,7 +187753,7 @@ _0807216E:
 	beq _08072220
 	movs r7, #0x18
 	movs r1, #0x64
-	bl sub_80D0F4E
+	bl __umodsi3
 	cmp r0, #0
 	beq _080721DE
 	ldr r2, [sp, #0x10c]
@@ -189992,7 +189992,7 @@ _080730EC:
 	movs r7, #0x19
 	adds r0, r5, #0
 	movs r1, #0x64
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r6, r0, #0
 	cmp r6, #0
 	beq _0807333A
@@ -194107,7 +194107,7 @@ sub_8075220: @ 0x08075220
 	beq _08075316
 	mov r0, sb
 	movs r1, #0x1e
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r7, r0, #0
 	cmp r7, #0
 	beq _0807527E
@@ -195195,7 +195195,7 @@ _08075B42:
 	add r0, sp, #4
 	movs r1, #0
 	movs r2, #0x40
-	bl sub_80D3A84
+	bl memset
 	ldr r4, [r7]
 	movs r0, #0x28
 	adds r0, r0, r6
@@ -195228,7 +195228,7 @@ _08075B7A:
 	ldr r0, [r6, #0x18]
 	movs r1, #0xff
 	mov r2, r8
-	bl sub_80D3A84
+	bl memset
 	mov r0, sl
 	strh r0, [r6, #4]
 	ldr r0, _08075BC4 @ =0x0000FFFF
@@ -195554,7 +195554,7 @@ sub_8075DD4: @ 0x08075DD4
 	lsls r2, r2, #6
 	adds r0, r1, #0
 	movs r1, #0xff
-	bl sub_80D3A84
+	bl memset
 	pop {r0}
 	bx r0
 
@@ -203604,7 +203604,7 @@ _0807A0F8:
 	subs r4, r7, r1
 	adds r2, r4, #0
 	str r3, [sp, #0xa0]
-	bl sub_80D39F8
+	bl memmove
 	adds r0, r0, r4
 	ldr r3, [sp, #0xa0]
 	b _0807A112
@@ -204112,7 +204112,7 @@ _0807A53C:
 _0807A53E:
 	adds r0, r5, #0
 	movs r1, #0xa
-	bl sub_80D0F4E
+	bl __umodsi3
 	cmp r4, r0
 	bhi _0807A54C
 	movs r6, #1
@@ -206955,7 +206955,7 @@ _0807BBA0: .4byte 0x080FDA24
 _0807BBA4:
 	adds r0, r4, #0
 	movs r1, #0x1e
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r5, r0, #0
 	adds r0, r4, #0
 	movs r1, #0x1e
@@ -215278,7 +215278,7 @@ _080800AC:
 	beq _080800D8
 	subs r2, r0, r1
 	adds r0, r3, #0
-	bl sub_80D39F8
+	bl memmove
 _080800D8:
 	ldr r0, [r4]
 	subs r0, #1
@@ -218029,7 +218029,7 @@ _0808170C:
 	beq _0808177C
 	subs r2, r0, r1
 	adds r0, r3, #0
-	bl sub_80D39F8
+	bl memmove
 _0808177C:
 	ldr r0, [r4]
 	subs r0, #1
@@ -221324,7 +221324,7 @@ _0808327C:
 	beq _080832B6
 	subs r2, r0, r1
 	adds r0, r3, #0
-	bl sub_80D39F8
+	bl memmove
 _080832B6:
 	ldr r0, [r4]
 	subs r0, #1
@@ -226369,7 +226369,7 @@ _080861CC: .4byte 0x080FFCA4
 _080861D0:
 	adds r0, r4, #0
 	movs r1, #0x1e
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r5, r0, #0
 	adds r0, r4, #0
 	movs r1, #0x1e
@@ -226879,7 +226879,7 @@ _080865F8: .4byte 0x080FFD08
 _080865FC:
 	adds r0, r4, #0
 	movs r1, #0x1e
-	bl sub_80D0F4E
+	bl __umodsi3
 	adds r5, r0, #0
 	adds r0, r4, #0
 	movs r1, #0x1e
@@ -251454,7 +251454,7 @@ _080937F8:
 	beq _08093862
 	subs r4, r5, r1
 	adds r2, r4, #0
-	bl sub_80D39F8
+	bl memmove
 	adds r0, r0, r4
 _08093862:
 	add r1, sp, #0x18
