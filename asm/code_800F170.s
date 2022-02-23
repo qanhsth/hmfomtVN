@@ -3620,12 +3620,12 @@ _08010EB8:
 _08010ECC:
 	adds r0, r5, #0
 	adds r1, r4, #0
-	bl sub_800CF10
+	bl GetCow__C4BarnUi
 	cmp r0, #0
 	bne _08010EE4
 	adds r0, r5, #0
 	adds r1, r4, #0
-	bl sub_800CF38
+	bl GetSheep__C4BarnUi
 	cmp r0, #0
 	beq _08010EEE
 _08010EE4:
@@ -3637,7 +3637,7 @@ _08010EEE:
 	adds r4, #1
 _08010EF0:
 	adds r0, r5, #0
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	cmp r4, r0
 	blo _08010ECC
 	adds r0, r7, #0
@@ -4098,7 +4098,7 @@ _08011288:
 	movs r5, #0xbe
 	lsls r5, r5, #3
 	adds r0, r6, r5
-	bl sub_800D214
+	bl Upgrade__4Barn
 	b _08011318
 _08011294:
 	adds r0, r6, #0
@@ -4216,24 +4216,24 @@ _08011378:
 	lsls r5, r5, #3
 	adds r4, r6, r5
 	adds r0, r4, #0
-	bl sub_800CF00
+	bl method_0800CF00__C4Barn
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080113AA
 	adds r0, r4, #0
-	bl sub_800D3A0
+	bl method_0800D3A0__4Barn
 	b _080113AA
 _08011392:
 	movs r0, #0xbe
 	lsls r0, r0, #3
 	adds r4, r6, r0
 	adds r0, r4, #0
-	bl sub_800CF08
+	bl method_0800CF08__C4Barn
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080113AA
 	adds r0, r4, #0
-	bl sub_800D3B8
+	bl method_0800D3B8__4Barn
 _080113AA:
 	ldrb r0, [r6, #0x11]
 	lsls r0, r0, #0x19
@@ -5119,7 +5119,7 @@ _08011A70:
 	movs r2, #0xbe
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	str r0, [sp, #0x1c]
 	movs r0, #0
 	str r0, [sp, #0x20]
@@ -5134,7 +5134,7 @@ _08011A8E:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	ldr r1, [sp, #0x20]
-	bl sub_800D3D0
+	bl GetCow__4BarnUi
 	adds r7, r0, #0
 	cmp r7, #0
 	beq _08011B78
@@ -5257,7 +5257,7 @@ _08011B8E:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	ldr r1, [sp, #0x24]
-	bl sub_800D3F8
+	bl GetSheep__4BarnUi
 	adds r7, r0, #0
 	cmp r7, #0
 	beq _08011C78
@@ -12330,7 +12330,7 @@ _080152B8:
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	adds r7, r0, #0
 	movs r4, #0
 	cmp r4, r7
@@ -12344,7 +12344,7 @@ _080152D2:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r4, #0
-	bl sub_800D420
+	bl GetBarnAnimal__4BarnUi
 	cmp r0, #0
 	beq _08015308
 	bl method_0809B514__C9Livestock
@@ -12361,7 +12361,7 @@ _080152D2:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r4, #0
-	bl sub_800D4D4
+	bl RemoveAndRememberUnk__4BarnUi
 _08015308:
 	adds r4, #1
 	cmp r4, r7
@@ -12996,7 +12996,7 @@ _08015838:
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	adds r7, r0, #0
 	movs r4, #0
 	cmp r4, r7
@@ -13010,7 +13010,7 @@ _08015852:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r4, #0
-	bl sub_800D420
+	bl GetBarnAnimal__4BarnUi
 	cmp r0, #0
 	beq _08015888
 	bl method_0809B514__C9Livestock
@@ -13027,7 +13027,7 @@ _08015852:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r4, #0
-	bl sub_800D4D4
+	bl RemoveAndRememberUnk__4BarnUi
 _08015888:
 	adds r4, #1
 	cmp r4, r7
@@ -15225,7 +15225,7 @@ _08016884:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r5, #0
-	bl sub_800D80C
+	bl method_0800D80C__4BarnUi
 	adds r0, r4, #0
 	adds r0, #0xa8
 	ldr r0, [r0]
@@ -15336,7 +15336,7 @@ _0801696C:
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800D058
+	bl method_0800D058__C4Barn
 	adds r7, r0, #0
 	movs r0, #1
 	rsbs r0, r0, #0
@@ -15349,7 +15349,7 @@ _0801698A:
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800D858
+	bl method_0800D858__4Barn
 	adds r5, r7, #0
 	adds r5, #0x36
 	adds r4, #0x1c
@@ -15386,7 +15386,7 @@ _080169D4:
 	mov r4, sp
 	mov r0, sp
 	adds r2, r7, #0
-	bl sub_800D074
+	bl method_0800D074__C4BarnUi
 	cmp r5, #0
 	bne _080169EE
 	b _08016AF0
@@ -15586,7 +15586,7 @@ _08016B78:
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800D058
+	bl method_0800D058__C4Barn
 	b _08016B9A
 _08016B8A:
 	adds r0, r2, #0
@@ -16602,7 +16602,7 @@ _0801733A:
 	ldr r2, [sp, #8]
 	ldr r1, _08017358 @ =0x000005DC
 	adds r0, r2, r1
-	bl sub_800CE64
+	bl GetUpgradeLevel__C4Barn
 	cmp r0, #0
 	beq _0801735C
 	cmp r0, #1
@@ -22099,7 +22099,7 @@ sub_8019F7C: @ 0x08019F7C
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800CE64
+	bl GetUpgradeLevel__C4Barn
 	str r0, [sp]
 	mov r0, sb
 	mov r1, r8
@@ -22150,7 +22150,7 @@ sub_8019FE8: @ 0x08019FE8
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800CE64
+	bl GetUpgradeLevel__C4Barn
 	str r0, [sp]
 	mov r0, sb
 	mov r1, r8
@@ -22245,7 +22245,7 @@ _0801A0B6:
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800CE64
+	bl GetUpgradeLevel__C4Barn
 	str r0, [sp]
 	mov r0, sb
 	mov r1, r8
@@ -53465,7 +53465,7 @@ _0802E65A:
 	movs r5, #0xbe
 	lsls r5, r5, #3
 	adds r0, r0, r5
-	bl sub_800D3D0
+	bl GetCow__4BarnUi
 	movs r1, #0xd
 	str r1, [sp, #0x6c]
 	cmp r0, #0
@@ -58015,7 +58015,7 @@ _08030A20:
 	movs r7, #0xbe
 	lsls r7, r7, #3
 	adds r0, r0, r7
-	bl sub_800D0D0
+	bl GetFreePregnancyStall__C4Barn
 	adds r6, r0, #0
 	cmp r6, #0
 	blt _08030A74
@@ -58033,7 +58033,7 @@ _08030A20:
 	adds r0, r0, r7
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_800D864
+	bl MoveToPregnancyStall__4BarnUiUi
 	mov r0, sl
 	adds r0, #0xb1
 	strb r4, [r0]
@@ -58103,7 +58103,7 @@ _08030AD6:
 	movs r7, #0xbe
 	lsls r7, r7, #3
 	adds r0, r0, r7
-	bl sub_800D0D0
+	bl GetFreePregnancyStall__C4Barn
 	adds r6, r0, #0
 	cmp r6, #0
 	blt _08030B2A
@@ -58121,7 +58121,7 @@ _08030AD6:
 	adds r0, r0, r7
 	adds r1, r6, #0
 	adds r2, r4, #0
-	bl sub_800D864
+	bl MoveToPregnancyStall__4BarnUiUi
 	mov r0, sl
 	adds r0, #0xb1
 	strb r4, [r0]
@@ -62061,7 +62061,7 @@ _08032BE2:
 	ldr r3, _08032C30 @ =0x000005DC
 	adds r7, r2, r3
 	adds r0, r7, #0
-	bl sub_800CE6C
+	bl GetStoredBushelCount__C4Barn
 	cmp r0, #0
 	bne _08032BF4
 	b _08032E1C
@@ -62069,7 +62069,7 @@ _08032BF4:
 	movs r6, #0
 	str r6, [sp, #0x38]
 	adds r0, r7, #0
-	bl sub_800CE9C
+	bl GetPregnancyStallCapacity__C4Barn
 	mov sb, r0
 	ldr r0, [sp, #0x34]
 	cmp r0, sb
@@ -62079,12 +62079,12 @@ _08032BF4:
 _08032C0A:
 	adds r0, r7, #0
 	adds r1, r6, #0
-	bl sub_800D1B4
+	bl GetPregnancyStallLinkedStall__C4BarnUi
 	mvns r0, r0
 	lsrs r4, r0, #0x1f
 	adds r0, r7, #0
 	adds r1, r6, #0
-	bl sub_800CED4
+	bl HasBushelForPregnancyStall__C4BarnUi
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08032C34
@@ -62102,7 +62102,7 @@ _08032C34:
 	add r0, sp, #0x10
 	adds r1, r7, #0
 	adds r2, r6, #0
-	bl sub_800D0C0
+	bl method_0800D0C0__C4BarnUi
 	ldr r0, [sp, #0x10]
 	str r0, [sp, #0x14]
 	mov r3, r8
@@ -62160,7 +62160,7 @@ _08032CA6:
 	ldr r1, [sp, #0x2c]
 	ldr r2, _08032D30 @ =0x000005DC
 	adds r0, r1, r2
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	adds r6, r0, #0
 	movs r5, #0
 	cmp sb, r6
@@ -62168,7 +62168,7 @@ _08032CA6:
 _08032CBC:
 	adds r0, r7, #0
 	adds r1, r5, #0
-	bl sub_800CF60
+	bl GetBarnAnimal__C4BarnUi
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _08032D00
@@ -62215,7 +62215,7 @@ _08032D0E:
 _08032D1A:
 	adds r0, r7, #0
 	adds r1, r4, #0
-	bl sub_800CEA8
+	bl HasBushelForStall__C4BarnUi
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08032D34
@@ -62304,7 +62304,7 @@ _08032DBA:
 	add r0, sp, #0x18
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_800D074
+	bl method_0800D074__C4BarnUi
 	ldr r0, [sp, #0x18]
 	str r0, [sp, #0x1c]
 	ldr r3, [sp, #0x44]
@@ -63039,7 +63039,7 @@ _0803333C:
 	str r0, [sp, #0x30]
 	add r6, sp, #0x30
 	add r0, sp, #0x34
-	bl sub_800CE58
+	bl method_0800CE58__4Barn
 	ldr r0, [sp, #0x34]
 	str r0, [sp, #0x38]
 	mov r0, sp
@@ -63471,12 +63471,12 @@ _080336C0:
 	ldr r0, _080336DC @ =0x000005DC
 	adds r5, r5, r0
 	adds r0, r5, #0
-	bl sub_800CE6C
+	bl GetStoredBushelCount__C4Barn
 	cmp r0, #0
 	beq _08033700
 	ldrb r1, [r4, #1]
 	adds r0, r5, #0
-	bl sub_800CEA8
+	bl HasBushelForStall__C4BarnUi
 	b _080336F8
 	.align 2, 0
 _080336DC: .4byte 0x000005DC
@@ -63485,12 +63485,12 @@ _080336E0:
 	ldr r0, _08033704 @ =0x000005DC
 	adds r5, r5, r0
 	adds r0, r5, #0
-	bl sub_800CE6C
+	bl GetStoredBushelCount__C4Barn
 	cmp r0, #0
 	beq _08033700
 	ldrb r1, [r4, #1]
 	adds r0, r5, #0
-	bl sub_800CED4
+	bl HasBushelForPregnancyStall__C4BarnUi
 _080336F8:
 	lsls r0, r0, #0x18
 	cmp r0, #0
@@ -63714,7 +63714,7 @@ _080338A2:
 	adds r1, r2, r0
 	ldrb r2, [r4, #1]
 	adds r0, r5, #0
-	bl sub_800D074
+	bl method_0800D074__C4BarnUi
 	b _080338E8
 	.align 2, 0
 _080338B0: .4byte 0x000005DC
@@ -63723,7 +63723,7 @@ _080338B4:
 	adds r1, r2, r0
 	ldrb r2, [r4, #1]
 	adds r0, r5, #0
-	bl sub_800D0C0
+	bl method_0800D0C0__C4BarnUi
 	b _080338E8
 	.align 2, 0
 _080338C4: .4byte 0x000005DC
@@ -64682,13 +64682,13 @@ _08034616:
 	ldr r4, _08034640 @ =0x000005DC
 	adds r0, r0, r4
 	movs r1, #1
-	bl sub_800D280
+	bl SubtractStoredBushels__4BarnUi
 	ldr r2, [sp, #0x24]
 	ldr r0, [r2, #0x3c]
 	adds r0, r0, r4
 	mov r1, sp
 	ldrb r1, [r1, #1]
-	bl sub_800D2BC
+	bl SetBushelForStall__4BarnUi
 	ldr r4, [sp, #0x28]
 	ldr r0, [r4]
 	adds r0, #0x9c
@@ -64704,13 +64704,13 @@ _08034644:
 	ldr r4, _0803467C @ =0x000005DC
 	adds r0, r0, r4
 	movs r1, #1
-	bl sub_800D280
+	bl SubtractStoredBushels__4BarnUi
 	ldr r2, [sp, #0x24]
 	ldr r0, [r2, #0x3c]
 	adds r0, r0, r4
 	mov r1, sp
 	ldrb r1, [r1, #1]
-	bl sub_800D334
+	bl SetBushelForPregnancyStall__4BarnUi
 	ldr r4, [sp, #0x28]
 	ldr r2, [r4]
 	adds r2, #0x9c
@@ -92127,7 +92127,7 @@ _0804233E:
 	lsls r3, r3, #3
 	adds r0, r0, r3
 	subs r1, #0x10
-	bl sub_800CED4
+	bl HasBushelForPregnancyStall__C4BarnUi
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -92139,7 +92139,7 @@ _0804235E:
 	movs r3, #0xbe
 	lsls r3, r3, #3
 	adds r0, r0, r3
-	bl sub_800CEA8
+	bl HasBushelForStall__C4BarnUi
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -92167,7 +92167,7 @@ _0804238E:
 	adds r0, r0, r1
 	adds r1, r4, #0
 	subs r1, #0x10
-	bl sub_800D334
+	bl SetBushelForPregnancyStall__4BarnUi
 	b _080423BE
 _080423AA:
 	movs r2, #0xd4
@@ -92178,7 +92178,7 @@ _080423AA:
 	lsls r3, r3, #3
 	adds r0, r0, r3
 	adds r1, r4, #0
-	bl sub_800D2BC
+	bl SetBushelForStall__4BarnUi
 _080423BE:
 	movs r6, #0xd5
 	lsls r6, r6, #2
@@ -95797,7 +95797,7 @@ _080441AC:
 	movs r3, #0xbe
 	lsls r3, r3, #3
 	adds r0, r0, r3
-	bl sub_800CFC4
+	bl CountCows__C4Barn
 	bl _080454A6
 _080441C2:
 	movs r1, #0xd4
@@ -95807,7 +95807,7 @@ _080441C2:
 	movs r2, #0xbe
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800CFF4
+	bl CountSheeps__C4Barn
 	adds r4, r0, #0
 	adds r2, r5, #0
 	adds r2, #0x24
@@ -96567,7 +96567,7 @@ _080447B4:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r4, #0
-	bl sub_800D3D0
+	bl GetCow__4BarnUi
 	cmp r0, #0
 	bne _080447CE
 	b _08044A1C
@@ -96583,7 +96583,7 @@ _080447D4:
 	lsls r3, r3, #3
 	adds r0, r0, r3
 	adds r1, r4, #0
-	bl sub_800D3F8
+	bl GetSheep__4BarnUi
 	cmp r0, #0
 	bne _080447EE
 	b _08044A1C
@@ -96791,7 +96791,7 @@ _0804497A:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r4, #0
-	bl sub_800D3D0
+	bl GetCow__4BarnUi
 	cmp r0, #0
 	beq _08044996
 	bl method_0809B514__C9Livestock
@@ -96805,7 +96805,7 @@ _08044998:
 	movs r2, #0xbe
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	cmp r4, r0
 	blo _0804497A
 	b _08044A1C
@@ -96821,7 +96821,7 @@ _080449B4:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r4, #0
-	bl sub_800D3F8
+	bl GetSheep__4BarnUi
 	cmp r0, #0
 	beq _080449D0
 	bl method_0809B514__C9Livestock
@@ -96835,7 +96835,7 @@ _080449D2:
 	movs r2, #0xbe
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	cmp r4, r0
 	blo _080449B4
 	b _08044A1C
@@ -97112,7 +97112,7 @@ _08044BFE:
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800CE9C
+	bl GetPregnancyStallCapacity__C4Barn
 	adds r4, r0, #0
 	adds r2, r5, #0
 	adds r2, #0x24
@@ -97143,7 +97143,7 @@ _08044C3C:
 	movs r3, #0xbe
 	lsls r3, r3, #3
 	adds r0, r0, r3
-	bl sub_800D158
+	bl IsReadyToGiveBirth__C4BarnUi
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	b _08045166
@@ -97170,7 +97170,7 @@ _08044C70:
 	movs r3, #0xbe
 	lsls r3, r3, #3
 	adds r0, r0, r3
-	bl sub_800D8A8
+	bl AttemptBirth__4BarnUi
 	adds r1, r0, #0
 	ldr r2, [r4]
 	cmp r2, #0x63
@@ -97217,7 +97217,7 @@ _08044CCC:
 	lsls r2, r2, #3
 	adds r0, r0, r2
 	mov r1, r8
-	bl sub_800D3D0
+	bl GetCow__4BarnUi
 	adds r7, r0, #0
 	cmp r7, #0
 	beq _08044D00
@@ -97240,7 +97240,7 @@ _08044D00:
 	lsls r3, r3, #3
 	adds r0, r0, r3
 	mov r1, r8
-	bl sub_800D3F8
+	bl GetSheep__4BarnUi
 	adds r2, r0, #0
 	cmp r2, #0
 	bne _08044D16
@@ -98113,7 +98113,7 @@ _08045390:
 _080453AC:
 	adds r0, r5, #0
 	adds r1, r4, #0
-	bl sub_800D420
+	bl GetBarnAnimal__4BarnUi
 	cmp r0, #0
 	beq _080453BE
 	adds r1, r7, #0
@@ -98122,7 +98122,7 @@ _080453BE:
 	adds r4, #1
 _080453C0:
 	adds r0, r5, #0
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	cmp r4, r0
 	blo _080453AC
 	b _08045572
@@ -99624,7 +99624,7 @@ _080463D2:
 	movs r2, #0xbe
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800CE6C
+	bl GetStoredBushelCount__C4Barn
 	bl _08048FEE
 _080463E8:
 	movs r1, #0xd4
@@ -99672,7 +99672,7 @@ _0804643A:
 	movs r2, #0xbe
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800CE64
+	bl GetUpgradeLevel__C4Barn
 	bl _08048FEE
 _08046450:
 	movs r1, #0xd4
@@ -105772,7 +105772,7 @@ _08049956:
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800CE6C
+	bl GetStoredBushelCount__C4Barn
 	subs r1, r6, r0
 	cmp r1, #0
 	blt _0804997E
@@ -105780,7 +105780,7 @@ _08049956:
 	movs r2, #0xbe
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800D23C
+	bl AddStoredBushels__4BarnUi
 	bl _0804DA2E
 _0804997E:
 	ldr r0, [r4]
@@ -105788,7 +105788,7 @@ _0804997E:
 	lsls r2, r2, #3
 	adds r0, r0, r2
 	rsbs r1, r1, #0
-	bl sub_800D280
+	bl SubtractStoredBushels__4BarnUi
 	bl _0804DA2E
 _08049990:
 	movs r0, #0xd4
@@ -114852,7 +114852,7 @@ _0804E41A:
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	cmp r5, r0
 	bge _0804E49E
 	ldr r0, [r4]
@@ -114860,7 +114860,7 @@ _0804E41A:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r5, #0
-	bl sub_800D3D0
+	bl GetCow__4BarnUi
 	adds r6, r0, #0
 	b _0804E49E
 _0804E442:
@@ -114871,7 +114871,7 @@ _0804E442:
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	cmp r5, r0
 	bge _0804E49E
 	ldr r0, [r4]
@@ -114879,7 +114879,7 @@ _0804E442:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r5, #0
-	bl sub_800D3F8
+	bl GetSheep__4BarnUi
 	adds r6, r0, #0
 	b _0804E49E
 _0804E46A:
@@ -149296,7 +149296,7 @@ _0805FDFC:
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800CFC4
+	bl CountCows__C4Barn
 	rsbs r1, r0, #0
 	orrs r1, r0
 	cmp r1, #0
@@ -149327,7 +149327,7 @@ _0805FE38:
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800CFF4
+	bl CountSheeps__C4Barn
 	rsbs r1, r0, #0
 	orrs r1, r0
 	cmp r1, #0
@@ -155026,7 +155026,7 @@ _08062892:
 	movs r3, #0xbe
 	lsls r3, r3, #3
 	adds r0, r0, r3
-	bl sub_800CFC4
+	bl CountCows__C4Barn
 	ldr r4, [sp, #0x1cc]
 	ldr r1, [r4, #0x18]
 	ldr r5, [sp, #0x220]
@@ -155208,7 +155208,7 @@ _080629EC:
 	movs r4, #0xbe
 	lsls r4, r4, #3
 	adds r0, r0, r4
-	bl sub_800CE6C
+	bl GetStoredBushelCount__C4Barn
 	ldr r5, [sp, #0x1cc]
 	ldr r1, [r5, #0x18]
 	ldr r7, [sp, #0x1d0]
@@ -155395,7 +155395,7 @@ _08062B50:
 	movs r4, #0xbe
 	lsls r4, r4, #3
 	adds r0, r0, r4
-	bl sub_800CFF4
+	bl CountSheeps__C4Barn
 	ldr r5, [sp, #0x1cc]
 	ldr r1, [r5, #0x18]
 	ldr r7, [sp, #0x1d0]
@@ -158745,7 +158745,7 @@ sub_80643DC: @ 0x080643DC
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	mov sl, r0
 	cmp r8, sl
 	bhs _080644C2
@@ -158757,7 +158757,7 @@ _0806441A:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	mov r1, sb
-	bl sub_800CF10
+	bl GetCow__C4BarnUi
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _080644BA
@@ -158872,7 +158872,7 @@ sub_80644F0: @ 0x080644F0
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	mov sl, r0
 	cmp r8, sl
 	bhs _080645C2
@@ -158884,7 +158884,7 @@ _0806452E:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	mov r1, sb
-	bl sub_800CF38
+	bl GetSheep__C4BarnUi
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _080645BA
@@ -174379,7 +174379,7 @@ _0806B98C:
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	str r0, [sp, #0x244]
 	movs r1, #0
 	ldr r2, [sp, #0x228]
@@ -174391,7 +174391,7 @@ _0806B9A8:
 	movs r3, #0xbe
 	lsls r3, r3, #3
 	adds r0, r0, r3
-	bl sub_800D3D0
+	bl GetCow__4BarnUi
 	mov sb, r0
 	cmp r0, #0
 	bne _0806B9BC
@@ -174868,7 +174868,7 @@ _0806BD74:
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	str r0, [sp, #0x250]
 	movs r1, #0
 	ldr r2, [sp, #0x228]
@@ -174880,7 +174880,7 @@ _0806BD90:
 	movs r3, #0xbe
 	lsls r3, r3, #3
 	adds r0, r0, r3
-	bl sub_800D3F8
+	bl GetSheep__4BarnUi
 	mov sb, r0
 	cmp r0, #0
 	bne _0806BDA4
@@ -176169,7 +176169,7 @@ _0806C7A0:
 	ldr r3, _0806C7D4 @ =0x0000406C
 	adds r1, r1, r3
 	ldr r1, [r1]
-	bl sub_800D3D0
+	bl GetCow__4BarnUi
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _0806C870
@@ -176215,7 +176215,7 @@ _0806C800:
 	ldr r2, _0806C834 @ =0x0000406C
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_800D3F8
+	bl GetSheep__4BarnUi
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _0806C870
@@ -181123,7 +181123,7 @@ _0806EE28:
 	movs r3, #0xbe
 	lsls r3, r3, #3
 	adds r0, r0, r3
-	bl sub_800CE64
+	bl GetUpgradeLevel__C4Barn
 	lsls r0, r0, #4
 	ldr r1, _0806EF94 @ =0x080FBE44
 	adds r0, r0, r1
@@ -184258,10 +184258,10 @@ _08070528:
 	adds r3, r3, r0
 	mov r8, r3
 	mov r0, r8
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	str r0, [sp, #0x38]
 	mov r0, r8
-	bl sub_800D058
+	bl method_0800D058__C4Barn
 	mov sb, r0
 	movs r5, #0
 	ldr r4, [sp, #0x38]
@@ -184279,7 +184279,7 @@ _08070748:
 	mov sl, r1
 	mov r0, r8
 	adds r1, r5, #0
-	bl sub_800CF10
+	bl GetCow__C4BarnUi
 	adds r1, r0, #0
 	cmp r1, #0
 	bne _0807076C
@@ -184287,7 +184287,7 @@ _08070748:
 	mov sl, r2
 	mov r0, r8
 	adds r1, r5, #0
-	bl sub_800CF38
+	bl GetSheep__C4BarnUi
 	adds r1, r0, #0
 	cmp r1, #0
 	beq _080707B4
@@ -192333,14 +192333,14 @@ _0807448E:
 	movs r2, #0xbe
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800D1FC
+	bl GetUnkCowAge__C4Barn
 	cmp r0, #0
 	bne _080744C2
 	ldr r0, [r4]
 	movs r3, #0xbe
 	lsls r3, r3, #3
 	adds r0, r0, r3
-	bl sub_800D208
+	bl GetUnkSheepAge__C4Barn
 	cmp r0, #0
 	beq _080744E6
 _080744C2:
@@ -192621,7 +192621,7 @@ _080746DE:
 	movs r6, #0xbe
 	lsls r6, r6, #3
 	adds r0, r0, r6
-	bl sub_800D1FC
+	bl GetUnkCowAge__C4Barn
 	cmp r0, #0
 	bne _080746F4
 	b _080748D6
@@ -192665,7 +192665,7 @@ _080746F4:
 	movs r7, #0xbe
 	lsls r7, r7, #3
 	adds r0, r0, r7
-	bl sub_800D204
+	bl GetUnkCowName__C4Barn
 	adds r2, r0, #0
 	add r1, sp, #0x1a8
 	adds r0, r1, #0
@@ -192859,7 +192859,7 @@ _08074894:
 	movs r4, #0xbe
 	lsls r4, r4, #3
 	adds r0, r0, r4
-	bl sub_800D1FC
+	bl GetUnkCowAge__C4Barn
 	adds r1, r0, #0
 	mov r0, sb
 	ldr r2, [sp, #0x20c]
@@ -192874,7 +192874,7 @@ _080748D6:
 	movs r6, #0xbe
 	lsls r6, r6, #3
 	adds r0, r0, r6
-	bl sub_800D208
+	bl GetUnkSheepAge__C4Barn
 	cmp r0, #0
 	bne _080748EC
 	b _08074ACE
@@ -192918,7 +192918,7 @@ _080748EC:
 	movs r7, #0xbe
 	lsls r7, r7, #3
 	adds r0, r0, r7
-	bl sub_800D210
+	bl GetUnkSheepName__C4Barn
 	adds r2, r0, #0
 	add r1, sp, #0x1b8
 	adds r0, r1, #0
@@ -193112,7 +193112,7 @@ _08074A8C:
 	movs r4, #0xbe
 	lsls r4, r4, #3
 	adds r0, r0, r4
-	bl sub_800D208
+	bl GetUnkSheepAge__C4Barn
 	adds r1, r0, #0
 	mov r0, sb
 	ldr r2, [sp, #0x20c]
@@ -220864,14 +220864,14 @@ _08082DEA:
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800CE64
+	bl GetUpgradeLevel__C4Barn
 	cmp r0, #0
 	beq _08082E5E
 	ldr r0, [r7, #8]
 	movs r2, #0xbe
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800CF00
+	bl method_0800CF00__C4Barn
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08082E2C
@@ -220897,7 +220897,7 @@ _08082E2C:
 	movs r4, #0xbe
 	lsls r4, r4, #3
 	adds r0, r0, r4
-	bl sub_800CF08
+	bl method_0800CF08__C4Barn
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08082E5E
@@ -222633,7 +222633,7 @@ _08083D90:
 	movs r6, #0xbe
 	lsls r6, r6, #3
 	adds r0, r0, r6
-	bl sub_800CE64
+	bl GetUpgradeLevel__C4Barn
 	cmp r0, #0
 	bne _08083DC0
 	movs r0, #0xa9
@@ -225197,7 +225197,7 @@ _080858B0:
 	movs r5, #0xbe
 	lsls r5, r5, #3
 	adds r0, r0, r5
-	bl sub_800D3D0
+	bl GetCow__4BarnUi
 	str r0, [sp, #0x5c]
 	b _080858DC
 _080858CE:
@@ -225205,7 +225205,7 @@ _080858CE:
 	movs r6, #0xbe
 	lsls r6, r6, #3
 	adds r0, r0, r6
-	bl sub_800D3F8
+	bl GetSheep__4BarnUi
 	str r0, [sp, #0x60]
 _080858DC:
 	movs r0, #0x10
@@ -225971,7 +225971,7 @@ _08085E8A:
 	movs r6, #0xbe
 	lsls r6, r6, #3
 	adds r0, r3, r6
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	ldr r1, [sp, #0x58]
 	cmp r1, r0
 	bhs _08085EAE
@@ -226159,7 +226159,7 @@ _08085FF6:
 	lsls r1, r1, #3
 	adds r1, r7, r1
 	ldr r1, [r1]
-	bl sub_800D3D0
+	bl GetCow__4BarnUi
 	str r0, [sp, #0x30]
 	bl IsSick__C9Livestock
 	lsls r0, r0, #0x18
@@ -226671,7 +226671,7 @@ _08086430:
 	lsls r1, r1, #3
 	adds r1, r7, r1
 	ldr r1, [r1]
-	bl sub_800D3F8
+	bl GetSheep__4BarnUi
 	str r0, [sp, #0x3c]
 	bl IsSick__C9Livestock
 	lsls r0, r0, #0x18
@@ -227254,7 +227254,7 @@ sub_80868E4: @ 0x080868E4
 	movs r2, #0xbe
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800D3D0
+	bl GetCow__4BarnUi
 	bl GetProductRank__C9Livestock
 	cmp r0, #4
 	bhi _08086994
@@ -227289,7 +227289,7 @@ _08086938:
 	movs r2, #0xbe
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800D3F8
+	bl GetSheep__4BarnUi
 	bl GetProductRank__C9Livestock
 	cmp r0, #4
 	bhi _08086994
@@ -227349,25 +227349,25 @@ _080869AE:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r5, #0
-	bl sub_800D3D0
+	bl GetCow__4BarnUi
 	cmp r0, #0
 	beq _080869CC
 	ldr r0, [r4, #8]
 	adds r0, r0, r7
 	adds r1, r5, #0
-	bl sub_800D3D0
+	bl GetCow__4BarnUi
 	b _080869E4
 _080869CC:
 	ldr r0, [r4, #8]
 	adds r0, r0, r7
 	adds r1, r5, #0
-	bl sub_800D3F8
+	bl GetSheep__4BarnUi
 	cmp r0, #0
 	beq _080869F0
 	ldr r0, [r4, #8]
 	adds r0, r0, r7
 	adds r1, r5, #0
-	bl sub_800D3F8
+	bl GetSheep__4BarnUi
 _080869E4:
 	bl IsPregnant__C10BarnAnimal
 	lsls r0, r0, #0x18
@@ -227379,7 +227379,7 @@ _080869F0:
 _080869F2:
 	ldr r0, [r4, #8]
 	adds r0, r0, r7
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	cmp r5, r0
 	blo _080869AE
 	adds r0, r6, #0
@@ -228069,7 +228069,7 @@ _08086F58:
 	movs r6, #0xbe
 	lsls r6, r6, #3
 	adds r0, r1, r6
-	bl sub_800CE6C
+	bl GetStoredBushelCount__C4Barn
 	ldr r1, _08086F78 @ =0x000003E6
 	cmp r0, r1
 	bls _08086F84
@@ -228088,7 +228088,7 @@ _08086F84:
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800CE6C
+	bl GetStoredBushelCount__C4Barn
 	ldr r1, _08087090 @ =0x000003E7
 	subs r1, r1, r0
 	str r1, [sp, #0xa4]
@@ -228096,7 +228096,7 @@ _08086F84:
 	movs r2, #0xbe
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800CE6C
+	bl GetStoredBushelCount__C4Barn
 	add r1, sp, #0x30
 	movs r2, #7
 	bl sub_804EC84
@@ -228584,11 +228584,11 @@ _080873C4:
 	movs r5, #0xbe
 	lsls r5, r5, #3
 	adds r0, r1, r5
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	adds r4, r0, #0
 	ldr r0, [r7, #8]
 	adds r0, r0, r5
-	bl sub_800D024
+	bl CountBarnAnimals__C4Barn
 	adds r5, r0, #0
 	adds r0, r7, #0
 	bl sub_80869A0
@@ -228642,7 +228642,7 @@ _08087444:
 	movs r4, #0xbe
 	lsls r4, r4, #3
 	adds r0, r0, r4
-	bl sub_800D058
+	bl method_0800D058__C4Barn
 	mov r8, r0
 	movs r6, #0
 	b _0808748E
@@ -228659,7 +228659,7 @@ _08087468:
 	ldr r0, [r7, #8]
 	adds r0, r0, r4
 	adds r1, r6, #0
-	bl sub_800D3D0
+	bl GetCow__4BarnUi
 	adds r5, r0, #0
 	cmp r5, #0
 	beq _0808748C
@@ -228676,7 +228676,7 @@ _0808748C:
 _0808748E:
 	ldr r0, [r7, #8]
 	adds r0, r0, r4
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	cmp r6, r0
 	blo _0808745C
 _0808749A:
@@ -228684,7 +228684,7 @@ _0808749A:
 	movs r4, #0xbe
 	lsls r4, r4, #3
 	adds r0, r0, r4
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	cmp r6, r0
 	bne _080874C4
 	ldr r1, _080874BC @ =0x080FFDF8
@@ -228729,7 +228729,7 @@ _080874FC:
 	ldr r0, [r7, #8]
 	add r0, sl
 	adds r1, r6, #0
-	bl sub_800D3D0
+	bl GetCow__4BarnUi
 	adds r5, r0, #0
 	cmp r5, #0
 	beq _08087562
@@ -228780,7 +228780,7 @@ _08087562:
 _08087564:
 	ldr r0, [r7, #8]
 	add r0, sl
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	cmp r6, r0
 	blo _080874F0
 	ldr r0, [r7, #0x1c]
@@ -228796,7 +228796,7 @@ _08087584:
 	movs r4, #0xbe
 	lsls r4, r4, #3
 	adds r0, r0, r4
-	bl sub_800D058
+	bl method_0800D058__C4Barn
 	mov r8, r0
 	movs r6, #0
 	b _080875C8
@@ -228811,7 +228811,7 @@ _080875A2:
 	ldr r0, [r7, #8]
 	adds r0, r0, r4
 	adds r1, r6, #0
-	bl sub_800D3F8
+	bl GetSheep__4BarnUi
 	adds r5, r0, #0
 	cmp r5, #0
 	beq _080875C6
@@ -228828,7 +228828,7 @@ _080875C6:
 _080875C8:
 	ldr r0, [r7, #8]
 	adds r0, r0, r4
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	cmp r6, r0
 	blo _08087596
 _080875D4:
@@ -228836,7 +228836,7 @@ _080875D4:
 	movs r4, #0xbe
 	lsls r4, r4, #3
 	adds r0, r0, r4
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	cmp r6, r0
 	bne _080875F8
 	ldr r1, _080875F4 @ =0x080FFE24
@@ -228873,21 +228873,21 @@ _08087624:
 	movs r1, #0xbe
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800D058
+	bl method_0800D058__C4Barn
 	movs r1, #1
 	rsbs r1, r1, #0
 	cmp r0, r1
 	beq _08087644
 	ldr r0, [r7, #8]
 	add r0, r8
-	bl sub_800D058
+	bl method_0800D058__C4Barn
 	cmp r6, r0
 	beq _080876AA
 _08087644:
 	ldr r0, [r7, #8]
 	add r0, r8
 	adds r1, r6, #0
-	bl sub_800D3F8
+	bl GetSheep__4BarnUi
 	adds r5, r0, #0
 	cmp r5, #0
 	beq _080876AA
@@ -228938,7 +228938,7 @@ _080876AA:
 _080876AC:
 	ldr r0, [r7, #8]
 	add r0, r8
-	bl sub_800CE74
+	bl GetCapacity__C4Barn
 	cmp r6, r0
 	blo _08087624
 	ldr r0, [r7, #0x1c]
@@ -229264,7 +229264,7 @@ _0808790E:
 	lsls r4, r4, #3
 	adds r0, r0, r4
 	mov r1, r8
-	bl sub_800D23C
+	bl AddStoredBushels__4BarnUi
 	ldr r1, _08087990 @ =0x080FFEB4
 	b _08087A86
 	.align 2, 0
@@ -229735,7 +229735,7 @@ _08087CBE:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r5, #0
-	bl sub_800D448
+	bl InsertCow__4BarnRC3Cow
 	adds r4, r0, #0
 	movs r0, #1
 	rsbs r0, r0, #0
@@ -229809,7 +229809,7 @@ _08087D96:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r5, #0
-	bl sub_800D484
+	bl InsertSheep__4BarnRC5Sheep
 	adds r4, r0, #0
 	movs r0, #1
 	rsbs r0, r0, #0
@@ -230019,7 +230019,7 @@ _08087F82:
 	lsls r3, r3, #3
 	adds r0, r0, r3
 	ldr r1, [r4]
-	bl sub_800D4C0
+	bl Remove__4BarnUi
 	ldr r4, _080880B4 @ =0x00003AB4
 	adds r5, r7, r4
 	ldr r6, _080880B8 @ =0x080FFB60
