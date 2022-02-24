@@ -3598,7 +3598,7 @@ _08010E9C: .4byte 0x00001C70
 _08010EA0:
 	adds r0, r5, #0
 	adds r1, r4, #0
-	bl sub_800C5CC
+	bl GetChicken__C4CoopUi
 	cmp r0, #0
 	beq _08010EB6
 	bl GetAffection__C6Animal
@@ -3609,7 +3609,7 @@ _08010EB6:
 	adds r4, #1
 _08010EB8:
 	adds r0, r5, #0
-	bl sub_800C570
+	bl GetCapacity__C4Coop
 	cmp r4, r0
 	blo _08010EA0
 	movs r4, #0
@@ -4092,7 +4092,7 @@ _0801127C:
 	movs r1, #0x82
 	lsls r1, r1, #3
 	adds r0, r6, r1
-	bl sub_800C76C
+	bl Upgrade__4Coop
 	b _08011318
 _08011288:
 	movs r5, #0xbe
@@ -4204,12 +4204,12 @@ _0801135E:
 	lsls r1, r1, #3
 	adds r4, r6, r1
 	adds r0, r4, #0
-	bl sub_800C5C4
+	bl method_0800C5C4__C4Coop
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080113AA
 	adds r0, r4, #0
-	bl sub_800C888
+	bl method_0800C888__4Coop
 	b _080113AA
 _08011378:
 	movs r5, #0xbe
@@ -4988,7 +4988,7 @@ sub_8011934: @ 0x08011934
 	movs r2, #0x82
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800C570
+	bl GetCapacity__C4Coop
 	str r0, [sp, #0x14]
 	movs r0, #0
 	str r0, [sp, #0x18]
@@ -5003,7 +5003,7 @@ _0801197E:
 	lsls r2, r2, #3
 	adds r0, r0, r2
 	ldr r1, [sp, #0x18]
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	adds r7, r0, #0
 	cmp r7, #0
 	beq _08011A64
@@ -10803,7 +10803,7 @@ sub_80146CC: @ 0x080146CC
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r5, #0
-	bl sub_800C994
+	bl BeginIncubation__4CoopUi
 	adds r4, #0xa8
 	ldr r0, [r4]
 	ldr r1, [r0]
@@ -12259,7 +12259,7 @@ sub_8015210: @ 0x08015210
 	movs r1, #0x82
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800C570
+	bl GetCapacity__C4Coop
 	adds r6, r0, #0
 	movs r4, #0
 	cmp r4, r6
@@ -12272,7 +12272,7 @@ _08015236:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r4, #0
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	cmp r0, #0
 	beq _0801526C
 	bl method_0809B514__C9Livestock
@@ -12289,7 +12289,7 @@ _08015236:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r4, #0
-	bl sub_800C91C
+	bl RemoveAndRememberUnk__4CoopUi
 _0801526C:
 	adds r4, #1
 	cmp r4, r6
@@ -12318,7 +12318,7 @@ _08015272:
 	bl sub_800F344
 	adds r1, r0, #0
 	adds r0, r4, #0
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	cmp r0, #0
 	bne _080152B8
 	ldr r0, [r6]
@@ -12925,7 +12925,7 @@ sub_8015790: @ 0x08015790
 	movs r1, #0x82
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800C570
+	bl GetCapacity__C4Coop
 	adds r6, r0, #0
 	movs r4, #0
 	cmp r4, r6
@@ -12938,7 +12938,7 @@ _080157B6:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r4, #0
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	cmp r0, #0
 	beq _080157EC
 	bl method_0809B514__C9Livestock
@@ -12955,7 +12955,7 @@ _080157B6:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r4, #0
-	bl sub_800C91C
+	bl RemoveAndRememberUnk__4CoopUi
 _080157EC:
 	adds r4, #1
 	cmp r4, r6
@@ -12984,7 +12984,7 @@ _080157F2:
 	bl sub_800F344
 	adds r1, r0, #0
 	adds r0, r4, #0
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	cmp r0, #0
 	bne _08015838
 	ldr r0, [r6]
@@ -15243,7 +15243,7 @@ _080168AA:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r5, #0
-	bl sub_800CB7C
+	bl method_0800CB7C__4CoopUi
 	adds r0, r4, #0
 	adds r0, #0xa8
 	ldr r0, [r0]
@@ -15407,7 +15407,7 @@ _08016A02:
 	movs r1, #0x82
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800C6D8
+	bl GetUnkEnt__C4Coop
 	adds r7, r0, #0
 	movs r0, #1
 	rsbs r0, r0, #0
@@ -15418,7 +15418,7 @@ _08016A02:
 	movs r1, #0x82
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800CBC0
+	bl method_0800CBC0__4Coop
 	adds r5, r7, #0
 	adds r5, #0x2e
 	adds r4, #0x1c
@@ -15455,7 +15455,7 @@ _08016A68:
 	add r5, sp, #4
 	adds r0, r5, #0
 	adds r2, r7, #0
-	bl sub_800C6F0
+	bl method_0800C6F0__C4CoopUi
 	cmp r4, #0
 	beq _08016AF0
 	movs r1, #0
@@ -15595,7 +15595,7 @@ _08016B8A:
 	movs r1, #0x82
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800C6D8
+	bl GetUnkEnt__C4Coop
 _08016B9A:
 	adds r1, r0, #0
 _08016B9C:
@@ -16647,7 +16647,7 @@ _08017398:
 	movs r1, #0xff
 	lsls r1, r1, #2
 	adds r0, r2, r1
-	bl sub_800C560
+	bl GetUpgradeLevel__C4Coop
 	cmp r0, #0
 	beq _080173B8
 	cmp r0, #1
@@ -22093,7 +22093,7 @@ sub_8019F7C: @ 0x08019F7C
 	movs r1, #0x82
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800C560
+	bl GetUpgradeLevel__C4Coop
 	adds r5, r0, #0
 	ldr r0, [r4]
 	movs r1, #0xbe
@@ -22144,7 +22144,7 @@ sub_8019FE8: @ 0x08019FE8
 	movs r1, #0x82
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800C560
+	bl GetUpgradeLevel__C4Coop
 	adds r5, r0, #0
 	ldr r0, [r4]
 	movs r1, #0xbe
@@ -22239,7 +22239,7 @@ _0801A0B6:
 	movs r1, #0x82
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800C560
+	bl GetUpgradeLevel__C4Coop
 	adds r5, r0, #0
 	ldr r0, [r4]
 	movs r1, #0xbe
@@ -26376,7 +26376,7 @@ _0801E8C6:
 	adds r0, r0, r1
 	adds r1, r6, #0
 	subs r1, #0x4c
-	bl sub_800C9B8
+	bl method_0800C9B8__4CoopUi
 _0801E8EA:
 	movs r0, #1
 	add r8, r0
@@ -34666,7 +34666,7 @@ _08024B24:
 	bl sub_800F344
 	adds r1, r0, #0
 	adds r0, r4, #0
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _08024B6A
@@ -46172,7 +46172,7 @@ _0802A714:
 	movs r2, #0x82
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	bl GetGrowthStage__C7Chicken
 	adds r4, r0, #0
 	cmp r4, #0
@@ -53491,7 +53491,7 @@ _0802E690:
 	lsls r3, r3, #3
 	adds r0, r0, r3
 	adds r1, r4, #0
-	bl sub_800C6A0
+	bl GetEgg__C4CoopUi
 	cmp r0, #0
 	bne _0802E6A8
 	b _0802E7BA
@@ -53551,7 +53551,7 @@ _0802E6FC:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r4, #0
-	bl sub_800C9B8
+	bl method_0800C9B8__4CoopUi
 	add r5, sp, #8
 	add r4, sp, #0xc
 	adds r0, r4, #0
@@ -55483,7 +55483,7 @@ _0802F648:
 	lsls r3, r3, #3
 	adds r0, r0, r3
 	ldr r1, [sp, #0xfc]
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	str r0, [sp, #0xf8]
 	mov r4, sl
 	ldr r0, [r4, #0x38]
@@ -62360,13 +62360,13 @@ _08032E24:
 	lsls r2, r2, #2
 	adds r7, r1, r2
 	adds r0, r7, #0
-	bl sub_800C568
+	bl GetStoredBushelCount__C4Coop
 	cmp r0, #0
 	bne _08032E38
 	b _08032F8C
 _08032E38:
 	adds r0, r7, #0
-	bl sub_800C570
+	bl GetCapacity__C4Coop
 	adds r6, r0, #0
 	movs r3, #0
 	mov sb, r3
@@ -62376,7 +62376,7 @@ _08032E38:
 _08032E4A:
 	adds r0, r7, #0
 	adds r1, r5, #0
-	bl sub_800C5CC
+	bl GetChicken__C4CoopUi
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _08032E82
@@ -62416,7 +62416,7 @@ _08032E88:
 _08032E9A:
 	adds r0, r7, #0
 	adds r1, r4, #0
-	bl sub_800C598
+	bl HasBushelForEnt__C4CoopUi
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08032EAC
@@ -62497,7 +62497,7 @@ _08032F2A:
 	add r0, sp, #0x20
 	adds r1, r7, #0
 	adds r2, r4, #0
-	bl sub_800C6F0
+	bl method_0800C6F0__C4CoopUi
 	ldr r0, [sp, #0x20]
 	str r0, [sp, #0x24]
 	ldr r2, [sp, #0x44]
@@ -63046,7 +63046,7 @@ _0803333C:
 	adds r0, #0x38
 	str r0, [sp, #0x5c]
 	add r0, sp, #0x3c
-	bl sub_800C554
+	bl method_0800C554__4Coop
 	ldr r0, [sp, #0x3c]
 	str r0, [sp, #0x40]
 	add r1, sp, #0x40
@@ -63459,12 +63459,12 @@ _080336A4:
 	lsls r0, r0, #2
 	adds r5, r5, r0
 	adds r0, r5, #0
-	bl sub_800C568
+	bl GetStoredBushelCount__C4Coop
 	cmp r0, #0
 	beq _08033700
 	ldrb r1, [r4, #1]
 	adds r0, r5, #0
-	bl sub_800C598
+	bl HasBushelForEnt__C4CoopUi
 	b _080336F8
 _080336C0:
 	movs r6, #0
@@ -63707,7 +63707,7 @@ _08033892:
 	adds r1, r2, r0
 	ldrb r2, [r4, #1]
 	adds r0, r5, #0
-	bl sub_800C6F0
+	bl method_0800C6F0__C4CoopUi
 	b _080338E8
 _080338A2:
 	ldr r0, _080338B0 @ =0x000005DC
@@ -64662,13 +64662,13 @@ _080345EA:
 	lsls r4, r4, #2
 	adds r0, r0, r4
 	movs r1, #1
-	bl sub_800C7D8
+	bl SubtractStoredBushels__4CoopUi
 	ldr r2, [sp, #0x24]
 	ldr r0, [r2, #0x3c]
 	adds r0, r0, r4
 	mov r1, sp
 	ldrb r1, [r1, #1]
-	bl sub_800C814
+	bl SetEntBushel__4CoopUi
 	ldr r4, [sp, #0x28]
 	ldr r0, [r4]
 	adds r0, #0xa0
@@ -64946,7 +64946,7 @@ _08034834:
 	movs r5, #0xff
 	lsls r5, r5, #2
 	adds r0, r0, r5
-	bl sub_800C6A0
+	bl GetEgg__C4CoopUi
 	cmp r0, #0
 	beq _080348FA
 	ldrb r0, [r0, #6]
@@ -65000,7 +65000,7 @@ _08034896:
 	adds r0, r0, r4
 	mov r1, sp
 	ldrb r1, [r1, #1]
-	bl sub_800C9B8
+	bl method_0800C9B8__4CoopUi
 	ldr r5, [sp, #0x28]
 	ldr r4, [r5]
 	movs r0, #0xae
@@ -92064,7 +92064,7 @@ _080422C4:
 	movs r2, #0x82
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800C598
+	bl HasBushelForEnt__C4CoopUi
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -92089,7 +92089,7 @@ _080422F4:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r4, #0
-	bl sub_800C814
+	bl SetEntBushel__4CoopUi
 	movs r2, #0xd5
 	lsls r2, r2, #2
 	adds r0, r5, r2
@@ -94618,7 +94618,7 @@ _080437E2:
 	movs r3, #0x82
 	lsls r3, r3, #3
 	adds r0, r0, r3
-	bl sub_800C678
+	bl IsIncubatorOccupied__C4CoopUi
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	bl _08045166
@@ -95823,7 +95823,7 @@ _080441E4:
 	movs r6, #0x82
 	lsls r6, r6, #3
 	adds r0, r0, r6
-	bl sub_800C630
+	bl CountChickens__C4Coop
 	adds r4, r0, #0
 	adds r2, r5, #0
 	adds r2, #0x24
@@ -96599,7 +96599,7 @@ _080447F4:
 	lsls r2, r2, #3
 	adds r0, r0, r2
 	adds r1, r4, #0
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	cmp r0, #0
 	bne _0804480E
 	b _08044A1C
@@ -96851,7 +96851,7 @@ _080449EE:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r4, #0
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	cmp r0, #0
 	beq _08044A0A
 	bl method_0809B514__C9Livestock
@@ -96865,7 +96865,7 @@ _08044A0C:
 	movs r2, #0x82
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800C570
+	bl GetCapacity__C4Coop
 	cmp r4, r0
 	blo _080449EE
 _08044A1C:
@@ -97024,7 +97024,7 @@ _08044B4E:
 	movs r6, #0x82
 	lsls r6, r6, #3
 	adds r0, r0, r6
-	bl sub_800C660
+	bl GetIncubatorCapacity__C4Coop
 	adds r4, r0, #0
 	adds r2, r5, #0
 	adds r2, #0x24
@@ -97055,7 +97055,7 @@ _08044B8C:
 	movs r3, #0x82
 	lsls r3, r3, #3
 	adds r0, r0, r3
-	bl sub_800C720
+	bl ShouldHatch__4CoopUi
 	lsls r0, r0, #0x18
 	lsrs r2, r0, #0x18
 	b _08045166
@@ -97082,7 +97082,7 @@ _08044BC0:
 	movs r3, #0x82
 	lsls r3, r3, #3
 	adds r0, r0, r3
-	bl sub_800CBCC
+	bl AttemptHatch__4CoopUi
 	adds r1, r0, #0
 	ldr r2, [r4]
 	cmp r2, #0x63
@@ -98089,7 +98089,7 @@ _08045378: .4byte 0x00001C70
 _0804537C:
 	adds r0, r6, #0
 	adds r1, r4, #0
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	cmp r0, #0
 	beq _0804538E
 	adds r1, r7, #0
@@ -98098,7 +98098,7 @@ _0804538E:
 	adds r4, #1
 _08045390:
 	adds r0, r6, #0
-	bl sub_800C570
+	bl GetCapacity__C4Coop
 	cmp r4, r0
 	blo _0804537C
 	movs r3, #0xd4
@@ -99634,7 +99634,7 @@ _080463E8:
 	movs r2, #0x82
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800C568
+	bl GetStoredBushelCount__C4Coop
 	bl _08048FEE
 _080463FE:
 	movs r1, #0xd4
@@ -99662,7 +99662,7 @@ _08046424:
 	movs r2, #0x82
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800C560
+	bl GetUpgradeLevel__C4Coop
 	bl _08048FEE
 _0804643A:
 	movs r1, #0xd4
@@ -105798,7 +105798,7 @@ _08049990:
 	movs r1, #0x82
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800C568
+	bl GetStoredBushelCount__C4Coop
 	subs r1, r6, r0
 	cmp r1, #0
 	blt _080499B8
@@ -105806,7 +105806,7 @@ _08049990:
 	movs r2, #0x82
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800C794
+	bl AddStoredBushels__4CoopUi
 	bl _0804DA2E
 _080499B8:
 	ldr r0, [r4]
@@ -105814,7 +105814,7 @@ _080499B8:
 	lsls r2, r2, #3
 	adds r0, r0, r2
 	rsbs r1, r1, #0
-	bl sub_800C7D8
+	bl SubtractStoredBushels__4CoopUi
 	bl _0804DA2E
 _080499CA:
 	movs r1, #0xd4
@@ -114890,7 +114890,7 @@ _0804E46A:
 	movs r1, #0x82
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800C570
+	bl GetCapacity__C4Coop
 	cmp r5, r0
 	bge _0804E49E
 	ldr r0, [r4]
@@ -114898,7 +114898,7 @@ _0804E46A:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r5, #0
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	adds r6, r0, #0
 	b _0804E49E
 _0804E492:
@@ -149267,7 +149267,7 @@ _0805FDB8:
 	movs r1, #0x82
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800C630
+	bl CountChickens__C4Coop
 	rsbs r1, r0, #0
 	orrs r1, r0
 	cmp r1, #0
@@ -154651,7 +154651,7 @@ _080625CA:
 	movs r3, #0x82
 	lsls r3, r3, #3
 	adds r0, r0, r3
-	bl sub_800C630
+	bl CountChickens__C4Coop
 	ldr r4, [sp, #0x1cc]
 	ldr r1, [r4, #0x18]
 	ldr r5, [sp, #0x220]
@@ -154833,7 +154833,7 @@ _08062724:
 	movs r4, #0x82
 	lsls r4, r4, #3
 	adds r0, r0, r4
-	bl sub_800C568
+	bl GetStoredBushelCount__C4Coop
 	ldr r5, [sp, #0x1cc]
 	ldr r1, [r5, #0x18]
 	ldr r7, [sp, #0x1d0]
@@ -158654,7 +158654,7 @@ sub_8064320: @ 0x08064320
 	movs r1, #0x82
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800C570
+	bl GetCapacity__C4Coop
 	mov r8, r0
 	cmp r6, r8
 	bhs _080643B4
@@ -158666,7 +158666,7 @@ _08064358:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r7, #0
-	bl sub_800C5CC
+	bl GetChicken__C4CoopUi
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _080643AE
@@ -173913,7 +173913,7 @@ _0806B5D6:
 	movs r1, #0x82
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800C570
+	bl GetCapacity__C4Coop
 	str r0, [sp, #0x238]
 	movs r1, #0
 	ldr r2, [sp, #0x228]
@@ -173925,7 +173925,7 @@ _0806B5F4:
 	movs r3, #0x82
 	lsls r3, r3, #3
 	adds r0, r0, r3
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	mov sb, r0
 	cmp r0, #0
 	bne _0806B608
@@ -176129,7 +176129,7 @@ _0806C74E:
 	ldr r5, _0806C784 @ =0x0000406C
 	adds r1, r1, r5
 	ldr r1, [r1]
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	adds r4, r0, #0
 	cmp r4, #0
 	bne _0806C772
@@ -181101,7 +181101,7 @@ _0806EE28:
 	movs r3, #0x82
 	lsls r3, r3, #3
 	adds r0, r0, r3
-	bl sub_800C560
+	bl GetUpgradeLevel__C4Coop
 	lsls r0, r0, #4
 	ldr r1, _0806EF90 @ =0x080FBE24
 	adds r0, r0, r1
@@ -184337,10 +184337,10 @@ _080707BC:
 	adds r2, r0, r2
 	str r2, [sp, #0x3c]
 	adds r0, r2, #0
-	bl sub_800C570
+	bl GetCapacity__C4Coop
 	str r0, [sp, #0x40]
 	ldr r0, [sp, #0x3c]
-	bl sub_800C6D8
+	bl GetUnkEnt__C4Coop
 	str r0, [sp, #0x44]
 	movs r3, #0
 	mov r8, r3
@@ -184359,7 +184359,7 @@ _080707E6:
 _080707F0:
 	ldr r0, [sp, #0x3c]
 	mov r1, r8
-	bl sub_800C5CC
+	bl GetChicken__C4CoopUi
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _08070852
@@ -184405,7 +184405,7 @@ _0807080E:
 _08070852:
 	ldr r0, [sp, #0x3c]
 	mov r1, r8
-	bl sub_800C6A0
+	bl GetEgg__C4CoopUi
 	adds r1, r0, #0
 	cmp r1, #0
 	beq _0807089C
@@ -192326,7 +192326,7 @@ _0807448E:
 	movs r1, #0x82
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800C758
+	bl GetUnkAge__C4Coop
 	cmp r0, #0
 	bne _080744C2
 	ldr r0, [r4]
@@ -192368,7 +192368,7 @@ _080744E6:
 	movs r6, #0x82
 	lsls r6, r6, #3
 	adds r0, r0, r6
-	bl sub_800C758
+	bl GetUnkAge__C4Coop
 	cmp r0, #0
 	bne _080744FC
 	b _080746DE
@@ -192412,7 +192412,7 @@ _080744FC:
 	movs r7, #0x82
 	lsls r7, r7, #3
 	adds r0, r0, r7
-	bl sub_800C768
+	bl GetUnkName__C4Coop
 	adds r2, r0, #0
 	add r1, sp, #0x198
 	adds r0, r1, #0
@@ -192606,7 +192606,7 @@ _0807469C:
 	movs r4, #0x82
 	lsls r4, r4, #3
 	adds r0, r0, r4
-	bl sub_800C758
+	bl GetUnkAge__C4Coop
 	adds r1, r0, #0
 	mov r0, sb
 	ldr r2, [sp, #0x20c]
@@ -205963,7 +205963,7 @@ _0807B3F6:
 	movs r3, #0x82
 	lsls r3, r3, #3
 	adds r0, r0, r3
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	str r0, [sp, #0x50]
 	movs r0, #0x10
 	str r0, [sp, #0x10]
@@ -206604,7 +206604,7 @@ _0807B8B8:
 	movs r5, #0x82
 	lsls r5, r5, #3
 	adds r0, r3, r5
-	bl sub_800C570
+	bl GetCapacity__C4Coop
 	ldr r7, [sp, #0x54]
 	cmp r7, r0
 	bhs _0807B8DC
@@ -206749,7 +206749,7 @@ _0807B9D0:
 	add r1, r8
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	mov sl, r0
 	bl IsSick__C9Livestock
 	lsls r0, r0, #0x18
@@ -207307,7 +207307,7 @@ sub_807BE74: @ 0x0807BE74
 	movs r2, #0x82
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	movs r4, #0xfa
 	lsls r4, r4, #1
 	bl GetProductRank__C9Livestock
@@ -207863,7 +207863,7 @@ _0807C2DC:
 	movs r1, #0x82
 	lsls r1, r1, #3
 	adds r0, r3, r1
-	bl sub_800C568
+	bl GetStoredBushelCount__C4Coop
 	ldr r1, _0807C2FC @ =0x000003E6
 	cmp r0, r1
 	bls _0807C308
@@ -207882,7 +207882,7 @@ _0807C308:
 	movs r3, #0x82
 	lsls r3, r3, #3
 	adds r0, r0, r3
-	bl sub_800C568
+	bl GetStoredBushelCount__C4Coop
 	ldr r1, _0807C46C @ =0x000003E7
 	subs r1, r1, r0
 	str r1, [sp, #0x94]
@@ -207896,7 +207896,7 @@ _0807C308:
 	movs r5, #0x82
 	lsls r5, r5, #3
 	adds r0, r0, r5
-	bl sub_800C568
+	bl GetStoredBushelCount__C4Coop
 	add r1, sp, #0x30
 	movs r2, #7
 	bl sub_804EC84
@@ -208394,11 +208394,11 @@ _0807C77C:
 	movs r4, #0x82
 	lsls r4, r4, #3
 	adds r0, r3, r4
-	bl sub_800C570
+	bl GetCapacity__C4Coop
 	mov r8, r0
 	ldr r0, [r7, #8]
 	adds r0, r0, r4
-	bl sub_800C630
+	bl CountChickens__C4Coop
 	adds r6, r0, #0
 	movs r5, #0
 	movs r4, #0
@@ -208409,7 +208409,7 @@ _0807C798:
 	lsls r1, r1, #3
 	adds r0, r0, r1
 	adds r1, r4, #0
-	bl sub_800C678
+	bl IsIncubatorOccupied__C4CoopUi
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0807C7AE
@@ -208421,7 +208421,7 @@ _0807C7B0:
 	movs r2, #0x82
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800C660
+	bl GetIncubatorCapacity__C4Coop
 	cmp r4, r0
 	blo _0807C798
 	mov r3, r8
@@ -208456,7 +208456,7 @@ _0807C800:
 	movs r1, #0x82
 	lsls r1, r1, #3
 	adds r0, r0, r1
-	bl sub_800C6D8
+	bl GetUnkEnt__C4Coop
 	adds r6, r0, #0
 	movs r2, #1
 	rsbs r2, r2, #0
@@ -208480,7 +208480,7 @@ _0807C830:
 _0807C832:
 	ldr r0, [r7, #8]
 	adds r0, r0, r4
-	bl sub_800C570
+	bl GetCapacity__C4Coop
 	cmp r5, r0
 	bhs _0807C860
 	movs r0, #1
@@ -208493,7 +208493,7 @@ _0807C84A:
 	ldr r0, [r7, #8]
 	adds r0, r0, r4
 	adds r1, r5, #0
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	cmp r0, #0
 	beq _0807C830
 	bl GetGrowthStage__C7Chicken
@@ -208504,7 +208504,7 @@ _0807C860:
 	movs r4, #0x82
 	lsls r4, r4, #3
 	adds r0, r0, r4
-	bl sub_800C570
+	bl GetCapacity__C4Coop
 	cmp r5, r0
 	bne _0807C880
 	ldr r1, _0807C87C @ =0x080FDB6C
@@ -208546,7 +208546,7 @@ _0807C8B8:
 	ldr r0, [r7, #8]
 	add r0, sb
 	adds r1, r5, #0
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	cmp r0, #0
 	beq _0807C90E
 	bl GetGrowthStage__C7Chicken
@@ -208590,7 +208590,7 @@ _0807C90E:
 _0807C910:
 	ldr r0, [r7, #8]
 	add r0, sb
-	bl sub_800C570
+	bl GetCapacity__C4Coop
 	cmp r5, r0
 	blo _0807C8AC
 	ldr r0, [r7, #0x1c]
@@ -208921,7 +208921,7 @@ _0807CBDC:
 	lsls r3, r3, #3
 	adds r0, r0, r3
 	mov r1, r8
-	bl sub_800C794
+	bl AddStoredBushels__4CoopUi
 	ldr r1, _0807CC00 @ =0x080FDC00
 	adds r0, r7, #0
 	bl sub_80CABA0
@@ -209170,7 +209170,7 @@ _0807CD5E:
 	lsls r2, r2, #3
 	adds r0, r0, r2
 	adds r1, r5, #0
-	bl sub_800C8BC
+	bl InsertChicken__4CoopRC7Chicken
 	adds r4, r0, #0
 	ldr r0, [sp, #0xc]
 	ldr r1, _0807CE3C @ =0x00000889
@@ -209363,7 +209363,7 @@ _0807CF6A:
 	lsls r3, r3, #3
 	adds r0, r0, r3
 	ldr r1, [sp, #0x84]
-	bl sub_800C8F8
+	bl Remove__4CoopUi
 	ldr r1, _0807CFC8 @ =0x080FDD84
 	adds r0, r7, #0
 	bl sub_80CABA0
@@ -220833,12 +220833,12 @@ _08082DAC:
 	movs r5, #0x82
 	lsls r5, r5, #3
 	adds r0, r0, r5
-	bl sub_800C560
+	bl GetUpgradeLevel__C4Coop
 	cmp r0, #0
 	beq _08082DEA
 	ldr r0, [r7, #8]
 	adds r0, r0, r5
-	bl sub_800C5C4
+	bl method_0800C5C4__C4Coop
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08082DEA
@@ -222608,7 +222608,7 @@ _08083D60:
 	movs r3, #0x82
 	lsls r3, r3, #3
 	adds r0, r0, r3
-	bl sub_800C560
+	bl GetUpgradeLevel__C4Coop
 	cmp r0, #0
 	bne _08083D90
 	movs r4, #0xa9
@@ -230623,7 +230623,7 @@ _08088494:
 	movs r2, #0x82
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	cmp r0, #0
 	beq _080884E8
 	bl GetGrowthStage__C7Chicken
@@ -237410,7 +237410,7 @@ _0808BF24:
 	movs r2, #0x82
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	cmp r0, #0
 	beq _0808BF80
 	bl GetGrowthStage__C7Chicken
@@ -238457,7 +238457,7 @@ _0808C7E0:
 	movs r2, #0x82
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	cmp r0, #0
 	beq _0808C834
 	bl GetGrowthStage__C7Chicken
@@ -246946,7 +246946,7 @@ _08091218:
 	movs r2, #0x82
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	cmp r0, #0
 	beq _08091274
 	bl GetGrowthStage__C7Chicken
@@ -249648,7 +249648,7 @@ _080928D8:
 	movs r2, #0x82
 	lsls r2, r2, #3
 	adds r0, r0, r2
-	bl sub_800C894
+	bl GetChicken__4CoopUi
 	cmp r0, #0
 	beq _08092934
 	bl GetGrowthStage__C7Chicken
