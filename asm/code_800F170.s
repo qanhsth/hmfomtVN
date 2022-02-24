@@ -204,13 +204,13 @@ sub_800F294: @ 0x0800F294
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	adds r0, r7, #0
-	bl sub_800F004
+	bl __12RucksackItemG4Food
 	ldrb r0, [r5]
 	lsls r0, r0, #0x1c
 	cmp r0, #0
 	bge _0800F2F8
 	adds r0, r7, #0
-	bl sub_800F124
+	bl TryWrap__12RucksackItem
 _0800F2F8:
 	ldr r0, [sp, #4]
 	str r0, [r6]
@@ -230,20 +230,20 @@ _0800F2FE:
 	bl __7ArticleUi
 	ldrb r1, [r4]
 	mov r0, sp
-	bl sub_800F040
+	bl __12RucksackItemG7Article
 	ldrb r0, [r5]
 	lsls r0, r0, #0x1c
 	cmp r0, #0
 	bge _0800F32E
 	mov r0, sp
-	bl sub_800F124
+	bl TryWrap__12RucksackItem
 _0800F32E:
 	ldr r0, [sp]
 	str r0, [r6]
 	b _0800F33A
 _0800F334:
 	adds r0, r6, #0
-	bl sub_800EFEC
+	bl __12RucksackItem
 _0800F33A:
 	adds r0, r6, #0
 	add sp, #0x10
@@ -380,7 +380,7 @@ sub_800F418: @ 0x0800F418
 	adds r5, r0, #0
 	str r1, [sp]
 	mov r0, sp
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _0800F43C
@@ -399,7 +399,7 @@ _0800F43C:
 	ands r0, r1
 	strb r0, [r5]
 	mov r0, sp
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	movs r1, #1
 	ands r1, r0
 	lsls r1, r1, #3
@@ -412,7 +412,7 @@ _0800F43C:
 	add r4, sp, #4
 	adds r0, r4, #0
 	mov r1, sp
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r4, #0
 	bl GetId__C4Food
 	strb r0, [r5, #2]
@@ -432,7 +432,7 @@ _0800F482:
 	orrs r0, r1
 	strb r0, [r5]
 	mov r0, sp
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	ands r4, r0
 	lsls r2, r4, #3
 	ldrb r1, [r5]
@@ -442,7 +442,7 @@ _0800F482:
 	orrs r0, r2
 	strb r0, [r5]
 	mov r0, sp
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	add r0, sp, #8
 	strb r1, [r0]
@@ -566,7 +566,7 @@ sub_800F574: @ 0x0800F574
 	sub sp, #8
 	adds r6, r0, #0
 	mov r0, sp
-	bl sub_800EFEC
+	bl __12RucksackItem
 	mov r2, sp
 	movs r0, #0
 	adds r1, r6, #0
@@ -657,7 +657,7 @@ sub_800F604: @ 0x0800F604
 	beq _0800F62A
 _0800F614:
 	adds r0, r4, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0800F624
@@ -688,7 +688,7 @@ sub_800F634: @ 0x0800F634
 	beq _0800F65E
 _0800F646:
 	adds r0, r4, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0800F656
@@ -729,17 +729,17 @@ sub_800F6B4: @ 0x0800F6B4
 	beq _0800F706
 _0800F6CA:
 	adds r0, r4, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0800F6FE
 	adds r0, r4, #0
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	bne _0800F6FE
 	mov r0, sp
 	adds r1, r4, #0
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	mov r0, sp
 	bl GetId__C4Food
 	movs r1, #0
@@ -784,16 +784,16 @@ sub_800F714: @ 0x0800F714
 	mov r7, sp
 _0800F730:
 	adds r0, r4, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0800F764
 	adds r0, r4, #0
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #1
 	bne _0800F764
 	adds r0, r4, #0
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	strb r0, [r7]
 	mov r0, sp
 	bl GetId__C7Article
@@ -835,7 +835,7 @@ sub_800F77C: @ 0x0800F77C
 	beq _0800F7A2
 _0800F78E:
 	adds r0, r4, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0800F79C
@@ -866,17 +866,17 @@ sub_800F7AC: @ 0x0800F7AC
 	beq _0800F7FA
 _0800F7C2:
 	adds r0, r4, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0800F7F4
 	adds r0, r4, #0
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	bne _0800F7F4
 	mov r0, sp
 	adds r1, r4, #0
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	mov r0, sp
 	bl GetId__C4Food
 	movs r1, #0
@@ -916,16 +916,16 @@ sub_800F804: @ 0x0800F804
 	mov r7, sp
 _0800F820:
 	adds r0, r4, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0800F852
 	adds r0, r4, #0
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #1
 	bne _0800F852
 	adds r0, r4, #0
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	strb r0, [r7]
 	mov r0, sp
 	bl GetId__C7Article
@@ -1219,7 +1219,7 @@ _0800FA78:
 	lsls r2, r0
 	mov sl, r2
 	mov r0, sp
-	bl sub_800EFEC
+	bl __12RucksackItem
 	mov r8, sp
 	ldr r2, [r5]
 	cmp sl, r2
@@ -1563,14 +1563,14 @@ sub_800FCE4: @ 0x0800FCE4
 	adds r2, #4
 	adds r4, r1, r2
 	adds r0, r4, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0800FD10
 	ldr r0, [r4]
 	str r0, [sp]
 	add r0, sp, #4
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #4]
 	str r0, [r4]
 	ldr r0, [sp]
@@ -1578,7 +1578,7 @@ sub_800FCE4: @ 0x0800FCE4
 	b _0800FD16
 _0800FD10:
 	adds r0, r5, #0
-	bl sub_800EFEC
+	bl __12RucksackItem
 _0800FD16:
 	adds r0, r5, #0
 	add sp, #8
@@ -1637,7 +1637,7 @@ sub_800FD50: @ 0x0800FD50
 	add r6, sp, #4
 _0800FD76:
 	adds r0, r4, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0800FDAA
@@ -1655,7 +1655,7 @@ _0800FD76:
 	lsls r1, r1, #0x10
 	orrs r1, r2
 	mov r0, sp
-	bl sub_800F004
+	bl __12RucksackItemG4Food
 	ldr r0, [sp]
 	str r0, [r4]
 	subs r5, #1
@@ -1692,7 +1692,7 @@ sub_800FDC4: @ 0x0800FDC4
 	b _0800FE04
 _0800FDDE:
 	adds r0, r4, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0800FE02
@@ -1702,7 +1702,7 @@ _0800FDDE:
 	add r0, sp, #4
 	ldrb r1, [r0]
 	mov r0, sp
-	bl sub_800F040
+	bl __12RucksackItemG7Article
 	ldr r0, [sp]
 	str r0, [r4]
 	subs r5, #1
@@ -25190,7 +25190,7 @@ sub_801D6AC: @ 0x0801D6AC
 	bl sub_80A1D20
 	mov r8, r0
 	add r0, sp, #4
-	bl sub_800EFEC
+	bl __12RucksackItem
 	movs r0, #1
 	rsbs r0, r0, #0
 	cmp r8, r0
@@ -25207,7 +25207,7 @@ sub_801D6AC: @ 0x0801D6AC
 	ldr r0, [sp, #8]
 	str r0, [sp, #4]
 	add r0, sp, #4
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0801D78C
@@ -27158,12 +27158,12 @@ _0801EEC8:
 	b _0801EFA8
 _0801EED2:
 	adds r0, r7, #0
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	bne _0801EFA8
 	add r0, sp, #0xc
 	adds r1, r7, #0
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	add r0, sp, #0xc
 	bl GetId__C4Food
 	cmp r0, #0xa0
@@ -27178,12 +27178,12 @@ _0801EEFC: .4byte 0x00001038
 _0801EF00:
 	movs r5, #0
 	adds r0, r7, #0
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	bne _0801EF34
 	add r0, sp, #0xc
 	adds r1, r7, #0
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	add r0, sp, #0xc
 	bl GetId__C4Food
 	cmp r0, #0xe
@@ -27191,7 +27191,7 @@ _0801EF00:
 	add r4, sp, #0x10
 	adds r0, r4, #0
 	adds r1, r7, #0
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r4, #0
 	bl GetId__C4Food
 	cmp r0, #0x14
@@ -27221,7 +27221,7 @@ _0801EF34:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	adds r0, r5, #0
-	bl sub_800F004
+	bl __12RucksackItemG4Food
 	mov r1, r8
 	ldr r3, [r1, #0x5c]
 	adds r0, r6, #0
@@ -27237,12 +27237,12 @@ _0801EF78:
 _0801EF80: .4byte 0x0000023B
 _0801EF84:
 	adds r0, r7, #0
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	bne _0801EFA8
 	add r0, sp, #0xc
 	adds r1, r7, #0
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	add r0, sp, #0xc
 	bl GetId__C4Food
 	cmp r0, #2
@@ -27282,12 +27282,12 @@ _0801EFC8:
 	bl sub_80A1484
 _0801EFE0:
 	adds r0, r7, #0
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0801F04A
 	adds r0, r7, #0
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	beq _0801EFFA
 	cmp r0, #1
@@ -27295,7 +27295,7 @@ _0801EFE0:
 _0801EFFA:
 	add r0, sp, #0xc
 	adds r1, r7, #0
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	add r0, sp, #0xc
 	bl GetIconId__C4Food
 	b _0801F032
@@ -27305,7 +27305,7 @@ _0801F010: .4byte 0x00001CD4
 _0801F014: .4byte 0x0000214C
 _0801F018:
 	adds r0, r7, #0
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	add r4, sp, #0x24
 	strb r0, [r4]
 	adds r0, r4, #0
@@ -34498,7 +34498,7 @@ sub_8024974: @ 0x08024974
 	strh r4, [r6, #4]
 	adds r0, r7, #0
 	adds r0, #0x68
-	bl sub_800EFEC
+	bl __12RucksackItem
 	strb r5, [r6, #0xc]
 	strb r5, [r6, #0xd]
 	movs r0, #0x3b
@@ -36497,7 +36497,7 @@ sub_80258A0: @ 0x080258A0
 	mov r0, sp
 	bl sub_800F294
 	mov r0, sp
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08025932
@@ -36992,7 +36992,7 @@ _08025CCE:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	mov r0, sp
-	bl sub_800F004
+	bl __12RucksackItemG4Food
 	b _08025DFE
 _08025CF8:
 	ldr r5, [r6, #0x14]
@@ -37145,7 +37145,7 @@ _08025DF2:
 	bl __7ArticleUi
 	ldrb r1, [r4]
 	mov r0, sp
-	bl sub_800F040
+	bl __12RucksackItemG7Article
 _08025DFE:
 	ldr r3, [r5, #0x5c]
 	adds r0, r6, #0
@@ -37162,7 +37162,7 @@ _08025E0C:
 	bl __7ArticleUi
 	ldrb r1, [r4]
 	mov r0, sp
-	bl sub_800F040
+	bl __12RucksackItemG7Article
 	ldr r3, [r5, #0x5c]
 	adds r0, r6, #0
 	mov r1, sp
@@ -37527,7 +37527,7 @@ sub_8026150: @ 0x08026150
 	adds r0, r4, #0
 	bl __7Product
 	adds r0, r6, #0
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	adds r7, r4, #0
 	cmp r0, #0
 	beq _0802617C
@@ -37539,7 +37539,7 @@ _0802617C:
 	adds r4, #9
 	mov r0, sp
 	adds r1, r6, #0
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	mov r0, sp
 	ldrb r1, [r0]
 	adds r0, #1
@@ -37558,7 +37558,7 @@ _080261A6:
 	mov r4, sp
 	adds r4, #0xa
 	adds r0, r6, #0
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl __7ProductG7Article
@@ -53569,7 +53569,7 @@ _0802E6FC:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	adds r0, r5, #0
-	bl sub_800F004
+	bl __12RucksackItemG4Food
 	b _0802E786
 _0802E740:
 	ldr r0, [r7, #0x38]
@@ -53600,7 +53600,7 @@ _0802E740:
 	bl __7ArticleUi
 	ldrb r1, [r4]
 	adds r0, r5, #0
-	bl sub_800F040
+	bl __12RucksackItemG7Article
 _0802E786:
 	adds r0, r7, #0
 	adds r1, r5, #0
@@ -54110,7 +54110,7 @@ _0802EB4C:
 	adds r5, #0x10
 _0802EB4E:
 	add r0, sp, #8
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [r7]
 	ldr r2, [r0]
 	adds r2, #0xe0
@@ -54173,7 +54173,7 @@ _0802EB4E:
 	add r2, sp, #8
 	bl sub_80D3918
 	add r0, sp, #8
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0802EBE6
@@ -57655,7 +57655,7 @@ _080306B0:
 	mov r5, r8
 	strh r6, [r5, #4]
 	add r0, sp, #0x20
-	bl sub_800EFEC
+	bl __12RucksackItem
 	strb r6, [r5, #0xc]
 	strb r6, [r5, #0xd]
 	movs r0, #0x3b
@@ -57725,7 +57725,7 @@ _080307D8:
 	movs r0, #0
 	strh r0, [r4, #4]
 	add r0, sp, #0x18
-	bl sub_800EFEC
+	bl __12RucksackItem
 	strb r5, [r4, #0xc]
 	strb r5, [r4, #0xd]
 	movs r0, #0x3b
@@ -58341,7 +58341,7 @@ _08030CB6:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	mov r0, sp
-	bl sub_800F004
+	bl __12RucksackItemG4Food
 	ldr r3, [r5, #0x5c]
 	mov r0, sl
 	mov r1, sp
@@ -58440,7 +58440,7 @@ _08030D92:
 	bl __7ArticleUi
 	ldrb r1, [r4]
 	mov r0, sp
-	bl sub_800F040
+	bl __12RucksackItemG7Article
 	ldr r3, [r5, #0x5c]
 	mov r0, sl
 	mov r1, sp
@@ -58697,7 +58697,7 @@ _08030FA0:
 	bne _08030FB8
 	mov r0, sl
 	adds r0, #0x68
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08030FC0
@@ -58888,7 +58888,7 @@ _0803110C:
 _08031120:
 	mov r0, sl
 	adds r0, #0x68
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080311EC
@@ -62844,12 +62844,12 @@ _080331AE:
 	bl sub_800A4A4
 	add r5, sp, #0x14
 	adds r0, r5, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080331EE
 	adds r0, r5, #0
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	beq _080331F8
 	cmp r0, #1
@@ -62862,7 +62862,7 @@ _080331F4: .4byte 0x000009C8
 _080331F8:
 	add r0, sp, #0x18
 	adds r1, r5, #0
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	add r0, sp, #0x18
 	ldrb r1, [r0]
 	adds r0, #1
@@ -62882,7 +62882,7 @@ _08033220:
 	mov r4, sp
 	adds r4, #0x21
 	adds r0, r5, #0
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl __7ProductG7Article
@@ -63400,12 +63400,12 @@ _08033608:
 	mov r0, sp
 	bl sub_800A4A4
 	mov r0, sp
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08033648
 	mov r0, sp
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	beq _08033650
 	cmp r0, #1
@@ -63419,7 +63419,7 @@ _08033650:
 	add r4, sp, #0xc
 	add r0, sp, #4
 	mov r1, sp
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	add r0, sp, #4
 	ldrb r1, [r0]
 	adds r0, #1
@@ -63443,7 +63443,7 @@ _08033684:
 	mov r4, sp
 	adds r4, #0xd
 	mov r0, sp
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl __7ProductG7Article
@@ -64533,7 +64533,7 @@ _080344E0: .4byte 0xFFFFFC00
 _080344E4:
 	add r0, sp, #8
 	mov sb, r0
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r1, [sp, #0x28]
 	ldr r1, [r1]
 	mov r8, r1
@@ -64591,7 +64591,7 @@ _080344E4:
 	mov r2, sb
 	bl sub_80D3918
 	mov r0, sb
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	mov r8, sb
 	cmp r0, #0
@@ -64599,7 +64599,7 @@ _080344E4:
 	b _080348FA
 _0803456E:
 	mov r0, r8
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	beq _08034584
 	cmp r0, #1
@@ -64616,7 +64616,7 @@ _08034584:
 	add r5, sp, #0x1c
 	adds r0, r7, #0
 	mov r1, r8
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	ldrb r1, [r7]
 	mov r0, sp
 	adds r0, #0x11
@@ -64644,7 +64644,7 @@ _080345C0:
 	mov r5, sp
 	adds r5, #0x1d
 	mov r0, r8
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	adds r0, r5, #0
 	bl __7ProductG7Article
@@ -90408,7 +90408,7 @@ _08041550:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	add r0, sp, #0xc
-	bl sub_800F004
+	bl __12RucksackItemG4Food
 	adds r0, r5, #0
 	add r1, sp, #0xc
 	movs r2, #0
@@ -90439,7 +90439,7 @@ _08041596:
 	bl __7ArticleUi
 	ldrb r1, [r4]
 	add r0, sp, #0xc
-	bl sub_800F040
+	bl __12RucksackItemG7Article
 	adds r0, r5, #0
 	add r1, sp, #0xc
 	movs r2, #0
@@ -90479,7 +90479,7 @@ _080415D6:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	add r0, sp, #0xc
-	bl sub_800F004
+	bl __12RucksackItemG4Food
 	adds r0, r5, #0
 	add r1, sp, #0xc
 	movs r2, #1
@@ -90510,7 +90510,7 @@ _08041628:
 	bl __7ArticleUi
 	ldrb r1, [r4]
 	add r0, sp, #0xc
-	bl sub_800F040
+	bl __12RucksackItemG7Article
 	adds r0, r5, #0
 	add r1, sp, #0xc
 	movs r2, #1
@@ -90855,7 +90855,7 @@ _0804190A:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	add r0, sp, #0xc
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0xc]
 	str r0, [r4]
 	bl _08045572
@@ -97959,16 +97959,16 @@ _08045264:
 	adds r1, r6, #0
 	bl sub_800FCDC
 	adds r4, r0, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080452AA
 	adds r0, r4, #0
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #1
 	bne _080452AA
 	adds r0, r4, #0
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	mov r1, sp
 	adds r1, #0x39
 	strb r0, [r1]
@@ -97982,7 +97982,7 @@ _0804529C:
 	cmp r1, #0
 	beq _080452AA
 	add r0, sp, #0xc
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0xc]
 	str r0, [r4]
 _080452AA:
@@ -221786,7 +221786,7 @@ _08083694:
 	adds r0, r0, r1
 	adds r1, r4, #0
 	bl sub_800FCDC
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	add r0, sp, #0x48
 	strb r1, [r0]
@@ -221797,7 +221797,7 @@ _08083694:
 	adds r0, r0, r5
 	adds r1, r4, #0
 	bl sub_800FCDC
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x49
@@ -221809,7 +221809,7 @@ _08083694:
 	adds r0, r0, r5
 	adds r1, r4, #0
 	bl sub_800FCDC
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x4a
@@ -221821,7 +221821,7 @@ _08083694:
 	adds r0, r0, r5
 	adds r1, r4, #0
 	bl sub_800FCDC
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x4b
@@ -221833,7 +221833,7 @@ _08083694:
 	adds r0, r0, r5
 	adds r1, r4, #0
 	bl sub_800FCDC
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	add r0, sp, #0x4c
 	strb r1, [r0]
@@ -222080,7 +222080,7 @@ _08083918:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	add r0, sp, #0x2c
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0x2c]
 	str r0, [r4]
 _0808393E:
@@ -230459,13 +230459,13 @@ _08088326:
 	ldr r0, [r0]
 	str r0, [sp, #4]
 	add r0, sp, #4
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0808839C
 	movs r4, #0
 	add r0, sp, #4
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	beq _08088356
 	cmp r0, #1
@@ -230475,13 +230475,13 @@ _08088356:
 	add r4, sp, #8
 	adds r0, r4, #0
 	add r1, sp, #4
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r4, #0
 	bl GetIconId__C4Food
 	b _08088378
 _08088368:
 	add r0, sp, #4
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	add r0, sp, #0xc
 	strb r1, [r0]
@@ -230491,7 +230491,7 @@ _08088378:
 	lsrs r4, r0, #0x10
 _0808837C:
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808838C
@@ -230552,7 +230552,7 @@ _080883EC:
 	add r0, sp, #4
 	bl sub_800F294
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08088416
@@ -230579,7 +230579,7 @@ _08088424:
 	add r0, sp, #4
 	bl sub_800F294
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08088452
@@ -230792,7 +230792,7 @@ _080885DA:
 	ldr r0, [r0]
 	str r0, [sp]
 	mov r0, sp
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0808865A
@@ -231526,7 +231526,7 @@ _08088C1E:
 	str r3, [sp, #0x34]
 	adds r0, r3, #0
 	add r1, sp, #4
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r4, r7, #0
 	adds r4, #0x94
 	str r4, [sp, #0x3c]
@@ -231553,7 +231553,7 @@ _08088C1E:
 	cmp r0, #0
 	beq _08088CF8
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08088CD6
@@ -231569,7 +231569,7 @@ _08088C1E:
 	add r4, sp, #0x14
 	adds r0, r4, #0
 	add r1, sp, #4
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x15
@@ -231654,7 +231654,7 @@ _08088D46:
 	bl _080895E0
 _08088D54:
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08088D96
@@ -231754,19 +231754,19 @@ _08088DC4:
 	ldr r0, [r0]
 	str r0, [sp, #0x24]
 	mov r0, r8
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08088E50
 	adds r0, r6, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08088E50
 	bl _08089AC0
 _08088E50:
 	mov r0, r8
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08088EC8
@@ -231790,7 +231790,7 @@ _08088E50:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	add r0, sp, #0x28
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0x28]
 	str r0, [r4]
 	ldr r4, [r7, #0x78]
@@ -231816,7 +231816,7 @@ _08088E50:
 	bl _08089AC0
 _08088EC8:
 	adds r0, r6, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08088F22
@@ -231830,7 +231830,7 @@ _08088EC8:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	add r0, sp, #0x28
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0x28]
 	str r0, [r4]
 	ldr r4, [r5]
@@ -231934,7 +231934,7 @@ _08088F8E:
 	ldr r0, [r0]
 	str r0, [sp, #8]
 	add r0, sp, #4
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	mov r8, r4
 	cmp r0, #0
@@ -231978,7 +231978,7 @@ _08088FF6:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	adds r0, r6, #0
-	bl sub_800F004
+	bl __12RucksackItemG4Food
 	ldr r0, [sp, #0x10]
 	mov r4, r8
 	str r0, [r4]
@@ -232037,13 +232037,13 @@ _080890BC:
 	cmp r0, #0
 	beq _080891A0
 	add r0, sp, #4
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	beq _080890D4
 	b _08089620
 _080890D4:
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080890FC
@@ -232064,7 +232064,7 @@ _080890FC:
 	add r6, sp, #0xc
 	adds r0, r6, #0
 	add r1, sp, #4
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	ldr r3, [sp, #0x44]
 	ldr r0, [r3]
 	mov r1, sb
@@ -232104,7 +232104,7 @@ _080890FC:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	adds r0, r5, #0
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0x10]
 	str r0, [r4]
 	ldr r4, [r7, #0x78]
@@ -232134,7 +232134,7 @@ _080890FC:
 _0808919C: .4byte 0x086678A0
 _080891A0:
 	add r0, sp, #4
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	beq _080891AC
 	b _0808966C
@@ -232142,7 +232142,7 @@ _080891AC:
 	add r5, sp, #0xc
 	adds r0, r5, #0
 	add r1, sp, #4
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	add r4, sp, #0x10
 	adds r0, r4, #0
 	mov r1, r8
@@ -232177,7 +232177,7 @@ _080891F2:
 	b _080892FC
 _08089200:
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08089228
@@ -232251,7 +232251,7 @@ _08089228:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	mov r0, sb
-	bl sub_800F004
+	bl __12RucksackItemG4Food
 	ldr r0, [sp, #0x14]
 	str r0, [r4]
 	ldr r5, [r7, #0x78]
@@ -232296,7 +232296,7 @@ _080892FC:
 	b _0808966C
 _08089308:
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08089338
@@ -232339,7 +232339,7 @@ _08089338:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	add r0, sp, #0x14
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0x14]
 	str r0, [r4]
 	ldr r4, [r7, #0x78]
@@ -232407,14 +232407,14 @@ _080893BE:
 	cmp r0, #0
 	beq _0808940E
 	mov r0, r8
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808940E
 	b _08089AC0
 _0808940E:
 	mov r0, r8
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080894E4
@@ -232444,7 +232444,7 @@ _0808940E:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	adds r0, r5, #0
-	bl sub_800F004
+	bl __12RucksackItemG4Food
 	ldr r0, [sp, #0xc]
 	str r0, [r6]
 	mov r2, sb
@@ -232513,11 +232513,11 @@ _080894E4:
 	cmp r0, #0
 	beq _080895E6
 	mov r0, r8
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	bne _080895E0
 	mov r0, r8
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08089524
@@ -232546,7 +232546,7 @@ _08089524:
 	adds r4, r0, #0
 	add r6, sp, #0xc
 	adds r0, r6, #0
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0xc]
 	str r0, [r4]
 	mov r3, sb
@@ -232557,7 +232557,7 @@ _08089524:
 	add r4, sp, #0x10
 	adds r0, r4, #0
 	mov r1, r8
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	ldrb r1, [r4]
 	mov r0, sp
 	adds r0, #0x11
@@ -232602,7 +232602,7 @@ _080895AA:
 	adds r4, r0, #0
 	adds r0, r6, #0
 	mov r1, r8
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r6, #0
 
 	non_word_aligned_thumb_func_start sub_080895C2
@@ -232627,13 +232627,13 @@ _080895E0:
 	b _08089AC0
 _080895E6:
 	mov r0, r8
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	bne _0808966C
 	add r5, sp, #0xc
 	adds r0, r5, #0
 	mov r1, r8
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	add r4, sp, #0x10
 	adds r0, r4, #0
 	add r1, sp, #4
@@ -232671,7 +232671,7 @@ _0808963A:
 	b _08089AC0
 _08089648:
 	mov r0, r8
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08089678
@@ -232750,7 +232750,7 @@ _08089678:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	mov r0, sb
-	bl sub_800F004
+	bl __12RucksackItemG4Food
 	ldr r0, [sp, #0x14]
 	str r0, [r4]
 	ldr r5, [r7, #0x78]
@@ -233399,7 +233399,7 @@ _08089C96:
 	bl sub_800FCDC
 	adds r1, r0, #0
 	add r0, sp, #4
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r7, #0
 	adds r0, #0x94
 	ldr r0, [r0]
@@ -233453,7 +233453,7 @@ _08089CF0:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	add r0, sp, #0x10
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0x10]
 	str r0, [r4]
 	ldr r4, [r7, #0x78]
@@ -233533,7 +233533,7 @@ _08089D78:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	adds r0, r6, #0
-	bl sub_800F004
+	bl __12RucksackItemG4Food
 	ldr r0, [sp, #0x10]
 	str r0, [r5]
 	ldr r6, [r7, #0x78]
@@ -233611,7 +233611,7 @@ _08089E4C:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	adds r0, r5, #0
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0xc]
 	str r0, [r4]
 	ldr r4, [r7, #0x78]
@@ -233886,7 +233886,7 @@ _0808A0D8:
 	bl sub_800FCDC
 	adds r1, r0, #0
 	ldr r0, [sp, #0x2c]
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	add r0, sp, #4
 	bl IsEmpty__C9FoodStack
 	lsls r0, r0, #0x18
@@ -233942,7 +233942,7 @@ _0808A13C:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	mov r0, sb
-	bl sub_800F004
+	bl __12RucksackItemG4Food
 	ldr r0, [sp, #0x10]
 	mov r1, r8
 	str r0, [r1]
@@ -234055,7 +234055,7 @@ _0808A228:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	adds r0, r5, #0
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0xc]
 	str r0, [r4]
 	ldr r4, [r7, #0x78]
@@ -234214,11 +234214,11 @@ _0808A3B2:
 	ldr r0, [r0]
 	str r0, [sp, #0xc]
 	add r0, sp, #0xc
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #1
 	bne _0808A440
 	add r0, sp, #0xc
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x11
@@ -236658,19 +236658,19 @@ _0808B86C:
 	ldr r0, [r0]
 	str r0, [sp, #0x20]
 	mov r0, r8
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808B8F6
 	adds r0, r6, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808B8F6
 	b _0808BA4A
 _0808B8F6:
 	mov r0, r8
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808B96C
@@ -236694,7 +236694,7 @@ _0808B8F6:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	add r0, sp, #0x30
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0x30]
 	str r0, [r4]
 	ldr r4, [r7, #0x7c]
@@ -236720,7 +236720,7 @@ _0808B8F6:
 	b _0808BA4A
 _0808B96C:
 	adds r0, r6, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808B9E2
@@ -236734,7 +236734,7 @@ _0808B96C:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	add r0, sp, #0x30
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0x30]
 	str r0, [r4]
 	ldr r4, [r5]
@@ -236955,12 +236955,12 @@ _0808BB3E:
 	ldr r0, [r0]
 	str r0, [sp, #0xc]
 	add r0, sp, #0xc
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	adds r4, r0, #0
 	cmp r4, #1
 	bne _0808BBE0
 	add r0, sp, #0xc
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x11
@@ -237089,11 +237089,11 @@ _0808BC68:
 	adds r1, r4, #0
 	bl sub_800FCE4
 	mov r0, sp
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #1
 	bne _0808BCAE
 	mov r0, sp
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #5
@@ -237236,13 +237236,13 @@ _0808BDAE:
 	ldr r0, [r0]
 	str r0, [sp, #4]
 	add r0, sp, #4
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0808BE24
 	movs r4, #0
 	add r0, sp, #4
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	beq _0808BDDE
 	cmp r0, #1
@@ -237252,13 +237252,13 @@ _0808BDDE:
 	add r4, sp, #8
 	adds r0, r4, #0
 	add r1, sp, #4
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r4, #0
 	bl GetIconId__C4Food
 	b _0808BE00
 _0808BDF0:
 	add r0, sp, #4
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	add r0, sp, #0xc
 	strb r1, [r0]
@@ -237268,7 +237268,7 @@ _0808BE00:
 	lsrs r4, r0, #0x10
 _0808BE04:
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808BE14
@@ -237333,7 +237333,7 @@ _0808BE74:
 	add r0, sp, #4
 	bl sub_800F294
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808BEA4
@@ -237363,7 +237363,7 @@ _0808BEB0:
 	add r0, sp, #4
 	bl sub_800F294
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808BEE4
@@ -237553,7 +237553,7 @@ _0808C04E:
 	ldr r0, [r0]
 	str r0, [sp]
 	mov r0, sp
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0808C086
@@ -238293,13 +238293,13 @@ _0808C672:
 	ldr r0, [r0]
 	str r0, [sp, #4]
 	add r0, sp, #4
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0808C6E8
 	movs r4, #0
 	add r0, sp, #4
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	beq _0808C6A2
 	cmp r0, #1
@@ -238309,13 +238309,13 @@ _0808C6A2:
 	add r4, sp, #8
 	adds r0, r4, #0
 	add r1, sp, #4
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r4, #0
 	bl GetIconId__C4Food
 	b _0808C6C4
 _0808C6B4:
 	add r0, sp, #4
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	add r0, sp, #0xc
 	strb r1, [r0]
@@ -238325,7 +238325,7 @@ _0808C6C4:
 	lsrs r4, r0, #0x10
 _0808C6C8:
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808C6D8
@@ -238386,7 +238386,7 @@ _0808C738:
 	add r0, sp, #4
 	bl sub_800F294
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808C762
@@ -238413,7 +238413,7 @@ _0808C770:
 	add r0, sp, #4
 	bl sub_800F294
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808C79E
@@ -238623,7 +238623,7 @@ _0808C922:
 	ldr r0, [r0]
 	str r0, [sp]
 	mov r0, sp
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0808C9A2
@@ -239324,7 +239324,7 @@ _0808CF40:
 	add r0, sp, #4
 	bl sub_800F294
 	add r0, sp, #4
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	add r4, sp, #0x2c
 	strb r0, [r4]
 	adds r0, r7, #0
@@ -239355,7 +239355,7 @@ _0808CF40:
 	cmp r0, #0
 	beq _0808D004
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0808CFE4
@@ -239368,7 +239368,7 @@ _0808CF40:
 	adds r5, r0, #0
 	add r4, sp, #0xc
 	add r0, sp, #4
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	adds r0, r4, #0
 	movs r2, #1
@@ -239444,7 +239444,7 @@ _0808D050:
 	bl _0808D8A2
 _0808D05E:
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0808D09E
@@ -239541,19 +239541,19 @@ _0808D0D0:
 	ldr r0, [r0]
 	str r0, [sp, #8]
 	add r0, sp, #4
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808D158
 	adds r0, r6, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808D158
 	bl _0808DD3A
 _0808D158:
 	add r0, sp, #4
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808D1D0
@@ -239577,7 +239577,7 @@ _0808D158:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	add r0, sp, #0x28
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0x28]
 	str r0, [r4]
 	ldr r4, [r7, #0x78]
@@ -239603,7 +239603,7 @@ _0808D158:
 	bl _0808DD3A
 _0808D1D0:
 	adds r0, r6, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808D22A
@@ -239617,7 +239617,7 @@ _0808D1D0:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	add r0, sp, #0x28
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0x28]
 	str r0, [r4]
 	ldr r4, [r5]
@@ -239723,7 +239723,7 @@ _0808D296:
 	movs r2, #2
 	bl memcpy
 	add r0, sp, #4
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808D3A4
@@ -239751,7 +239751,7 @@ _0808D302:
 	adds r4, r0, #0
 	add r0, sp, #0xc
 	ldrb r1, [r5]
-	bl sub_800F040
+	bl __12RucksackItemG7Article
 	ldr r0, [sp, #0xc]
 	str r0, [r4]
 	mov r1, r8
@@ -239809,13 +239809,13 @@ _0808D3A4:
 	cmp r0, #0
 	beq _0808D45E
 	add r0, sp, #4
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #1
 	beq _0808D3BC
 	b _0808D8A2
 _0808D3BC:
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808D3E8
@@ -239835,7 +239835,7 @@ _0808D3BC:
 _0808D3E4: .4byte 0x081000D4
 _0808D3E8:
 	add r0, sp, #4
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	mov r6, sp
 	adds r6, #0x2f
 	strb r0, [r6]
@@ -239864,7 +239864,7 @@ _0808D3E8:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	adds r0, r5, #0
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0xc]
 	str r0, [r4]
 	ldr r4, [r7, #0x78]
@@ -239885,13 +239885,13 @@ _0808D3E8:
 	b _0808D83C
 _0808D45E:
 	add r0, sp, #4
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #1
 	beq _0808D46A
 	b _0808D85C
 _0808D46A:
 	add r0, sp, #4
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	add r5, sp, #0x30
 	strb r0, [r5]
 	add r0, sp, #8
@@ -239926,7 +239926,7 @@ _0808D49E:
 	cmp r0, #1
 	bne _0808D598
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808D4E8
@@ -239978,7 +239978,7 @@ _0808D4E8:
 	add r2, sp
 	ldrb r1, [r2]
 	adds r0, r4, #0
-	bl sub_800F040
+	bl __12RucksackItemG7Article
 	ldr r0, [sp, #0xc]
 	str r0, [r5]
 	ldr r5, [r7, #0x78]
@@ -240028,7 +240028,7 @@ _0808D598:
 	b _0808D8EC
 _0808D5A4:
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808D5D4
@@ -240070,7 +240070,7 @@ _0808D5D4:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	add r0, sp, #0xc
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0xc]
 	str r0, [r4]
 	ldr r4, [r7, #0x78]
@@ -240138,14 +240138,14 @@ _0808D65A:
 	cmp r0, #0
 	beq _0808D6AC
 	add r0, sp, #8
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808D6AC
 	b _0808DD3A
 _0808D6AC:
 	add r0, sp, #8
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808D76C
@@ -240163,7 +240163,7 @@ _0808D6AC:
 	bl GetArticle__C12ArticleStack
 	adds r1, r0, #0
 	adds r0, r4, #0
-	bl sub_800F040
+	bl __12RucksackItemG7Article
 	ldr r0, [sp, #0xc]
 	str r0, [r5]
 	mov r1, r8
@@ -240234,11 +240234,11 @@ _0808D76C:
 	cmp r0, #0
 	beq _0808D862
 	add r0, sp, #8
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #1
 	bne _0808D85C
 	add r0, sp, #8
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808D7AC
@@ -240268,7 +240268,7 @@ _0808D7AC:
 	adds r5, r0, #0
 	add r4, sp, #0xc
 	adds r0, r4, #0
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0xc]
 	str r0, [r5]
 	mov r1, r8
@@ -240277,7 +240277,7 @@ _0808D7AC:
 	bl GetArticleStackAt__5ShelfUi
 	adds r5, r0, #0
 	add r0, sp, #8
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	adds r0, r4, #0
 	movs r2, #1
@@ -240313,7 +240313,7 @@ _0808D820:
 	bl sub_80CE184
 	adds r4, r0, #0
 	add r0, sp, #8
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x33
@@ -240338,11 +240338,11 @@ _0808D85C:
 	b _0808DD3A
 _0808D862:
 	add r0, sp, #8
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #1
 	bne _0808D8EC
 	add r0, sp, #8
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	mov r5, sp
 	adds r5, #0x35
 	strb r0, [r5]
@@ -240385,7 +240385,7 @@ _0808D8BC:
 	b _0808DD3A
 _0808D8CA:
 	add r0, sp, #8
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0808D8F8
@@ -240438,7 +240438,7 @@ _0808D8F8:
 	mov r2, r8
 	ldrb r1, [r2]
 	adds r0, r4, #0
-	bl sub_800F040
+	bl __12RucksackItemG7Article
 	ldr r0, [sp, #0xc]
 	str r0, [r5]
 	ldr r5, [r7, #0x78]
@@ -241063,7 +241063,7 @@ _0808DECE:
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800FCDC
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	movs r1, #0x12
 	add r1, sp
 	mov r8, r1
@@ -241124,7 +241124,7 @@ _0808DF30:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	add r0, sp, #0xc
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0xc]
 	str r0, [r4]
 	ldr r4, [r7, #0x78]
@@ -241178,7 +241178,7 @@ _0808DFBC:
 	mov r2, r8
 	ldrb r1, [r2]
 	adds r0, r4, #0
-	bl sub_800F040
+	bl __12RucksackItemG7Article
 	ldr r0, [sp, #0xc]
 	str r0, [r5]
 	ldr r6, [r7, #0x78]
@@ -241245,7 +241245,7 @@ _0808E05C:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	adds r0, r5, #0
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0xc]
 	str r0, [r4]
 	ldr r4, [r7, #0x78]
@@ -241473,7 +241473,7 @@ _0808E27C:
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800FCDC
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	mov r6, sp
 	adds r6, #0x17
 	strb r0, [r6]
@@ -241513,7 +241513,7 @@ _0808E2D8:
 	add r4, sp, #8
 	ldrb r1, [r6]
 	adds r0, r4, #0
-	bl sub_800F040
+	bl __12RucksackItemG7Article
 	ldr r0, [sp, #8]
 	str r0, [r5]
 	mov r1, r8
@@ -241606,7 +241606,7 @@ _0808E390:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	adds r0, r5, #0
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #8]
 	str r0, [r4]
 	ldr r4, [r7, #0x78]
@@ -241767,11 +241767,11 @@ _0808E502:
 	ldr r0, [r0]
 	str r0, [sp, #0xc]
 	add r0, sp, #0xc
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #1
 	bne _0808E568
 	add r0, sp, #0xc
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x11
@@ -246772,13 +246772,13 @@ _080910A2:
 	ldr r0, [r0]
 	str r0, [sp, #4]
 	add r0, sp, #4
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08091118
 	movs r4, #0
 	add r0, sp, #4
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	beq _080910D2
 	cmp r0, #1
@@ -246788,13 +246788,13 @@ _080910D2:
 	add r4, sp, #8
 	adds r0, r4, #0
 	add r1, sp, #4
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r4, #0
 	bl GetIconId__C4Food
 	b _080910F4
 _080910E4:
 	add r0, sp, #4
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	add r0, sp, #0xc
 	strb r1, [r0]
@@ -246804,7 +246804,7 @@ _080910F4:
 	lsrs r4, r0, #0x10
 _080910F8:
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08091108
@@ -246869,7 +246869,7 @@ _08091168:
 	add r0, sp, #4
 	bl sub_800F294
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08091198
@@ -246899,7 +246899,7 @@ _080911A4:
 	add r0, sp, #4
 	bl sub_800F294
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080911D8
@@ -247089,7 +247089,7 @@ _08091342:
 	ldr r0, [r0]
 	str r0, [sp]
 	mov r0, sp
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0809137A
@@ -247795,7 +247795,7 @@ _08091938:
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800FCDC
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0809195C
@@ -248289,7 +248289,7 @@ _08091D90:
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800FCDC
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08091DB4
@@ -248306,7 +248306,7 @@ _08091DB4:
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800FCDC
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	mov r8, r0
 	cmp r0, #1
 	bne _08091E5A
@@ -248318,7 +248318,7 @@ _08091DB4:
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800FCDC
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	adds r0, r7, #0
 	bl sub_80913DC
@@ -248346,7 +248346,7 @@ _08091DB4:
 	adds r1, r0, #0
 	adds r0, r5, #0
 	bl sub_800FCDC
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x3d
@@ -249474,13 +249474,13 @@ _08092762:
 	ldr r0, [r0]
 	str r0, [sp, #4]
 	add r0, sp, #4
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080927D8
 	movs r4, #0
 	add r0, sp, #4
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	beq _08092792
 	cmp r0, #1
@@ -249490,13 +249490,13 @@ _08092792:
 	add r4, sp, #8
 	adds r0, r4, #0
 	add r1, sp, #4
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r4, #0
 	bl GetIconId__C4Food
 	b _080927B4
 _080927A4:
 	add r0, sp, #4
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	add r0, sp, #0xc
 	strb r1, [r0]
@@ -249506,7 +249506,7 @@ _080927B4:
 	lsrs r4, r0, #0x10
 _080927B8:
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080927C8
@@ -249571,7 +249571,7 @@ _08092828:
 	add r0, sp, #4
 	bl sub_800F294
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08092858
@@ -249601,7 +249601,7 @@ _08092864:
 	add r0, sp, #4
 	bl sub_800F294
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08092898
@@ -249791,7 +249791,7 @@ _08092A02:
 	ldr r0, [r0]
 	str r0, [sp]
 	mov r0, sp
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08092A3A
@@ -250035,21 +250035,21 @@ _08092C04:
 	ldr r0, [r0]
 	str r0, [sp, #0x10]
 	adds r0, r6, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08092C84
 	adds r0, r6, #0
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08092C62
 	adds r0, r6, #0
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	beq _08092C94
 	adds r0, r6, #0
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0x15
@@ -250150,7 +250150,7 @@ _08092CFC:
 	adds r1, r0, #0
 	adds r0, r4, #0
 	bl sub_800FCDC
-	bl sub_800F124
+	bl TryWrap__12RucksackItem
 	ldr r4, [r5, #0x7c]
 	adds r0, r5, #0
 	adds r1, r6, #0
@@ -253887,7 +253887,7 @@ _08094DC2:
 	rsbs r6, r6, #0
 _08094DD2:
 	adds r0, r4, #0
-	bl sub_800EFEC
+	bl __12RucksackItem
 	adds r4, #4
 	subs r5, #1
 	cmp r5, r6
@@ -254040,7 +254040,7 @@ _08094F02:
 	movs r4, #7
 _08094F1A:
 	mov r0, sp
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp]
 	stm r5!, {r0}
 	subs r4, #1
@@ -255298,7 +255298,7 @@ sub_80958C0: @ 0x080958C0
 	movs r4, #7
 _080958FE:
 	mov r0, sp
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp]
 	stm r5!, {r0}
 	subs r4, #1
@@ -255696,7 +255696,7 @@ _08095C28:
 	movs r1, #0
 	strh r1, [r0]
 	add r0, sp, #8
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #8]
 	str r0, [r4]
 _08095C50:
@@ -255742,7 +255742,7 @@ _08095C8C:
 	mov r0, r8
 	strh r0, [r2]
 	add r0, sp, #4
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #4]
 	str r0, [r4]
 	b _08095CBE
@@ -256962,7 +256962,7 @@ _08096672:
 	add r4, sp, #0x94
 	adds r0, r4, #0
 	str r3, [sp, #0xc8]
-	bl sub_800EFEC
+	bl __12RucksackItem
 	mov r8, r4
 	ldr r3, [sp, #0xc8]
 	ldr r1, [sp, #0xb0]
@@ -256987,13 +256987,13 @@ _080966A0:
 	str r0, [r4]
 _080966AC:
 	mov r0, r8
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	lsrs r6, r0, #0x18
 	cmp r6, #0
 	bne _080967A6
 	mov r0, r8
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08096772
@@ -257014,13 +257014,13 @@ _080966D6:
 	adds r0, #0x84
 	strb r6, [r0]
 	mov r0, r8
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	bne _0809670C
 	add r4, sp, #0x98
 	adds r0, r4, #0
 	mov r1, r8
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r4, #0
 	bl GetName__C4Food
 	b _0809671C
@@ -257029,7 +257029,7 @@ _08096704: .4byte 0x00002BAC
 _08096708: .4byte 0x08100E28
 _0809670C:
 	mov r0, r8
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	add r0, sp, #0xa0
 	strb r1, [r0]
@@ -257078,20 +257078,20 @@ _0809676E:
 	b _080967A8
 _08096772:
 	mov r0, r8
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	bne _08096790
 	add r4, sp, #0x98
 	adds r0, r4, #0
 	mov r1, r8
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r4, #0
 	bl GetDesc__C4Food
 	adds r5, r0, #0
 	b _080967A8
 _08096790:
 	mov r0, r8
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0xa1
@@ -257147,7 +257147,7 @@ _080967E8:
 _080967FC:
 	add r5, sp, #0x94
 	adds r0, r5, #0
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, _0809683C @ =0x00002B90
 	adds r4, r7, r0
 	ldrb r2, [r4]
@@ -257186,30 +257186,30 @@ _08096846:
 	ldr r1, _080968BC @ =0x00002BB0
 	adds r0, r4, r1
 	adds r0, r7, r0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	mov sl, r4
 	cmp r0, #0
 	beq _08096844
 	mov r5, r8
 	adds r0, r5, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08096928
 	adds r0, r5, #0
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08096924
 	adds r0, r5, #0
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	bne _080968C4
 	add r4, sp, #0x9c
 	adds r0, r4, #0
 	adds r1, r5, #0
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r4, #0
 	bl GetIconId__C4Food
 	lsls r0, r0, #0x10
@@ -257235,7 +257235,7 @@ _080968BC: .4byte 0x00002BB0
 _080968C0: .4byte 0x086678A0
 _080968C4:
 	mov r0, r8
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0xa2
@@ -257245,7 +257245,7 @@ _080968C4:
 	cmp r0, #0
 	beq _08096920
 	mov r0, r8
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0xa3
@@ -257297,7 +257297,7 @@ _0809693E:
 	adds r0, r0, r4
 	adds r4, r7, r0
 	adds r0, r4, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08096974
@@ -257371,17 +257371,17 @@ _080969C0:
 	str r2, [sp, #0xc4]
 _080969E2:
 	adds r0, r4, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08096A44
 	adds r0, r4, #0
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	bne _08096A18
 	adds r0, r6, #0
 	adds r1, r4, #0
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r6, #0
 	bl GetId__C4Food
 	ldr r2, _08096A14 @ =0x0000034A
@@ -257394,7 +257394,7 @@ _08096A10: .4byte 0x00002BB0
 _08096A14: .4byte 0x0000034A
 _08096A18:
 	adds r0, r4, #0
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	add r0, sp, #0xa4
 	strb r1, [r0]
@@ -257583,7 +257583,7 @@ sub_8096B88: @ 0x08096B88
 	movs r0, #8
 	mov r8, r0
 	add r0, sp, #4
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r1, _08096BF0 @ =0x00002B90
 	adds r0, r5, r1
 	ldrb r0, [r0]
@@ -257610,12 +257610,12 @@ _08096BBC:
 	lsls r0, r0, #0x18
 	lsrs r7, r0, #0x18
 	add r0, sp, #4
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08096C3C
 	add r0, sp, #4
-	bl sub_800F11C
+	bl IsWrapped__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08096BF8
@@ -257627,19 +257627,19 @@ _08096BF0: .4byte 0x00002B90
 _08096BF4: .4byte 0x00002BA0
 _08096BF8:
 	add r0, sp, #4
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	bne _08096C14
 	add r4, sp, #8
 	adds r0, r4, #0
 	add r1, sp, #4
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r4, #0
 	bl GetIconId__C4Food
 	b _08096C24
 _08096C14:
 	add r0, sp, #4
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	add r0, sp, #0x1c
 	strb r1, [r0]
@@ -258051,7 +258051,7 @@ _08096F24: .4byte 0x00002BA0
 _08096F28: .4byte 0x00001C38
 _08096F2C:
 	mov r0, sp
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp]
 	b _08096FA2
 _08096F36:
@@ -258090,7 +258090,7 @@ _08096F36:
 	lsls r1, r1, #0x10
 	orrs r1, r0
 	adds r0, r5, #0
-	bl sub_800F004
+	bl __12RucksackItemG4Food
 	ldr r0, [sp, #4]
 	str r0, [r7]
 	mov r0, sp
@@ -258101,7 +258101,7 @@ _08096F36:
 	b _08096FA4
 _08096F9A:
 	add r0, sp, #4
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #4]
 _08096FA2:
 	str r0, [r7]
@@ -258126,18 +258126,18 @@ sub_8096FB4: @ 0x08096FB4
 	mov r8, r0
 	adds r5, r1, #0
 	mov r0, sp
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, _08096FEC @ =0x0000FFFF
 	mov sb, r0
 	adds r0, r5, #0
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	adds r6, r0, #0
 	cmp r6, #0
 	bne _08096FF0
 	add r4, sp, #4
 	adds r0, r4, #0
 	adds r1, r5, #0
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r4, #0
 	bl GetId__C4Food
 	b _08097000
@@ -258145,7 +258145,7 @@ sub_8096FB4: @ 0x08096FB4
 _08096FEC: .4byte 0x0000FFFF
 _08096FF0:
 	adds r0, r5, #0
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	add r0, sp, #8
 	strb r1, [r0]
@@ -258162,12 +258162,12 @@ _08097008:
 	adds r3, r5, #0
 	bl sub_8096EE8
 	mov r0, sp
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0809707C
 	mov r0, sp
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, r6
 	bne _0809707C
 	cmp r6, #0
@@ -258175,7 +258175,7 @@ _08097008:
 	add r4, sp, #4
 	adds r0, r4, #0
 	mov r1, sp
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r4, #0
 	bl GetId__C4Food
 	b _08097056
@@ -258183,7 +258183,7 @@ _08097008:
 _08097040: .4byte 0x00002BA7
 _08097044:
 	mov r0, sp
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #9
@@ -258233,14 +258233,14 @@ _08097090:
 	adds r3, r7, #0
 	bl sub_8096EE8
 	mov r0, sp
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080970F8
 	add r4, sp, #4
 	adds r0, r4, #0
 	mov r1, sp
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r4, #0
 	bl GetId__C4Food
 	movs r1, #0
@@ -258302,22 +258302,22 @@ sub_8097114: @ 0x08097114
 	mov sb, r0
 	adds r5, r1, #0
 	mov r0, sp
-	bl sub_800EFEC
+	bl __12RucksackItem
 	adds r0, r5, #0
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	mov r8, r0
 	cmp r0, #0
 	bne _08097148
 	add r4, sp, #4
 	adds r0, r4, #0
 	adds r1, r5, #0
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r4, #0
 	bl GetId__C4Food
 	b _08097158
 _08097148:
 	adds r0, r5, #0
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	add r0, sp, #0xc
 	strb r1, [r0]
@@ -258335,12 +258335,12 @@ _08097162:
 	adds r3, r4, #0
 	bl sub_8096EE8
 	mov r0, sp
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080971C0
 	mov r0, sp
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, r8
 	bne _080971C0
 	mov r0, r8
@@ -258348,7 +258348,7 @@ _08097162:
 	bne _080971A0
 	adds r0, r6, #0
 	mov r1, sp
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r6, #0
 	bl GetId__C4Food
 	b _080971B2
@@ -258356,7 +258356,7 @@ _08097162:
 _0809719C: .4byte 0x00002BA7
 _080971A0:
 	mov r0, sp
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0xd
@@ -258394,13 +258394,13 @@ _080971D8:
 	adds r3, r6, #0
 	bl sub_8096EE8
 	mov r0, sp
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08097220
 	adds r0, r7, #0
 	mov r1, sp
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r7, #0
 	bl GetId__C4Food
 	movs r1, #0
@@ -258431,12 +258431,12 @@ _0809722E:
 	ldr r0, [r4]
 	str r0, [sp]
 	mov r0, sp
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08097292
 	mov r0, sp
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, r8
 	bne _08097292
 	mov r0, r8
@@ -258444,7 +258444,7 @@ _0809722E:
 	bne _08097268
 	adds r0, r6, #0
 	mov r1, sp
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	adds r0, r6, #0
 	bl GetId__C4Food
 	b _0809727A
@@ -258453,7 +258453,7 @@ _08097260: .4byte 0x00002BA7
 _08097264: .4byte 0x00002BB0
 _08097268:
 	mov r0, sp
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	mov r0, sp
 	adds r0, #0xe
@@ -258463,7 +258463,7 @@ _0809727A:
 	cmp r0, sl
 	bne _08097292
 	add r0, sp, #8
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #8]
 	str r0, [r4]
 	mov r1, sb
@@ -258911,7 +258911,7 @@ sub_80975F4: @ 0x080975F4
 	mov r8, r0
 _08097634:
 	adds r0, r6, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	adds r5, r7, #0
 	adds r5, #0x8c
@@ -258932,7 +258932,7 @@ _08097634:
 	bl sub_800FCDC
 	adds r4, r0, #0
 	add r0, sp, #0x14
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0x14]
 	str r0, [r4]
 	b _08097686
@@ -261535,7 +261535,7 @@ _08098B40:
 	ldr r0, [r7, #0x7c]
 	bl sub_80CC310
 	add r0, sp, #8
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r3, _08098BC0 @ =0x0000035D
 	adds r0, r7, r3
 	movs r1, #0
@@ -261571,7 +261571,7 @@ _08098B68:
 	lsls r1, r1, #0x10
 	orrs r1, r2
 	mov r0, sb
-	bl sub_800F004
+	bl __12RucksackItemG4Food
 	ldr r0, [sp, #0xc]
 	str r0, [sp, #8]
 	ldrh r1, [r5]
@@ -261596,7 +261596,7 @@ _08098BC8:
 	add r0, sp, #0x54
 	ldrb r1, [r0]
 	mov r0, sl
-	bl sub_800F040
+	bl __12RucksackItemG7Article
 	ldr r0, [sp, #0xc]
 	str r0, [sp, #8]
 	mov r4, sp
@@ -261648,7 +261648,7 @@ _08098C38:
 _08098C40: .4byte 0x0000035D
 _08098C44:
 	mov r0, sl
-	bl sub_800EFEC
+	bl __12RucksackItem
 	ldr r0, [sp, #0xc]
 	str r0, [r6]
 _08098C4E:
@@ -263021,17 +263021,17 @@ _080996D4:
 	adds r4, r7, r3
 _08099718:
 	adds r0, r4, #0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0809976A
 	adds r0, r4, #0
-	bl sub_800F09C
+	bl GetKind__C12RucksackItem
 	cmp r0, #0
 	bne _08099748
 	add r0, sp, #0xc
 	adds r1, r4, #0
-	bl sub_800F0A4
+	bl GetFood__C12RucksackItem
 	add r0, sp, #0xc
 	bl GetIconId__C4Food
 	b _08099758
@@ -263040,7 +263040,7 @@ _08099740: .4byte 0x08101038
 _08099744: .4byte 0x00002BB0
 _08099748:
 	adds r0, r4, #0
-	bl sub_800F0E8
+	bl GetArticle__C12RucksackItem
 	adds r1, r0, #0
 	add r0, sp, #0x94
 	strb r1, [r0]
@@ -264042,7 +264042,7 @@ _08099F68:
 	ldr r4, _0809A0E8 @ =0x00002BB0
 	adds r0, r0, r4
 	adds r0, r7, r0
-	bl sub_800F06C
+	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
 	adds r4, r6, #1
 	cmp r0, #0
