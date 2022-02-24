@@ -2076,7 +2076,7 @@ _08010076:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801009E:
 	str r5, [sp, #4]
 	ldr r0, [sp, #4]
@@ -2098,7 +2098,7 @@ _0801009E:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080100CC:
 	ldr r1, [sp, #4]
 	cmp r1, #0
@@ -2107,7 +2107,7 @@ _080100CC:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080100DE:
 	mov r0, sp
 	movs r1, #2
@@ -5474,7 +5474,7 @@ sub_8011CD8: @ 0x08011CD8
 	ldr r1, [r0, #8]
 	ldr r2, [r1, #0x10]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r0, r5, #0
 	bl sub_8008AF0
 	adds r0, r5, #0
@@ -5482,7 +5482,7 @@ sub_8011CD8: @ 0x08011CD8
 	ldr r1, [r0, #8]
 	ldr r2, [r1, #0x14]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r0, r4, #0
 	movs r1, #2
 	bl sub_80098DC
@@ -5676,7 +5676,7 @@ sub_8011FE8: @ 0x08011FE8
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08012012:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -5711,7 +5711,7 @@ sub_8012028: @ 0x08012028
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08012058:
 	adds r0, r4, #0
 	add sp, #0xc
@@ -5737,7 +5737,7 @@ sub_8012064: @ 0x08012064
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x14]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r2, r0, #0
 	str r5, [sp]
 	str r6, [sp, #4]
@@ -5761,7 +5761,7 @@ sub_80120A4: @ 0x080120A4
 	ldr r0, [r0]
 	ldr r2, [r0]
 	ldr r2, [r2, #0x40]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r1, #0
 	cmp r0, #0
 	beq _080120BC
@@ -5780,7 +5780,7 @@ sub_80120C4: @ 0x080120C4
 	ldr r0, [r0]
 	ldr r2, [r0]
 	ldr r2, [r2, #0x40]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r1, #0
 	cmp r0, #0
 	beq _080120DC
@@ -5800,7 +5800,7 @@ sub_80120E4: @ 0x080120E4
 	ldr r0, [r0]
 	ldr r2, [r0]
 	ldr r2, [r2, #0x40]
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r0, #0
 	cmp r1, #0
 	beq _0801210C
@@ -5825,7 +5825,7 @@ sub_8012114: @ 0x08012114
 	ldr r0, [r0]
 	ldr r2, [r0]
 	ldr r2, [r2, #0x40]
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	beq _0801212E
 	adds r0, #0x20
@@ -5845,7 +5845,7 @@ sub_8012134: @ 0x08012134
 	ldr r0, [r0]
 	ldr r2, [r0]
 	ldr r2, [r2, #0x40]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r1, #0x8d
 	lsls r1, r1, #2
 	cmp r0, #0
@@ -5865,7 +5865,7 @@ sub_8012154: @ 0x08012154
 	ldr r0, [r0]
 	ldr r2, [r0]
 	ldr r2, [r2, #0x40]
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	beq _0801216E
 	adds r0, #0x21
@@ -5885,7 +5885,7 @@ sub_8012174: @ 0x08012174
 	ldr r0, [r0]
 	ldr r2, [r0]
 	ldr r2, [r2, #0x40]
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	beq _08012194
 	adds r1, r4, #0
@@ -5907,7 +5907,7 @@ sub_801219C: @ 0x0801219C
 	ldr r0, [r0]
 	ldr r2, [r0]
 	ldr r2, [r2, #0x40]
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	beq _080121BC
 	adds r1, r4, #0
@@ -5928,7 +5928,7 @@ sub_80121C4: @ 0x080121C4
 	ldr r0, [r0]
 	ldr r2, [r0]
 	ldr r2, [r2, #0x40]
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r4, #0
 	adds r1, #0xe4
 	str r0, [r1]
@@ -5951,7 +5951,7 @@ sub_80121EC: @ 0x080121EC
 	ldr r0, [r0]
 	ldr r2, [r0]
 	ldr r2, [r2, #0x40]
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r0, #0
 	cmp r1, #0
 	beq _08012212
@@ -5979,7 +5979,7 @@ sub_801221C: @ 0x0801221C
 	ldr r0, [r0]
 	ldr r2, [r0]
 	ldr r2, [r2, #0x40]
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	beq _08012238
 	movs r1, #0x8d
@@ -5999,7 +5999,7 @@ sub_801223C: @ 0x0801223C
 	ldr r0, [r0]
 	ldr r2, [r0]
 	ldr r2, [r2, #0x40]
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _0801226E
@@ -6029,7 +6029,7 @@ sub_8012274: @ 0x08012274
 	ldr r0, [r0]
 	ldr r2, [r0]
 	ldr r2, [r2, #0x40]
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	beq _08012298
 	rsbs r2, r4, #0
@@ -6051,7 +6051,7 @@ sub_80122A0: @ 0x080122A0
 	ldr r0, [r0]
 	ldr r2, [r0]
 	ldr r2, [r2, #0x40]
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	beq _080122B8
 	bl sub_80323C8
@@ -6068,7 +6068,7 @@ sub_80122BC: @ 0x080122BC
 	ldr r0, [r0]
 	ldr r2, [r0]
 	ldr r2, [r2, #0x40]
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	beq _080122D8
 	adds r1, r4, #0
@@ -6150,7 +6150,7 @@ sub_80122E0: @ 0x080122E0
 	ldr r3, [r2]
 	mov r1, sp
 	movs r2, #1
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sl
 	bl sub_80D7F08
 	add sp, #8
@@ -6173,7 +6173,7 @@ sub_801238C: @ 0x0801238C
 	ldr r0, [r0]
 	ldr r4, [r0]
 	ldr r4, [r4, #0x24]
-	bl sub_80D391C
+	bl _call_via_r4
 	pop {r4}
 	pop {r0}
 	bx r0
@@ -6188,7 +6188,7 @@ sub_80123A4: @ 0x080123A4
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x28]
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080123C4
@@ -6359,7 +6359,7 @@ sub_80124D0: @ 0x080124D0
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080124F2:
 	str r5, [r4]
 	adds r4, r7, #0
@@ -6374,7 +6374,7 @@ _080124F2:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08012510:
 	str r5, [r4]
 	adds r0, r7, #0
@@ -6492,7 +6492,7 @@ sub_80125EC: @ 0x080125EC
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801260C:
 	str r6, [r5]
 	adds r5, r4, #0
@@ -6507,7 +6507,7 @@ _0801260C:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801262A:
 	str r6, [r5]
 	adds r5, r4, #0
@@ -7079,7 +7079,7 @@ _08012A30:
 	ldr r1, [r0]
 	adds r1, #0xb8
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 _08012A44:
 	adds r0, r4, #0
 	adds r0, #0xa0
@@ -7339,7 +7339,7 @@ sub_8012BBC: @ 0x08012BBC
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08012C24:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -7353,7 +7353,7 @@ _08012C24:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08012C40:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -7418,7 +7418,7 @@ sub_8012C50: @ 0x08012C50
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08012CC2:
 	str r4, [r5]
 	adds r1, r7, #0
@@ -7432,7 +7432,7 @@ _08012CC2:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08012CDE:
 	add sp, #0x1c
 	pop {r3}
@@ -7494,7 +7494,7 @@ sub_8012CF4: @ 0x08012CF4
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08012D5C:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -7508,7 +7508,7 @@ _08012D5C:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08012D78:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -7568,7 +7568,7 @@ sub_8012D88: @ 0x08012D88
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08012DF0:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -7582,7 +7582,7 @@ _08012DF0:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08012E0C:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -7649,7 +7649,7 @@ sub_8012E1C: @ 0x08012E1C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08012E92:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -7663,7 +7663,7 @@ _08012E92:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08012EAE:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -7723,7 +7723,7 @@ sub_8012EC0: @ 0x08012EC0
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08012F28:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -7737,7 +7737,7 @@ _08012F28:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08012F44:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -7797,7 +7797,7 @@ sub_8012F54: @ 0x08012F54
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08012FBC:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -7811,7 +7811,7 @@ _08012FBC:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08012FD8:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -7872,7 +7872,7 @@ sub_8012FE8: @ 0x08012FE8
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013052:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -7886,7 +7886,7 @@ _08013052:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801306E:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -7946,7 +7946,7 @@ sub_8013080: @ 0x08013080
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080130E8:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -7960,7 +7960,7 @@ _080130E8:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013104:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -8020,7 +8020,7 @@ sub_8013114: @ 0x08013114
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801317C:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -8034,7 +8034,7 @@ _0801317C:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013198:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -8094,7 +8094,7 @@ sub_80131A8: @ 0x080131A8
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013210:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -8108,7 +8108,7 @@ _08013210:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801322C:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -8168,7 +8168,7 @@ sub_801323C: @ 0x0801323C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080132A4:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -8182,7 +8182,7 @@ _080132A4:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080132C0:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -8242,7 +8242,7 @@ sub_80132D0: @ 0x080132D0
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013338:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -8256,7 +8256,7 @@ _08013338:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013354:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -8321,7 +8321,7 @@ sub_8013364: @ 0x08013364
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080133D6:
 	str r4, [r5]
 	adds r1, r7, #0
@@ -8335,7 +8335,7 @@ _080133D6:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080133F2:
 	add sp, #0x1c
 	pop {r3}
@@ -8401,7 +8401,7 @@ sub_8013408: @ 0x08013408
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013478:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -8415,7 +8415,7 @@ _08013478:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013494:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -8478,7 +8478,7 @@ sub_80134A4: @ 0x080134A4
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013512:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -8492,7 +8492,7 @@ _08013512:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801352E:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -8553,7 +8553,7 @@ sub_8013544: @ 0x08013544
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080135AC:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -8567,7 +8567,7 @@ _080135AC:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080135C8:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -8627,7 +8627,7 @@ sub_80135D8: @ 0x080135D8
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013640:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -8641,7 +8641,7 @@ _08013640:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801365C:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -8701,7 +8701,7 @@ sub_801366C: @ 0x0801366C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080136D4:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -8715,7 +8715,7 @@ _080136D4:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080136F0:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -8775,7 +8775,7 @@ sub_8013700: @ 0x08013700
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013768:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -8789,7 +8789,7 @@ _08013768:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013784:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -8849,7 +8849,7 @@ sub_8013794: @ 0x08013794
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080137FC:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -8863,7 +8863,7 @@ _080137FC:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013818:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -8924,7 +8924,7 @@ sub_8013828: @ 0x08013828
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013892:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -8938,7 +8938,7 @@ _08013892:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080138AE:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -9001,7 +9001,7 @@ sub_80138C0: @ 0x080138C0
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801392E:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -9015,7 +9015,7 @@ _0801392E:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801394A:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -9075,7 +9075,7 @@ sub_801395C: @ 0x0801395C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080139C4:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -9089,7 +9089,7 @@ _080139C4:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080139E0:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -9154,7 +9154,7 @@ sub_80139F0: @ 0x080139F0
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013A62:
 	str r4, [r5]
 	adds r1, r7, #0
@@ -9168,7 +9168,7 @@ _08013A62:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013A7E:
 	add sp, #0x1c
 	pop {r3}
@@ -9235,7 +9235,7 @@ sub_8013A94: @ 0x08013A94
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013B06:
 	str r4, [r5]
 	adds r1, r7, #0
@@ -9249,7 +9249,7 @@ _08013B06:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013B22:
 	add sp, #0x1c
 	pop {r3}
@@ -9316,7 +9316,7 @@ sub_8013B38: @ 0x08013B38
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013BAA:
 	str r4, [r5]
 	adds r1, r7, #0
@@ -9330,7 +9330,7 @@ _08013BAA:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013BC6:
 	add sp, #0x1c
 	pop {r3}
@@ -9392,7 +9392,7 @@ sub_8013BDC: @ 0x08013BDC
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013C44:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -9406,7 +9406,7 @@ _08013C44:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013C60:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -9466,7 +9466,7 @@ sub_8013C70: @ 0x08013C70
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013CD8:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -9480,7 +9480,7 @@ _08013CD8:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013CF4:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -9566,7 +9566,7 @@ sub_8013D04: @ 0x08013D04
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013DA0:
 	str r4, [r5]
 	adds r1, r7, #0
@@ -9640,7 +9640,7 @@ sub_8013DC8: @ 0x08013DC8
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013E3A:
 	str r4, [r5]
 	adds r1, r7, #0
@@ -9654,7 +9654,7 @@ _08013E3A:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013E56:
 	add sp, #0x1c
 	pop {r3}
@@ -9712,7 +9712,7 @@ sub_8013E6C: @ 0x08013E6C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013ECC:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -9726,7 +9726,7 @@ _08013ECC:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013EE8:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -9783,7 +9783,7 @@ sub_8013EF8: @ 0x08013EF8
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013F5C:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -9797,7 +9797,7 @@ _08013F5C:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08013F78:
 	add sp, #0x1c
 	pop {r3}
@@ -9867,7 +9867,7 @@ sub_8013F88: @ 0x08013F88
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08014002:
 	str r4, [r5]
 	adds r1, r7, #0
@@ -9881,7 +9881,7 @@ _08014002:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801401E:
 	add sp, #0x1c
 	pop {r3, r4}
@@ -9903,7 +9903,7 @@ sub_8014034: @ 0x08014034
 	ldr r1, [r0]
 	adds r1, #0x84
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -9917,7 +9917,7 @@ sub_801404C: @ 0x0801404C
 	ldr r1, [r0]
 	adds r1, #0x88
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -9931,7 +9931,7 @@ sub_8014064: @ 0x08014064
 	ldr r1, [r0]
 	adds r1, #0x8c
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -9945,7 +9945,7 @@ sub_801407C: @ 0x0801407C
 	ldr r1, [r0]
 	adds r1, #0x90
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -9959,7 +9959,7 @@ sub_8014094: @ 0x08014094
 	ldr r1, [r0]
 	adds r1, #0x94
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -9973,7 +9973,7 @@ sub_80140AC: @ 0x080140AC
 	ldr r1, [r0]
 	adds r1, #0x98
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -9987,7 +9987,7 @@ sub_80140C4: @ 0x080140C4
 	ldr r2, [r0]
 	adds r2, #0x9c
 	ldr r2, [r2]
-	bl sub_80D3914
+	bl _call_via_r2
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -10001,7 +10001,7 @@ sub_80140DC: @ 0x080140DC
 	ldr r2, [r0]
 	adds r2, #0xa0
 	ldr r2, [r2]
-	bl sub_80D3914
+	bl _call_via_r2
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -10015,7 +10015,7 @@ sub_80140F4: @ 0x080140F4
 	ldr r1, [r0]
 	adds r1, #0x80
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -10029,10 +10029,10 @@ sub_801410C: @ 0x0801410C
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	ldr r1, [r1, #0x40]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r1}
 	bx r1
 	.align 2, 0
@@ -10047,10 +10047,10 @@ sub_801412C: @ 0x0801412C
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	ldr r1, [r1, #0x48]
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0801415A
@@ -10081,12 +10081,12 @@ sub_8014164: @ 0x08014164
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	ldr r3, [r1, #0x5c]
 	adds r1, r6, #0
 	adds r2, r5, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r4, #0x9c
 	movs r0, #0x19
 	str r0, [r4]
@@ -10105,10 +10105,10 @@ sub_8014198: @ 0x08014198
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	ldr r1, [r1, #0x60]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r4, #0x9c
 	movs r0, #0x19
 	str r0, [r4]
@@ -10128,10 +10128,10 @@ sub_80141C4: @ 0x080141C4
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	ldr r1, [r1, #0x4c]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r4, #0x9c
 	movs r0, #0x19
 	str r0, [r4]
@@ -10149,10 +10149,10 @@ sub_80141EC: @ 0x080141EC
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	ldr r1, [r1, #0x50]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r4, #0x9c
 	movs r0, #0x19
 	str r0, [r4]
@@ -10169,10 +10169,10 @@ sub_8014214: @ 0x08014214
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	ldr r1, [r1, #0x54]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -10186,7 +10186,7 @@ sub_8014234: @ 0x08014234
 	ldr r1, [r0]
 	adds r1, #0xa4
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r1}
 	bx r1
 	.align 2, 0
@@ -10200,7 +10200,7 @@ sub_801424C: @ 0x0801424C
 	ldr r2, [r0]
 	adds r2, #0xa8
 	ldr r2, [r2]
-	bl sub_80D3914
+	bl _call_via_r2
 	pop {r1}
 	bx r1
 	.align 2, 0
@@ -10214,7 +10214,7 @@ sub_8014264: @ 0x08014264
 	ldr r0, [r0]
 	ldr r2, [r0]
 	ldr r2, [r2, #0x40]
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r0, #0
 	cmp r1, #0
 	beq _08014288
@@ -10222,7 +10222,7 @@ sub_8014264: @ 0x08014264
 	ldr r2, [r0, #0x38]
 	adds r0, r1, #0
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 _08014288:
 	pop {r4}
 	pop {r0}
@@ -10237,7 +10237,7 @@ sub_8014290: @ 0x08014290
 	ldr r0, [r0]
 	ldr r2, [r0]
 	ldr r2, [r2, #0x40]
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r0, #0
 	cmp r1, #0
 	beq _080142B2
@@ -10245,7 +10245,7 @@ sub_8014290: @ 0x08014290
 	ldr r2, [r0, #0x38]
 	adds r0, r1, #0
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 _080142B2:
 	pop {r0}
 	bx r0
@@ -10262,7 +10262,7 @@ sub_80142B8: @ 0x080142B8
 	lsls r3, r3, #1
 	adds r2, r2, r3
 	ldr r2, [r2]
-	bl sub_80D3914
+	bl _call_via_r2
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -10278,7 +10278,7 @@ sub_80142D4: @ 0x080142D4
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -10319,7 +10319,7 @@ sub_8014318: @ 0x08014318
 	ldr r2, [r0]
 	adds r2, #0xbc
 	ldr r2, [r2]
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r0, r4, #0
 	adds r0, #0xb4
 	ldr r0, [r0]
@@ -10331,7 +10331,7 @@ sub_8014318: @ 0x08014318
 	ldr r1, [r0]
 	adds r1, #0xb0
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	adds r3, r4, #0
 	adds r3, #0x8c
@@ -10411,7 +10411,7 @@ sub_801437C: @ 0x0801437C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080143E4:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -10425,7 +10425,7 @@ _080143E4:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08014400:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -10494,7 +10494,7 @@ sub_8014410: @ 0x08014410
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801448A:
 	str r4, [r5]
 	adds r1, r7, #0
@@ -10508,7 +10508,7 @@ _0801448A:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080144A6:
 	add sp, #0x1c
 	pop {r3}
@@ -10570,7 +10570,7 @@ sub_80144BC: @ 0x080144BC
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08014524:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -10584,7 +10584,7 @@ _08014524:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08014540:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -10652,7 +10652,7 @@ sub_8014550: @ 0x08014550
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080145C8:
 	str r4, [r5]
 	adds r1, r7, #0
@@ -10666,7 +10666,7 @@ _080145C8:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080145E4:
 	add sp, #0x1c
 	pop {r3}
@@ -10728,7 +10728,7 @@ sub_80145F8: @ 0x080145F8
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08014660:
 	str r4, [r5]
 	adds r1, r6, #0
@@ -10742,7 +10742,7 @@ _08014660:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801467C:
 	add sp, #0x1c
 	pop {r4, r5, r6, r7}
@@ -10770,7 +10770,7 @@ sub_8014694: @ 0x08014694
 	lsls r3, r3, #1
 	adds r2, r2, r3
 	ldr r2, [r2]
-	bl sub_80D3914
+	bl _call_via_r2
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -10786,7 +10786,7 @@ sub_80146B0: @ 0x080146B0
 	lsls r3, r3, #1
 	adds r2, r2, r3
 	ldr r2, [r2]
-	bl sub_80D3914
+	bl _call_via_r2
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -10810,7 +10810,7 @@ sub_80146CC: @ 0x080146CC
 	adds r1, #0xac
 	ldr r2, [r1]
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	pop {r4, r5}
 	pop {r0}
 	bx r0
@@ -11383,7 +11383,7 @@ sub_8014AF8: @ 0x08014AF8
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08014B1A:
 	str r6, [r4]
 	adds r4, r5, #0
@@ -11416,7 +11416,7 @@ _08014B1A:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08014B60:
 	str r4, [r6]
 	ldr r1, [sp]
@@ -11426,7 +11426,7 @@ _08014B60:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08014B74:
 	ldr r0, [r5]
 	ldr r1, [r0]
@@ -11434,12 +11434,12 @@ _08014B74:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r0, [r5]
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	ldr r0, _08014BB4 @ =0x0300040C
 	ldr r1, [r0]
@@ -11471,7 +11471,7 @@ _08014BBA:
 	rsbs r2, r2, #0
 	ldr r3, [r0, #0x64]
 	adds r0, r4, #0
-	bl sub_80D3918
+	bl _call_via_r3
 _08014BCE:
 	add sp, #0xc
 	pop {r4, r5, r6}
@@ -11491,7 +11491,7 @@ _08014BE2:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r0, #0
 	cmp r1, #0
 	beq _08014C00
@@ -11499,7 +11499,7 @@ _08014BE2:
 	ldr r2, [r0, #0x3c]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08014C00:
 	adds r4, #1
 	cmp r4, #0x23
@@ -11519,12 +11519,12 @@ sub_8014C0C: @ 0x08014C0C
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	ldr r3, [r1, #0x64]
 	adds r1, r4, #0
 	adds r2, r5, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	pop {r4, r5}
 	pop {r0}
 	bx r0
@@ -11618,26 +11618,26 @@ sub_8014C34: @ 0x08014C34
 	ldr r1, [r0]
 	ldr r2, [r1, #0x38]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _08014D18
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x28]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08014D18
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x20]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _08014D18:
 	add sp, #0x44
 	pop {r3, r4, r5}
@@ -11663,7 +11663,7 @@ sub_8014D30: @ 0x08014D30
 	ldr r1, [r0]
 	ldr r2, [r1, #0x3c]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r0, r4, #0
 	adds r0, #0x8c
 	ldr r0, [r0]
@@ -11684,10 +11684,10 @@ sub_8014D5C: @ 0x08014D5C
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	ldr r1, [r1, #0x78]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r1}
 	bx r1
 	.align 2, 0
@@ -11701,10 +11701,10 @@ sub_8014D7C: @ 0x08014D7C
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	ldr r1, [r1, #0x44]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r1}
 	bx r1
 	.align 2, 0
@@ -12283,7 +12283,7 @@ _08015236:
 	adds r1, r4, #0
 	adds r1, #0x2e
 	ldr r2, [r2, #0x3c]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [r5]
 	movs r1, #0x82
 	lsls r1, r1, #3
@@ -12355,7 +12355,7 @@ _080152D2:
 	adds r1, r4, #0
 	adds r1, #0x36
 	ldr r2, [r2, #0x3c]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [r5]
 	movs r1, #0xbe
 	lsls r1, r1, #3
@@ -12949,7 +12949,7 @@ _080157B6:
 	adds r1, r4, #0
 	adds r1, #0x2e
 	ldr r2, [r2, #0x3c]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [r5]
 	movs r1, #0x82
 	lsls r1, r1, #3
@@ -13021,7 +13021,7 @@ _08015852:
 	adds r1, r4, #0
 	adds r1, #0x36
 	ldr r2, [r2, #0x3c]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [r5]
 	movs r1, #0xbe
 	lsls r1, r1, #3
@@ -13053,11 +13053,11 @@ sub_801589C: @ 0x0801589C
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	ldr r2, [r1, #0x68]
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, #0x9c
 	movs r0, #0x19
 	str r0, [r4]
@@ -13076,11 +13076,11 @@ sub_80158CC: @ 0x080158CC
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	adds r1, #0x80
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r4, #0x9c
 	movs r0, #0x19
 	str r0, [r4]
@@ -13099,10 +13099,10 @@ sub_80158F8: @ 0x080158F8
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	ldr r1, [r1, #0x7c]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r4, #0x9c
 	movs r0, #0x19
 	str r0, [r4]
@@ -13125,7 +13125,7 @@ sub_8015920: @ 0x08015920
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	beq _08015948
 	bl sub_8033B24
@@ -13146,11 +13146,11 @@ sub_8015950: @ 0x08015950
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	adds r1, #0x84
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r1}
 	bx r1
 
@@ -13163,11 +13163,11 @@ sub_8015970: @ 0x08015970
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	adds r1, #0x88
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r1}
 	bx r1
 
@@ -13180,11 +13180,11 @@ sub_8015990: @ 0x08015990
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	adds r1, #0x8c
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r1}
 	bx r1
 
@@ -13205,7 +13205,7 @@ sub_80159B0: @ 0x080159B0
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x4a
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r3, r0, #0
 	cmp r3, #0
 	bne _080159DA
@@ -13251,7 +13251,7 @@ _08015A18:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r1, #0
 	ldrsh r0, [r4, r1]
 	cmp r0, #0
@@ -13394,7 +13394,7 @@ _08015B1A:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2b
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r3, r0, #0
 	mov r8, r4
 	cmp r3, #0
@@ -13443,7 +13443,7 @@ _08015B78:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r1, #0
 	ldrsh r0, [r4, r1]
 	cmp r0, #0
@@ -13585,7 +13585,7 @@ _08015C7A:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x4b
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r3, r0, #0
 	cmp r3, #0
 	bne _08015C90
@@ -13633,7 +13633,7 @@ _08015CD4:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r1, #0
 	ldrsh r0, [r4, r1]
 	cmp r0, #0
@@ -13829,7 +13829,7 @@ sub_8015E30: @ 0x08015E30
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x14]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r2, r0, #0
 	add r0, sp, #0x3c
 	movs r3, #0
@@ -13851,7 +13851,7 @@ _08015E64:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x4a
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r3, r0, #0
 	cmp r3, #0
 	bne _08015E82
@@ -13877,7 +13877,7 @@ _08015E9A:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r1, #0
 	ldrsh r0, [r4, r1]
 	cmp r0, #0
@@ -14020,7 +14020,7 @@ _08015F9C:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2b
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r3, r0, #0
 	str r4, [sp, #0xe0]
 	cmp r3, #0
@@ -14047,7 +14047,7 @@ _08015FCE:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r1, #0
 	ldrsh r0, [r4, r1]
 	cmp r0, #0
@@ -14189,7 +14189,7 @@ _080160D0:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x4b
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r3, r0, #0
 	cmp r3, #0
 	bne _080160E6
@@ -14217,7 +14217,7 @@ _08016104:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r1, #0
 	ldrsh r0, [r4, r1]
 	cmp r0, #0
@@ -14410,7 +14410,7 @@ _0801625A:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x4a
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r3, r0, #0
 	cmp r3, #0
 	bne _08016278
@@ -14437,7 +14437,7 @@ _08016292:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r1, #0
 	ldrsh r0, [r4, r1]
 	cmp r0, #0
@@ -14580,7 +14580,7 @@ _08016394:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2b
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r3, r0, #0
 	str r4, [sp, #0xe0]
 	cmp r3, #0
@@ -14608,7 +14608,7 @@ _080163C8:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r1, #0
 	ldrsh r0, [r4, r1]
 	cmp r0, #0
@@ -14750,7 +14750,7 @@ _080164CA:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x4b
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r3, r0, #0
 	cmp r3, #0
 	bne _080164E0
@@ -14779,7 +14779,7 @@ _08016500:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r1, #0
 	ldrsh r0, [r4, r1]
 	cmp r0, #0
@@ -15052,7 +15052,7 @@ _08016684:
 	ldr r3, [r2]
 	adds r1, r6, #0
 	movs r2, #1
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0xd8]
 	bl sub_80D7F08
 	movs r4, #0
@@ -15060,7 +15060,7 @@ _08016684:
 	ldr r0, [r3]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x14]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r2, r0, #0
 	str r7, [sp]
 	str r4, [sp, #4]
@@ -15118,11 +15118,11 @@ sub_80167AC: @ 0x080167AC
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	adds r1, #0x90
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r1}
 	bx r1
 
@@ -15152,26 +15152,26 @@ sub_80167DC: @ 0x080167DC
 	ldr r1, [r0]
 	ldr r2, [r1, #0x38]
 	movs r1, #0x23
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x23
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _0801682A
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x28]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0801682A
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x20]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _0801682A:
 	pop {r4}
 	pop {r0}
@@ -15206,7 +15206,7 @@ _08016860:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x3c]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	b _080168CE
 _08016872:
 	adds r0, r4, #0
@@ -15215,7 +15215,7 @@ _08016872:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x3c]
 	movs r1, #0x2b
-	bl sub_80D3914
+	bl _call_via_r2
 	b _080168CE
 _08016884:
 	adds r0, r4, #0
@@ -15233,7 +15233,7 @@ _08016884:
 	adds r1, r5, #0
 	adds r1, #0x36
 	ldr r2, [r2, #0x3c]
-	bl sub_80D3914
+	bl _call_via_r2
 	b _080168CE
 _080168AA:
 	adds r0, r4, #0
@@ -15251,7 +15251,7 @@ _080168AA:
 	adds r1, r5, #0
 	adds r1, #0x2e
 	ldr r2, [r2, #0x3c]
-	bl sub_80D3914
+	bl _call_via_r2
 _080168CE:
 	pop {r4, r5}
 	pop {r0}
@@ -15288,7 +15288,7 @@ _08016908:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	beq _0801691E
 	b _08016AF0
@@ -15297,26 +15297,26 @@ _0801691E:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x38]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _08016956
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x28]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08016956
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x20]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _08016956:
 	cmp r4, #0
 	bne _0801695C
@@ -15357,26 +15357,26 @@ _0801698A:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x38]
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r5, r0, #0
 	cmp r5, #0
 	beq _080169D4
 	ldr r0, [r5, #0x14]
 	ldr r1, [r0, #0x28]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080169D4
 	ldr r0, [r5, #0x14]
 	ldr r1, [r0, #0x20]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _080169D4:
 	mov r0, r8
 	ldr r1, [r0]
@@ -15426,26 +15426,26 @@ _08016A02:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x38]
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _08016A68
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x28]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08016A68
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x20]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _08016A68:
 	mov r0, r8
 	ldr r1, [r0]
@@ -15473,33 +15473,33 @@ _08016A92:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2b
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	bne _08016AF0
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r2, [r1, #0x38]
 	movs r1, #0x2b
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2b
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _08016ADE
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x28]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08016ADE
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x20]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _08016ADE:
 	cmp r4, #0
 	beq _08016AF0
@@ -15615,7 +15615,7 @@ sub_8016BA4: @ 0x08016BA4
 	lsls r3, r3, #1
 	adds r2, r2, r3
 	ldr r2, [r2]
-	bl sub_80D3914
+	bl _call_via_r2
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -15631,7 +15631,7 @@ sub_8016BC0: @ 0x08016BC0
 	lsls r3, r3, #1
 	adds r2, r2, r3
 	ldr r2, [r2]
-	bl sub_80D3914
+	bl _call_via_r2
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -15645,7 +15645,7 @@ sub_8016BDC: @ 0x08016BDC
 	ldr r1, [r0]
 	adds r1, #0xfc
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -15661,7 +15661,7 @@ sub_8016BF4: @ 0x08016BF4
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -15677,7 +15677,7 @@ sub_8016C10: @ 0x08016C10
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -15691,7 +15691,7 @@ sub_8016C2C: @ 0x08016C2C
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x5d
-	bl sub_80D3914
+	bl _call_via_r2
 	bl sub_80387B8
 	pop {r0}
 	bx r0
@@ -15707,7 +15707,7 @@ sub_8016C48: @ 0x08016C48
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x5d
-	bl sub_80D3914
+	bl _call_via_r2
 	bl sub_80387C8
 	adds r4, #0x9c
 	movs r0, #0x1c
@@ -15725,7 +15725,7 @@ sub_8016C6C: @ 0x08016C6C
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x5d
-	bl sub_80D3914
+	bl _call_via_r2
 	bl sub_80387EC
 	pop {r0}
 	bx r0
@@ -15741,7 +15741,7 @@ sub_8016C88: @ 0x08016C88
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x5d
-	bl sub_80D3914
+	bl _call_via_r2
 	bl sub_80387FC
 	adds r4, #0x9c
 	movs r0, #0x1b
@@ -15759,11 +15759,11 @@ sub_8016CAC: @ 0x08016CAC
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	adds r1, #0xa8
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r0}
 	bx r0
 
@@ -15776,11 +15776,11 @@ sub_8016CCC: @ 0x08016CCC
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	adds r1, #0xac
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r0}
 	bx r0
 
@@ -15794,26 +15794,26 @@ sub_8016CEC: @ 0x08016CEC
 	ldr r1, [r0]
 	ldr r2, [r1, #0x38]
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _08016D2C
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x28]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08016D2C
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x20]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _08016D2C:
 	pop {r4, r5}
 	pop {r0}
@@ -15833,7 +15833,7 @@ sub_8016D48: @ 0x08016D48
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, _08016D7C @ =0x0300040C
 	ldr r1, [r1]
 	movs r2, #0xdb
@@ -15894,7 +15894,7 @@ sub_8016DB0: @ 0x08016DB0
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r7, r0, #0
 	ldr r0, [r7, #0x14]
 	mov r8, r0
@@ -15964,7 +15964,7 @@ _08016E50:
 	ldr r2, [r1, #0x58]
 	adds r0, r7, #0
 	mov r1, sp
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r6, #0
 	adds r1, #0x9c
 	movs r0, #0x19
@@ -15986,10 +15986,10 @@ sub_8016E7C: @ 0x08016E7C
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	ldr r1, [r1, #0x6c]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -16004,10 +16004,10 @@ sub_8016E9C: @ 0x08016E9C
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	ldr r1, [r1, #0x70]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r4, #0x9c
 	movs r0, #0x19
 	str r0, [r4]
@@ -16033,7 +16033,7 @@ sub_8016EC4: @ 0x08016EC4
 	str r6, [sp]
 	str r5, [sp, #4]
 	ldr r4, [r4]
-	bl sub_80D391C
+	bl _call_via_r4
 	add sp, #8
 	pop {r4, r5, r6, r7}
 	pop {r0}
@@ -16050,7 +16050,7 @@ sub_8016EF0: @ 0x08016EF0
 	lsls r3, r3, #1
 	adds r2, r2, r3
 	ldr r2, [r2]
-	bl sub_80D3914
+	bl _call_via_r2
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -16066,12 +16066,12 @@ sub_8016F0C: @ 0x08016F0C
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	adds r1, #0x9c
 	ldr r2, [r1]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	pop {r4}
 	pop {r0}
 	bx r0
@@ -16087,11 +16087,11 @@ sub_8016F34: @ 0x08016F34
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #0x14]
 	ldr r2, [r1, #0x74]
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, #0x9c
 	movs r0, #0x19
 	str r0, [r4]
@@ -16111,21 +16111,21 @@ _08016F6A:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _08016F96
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x5c]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08016F96
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x7c]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _08016F96:
 	adds r5, #1
 	cmp r5, #0x45
@@ -16155,7 +16155,7 @@ sub_8016FA4: @ 0x08016FA4
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	ldr r1, [sp, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r7, r0, #0
 	cmp r7, #0
 	bne _08016FD4
@@ -16222,7 +16222,7 @@ _08016FD4:
 	ldr r0, [r7, #0x14]
 	ldr r1, [r0, #0x20]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	b _0801710E
 	.align 2, 0
 _08017058: .4byte 0x000003FF
@@ -16234,7 +16234,7 @@ _08017060:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	ldr r1, [sp, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r7, r0, #0
 	cmp r7, #0
 	beq _0801710E
@@ -16311,7 +16311,7 @@ _08017060:
 	ldr r0, [r7, #0x14]
 	ldr r1, [r0, #0x20]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _0801710E:
 	ldr r1, [sp, #0x10]
 	cmp r1, #0
@@ -17300,13 +17300,13 @@ _080178DE:
 	ldr r3, [r5, #0xc]
 	ldr r1, [sp, #0x28]
 	mov r2, sb
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x10]
 	ldrh r2, [r0]
 	ldr r0, [sp, #0x2c]
 	ldr r3, [r5, #0x10]
 	ldr r1, [sp, #0x28]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r4, #0
 	adds r0, #0x48
 	mov r1, sl
@@ -17321,7 +17321,7 @@ _080178DE:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08017962:
 	str r4, [r5]
 _08017964:
@@ -17352,7 +17352,7 @@ _08017988:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080179A0:
 	adds r0, r7, #0
 	add sp, #0x30
@@ -17482,7 +17482,7 @@ _08017AA2:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	b _08017AA2
 	.align 2, 0
 _08017ABC: .4byte 0x0000023B
@@ -17511,7 +17511,7 @@ _08017AE4:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08017AF8:
 	cmp r5, r4
 	bne _08017AE4
@@ -17540,7 +17540,7 @@ _08017B1A:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08017B2E:
 	cmp r5, r4
 	bne _08017B1A
@@ -17564,7 +17564,7 @@ _08017B46:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08017B5A:
 	cmp r5, r4
 	bne _08017B46
@@ -17578,7 +17578,7 @@ _08017B5E:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08017B74:
 	ldr r1, _08017BF0 @ =0x00001064
 	adds r0, r6, r1
@@ -17589,7 +17589,7 @@ _08017B74:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08017B8A:
 	ldr r1, _08017BF4 @ =0x0000105C
 	adds r0, r6, r1
@@ -17600,7 +17600,7 @@ _08017B8A:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08017BA0:
 	ldr r1, _08017BF8 @ =0x00001058
 	adds r0, r6, r1
@@ -17611,7 +17611,7 @@ _08017BA0:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08017BB6:
 	adds r0, r7, #0
 	movs r1, #2
@@ -17702,7 +17702,7 @@ _08017C60:
 	ldr r2, [r0, #0x3c]
 	mov r0, r8
 	movs r1, #0x4b
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [r4]
 	ldr r1, _08017D78 @ =0x00001BD8
 	adds r0, r0, r1
@@ -17724,7 +17724,7 @@ _08017C8E:
 	adds r0, r0, r1
 	ldr r1, [r0]
 	mov r0, r8
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -17780,7 +17780,7 @@ _08017CBE:
 	ldr r0, [r2]
 	ldr r1, [r0, #0x64]
 	mov r0, r8
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r5, _08017D94 @ =0x0000102C
 	add r5, r8
 	adds r6, r0, #0
@@ -17796,7 +17796,7 @@ _08017CBE:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08017D36:
 	str r4, [r5]
 	movs r4, #0
@@ -17823,7 +17823,7 @@ _08017D36:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08017D70:
 	str r4, [r5]
 	b _08017DBE
@@ -17855,14 +17855,14 @@ _08017DA0:
 	ldr r3, [r0]
 	mov r0, r8
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 _08017DBE:
 	mov r2, r8
 	ldr r0, [r2]
 	ldr r2, [r0, #0x40]
 	mov r0, r8
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r6, r0, #0
 	mov r3, r8
 	ldr r0, [r3, #4]
@@ -17870,7 +17870,7 @@ _08017DBE:
 	adds r1, #0x90
 	ldr r1, [r1]
 	ldr r1, [r1, #0xc]
-	bl sub_80D3910
+	bl _call_via_r1
 	mov r1, r8
 	ldr r0, [r1, #4]
 	ldr r0, [r0, #4]
@@ -17910,7 +17910,7 @@ _08017E20:
 	adds r0, #0x98
 	ldr r1, [r0]
 	adds r0, r6, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08017E34
@@ -18064,7 +18064,7 @@ _08017F2E:
 	adds r0, r6, #0
 	movs r1, #0
 	movs r2, #0xa
-	bl sub_80D3918
+	bl _call_via_r3
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08017FFE
@@ -18080,7 +18080,7 @@ _08017F2E:
 	ldr r3, [r2]
 	mov r0, r8
 	movs r2, #2
-	bl sub_80D3918
+	bl _call_via_r3
 	b _08017FFE
 	.align 2, 0
 _08017F80: .4byte 0xFFFFF81F
@@ -18116,7 +18116,7 @@ _08017FB8:
 	adds r0, r6, #0
 	movs r1, #0
 	movs r2, #3
-	bl sub_80D3918
+	bl _call_via_r3
 	b _08017FFE
 _08017FD0:
 	cmp r5, #2
@@ -18128,7 +18128,7 @@ _08017FD0:
 	adds r0, r6, #0
 	movs r1, #0
 	movs r2, #4
-	bl sub_80D3918
+	bl _call_via_r3
 	b _08017FFE
 _08017FE8:
 	cmp r5, #4
@@ -18140,7 +18140,7 @@ _08017FE8:
 	adds r0, r6, #0
 	movs r1, #0
 	movs r2, #5
-	bl sub_80D3918
+	bl _call_via_r3
 _08017FFE:
 	movs r2, #1
 	str r2, [sp, #0x34]
@@ -18167,7 +18167,7 @@ _0801801E:
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x28]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08018044
@@ -18175,7 +18175,7 @@ _0801801E:
 	ldr r2, [r0, #0x2c]
 	adds r0, r4, #0
 	mov r1, sb
-	bl sub_80D3914
+	bl _call_via_r2
 	b _0801805E
 _08018044:
 	mov r1, sl
@@ -18190,7 +18190,7 @@ _08018052:
 	ldr r2, [r0, #0x18]
 	adds r0, r6, #0
 	mov r1, sb
-	bl sub_80D3914
+	bl _call_via_r2
 _0801805E:
 	adds r5, #4
 	cmp r5, r7
@@ -18438,7 +18438,7 @@ _0801820C:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08018238:
 	str r5, [r4]
 _0801823A:
@@ -18585,7 +18585,7 @@ _08018346:
 	ldr r2, [r6, #4]
 	ldr r3, [r6, #0xc]
 	ldr r4, [r4, #0x10]
-	bl sub_80D391C
+	bl _call_via_r4
 	movs r4, #0xce
 	lsls r4, r4, #1
 	add r4, sb
@@ -18692,13 +18692,13 @@ _0801841C:
 	bne _0801841C
 	ldr r1, [r4, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r4, r0, #0
 	mov r1, sb
 	ldr r0, [r1]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r5, _0801851C @ =0x00000C28
 	add r5, sp
 	ldr r2, _080184E8 @ =0x00000C6C
@@ -18726,7 +18726,7 @@ _0801841C:
 	ldr r2, [r0, #0x1c]
 	adds r0, r1, #0
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 _0801847A:
 	ldr r0, _080184F4 @ =0x0000107C
 	add r0, sb
@@ -18845,7 +18845,7 @@ _08018578:
 	ldr r0, [r6]
 	ldr r1, [r0, #0x14]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	subs r0, #0xa
 	cmp r0, #0x1d
 	bls _0801858C
@@ -18898,7 +18898,7 @@ _08018618:
 	ldr r0, [r1]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r4, #0x30
 	subs r0, r4, r0
 	mov r8, r0
@@ -18906,7 +18906,7 @@ _08018618:
 	ldr r0, [r2]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	subs r7, r4, r0
 	movs r3, #0xcb
 	lsls r3, r3, #4
@@ -18924,7 +18924,7 @@ _08018618:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r6, r4, #0
 	movs r0, #0xcb
 	lsls r0, r0, #4
@@ -18953,7 +18953,7 @@ _0801867C:
 	adds r2, r7, #0
 	movs r3, #0xff
 	ldr r4, _080186AC @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _080186B2
 	.align 2, 0
 _080186A0: .4byte 0x0000105C
@@ -18997,7 +18997,7 @@ _080186E2:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x68
 _080186F6:
 	subs r1, r1, r0
@@ -19006,7 +19006,7 @@ _080186F6:
 	ldr r0, [r5]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x30
 	subs r7, r1, r0
 	adds r5, r4, #0
@@ -19026,7 +19026,7 @@ _080186F6:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r6, r4, #0
 	movs r0, #0xcb
 	lsls r0, r0, #4
@@ -19052,7 +19052,7 @@ _08018754:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x18
 	b _080186F6
 	.align 2, 0
@@ -19065,7 +19065,7 @@ _08018770:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x38
 	b _080186F6
 	.align 2, 0
@@ -19078,7 +19078,7 @@ _0801878C:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x68
 	subs r1, r1, r0
 	mov r8, r1
@@ -19086,7 +19086,7 @@ _0801878C:
 	ldr r0, [r5]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x30
 	subs r7, r1, r0
 	adds r5, r4, #0
@@ -19106,7 +19106,7 @@ _0801878C:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r6, r4, #0
 	movs r0, #0xcb
 	lsls r0, r0, #4
@@ -19134,7 +19134,7 @@ _0801878C:
 	adds r2, r7, #0
 	movs r3, #0xff
 	ldr r4, _08018824 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _0801882A
 	.align 2, 0
 _08018818: .4byte 0x0000105C
@@ -19223,7 +19223,7 @@ _080188B4:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x58
 	subs r1, r1, r0
 	mov r8, r1
@@ -19231,7 +19231,7 @@ _080188B4:
 	ldr r0, [r5]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x10
 	subs r7, r1, r0
 	adds r5, r4, #0
@@ -19251,7 +19251,7 @@ _080188B4:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r6, r4, #0
 	movs r0, #0xcb
 	lsls r0, r0, #4
@@ -19279,7 +19279,7 @@ _080188B4:
 	adds r2, r7, #0
 	movs r3, #0xaa
 	ldr r4, _0801894C @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _08018952
 	.align 2, 0
 _08018940: .4byte 0x00001064
@@ -19357,7 +19357,7 @@ _080189C4:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r5, #0xcd
 	lsls r5, r5, #4
 	add r5, sp
@@ -19368,7 +19368,7 @@ _080189C4:
 	ldr r0, [r6]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0xf0
 	lsls r1, r1, #1
 	subs r7, r1, r0
@@ -19389,7 +19389,7 @@ _080189C4:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r6, r4, #0
 	movs r1, #0xcb
 	lsls r1, r1, #4
@@ -19417,7 +19417,7 @@ _080189C4:
 	adds r2, r7, #0
 	movs r3, #0x55
 	ldr r4, _08018A70 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _08018A76
 	.align 2, 0
 _08018A5C: .4byte 0x00000C78
@@ -19502,7 +19502,7 @@ _08018AFC:
 	ldr r0, [r1]
 	ldr r1, [r0, #0x14]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	cmp r0, #2
 	bne _08018B0E
 	b _08018C8E
@@ -19530,7 +19530,7 @@ _08018B32:
 	ldr r0, [r2]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x8b
 	lsls r1, r1, #2
 	subs r1, r1, r0
@@ -19539,7 +19539,7 @@ _08018B32:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x86
 	subs r7, r1, r0
 	adds r5, r4, #0
@@ -19559,7 +19559,7 @@ _08018B32:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r6, r4, #0
 	movs r0, #0xcb
 	lsls r0, r0, #4
@@ -19588,7 +19588,7 @@ _08018B98:
 	adds r2, r7, #0
 	movs r3, #0x55
 	ldr r4, _08018BC4 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _08018BCA
 	.align 2, 0
 _08018BBC: .4byte 0x00000C38
@@ -19629,7 +19629,7 @@ _08018BFA:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x9b
 	lsls r1, r1, #2
 	subs r1, r1, r0
@@ -19638,7 +19638,7 @@ _08018BFA:
 	ldr r0, [r5]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x76
 _08018C1E:
 	subs r7, r1, r0
@@ -19659,7 +19659,7 @@ _08018C1E:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r6, r4, #0
 	movs r0, #0xcb
 	lsls r0, r0, #4
@@ -19682,7 +19682,7 @@ _08018C68:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0xb0
 	lsls r1, r1, #1
 	subs r1, r1, r0
@@ -19691,7 +19691,7 @@ _08018C68:
 	ldr r0, [r5]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x23
 	b _08018C1E
 _08018C8E:
@@ -19700,7 +19700,7 @@ _08018C8E:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x88
 	subs r1, r1, r0
 	mov r8, r1
@@ -19708,7 +19708,7 @@ _08018C8E:
 	ldr r0, [r5]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x23
 	subs r7, r1, r0
 	adds r5, r4, #0
@@ -19728,7 +19728,7 @@ _08018C8E:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r6, r4, #0
 	movs r0, #0xcb
 	lsls r0, r0, #4
@@ -19756,7 +19756,7 @@ _08018C8E:
 	adds r2, r7, #0
 	movs r3, #0x55
 	ldr r4, _08018D1C @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _08018D22
 	.align 2, 0
 _08018D14: .4byte 0x00000C38
@@ -19817,7 +19817,7 @@ _08018D76:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r1, _08018E08 @ =0x00000235
 	subs r1, r1, r0
 	mov r8, r1
@@ -19825,7 +19825,7 @@ _08018D76:
 	ldr r0, [r5]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x13
 	subs r7, r1, r0
 	adds r5, r4, #0
@@ -19845,7 +19845,7 @@ _08018D76:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r6, r4, #0
 	movs r0, #0xcb
 	lsls r0, r0, #4
@@ -19873,7 +19873,7 @@ _08018D76:
 	adds r2, r7, #0
 	movs r3, #0x55
 	ldr r4, _08018E14 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _08018E1A
 	.align 2, 0
 _08018E04: .4byte 0x00001078
@@ -19967,7 +19967,7 @@ _08018EA4:
 	ldr r0, [r4]
 	ldr r1, [r0, #0x14]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	cmp r0, #0x1d
 	beq _08018ED4
 	cmp r0, #0x27
@@ -19985,7 +19985,7 @@ _08018ED4:
 	ldr r0, [r1]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, _08018F70 @ =0x080F06FD
 	lsls r5, r5, #1
 	adds r1, r5, r4
@@ -19997,7 +19997,7 @@ _08018ED4:
 	ldr r0, [r2]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r4, #1
 	adds r5, r5, r4
 	ldrb r1, [r5]
@@ -20019,7 +20019,7 @@ _08018ED4:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r5, r4, #0
 	movs r0, #0xcb
 	lsls r0, r0, #4
@@ -20047,7 +20047,7 @@ _08018ED4:
 	adds r2, r7, #0
 	movs r3, #0xaa
 	ldr r4, _08018F7C @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _08018F82
 	.align 2, 0
 _08018F6C: .4byte 0x00001058
@@ -20105,7 +20105,7 @@ _08018FCA:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, _0801905C @ =0x080F06FD
 	ldrb r1, [r4]
 	lsls r1, r1, #3
@@ -20115,7 +20115,7 @@ _08018FCA:
 	ldr r0, [r6]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	ldrb r1, [r4, #1]
 	lsls r1, r1, #3
 	subs r7, r1, r0
@@ -20135,7 +20135,7 @@ _08018FCA:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r6, r4, #0
 	movs r1, #0xcb
 	lsls r1, r1, #4
@@ -20163,7 +20163,7 @@ _08018FCA:
 	adds r2, r7, #0
 	movs r3, #0xaa
 	ldr r4, _08019068 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _0801906E
 	.align 2, 0
 _08019058: .4byte 0x00001058
@@ -20229,7 +20229,7 @@ _080190CE:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x14]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	cmp r0, #0x1d
 	beq _080190E0
 	b _08019232
@@ -20257,14 +20257,14 @@ _08019108:
 	ldr r0, [r6]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0xa0
 	subs r1, r1, r0
 	mov r8, r1
 	ldr r0, [r6]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x30
 	subs r7, r1, r0
 	adds r5, r4, #0
@@ -20291,7 +20291,7 @@ _0801914C:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x8c
 	lsls r1, r1, #1
 	subs r1, r1, r0
@@ -20300,7 +20300,7 @@ _0801914C:
 	ldr r0, [r5]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x30
 	subs r7, r1, r0
 	adds r5, r4, #0
@@ -20322,7 +20322,7 @@ _0801918C:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0xac
 	lsls r1, r1, #1
 	subs r1, r1, r0
@@ -20331,7 +20331,7 @@ _0801918C:
 	ldr r0, [r5]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x30
 	subs r7, r1, r0
 	adds r5, r4, #0
@@ -20369,7 +20369,7 @@ _080191DA:
 	adds r2, r7, #0
 	movs r3, #0xaa
 	ldr r4, _08019200 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _08019206
 	.align 2, 0
 _080191FC: .4byte 0x01FFFFFF
@@ -20427,7 +20427,7 @@ _08019242:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801926E:
 	movs r0, #0
 	str r0, [r5]
@@ -20498,7 +20498,7 @@ _080192D4:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080192F2:
 	str r4, [r5]
 _080192F4:
@@ -20506,13 +20506,13 @@ _080192F4:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r4, r0, #0
 	mov r5, sb
 	ldr r0, [r5]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r2, r0, #0
 	ldr r1, _080193BC @ =0x0000102C
 	add r1, sb
@@ -20567,7 +20567,7 @@ _0801933E:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r7, r4, #0
 	movs r1, #0xcb
 	lsls r1, r1, #4
@@ -20598,7 +20598,7 @@ _0801933E:
 	mov r2, sl
 	movs r3, #0xaa
 	ldr r4, _080193C8 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _080193CE
 	.align 2, 0
 _080193BC: .4byte 0x0000102C
@@ -20681,7 +20681,7 @@ _08019430:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r6, r4, #0
 	movs r0, #0xcb
 	lsls r0, r0, #4
@@ -20708,7 +20708,7 @@ _08019430:
 	mov r2, r8
 	movs r3, #0xaa
 	ldr r4, _080194A0 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _080194A6
 	.align 2, 0
 _0801949C: .4byte 0x00000C38
@@ -20795,7 +20795,7 @@ _0801952A:
 	ldr r0, [r2]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	subs r4, r4, r0
 	ldr r3, _080195DC @ =0x00000C88
 	add r3, sp
@@ -20804,7 +20804,7 @@ _0801952A:
 	ldr r0, [r4]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	subs r0, r5, r0
 	mov sl, r0
 	movs r0, #0x80
@@ -20829,7 +20829,7 @@ _0801952A:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r5, r4, #0
 	movs r0, #0xcb
 	lsls r0, r0, #4
@@ -20859,7 +20859,7 @@ _0801952A:
 	mov r2, sl
 	movs r3, #0xaa
 	ldr r4, _080195E8 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _080195EE
 	.align 2, 0
 _080195CC: .4byte 0x00000C84
@@ -20959,7 +20959,7 @@ _08019686:
 	ldr r0, [r5]
 	ldr r1, [r0, #0x14]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	cmp r4, r0
 	beq _0801969E
 	b _080197AA
@@ -20993,7 +20993,7 @@ _0801969E:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	subs r4, r4, r0
 	ldr r1, _08019770 @ =0x00000C94
 	add r1, sp
@@ -21002,7 +21002,7 @@ _0801969E:
 	ldr r0, [r2]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	subs r0, r6, r0
 	mov ip, r0
 	movs r0, #0x80
@@ -21052,7 +21052,7 @@ _0801969E:
 	ldr r1, [r2]
 	mov r2, ip
 	ldr r4, _08019778 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _0801977E
 	.align 2, 0
 _08019758: .4byte 0x00000CCC
@@ -21143,7 +21143,7 @@ _080197FC:
 	add r1, sp
 	ldr r2, [r0, #0x1c]
 	adds r0, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 _0801981A:
 	adds r4, #4
 	cmp r4, r7
@@ -21600,7 +21600,7 @@ sub_8019B90: @ 0x08019B90
 	movs r3, #0x1e
 	subs r3, r3, r2
 	ldr r4, [r4, #0x14]
-	bl sub_80D391C
+	bl _call_via_r4
 	ldr r0, [r5, #4]
 	ldr r0, [r0, #4]
 	bl sub_80A4698
@@ -21655,7 +21655,7 @@ _08019C10:
 	ldr r0, [r2, #0x14]
 	ldr r1, [r0, #0x14]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _08019C20:
 	adds r4, #4
 	cmp r4, r5
@@ -21690,7 +21690,7 @@ _08019C4C:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08019C62:
 	stm r4!, {r6}
 	adds r5, #1
@@ -21781,7 +21781,7 @@ _08019CFA:
 	ldr r0, [r7]
 	ldr r1, [r0, #0x14]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	cmp r4, r0
 	bne _08019D98
 	ldr r2, _08019E04 @ =0x000010B0
@@ -21796,7 +21796,7 @@ _08019CFA:
 	ldr r0, [r7]
 	ldr r1, [r0, #0x64]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r5, r0, #0
 	ldr r0, [sp, #0x20]
 	ldrh r0, [r0, #8]
@@ -21816,13 +21816,13 @@ _08019CFA:
 	ldr r3, [r4, #0xc]
 	adds r1, r5, #0
 	mov r2, sl
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #4]
 	ldrh r2, [r0]
 	mov r0, r8
 	ldr r3, [r4, #0x10]
 	adds r1, r5, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r6, #0
 	adds r0, #0x48
 	mov r2, sp
@@ -21838,7 +21838,7 @@ _08019CFA:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08019D96:
 	str r6, [r4]
 _08019D98:
@@ -21968,7 +21968,7 @@ _08019EA6:
 	ldr r0, [r2, #0x14]
 	ldr r1, [r0, #0x10]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _08019EB6:
 	adds r4, #4
 	cmp r4, r5
@@ -22504,7 +22504,7 @@ _0801A2D2:
 	mov r1, sp
 	adds r2, r5, #0
 	ldr r4, _0801A328 @ =0x03000C2C
-	bl sub_80D391C
+	bl _call_via_r4
 	movs r3, #9
 	add r2, sp, #0x28
 	ldrb r1, [r2]
@@ -22587,7 +22587,7 @@ _0801A378:
 	adds r0, r6, #0
 	mov r1, sp
 	adds r2, r5, #0
-	bl sub_80D393C
+	bl _call_via_ip
 	adds r0, r7, #0
 	adds r0, #0x20
 	adds r1, r5, #0
@@ -22702,7 +22702,7 @@ _0801A460:
 	mov r1, sp
 	adds r2, r5, #0
 	ldr r4, _0801A4B4 @ =0x03000C2C
-	bl sub_80D391C
+	bl _call_via_r4
 	movs r3, #0xa
 	add r2, sp, #0x48
 	ldrb r1, [r2]
@@ -22812,7 +22812,7 @@ _0801A532:
 	mov r1, sp
 	adds r2, r5, #0
 	ldr r4, _0801A588 @ =0x03000C2C
-	bl sub_80D391C
+	bl _call_via_r4
 	movs r3, #0xa
 	add r2, sp, #0x58
 	ldrb r1, [r2]
@@ -22901,7 +22901,7 @@ _0801A5E2:
 	mov r1, sp
 	adds r2, r5, #0
 	ldr r4, _0801A638 @ =0x03000C2C
-	bl sub_80D391C
+	bl _call_via_r4
 	movs r3, #0xa
 	add r2, sp, #0x68
 	ldrb r1, [r2]
@@ -22987,7 +22987,7 @@ _0801A68E:
 	mov r1, sp
 	adds r2, r5, #0
 	ldr r4, _0801A6F0 @ =0x03000C2C
-	bl sub_80D391C
+	bl _call_via_r4
 	movs r3, #0xa
 	add r2, sp, #0x78
 	ldrb r1, [r2]
@@ -23025,7 +23025,7 @@ _0801A6D8:
 	mov r1, sp
 	adds r2, r5, #0
 	ldr r4, _0801A6F0 @ =0x03000C2C
-	bl sub_80D391C
+	bl _call_via_r4
 	b _0801A79E
 	.align 2, 0
 _0801A6E8: .4byte 0xFFFFFC1F
@@ -23079,7 +23079,7 @@ _0801A744:
 	mov r1, sp
 	adds r2, r5, #0
 	ldr r4, _0801A8A0 @ =0x03000C2C
-	bl sub_80D391C
+	bl _call_via_r4
 	movs r3, #0xa
 	add r2, sp, #0x88
 	ldrb r1, [r2]
@@ -23118,7 +23118,7 @@ _0801A790:
 	mov r1, sp
 	adds r2, r5, #0
 	ldr r4, _0801A8A0 @ =0x03000C2C
-	bl sub_80D391C
+	bl _call_via_r4
 _0801A79E:
 	movs r0, #1
 	ldr r1, [sp, #0xc0]
@@ -23224,7 +23224,7 @@ _0801A82C:
 	adds r2, r7, #0
 	adds r3, r4, #0
 	ldr r4, _0801A8A0 @ =0x03000C2C
-	bl sub_80D391C
+	bl _call_via_r4
 	movs r0, #1
 	mov r2, r8
 	strb r0, [r2]
@@ -23301,7 +23301,7 @@ sub_801A8E0: @ 0x0801A8E0
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r0, #0
 	str r0, [r4]
 _0801A90C:
@@ -23513,7 +23513,7 @@ sub_0801B464: @ 0x0801B464
 	ldr r0, [r5, #0x14]
 	ldr r1, [r0, #0x10]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _0801B47E:
 	add sp, #8
 	pop {r3, r4, r5}
@@ -23975,7 +23975,7 @@ _0801C2D8:
 	ldr r0, [r5]
 	ldr r1, [r0, #0x14]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	ldrh r1, [r7]
 	lsls r1, r1, #0x16
 	lsrs r1, r1, #0x16
@@ -24170,7 +24170,7 @@ sub_801C6EC: @ 0x0801C6EC
 	ldr r0, [r7]
 	ldr r1, [r0, #0x14]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	cmp r0, #2
 	beq _0801C714
 	b _0801C862
@@ -24439,7 +24439,7 @@ _0801C924:
 	ldr r0, [r7]
 	ldr r1, [r0, #0x14]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	cmp r0, #2
 	bne _0801CA06
 	mov r3, sb
@@ -24629,7 +24629,7 @@ sub_801CCE4: @ 0x0801CCE4
 	ldr r0, [r4]
 	ldr r1, [r0, #0x14]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	cmp r0, #2
 	bne _0801CDAA
 	ldr r4, [r4, #4]
@@ -24801,7 +24801,7 @@ _0801CE6C:
 	ldr r0, [r6]
 	ldr r1, [r0, #0x14]
 	adds r0, r6, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	cmp r0, #2
 	bne _0801CEE4
 	mov r3, sb
@@ -25314,7 +25314,7 @@ _0801D8F6:
 	ldr r0, [r2, #0x14]
 	ldr r1, [r0, #0x20]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _0801D906:
 	adds r4, #4
 	cmp r4, r5
@@ -25339,7 +25339,7 @@ _0801D92A:
 	ldr r0, [r2, #0x14]
 	ldr r1, [r0, #0x20]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _0801D93A:
 	adds r4, #4
 	cmp r4, r5
@@ -25369,7 +25369,7 @@ sub_801D948: @ 0x0801D948
 	ldr r0, [r2, #8]
 	ldr r1, [r0, #0x14]
 	ldr r1, [r1, #0x24]
-	bl sub_80D3910
+	bl _call_via_r1
 	b _0801D9A0
 	.align 2, 0
 _0801D970: .4byte 0x0000103C
@@ -25390,7 +25390,7 @@ _0801D98A:
 	ldr r0, [r2, #0x14]
 	ldr r1, [r0, #0x24]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _0801D99A:
 	adds r4, #4
 	cmp r4, r5
@@ -25471,7 +25471,7 @@ sub_801DB58: @ 0x0801DB58
 	ldr r0, [r5]
 	ldr r1, [r0, #0x14]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r2, r1, #0
 	subs r2, #0x34
@@ -25538,7 +25538,7 @@ _0801DBEA:
 	adds r0, r0, r3
 	ldr r1, [r0]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r2, r0, #0
 	adds r0, r4, #0
 	movs r1, #1
@@ -25587,7 +25587,7 @@ _0801DC58:
 	ldr r0, [r5]
 	ldr r1, [r0, #0x5c]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	movs r0, #3
 	str r0, [sp]
@@ -25611,7 +25611,7 @@ _0801DC58:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801DC9E:
 	str r4, [r5]
 _0801DCA0:
@@ -25635,7 +25635,7 @@ sub_801DCA8: @ 0x0801DCA8
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801DCC6:
 	str r5, [r4]
 	pop {r4, r5}
@@ -25668,7 +25668,7 @@ sub_801DCD4: @ 0x0801DCD4
 	adds r0, r4, #0
 	mov r1, sp
 	movs r2, #1
-	bl sub_80D3918
+	bl _call_via_r3
 	add sp, #8
 	pop {r4, r5, r6}
 	pop {r0}
@@ -25903,7 +25903,7 @@ _0801DF56:
 	ldr r0, [r1]
 	ldr r1, [r0, #0x14]
 	mov r0, sl
-	bl sub_80D3910
+	bl _call_via_r1
 	cmp r0, #2
 	bne _0801E06E
 	lsls r0, r7, #1
@@ -26204,7 +26204,7 @@ _0801E6E0:
 	ldr r2, [r0, #0x40]
 	adds r0, r7, #0
 	mov r1, r8
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r5, r0, #0
 	cmp r5, #0
 	bne _0801E6F6
@@ -26275,7 +26275,7 @@ _0801E7B8:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	mov r0, sp
 	adds r1, r4, #0
 	bl sub_80AC070
@@ -26367,7 +26367,7 @@ _0801E8C6:
 	ldr r2, [r0, #0x3c]
 	adds r0, r7, #0
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, _0801E908 @ =0x00001038
 	adds r0, r7, r1
 	ldr r0, [r0]
@@ -26414,7 +26414,7 @@ _0801E920:
 	ldr r2, [r0, #0x40]
 	mov r0, r8
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r3, r0, #0
 	adds r4, #1
 	mov sl, r4
@@ -26427,7 +26427,7 @@ _0801E920:
 	add r0, sp, #4
 	ldr r2, [r1, #0xc]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [sp, #4]
 	ldr r1, [sp, #8]
 	str r0, [sp, #0xc]
@@ -26565,7 +26565,7 @@ _0801EA20:
 	subs r3, r3, r2
 	ldr r4, [r4, #0x14]
 	adds r0, r5, #0
-	bl sub_80D391C
+	bl _call_via_r4
 	b _0801EA86
 	.align 2, 0
 _0801EA50: .4byte 0x00001038
@@ -26632,7 +26632,7 @@ sub_801EAA0: @ 0x0801EAA0
 	adds r0, r0, r4
 	ldr r1, [r0]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _0801EAD8:
 	adds r5, r7, #0
 	adds r5, #8
@@ -26656,7 +26656,7 @@ _0801EAF6:
 	ldr r0, [r2, #0x14]
 	ldr r1, [r0, #0x14]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _0801EB06:
 	adds r4, #4
 	ldr r0, [sp, #0x340]
@@ -26770,7 +26770,7 @@ _0801EBD2:
 	ldr r1, [r0, #0x14]
 	ldr r2, [r1, #0x18]
 	mov r1, r8
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r4, sb
 	bne _0801EBD2
 _0801EBE2:
@@ -26942,7 +26942,7 @@ _0801ED1A:
 	ldr r1, [r0, #0x14]
 	ldr r2, [r1, #0x18]
 	mov r1, r8
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [sp, #0x344]
 	cmp r4, r0
 	bne _0801ED1A
@@ -26970,7 +26970,7 @@ _0801ED4A:
 	ldr r0, [r2, #0x14]
 	ldr r1, [r0, #0x10]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _0801ED5A:
 	adds r4, #4
 	ldr r0, [sp, #0x340]
@@ -26986,7 +26986,7 @@ _0801ED62:
 	adds r0, r0, r3
 	ldr r1, [r0]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _0801ED78:
 	ldr r0, [r7, #4]
 	ldr r0, [r0, #4]
@@ -27012,7 +27012,7 @@ _0801EDA2:
 	ldr r1, [r0, #0x14]
 	adds r1, #0xa4
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r5, _0801EDF4 @ =0x00001054
 	adds r0, r7, r5
 	ldr r0, [r0]
@@ -27068,7 +27068,7 @@ sub_801EE00: @ 0x0801EE00
 	add r0, sp, #0xc
 	ldr r3, [r1, #0x34]
 	mov r1, sl
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r1, sb
 	ldrb r0, [r1, #1]
 	lsrs r0, r0, #2
@@ -27116,7 +27116,7 @@ _0801EE76:
 	adds r0, r0, r3
 	ldr r1, [r0]
 	mov r0, sl
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -27227,7 +27227,7 @@ _0801EF34:
 	adds r0, r6, #0
 	adds r1, r5, #0
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	b _0801EFA6
 _0801EF78:
 	ldr r2, _0801EF80 @ =0x0000023B
@@ -27267,7 +27267,7 @@ _0801EFA8:
 	str r2, [r1, #4]
 	ldr r3, [r0]
 	mov r0, sl
-	bl sub_80D3918
+	bl _call_via_r3
 _0801EFC8:
 	cmp r6, #0
 	beq _0801EFE0
@@ -27357,7 +27357,7 @@ _0801F04E:
 	ldr r0, [r2]
 	ldr r1, [r0, #0x64]
 	mov r0, sl
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, _0801F0FC @ =0x0000102C
 	add r4, sl
 	adds r6, r0, #0
@@ -27374,7 +27374,7 @@ _0801F04E:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801F0A8:
 	str r5, [r4]
 	add r3, sp, #0x2c
@@ -27406,7 +27406,7 @@ _0801F0A8:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801F0EC:
 	str r5, [r4]
 	movs r1, #0
@@ -27440,7 +27440,7 @@ _0801F100:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801F134:
 	str r5, [r4]
 	movs r0, #0
@@ -27478,13 +27478,13 @@ sub_801F14C: @ 0x0801F14C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801F178:
 	str r5, [r4]
 	ldr r0, [r6]
 	ldr r1, [r0, #0x14]
 	adds r0, r6, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	subs r0, #0xa
 	cmp r0, #0x1d
 	bls _0801F18C
@@ -27588,7 +27588,7 @@ _0801F280:
 	ldr r0, [r6]
 	ldr r1, [r0, #0x60]
 	adds r0, r6, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	movs r0, #2
 	str r0, [sp]
@@ -27613,7 +27613,7 @@ _0801F280:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801F2C8:
 	str r4, [r5]
 _0801F2CA:
@@ -27633,7 +27633,7 @@ sub_801F2DC: @ 0x0801F2DC
 	ldr r0, [r4]
 	ldr r1, [r0, #0x14]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	cmp r0, #0x23
 	bne _0801F3B8
 	ldr r1, _0801F320 @ =0x00001038
@@ -27726,7 +27726,7 @@ _0801F38A:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801F3AC:
 	str r4, [r5]
 	b _0801F3D6
@@ -27746,7 +27746,7 @@ _0801F3B8:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801F3D4:
 	str r5, [r4]
 _0801F3D6:
@@ -27768,7 +27768,7 @@ sub_801F3E4: @ 0x0801F3E4
 	ldr r0, [r6]
 	ldr r1, [r0, #0x14]
 	adds r0, r6, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	cmp r0, #0x1d
 	bne _0801F4E8
 	ldr r1, _0801F488 @ =0x00001038
@@ -27797,7 +27797,7 @@ sub_801F3E4: @ 0x0801F3E4
 	ldr r0, [r6]
 	ldr r1, [r0, #0x64]
 	adds r0, r6, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	add r0, sp, #0x20
 	adds r2, r7, #0
@@ -27814,7 +27814,7 @@ sub_801F3E4: @ 0x0801F3E4
 	ldrh r2, [r0]
 	mov r0, sp
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sp
 	mov r1, sp
 	movs r2, #0x20
@@ -27843,7 +27843,7 @@ _0801F490:
 	ldr r0, [r6]
 	ldr r1, [r0, #0x64]
 	adds r0, r6, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r4, r0, #0
 	adds r0, r5, #0
 	adds r1, r6, #0
@@ -27860,13 +27860,13 @@ _0801F490:
 	ldr r3, [r6, #0xc]
 	adds r1, r4, #0
 	adds r2, r7, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x38]
 	ldrh r2, [r0]
 	mov r0, r8
 	ldr r3, [r6, #0x10]
 	adds r1, r4, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r1, r5, #0
 	adds r1, #0x48
 	movs r0, #1
@@ -27889,7 +27889,7 @@ _0801F4EE:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801F504:
 	str r5, [r4]
 _0801F506:
@@ -27956,7 +27956,7 @@ sub_801F614: @ 0x0801F614
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801F63A:
 	str r5, [r4]
 	ldr r1, _0801F6DC @ =0x00001070
@@ -27971,13 +27971,13 @@ _0801F63A:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801F658:
 	str r5, [r4]
 	ldr r0, [r6]
 	ldr r1, [r0, #0x14]
 	adds r0, r6, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r7, r0, #0
 	cmp r7, #0
 	bne _0801F762
@@ -28016,7 +28016,7 @@ _0801F658:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801F6BA:
 	mov r0, r8
 	str r7, [r0]
@@ -28063,7 +28063,7 @@ _0801F6E8:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801F724:
 	mov r0, r8
 	str r7, [r0]
@@ -28092,7 +28092,7 @@ _0801F73E:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801F760:
 	str r4, [r5]
 _0801F762:
@@ -28124,7 +28124,7 @@ sub_801F77C: @ 0x0801F77C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801F79E:
 	str r6, [r4]
 	ldr r1, _0801F7DC @ =0x00001078
@@ -28139,13 +28139,13 @@ _0801F79E:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801F7BC:
 	str r6, [r4]
 	ldr r0, [r5]
 	ldr r1, [r0, #0x14]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r4, r0, #0
 	cmp r4, #2
 	beq _0801F8BC
@@ -28197,7 +28197,7 @@ _0801F7EA:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801F834:
 	str r4, [r6]
 _0801F836:
@@ -28297,7 +28297,7 @@ _0801F8E8:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801F90C:
 	str r4, [r5]
 _0801F90E:
@@ -28448,7 +28448,7 @@ _0801FA28:
 	adds r0, r4, #0
 _0801FA2E:
 	movs r2, #1
-	bl sub_80D3918
+	bl _call_via_r3
 	b _0801FA50
 _0801FA36:
 	ldr r2, [r4]
@@ -28462,7 +28462,7 @@ _0801FA36:
 	ldr r3, [r2]
 	adds r0, r4, #0
 	movs r2, #1
-	bl sub_80D3918
+	bl _call_via_r3
 _0801FA50:
 	ldr r1, _0801FA9C @ =0x00001038
 	adds r0, r4, r1
@@ -28490,7 +28490,7 @@ _0801FA50:
 	ldr r3, [r2]
 	adds r0, r4, #0
 	movs r2, #1
-	bl sub_80D3918
+	bl _call_via_r3
 _0801FA8A:
 	add sp, #0x38
 	pop {r3}
@@ -28509,7 +28509,7 @@ sub_801FAA8: @ 0x0801FAA8
 	push {lr}
 	ldr r2, [r0]
 	ldr r2, [r2, #0x40]
-	bl sub_80D3914
+	bl _call_via_r2
 	pop {r1}
 	bx r1
 	.align 2, 0
@@ -28519,7 +28519,7 @@ sub_801FAB8: @ 0x0801FAB8
 	push {lr}
 	ldr r2, [r0]
 	ldr r2, [r2, #0x44]
-	bl sub_80D3914
+	bl _call_via_r2
 	pop {r1}
 	bx r1
 	.align 2, 0
@@ -28659,7 +28659,7 @@ sub_801FB7C: @ 0x0801FB7C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801FBCE:
 	adds r0, r7, #0
 	add sp, #0x14
@@ -28703,7 +28703,7 @@ sub_801FD0C: @ 0x0801FD0C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r0, #0
 	str r0, [r4]
 _0801FD2A:
@@ -28794,20 +28794,20 @@ sub_801FDC0: @ 0x0801FDC0
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801FDE0:
 	str r6, [r5]
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x14]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldrh r1, [r4, #4]
 	cmp r0, r1
 	bne _0801FE1A
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x30]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r6, r4, #0
 	adds r6, #0x10
 	adds r5, r0, #0
@@ -28820,7 +28820,7 @@ _0801FDE0:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801FE18:
 	str r5, [r6]
 _0801FE1A:
@@ -28843,7 +28843,7 @@ sub_801FE20: @ 0x0801FE20
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0801FE3E:
 	str r5, [r4]
 	pop {r4, r5}
@@ -28860,7 +28860,7 @@ sub_801FE48: @ 0x0801FE48
 	ldr r0, [r3, #4]
 	ldr r2, [r0, #0x10]
 	adds r0, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 _0801FE5A:
 	pop {r0}
 	bx r0
@@ -28875,7 +28875,7 @@ sub_801FE60: @ 0x0801FE60
 	ldr r0, [r2, #4]
 	ldr r1, [r0, #0xc]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _0801FE72:
 	pop {r0}
 	bx r0
@@ -28984,7 +28984,7 @@ sub_801FF38: @ 0x0801FF38
 	ldr r0, [r2, #0x14]
 	ldr r1, [r0, #0x10]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _0801FF4E:
 	pop {r0}
 	bx r0
@@ -28999,7 +28999,7 @@ sub_801FF54: @ 0x0801FF54
 	ldr r0, [r2, #4]
 	ldr r1, [r0, #0xc]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _0801FF66:
 	pop {r0}
 	bx r0
@@ -29082,7 +29082,7 @@ sub_8020060: @ 0x08020060
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x14]
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0
 	ldrh r4, [r4, #4]
 	cmp r0, r4
@@ -29160,7 +29160,7 @@ sub_80200C4: @ 0x080200C4
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	adds r7, r6, #0
@@ -29470,7 +29470,7 @@ sub_8020310: @ 0x08020310
 	ldr r2, [r0, #0x40]
 	adds r0, r7, #0
 	movs r1, #0x4b
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _08020384
@@ -29601,13 +29601,13 @@ sub_80204CC: @ 0x080204CC
 	add r0, sp, #8
 	ldr r3, [r1, #0x34]
 	ldr r1, [sp, #0xd8]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r1, [r6, #0x14]
 	add r4, sp, #0x7c
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r1, #0
 	movs r0, #0
 	mov r8, r4
@@ -29681,14 +29681,14 @@ _0802055A:
 	ldr r2, [r0, #0x40]
 	adds r0, r3, #0
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	mov sb, r0
 	ldr r7, [sp, #0xd8]
 	ldr r0, [r7]
 	ldr r2, [r0, #0x40]
 	adds r0, r7, #0
 	movs r1, #0x4a
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r7, r0, #0
 	movs r0, #0
 	str r0, [sp, #0xe8]
@@ -29727,7 +29727,7 @@ _080205C8:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [r4]
 	ldr r1, [r4, #4]
 	str r0, [sp, #0x7c]
@@ -29785,7 +29785,7 @@ _080205C8:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	mov r1, sb
-	bl sub_80D3914
+	bl _call_via_r2
 	add r0, sp, #0x14
 	adds r1, r4, #0
 	movs r2, #1
@@ -29802,7 +29802,7 @@ _08020670:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r7, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	add r0, sp, #0x14
 	adds r1, r4, #0
 	movs r2, #0
@@ -29830,7 +29830,7 @@ _080206B4:
 	ldr r2, [r0, #0x40]
 	adds r0, r5, #0
 	movs r1, #0x4b
-	bl sub_80D3914
+	bl _call_via_r2
 	str r0, [sp, #0xe8]
 	cmp r0, #0
 	bne _080206D2
@@ -29861,7 +29861,7 @@ _080206EE:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	mov r1, sb
-	bl sub_80D3914
+	bl _call_via_r2
 	add r0, sp, #0x14
 	adds r1, r4, #0
 	movs r2, #1
@@ -29878,7 +29878,7 @@ _08020714:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r7, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	add r0, sp, #0x14
 	adds r1, r4, #0
 	movs r2, #0
@@ -30056,7 +30056,7 @@ _0802084C:
 	ldr r2, [r0, #0x40]
 	adds r0, r1, #0
 	movs r1, #0x4b
-	bl sub_80D3914
+	bl _call_via_r2
 	str r0, [sp, #0xe8]
 	cmp r0, #0
 	beq _0802089A
@@ -30196,7 +30196,7 @@ _08020968:
 	ldr r2, [r0, #0x40]
 	adds r0, r4, #0
 	movs r1, #0x2d
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	beq _080209C8
 	ldrh r0, [r0, #4]
@@ -30227,7 +30227,7 @@ _080209C8:
 	adds r0, r0, r1
 	ldr r1, [r0]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	ldrb r0, [r0, #0xa]
 	lsls r0, r0, #0x1b
 	lsrs r0, r0, #0x1b
@@ -30451,7 +30451,7 @@ _08020B72:
 	ldr r2, [r0, #0x40]
 	adds r0, r3, #0
 	movs r1, #0x2d
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r3, r0, #0
 	b _08020B92
 _08020B90:
@@ -30549,7 +30549,7 @@ _08020C3A:
 	ldr r2, [r0, #0x40]
 	adds r0, r1, #0
 	movs r1, #0x4b
-	bl sub_80D3914
+	bl _call_via_r2
 	str r0, [sp, #0xe8]
 	cmp r0, #0
 	beq _08020D08
@@ -30676,7 +30676,7 @@ _08020D38:
 	ldr r2, [r0, #0x40]
 	ldr r0, [sp, #0xd8]
 	movs r1, #0x4b
-	bl sub_80D3914
+	bl _call_via_r2
 	str r0, [sp, #0xe8]
 	mov r3, sl
 	ldrh r1, [r3, #0x24]
@@ -30758,7 +30758,7 @@ _08020DE4:
 	ldr r2, [r0, #0x40]
 	adds r0, r1, #0
 	movs r1, #0x4b
-	bl sub_80D3914
+	bl _call_via_r2
 	str r0, [sp, #0xe8]
 	mov r2, sl
 	ldrh r7, [r2, #0x24]
@@ -30928,7 +30928,7 @@ _08020F2C:
 	ldr r2, [r0, #0x40]
 	adds r0, r3, #0
 	movs r1, #0x2d
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r5, r0, #0
 	cmp r5, #0
 	bne _08020F42
@@ -30973,7 +30973,7 @@ _08020F80:
 	ldr r0, [r5, #0x14]
 	ldr r1, [r0, #0x44]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08020FA0
@@ -30981,7 +30981,7 @@ _08020F80:
 	adds r0, #0x80
 	ldr r1, [r0]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _08020FA0:
 	movs r0, #0xfb
 	bl sub_80AB788
@@ -31121,7 +31121,7 @@ _080210AC:
 	ldr r0, [r4]
 	ldr r1, [r0, #0x14]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r5, [sp, #0xdc]
 	cmp r5, r0
 	bne _080210D6
@@ -31228,7 +31228,7 @@ _0802118C:
 	mov r0, sp
 	ldr r2, [r1, #0xc]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [sp]
 	ldr r1, [sp, #4]
 	str r0, [sp, #8]
@@ -31399,7 +31399,7 @@ sub_80212C0: @ 0x080212C0
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x4b
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r5, r0, #0
 	cmp r5, #0
 	beq _08021394
@@ -31418,7 +31418,7 @@ sub_80212C0: @ 0x080212C0
 	ldr r0, [r4]
 	ldr r1, [r0, #0x14]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	cmp r7, r0
 	beq _0802130E
 	cmp r7, #2
@@ -31431,7 +31431,7 @@ _0802130E:
 	ldr r3, [r1, #0x34]
 	adds r1, r4, #0
 	adds r2, r7, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r7, sp
 	adds r6, #0x20
 	b _0802133E
@@ -31441,7 +31441,7 @@ _08021322:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r0, r7, #0
 	adds r1, r4, #0
 	bl sub_80AC070
@@ -31796,7 +31796,7 @@ sub_80216BC: @ 0x080216BC
 	ldr r2, [r0, #0x40]
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	movs r0, #0
 	cmp r2, #0
@@ -31804,7 +31804,7 @@ sub_80216BC: @ 0x080216BC
 	ldr r0, [r2, #0x14]
 	ldr r1, [r0, #0x40]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	lsrs r0, r0, #0x18
 	rsbs r0, r0, #0
@@ -32090,7 +32090,7 @@ _08021FF0:
 	mov r0, sp
 	ldr r2, [r1, #0xc]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [sp]
 	ldr r1, [sp, #4]
 	str r0, [sp, #8]
@@ -32515,7 +32515,7 @@ sub_80224E4: @ 0x080224E4
 	adds r0, r0, r6
 	ldr r1, [r0]
 	mov r0, r8
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r0, [r0]
 	cmp r0, #0
 	beq _08022552
@@ -32546,7 +32546,7 @@ _08022560:
 	adds r0, r0, r2
 	ldr r1, [r0]
 	mov r0, r8
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r0, [r0]
 	cmp r0, #0
 	bne _080225A6
@@ -32572,13 +32572,13 @@ _080225A6:
 	ldr r3, [r1, #0x34]
 	mov r1, r8
 	ldr r2, [sp, #0x64]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r6, sb
 	ldr r1, [r6, #0x14]
 	add r0, sp, #0x48
 	ldr r2, [r1, #0xc]
 	mov r1, sb
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [sp, #0x48]
 	ldr r1, [sp, #0x4c]
 	str r0, [sp, #0x6c]
@@ -32611,14 +32611,14 @@ _080225A6:
 	ldr r2, [r0, #0x40]
 	mov r0, r8
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r6, r0, #0
 	mov r3, r8
 	ldr r0, [r3]
 	ldr r2, [r0, #0x40]
 	mov r0, r8
 	movs r1, #0x4a
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r5, r0, #0
 	cmp r6, #0
 	beq _0802263E
@@ -32631,7 +32631,7 @@ _080225A6:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	add r0, sp, #0x14
 	adds r1, r4, #0
 	movs r2, #0
@@ -32648,7 +32648,7 @@ _0802263E:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	add r0, sp, #0x14
 	adds r1, r4, #0
 	movs r2, #0
@@ -32759,7 +32759,7 @@ _08022706:
 	adds r0, r0, r2
 	ldr r1, [r0]
 	mov r0, r8
-	bl sub_80D3910
+	bl _call_via_r1
 	ldrb r0, [r0, #0xa]
 	lsls r0, r0, #0x1b
 	lsrs r0, r0, #0x1b
@@ -32864,7 +32864,7 @@ _080227DE:
 	ldr r2, [r0, #0x40]
 	mov r0, r8
 	movs r1, #0x2d
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r0, #0
 	b _080227FE
 _080227FC:
@@ -33010,7 +33010,7 @@ _0802290E:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldrb r0, [r0, #0xa]
 	lsls r0, r0, #0x1b
 	lsrs r0, r0, #0x1b
@@ -34699,7 +34699,7 @@ _08024B6A:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08024B80:
 	movs r0, #1
 	ands r0, r7
@@ -34775,7 +34775,7 @@ sub_8024BFC: @ 0x08024BFC
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x40]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08024C38
@@ -34871,7 +34871,7 @@ sub_8024CA0: @ 0x08024CA0
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x28]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08024CC6
@@ -34934,7 +34934,7 @@ _08024D14:
 	ldr r0, [r2, #4]
 	ldr r1, [r0, #0xc]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _08024D26:
 	ldr r0, [r5, #0x18]
 	cmp r0, #0
@@ -34955,7 +34955,7 @@ _08024D40:
 	add r0, sp, #0x20
 	ldr r2, [r1, #0xc]
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [sp, #0x20]
 	ldr r1, [sp, #0x24]
 	str r0, [sp, #0x28]
@@ -35131,7 +35131,7 @@ _08024E72:
 	ldr r3, [r2]
 	mov r0, r8
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	b _08024F68
 _08024E94:
 	movs r1, #4
@@ -35192,7 +35192,7 @@ _08024EEE:
 	adds r0, r4, #0
 	ldr r3, [r1, #0x34]
 	mov r1, r8
-	bl sub_80D3918
+	bl _call_via_r3
 	mov ip, r4
 	movs r6, #0
 	ldr r0, [sp]
@@ -35288,7 +35288,7 @@ _08024F7E:
 	adds r0, r5, #0
 	movs r1, #1
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 _08024FBA:
 	adds r0, r4, #0
 	bl IsEmpty__C9ToolStack
@@ -35317,7 +35317,7 @@ _08024FBA:
 	ldr r3, [r0, #0x64]
 	adds r0, r5, #0
 	movs r1, #0
-	bl sub_80D3918
+	bl _call_via_r3
 _08024FFC:
 	add sp, #0x60
 	pop {r3, r4, r5}
@@ -35800,7 +35800,7 @@ sub_802536C: @ 0x0802536C
 	add r0, sp, #8
 	ldr r3, [r2, #0x34]
 	ldr r2, [sp, #0x50]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r5, sp, #8
 	mov sl, r5
 	mov r0, sb
@@ -35817,7 +35817,7 @@ sub_802536C: @ 0x0802536C
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	mov r1, sb
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r6, r4, #0
 	mov r1, r8
 	cmp r1, #1
@@ -36203,7 +36203,7 @@ _0802566E:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	mov r7, sb
@@ -36406,7 +36406,7 @@ _080257EC:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -36462,7 +36462,7 @@ _08025854:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -36529,7 +36529,7 @@ sub_80258A0: @ 0x080258A0
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -36674,7 +36674,7 @@ sub_8025A40: @ 0x08025A40
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r6, [r0, #4]
 	adds r5, #0x3c
@@ -36731,7 +36731,7 @@ _08025AA8:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -36880,7 +36880,7 @@ _08025C12:
 	adds r0, #0x80
 	ldr r1, [r0]
 	adds r0, r6, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	b _08025E2E
 _08025C20:
 	add r4, sp, #8
@@ -36939,7 +36939,7 @@ _08025C68:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -37151,7 +37151,7 @@ _08025DFE:
 	adds r0, r6, #0
 	mov r1, sp
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	b _08025E2E
 _08025E0C:
 	ldr r5, [r6, #0x14]
@@ -37167,7 +37167,7 @@ _08025E0C:
 	adds r0, r6, #0
 	mov r1, sp
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 _08025E2E:
 	add sp, #0x28
 	pop {r4, r5, r6}
@@ -37258,7 +37258,7 @@ _08025EC2:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -37367,7 +37367,7 @@ _08025F8A:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -37474,7 +37474,7 @@ _0802604E:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -37674,7 +37674,7 @@ _08026282:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -37794,7 +37794,7 @@ sub_802634C: @ 0x0802634C
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r4, #0
 	adds r0, #0xb4
@@ -38178,7 +38178,7 @@ _080266C6:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	adds r0, r6, #0
 	adds r0, #0x3e
@@ -38219,7 +38219,7 @@ _08026710:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08026728 @ =0x0000077A
 	b _08026792
@@ -38231,7 +38231,7 @@ _0802672C:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08026740 @ =0x0000077A
 	b _08026792
@@ -38280,7 +38280,7 @@ _08026780:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _080267A0 @ =0x00000792
 _08026792:
@@ -38343,7 +38343,7 @@ _080267E4:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	adds r6, #0xc0
@@ -38397,7 +38397,7 @@ sub_8026830: @ 0x08026830
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r4, #0
 	adds r0, #0xb4
@@ -38781,7 +38781,7 @@ _08026BAA:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	adds r0, r6, #0
 	adds r0, #0x3e
@@ -38822,7 +38822,7 @@ _08026BF4:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08026C0C @ =0x0000077A
 	b _08026C76
@@ -38834,7 +38834,7 @@ _08026C10:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08026C24 @ =0x0000077A
 	b _08026C76
@@ -38883,7 +38883,7 @@ _08026C64:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08026C84 @ =0x00000792
 _08026C76:
@@ -38946,7 +38946,7 @@ _08026CC8:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	adds r6, #0xc0
@@ -39050,7 +39050,7 @@ _08026D8A:
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x68]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r4, #0
 	adds r0, #0xb4
@@ -39428,7 +39428,7 @@ _080270D2:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	adds r0, r6, #0
 	adds r0, #0x3e
@@ -39469,7 +39469,7 @@ _0802711C:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08027134 @ =0x0000077A
 	b _0802719E
@@ -39481,7 +39481,7 @@ _08027138:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _0802714C @ =0x0000077A
 	b _0802719E
@@ -39530,7 +39530,7 @@ _0802718C:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _080271AC @ =0x00000792
 _0802719E:
@@ -39630,7 +39630,7 @@ sub_802720C: @ 0x0802720C
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r5, #0
 	adds r0, #0xb4
@@ -40022,7 +40022,7 @@ _080275AA:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	adds r0, r6, #0
 	adds r0, #0x3e
@@ -40063,7 +40063,7 @@ _080275F4:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _0802760C @ =0x0000077A
 	b _08027676
@@ -40075,7 +40075,7 @@ _08027610:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08027624 @ =0x0000077A
 	b _08027676
@@ -40124,7 +40124,7 @@ _08027664:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08027684 @ =0x00000792
 _08027676:
@@ -40187,7 +40187,7 @@ _080276C8:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	adds r6, #0xc0
@@ -40246,7 +40246,7 @@ sub_802771C: @ 0x0802771C
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r4, #0
 	adds r0, #0xb4
@@ -40625,7 +40625,7 @@ _08027A8E:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	adds r0, r6, #0
 	adds r0, #0x3e
@@ -40666,7 +40666,7 @@ _08027AD8:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08027AF0 @ =0x0000077A
 	b _08027B5A
@@ -40678,7 +40678,7 @@ _08027AF4:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08027B08 @ =0x0000077A
 	b _08027B5A
@@ -40727,7 +40727,7 @@ _08027B48:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08027B68 @ =0x00000792
 _08027B5A:
@@ -40792,7 +40792,7 @@ _08027BB0:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	adds r6, #0xc0
@@ -40887,7 +40887,7 @@ _08027C72:
 	adds r1, r1, r2
 	ldr r2, [r1]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, #1
 	cmp r4, r5
 	bne _08027C72
@@ -40913,7 +40913,7 @@ _08027C8A:
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r5, #0
 	adds r0, #0xb4
@@ -41304,7 +41304,7 @@ _0802800C:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	adds r0, r6, #0
 	adds r0, #0x3e
@@ -41345,7 +41345,7 @@ _08028058:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08028070 @ =0x0000077A
 	b _080280DA
@@ -41357,7 +41357,7 @@ _08028074:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08028088 @ =0x0000077A
 	b _080280DA
@@ -41406,7 +41406,7 @@ _080280C8:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _080280E8 @ =0x00000792
 _080280DA:
@@ -41471,7 +41471,7 @@ _08028130:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -41512,7 +41512,7 @@ _08028186:
 	adds r1, r1, r3
 	ldr r2, [r1]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r6, #0
 	adds r1, #0xc0
 	movs r0, #1
@@ -41889,7 +41889,7 @@ _080284D0:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	adds r0, r6, #0
 	adds r0, #0x3e
@@ -41930,7 +41930,7 @@ _0802851C:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08028534 @ =0x0000077A
 	b _0802859E
@@ -41942,7 +41942,7 @@ _08028538:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _0802854C @ =0x0000077A
 	b _0802859E
@@ -41991,7 +41991,7 @@ _0802858C:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _080285AC @ =0x00000792
 _0802859E:
@@ -42056,7 +42056,7 @@ _080285F4:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -42525,7 +42525,7 @@ _080289E6:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	adds r0, r6, #0
 	adds r0, #0x3e
@@ -42566,7 +42566,7 @@ _08028A30:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08028A48 @ =0x0000077A
 	b _08028AB2
@@ -42578,7 +42578,7 @@ _08028A4C:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08028A60 @ =0x0000077A
 	b _08028AB2
@@ -42627,7 +42627,7 @@ _08028AA0:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08028AC0 @ =0x00000792
 _08028AB2:
@@ -42692,7 +42692,7 @@ _08028B08:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -43173,7 +43173,7 @@ _08028F12:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	adds r0, r6, #0
 	adds r0, #0x3e
@@ -43214,7 +43214,7 @@ _08028F5C:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08028F74 @ =0x0000077A
 	b _08028FDE
@@ -43226,7 +43226,7 @@ _08028F78:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08028F8C @ =0x0000077A
 	b _08028FDE
@@ -43275,7 +43275,7 @@ _08028FCC:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08028FEC @ =0x00000792
 _08028FDE:
@@ -43340,7 +43340,7 @@ _08029034:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -43799,7 +43799,7 @@ _08029426:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	adds r0, r6, #0
 	adds r0, #0x3e
@@ -43840,7 +43840,7 @@ _08029470:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08029488 @ =0x0000077A
 	b _080294F2
@@ -43852,7 +43852,7 @@ _0802948C:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _080294A0 @ =0x0000077A
 	b _080294F2
@@ -43901,7 +43901,7 @@ _080294E0:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08029500 @ =0x00000792
 _080294F2:
@@ -44351,7 +44351,7 @@ _0802989E:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	adds r0, r6, #0
 	adds r0, #0x3e
@@ -44392,7 +44392,7 @@ _080298E8:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08029900 @ =0x0000077A
 	b _0802996A
@@ -44404,7 +44404,7 @@ _08029904:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08029918 @ =0x0000077A
 	b _0802996A
@@ -44453,7 +44453,7 @@ _08029958:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08029978 @ =0x00000792
 _0802996A:
@@ -44559,7 +44559,7 @@ sub_80299EC: @ 0x080299EC
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	movs r3, #0x3c
@@ -45023,7 +45023,7 @@ _08029DF2:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	adds r0, r6, #0
 	adds r0, #0x3e
@@ -45064,7 +45064,7 @@ _08029E3C:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08029E54 @ =0x0000077A
 	b _08029EBE
@@ -45076,7 +45076,7 @@ _08029E58:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08029E6C @ =0x0000077A
 	b _08029EBE
@@ -45125,7 +45125,7 @@ _08029EAC:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _08029ECC @ =0x00000792
 _08029EBE:
@@ -45232,7 +45232,7 @@ sub_8029F30: @ 0x08029F30
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r5, #0
 	adds r0, #0xb4
@@ -45615,7 +45615,7 @@ _0802A2C6:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	adds r0, r6, #0
 	adds r0, #0x3e
@@ -45656,7 +45656,7 @@ _0802A310:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _0802A328 @ =0x0000077A
 	b _0802A392
@@ -45668,7 +45668,7 @@ _0802A32C:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _0802A340 @ =0x0000077A
 	b _0802A392
@@ -45717,7 +45717,7 @@ _0802A380:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _0802A3A0 @ =0x00000792
 _0802A392:
@@ -45820,7 +45820,7 @@ sub_802A400: @ 0x0802A400
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r5, #0
 	adds r0, #0xb4
@@ -45846,7 +45846,7 @@ _0802A46A:
 	ldr r3, [r5, #0x64]
 	adds r0, r6, #0
 	adds r1, r4, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r7, #0
 	bl IsDrink__C4Food
 	cmp r0, #0
@@ -45900,7 +45900,7 @@ _0802A4D8:
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r4, #0
 	adds r0, #0xb4
@@ -45958,7 +45958,7 @@ sub_802A510: @ 0x0802A510
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r5, #0
 	adds r0, #0xb4
@@ -46024,7 +46024,7 @@ _0802A5C8:
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r5, #0
 	adds r0, #0xb4
@@ -46088,7 +46088,7 @@ _0802A646:
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r5, #0
 	adds r0, #0xb4
@@ -46099,7 +46099,7 @@ _0802A67E:
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r5, #0
 	adds r0, #0xb4
@@ -46136,7 +46136,7 @@ _0802A6BE:
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x68]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r5, #0
 	adds r0, #0xb4
@@ -46157,7 +46157,7 @@ _0802A6FC:
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x68]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r5, #0
 	adds r0, #0xb4
@@ -46181,7 +46181,7 @@ _0802A714:
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x68]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r5, #0
 	adds r0, #0xb4
@@ -46201,7 +46201,7 @@ _0802A75C:
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x68]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r5, #0
 	adds r0, #0xb4
@@ -46214,7 +46214,7 @@ _0802A778:
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r5, #0
 	adds r0, #0xb4
@@ -46229,7 +46229,7 @@ _0802A796:
 	ldr r0, [r0]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r5, #0
 	adds r0, #0xb4
@@ -46351,7 +46351,7 @@ _0802A866:
 	ldr r3, [r1, #0x34]
 	ldr r1, [sp, #0x30]
 	adds r2, r6, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r5, sp
 	mov r0, r8
 	bl sub_800F204
@@ -46511,7 +46511,7 @@ _0802A9A2:
 	ldr r3, [r4]
 	ldr r0, [sp, #0x30]
 	add r2, sp, #0x14
-	bl sub_80D3918
+	bl _call_via_r3
 	cmp r0, #1
 	beq _0802AA72
 	cmp r0, #1
@@ -46839,7 +46839,7 @@ _0802AC80:
 	ldr r2, [r0, #0x40]
 	adds r0, r3, #0
 	mov r1, sl
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	movs r0, #0
 	add r1, sp, #0x34
@@ -46854,7 +46854,7 @@ _0802AC80:
 	adds r0, r7, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	mov r3, r8
 	movs r0, #0
 	ldrsh r2, [r3, r0]
@@ -46904,7 +46904,7 @@ _0802AD0A:
 	lsls r0, r5, #0x10
 	asrs r0, r0, #0x10
 	adds r0, r4, r0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0802AD20
@@ -47087,7 +47087,7 @@ _0802AE6A:
 	ldr r3, [r2]
 _0802AE6E:
 	movs r2, #1
-	bl sub_80D3918
+	bl _call_via_r3
 	b _0802AE98
 	.align 2, 0
 _0802AE78: .4byte 0x0000033A
@@ -47104,7 +47104,7 @@ _0802AE7C:
 	str r4, [r1, #4]
 	ldr r3, [r2]
 	movs r2, #1
-	bl sub_80D3918
+	bl _call_via_r3
 _0802AE98:
 	add sp, #0x30
 	pop {r4, r5}
@@ -47124,13 +47124,13 @@ sub_802AEA4: @ 0x0802AEA4
 	mov r0, sp
 	ldr r3, [r2, #0x34]
 	adds r2, r6, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r5, sp
 	ldr r1, [r4, #0x14]
 	add r0, sp, #0xc
 	ldr r2, [r1, #0xc]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [sp, #0xc]
 	ldr r1, [sp, #0x10]
 	str r0, [sp, #0x14]
@@ -47403,7 +47403,7 @@ sub_802B054: @ 0x0802B054
 	str r4, [r1, #4]
 	ldr r3, [r3]
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 _0802B0BA:
 	ldr r0, [r5, #0x34]
 	ldr r1, _0802B130 @ =0x00002E58
@@ -47446,7 +47446,7 @@ _0802B0BA:
 	str r4, [r1, #4]
 	ldr r3, [r3]
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 _0802B118:
 	ldr r0, [r5, #0x34]
 	ldr r1, _0802B140 @ =0x00002194
@@ -47521,7 +47521,7 @@ _0802B162:
 	str r4, [r1, #4]
 	ldr r3, [r2]
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 _0802B1BC:
 	ldr r0, [r5, #0x34]
 	ldr r1, _0802B1DC @ =0x00002195
@@ -47591,7 +47591,7 @@ _0802B1FE:
 	str r4, [r1, #4]
 	ldr r3, [r2]
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 _0802B250:
 	add sp, #0x28
 	pop {r4, r5, r6, r7}
@@ -47631,7 +47631,7 @@ sub_802B260: @ 0x0802B260
 	ldr r0, [r2]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	mov r0, r8
 	ldr r3, [r0]
@@ -47668,7 +47668,7 @@ _0802B2DE:
 	ldr r0, [r1]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x68]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	mov r2, r8
 	ldr r3, [r2]
@@ -48351,7 +48351,7 @@ _0802BB44:
 	ldrh r2, [r2]
 	ldr r3, [r1]
 	mov r1, sp
-	bl sub_80D3918
+	bl _call_via_r3
 	movs r1, #0
 	mov r2, sl
 	strb r1, [r2]
@@ -48639,7 +48639,7 @@ sub_802BF2C: @ 0x0802BF2C
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	ldr r3, [r4]
 	mov r0, r8
@@ -48792,7 +48792,7 @@ _0802C07C:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x58]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	mov r2, r8
 	ldr r1, [r2, #8]
 	movs r2, #0
@@ -48845,7 +48845,7 @@ _0802C0C2:
 	ldrh r2, [r0]
 	add r0, sp, #0x14
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r7, sp, #0x14
 	ldr r2, [sp, #0x60]
 	ldr r2, [r2, #4]
@@ -48873,7 +48873,7 @@ _0802C0C2:
 	ldr r2, [sp, #0x5c]
 	adds r3, r4, #0
 	ldr r4, _0802C130 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _0802C136
 	.align 2, 0
 _0802C130: .4byte 0x030004DC
@@ -48948,32 +48948,32 @@ _0802C1A6:
 	ldr r0, [r7]
 	ldr r1, [r0, #0x64]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r4, r0, #0
 	ldrh r2, [r5]
 	ldr r5, [r4]
 	add r0, sp, #0x3c
 	ldr r3, [r5, #0xc]
 	adds r1, r4, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x3c]
 	ldrh r2, [r0]
 	add r0, sp, #0x14
 	ldr r3, [r5, #0x10]
 	adds r1, r4, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [r7]
 	ldr r2, [r0, #0x48]
 	mov r0, sb
 	movs r1, #2
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r0, [r7]
 	ldr r1, [sp, #0x24]
 	ldr r4, [r0, #0x54]
 	mov r0, sb
 	movs r3, #1
-	bl sub_80D391C
+	bl _call_via_r4
 _0802C1FC:
 	add sp, #0x6c
 	pop {r3, r4, r5}
@@ -49148,7 +49148,7 @@ _0802C3BC:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r6, [r0]
 	ldr r7, [r0, #4]
 	cmp r6, r7
@@ -49213,7 +49213,7 @@ _0802C440:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r6, [r0]
 	ldr r7, [r0, #4]
 	cmp r6, r7
@@ -49287,7 +49287,7 @@ _0802C4E4:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	mov r6, r8
@@ -49346,7 +49346,7 @@ _0802C554:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	mov r6, r8
@@ -49388,7 +49388,7 @@ _0802C5A4:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -49428,7 +49428,7 @@ _0802C5EE:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	mov r6, r8
@@ -49470,7 +49470,7 @@ _0802C64C:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r0, #0
 	b _0802C66A
 	.align 2, 0
@@ -49485,7 +49485,7 @@ _0802C66A:
 	ldr r2, [r0]
 	adds r0, r1, #0
 	movs r1, #0x3c
-	bl sub_80D3914
+	bl _call_via_r2
 	b _0802C5E4
 _0802C67E:
 	ldr r0, [r4]
@@ -49503,7 +49503,7 @@ _0802C682:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	mov r6, r8
@@ -49545,7 +49545,7 @@ _0802C6D4:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	mov r6, r8
@@ -49587,7 +49587,7 @@ _0802C732:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r0, #0
 	b _0802C74E
 	.align 2, 0
@@ -49602,7 +49602,7 @@ _0802C74E:
 	ldr r2, [r0]
 	adds r0, r1, #0
 	movs r1, #0x3c
-	bl sub_80D3914
+	bl _call_via_r2
 _0802C760:
 	movs r5, #8
 	rsbs r5, r5, #0
@@ -49623,7 +49623,7 @@ _0802C76A:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -49660,7 +49660,7 @@ _0802C7B0:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	mov r6, r8
@@ -49703,7 +49703,7 @@ _0802C812:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r0, #0
 	b _0802C82A
 	.align 2, 0
@@ -49718,7 +49718,7 @@ _0802C82A:
 	ldr r2, [r0]
 	adds r0, r1, #0
 	movs r1, #0x3c
-	bl sub_80D3914
+	bl _call_via_r2
 _0802C83C:
 	movs r5, #4
 	rsbs r5, r5, #0
@@ -49731,7 +49731,7 @@ _0802C840:
 	ldr r3, [r4, #0x64]
 	mov r0, r8
 	adds r1, r5, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	pop {r3}
 	mov r8, r3
 	pop {r4, r5, r6, r7}
@@ -49758,7 +49758,7 @@ sub_802C860: @ 0x0802C860
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -49800,7 +49800,7 @@ _0802C8A8:
 	ldr r3, [r4, #0x64]
 	adds r0, r6, #0
 	adds r1, r5, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	b _0802C900
 _0802C8E8:
 	ldr r0, [r4]
@@ -49813,7 +49813,7 @@ _0802C8EC:
 	ldr r3, [r4, #0x64]
 	adds r0, r6, #0
 	movs r1, #0
-	bl sub_80D3918
+	bl _call_via_r3
 _0802C900:
 	add sp, #4
 	pop {r4, r5, r6}
@@ -49859,7 +49859,7 @@ sub_802C908: @ 0x0802C908
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -50072,7 +50072,7 @@ _0802CB76:
 	mov r0, sp
 	ldr r3, [r1, #0x34]
 	adds r1, r7, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r1, sp
 	asrs r5, r5, #3
 	asrs r3, r4, #3
@@ -50124,14 +50124,14 @@ _0802CBB8:
 	ldr r3, [r4, #0x64]
 	adds r0, r6, #0
 	adds r1, r5, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [r7]
 	movs r1, #0xa6
 	lsls r1, r1, #1
 	adds r0, r0, r1
 	ldr r1, [r0]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -50366,14 +50366,14 @@ _0802CDF0:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	cmp r2, #0
 	beq _0802CE0C
 	ldr r0, [r2, #0x14]
 	ldr r1, [r0, #0x40]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _0802CE0C:
 	adds r4, #1
 	cmp r4, #0x45
@@ -50424,7 +50424,7 @@ _0802CE58:
 	add r0, sp, #0xc
 	ldr r2, [r1, #0xc]
 	adds r1, r7, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [sp, #0xc]
 	ldr r1, [sp, #0x10]
 	str r0, [sp, #0x14]
@@ -50434,7 +50434,7 @@ _0802CE58:
 	ldr r0, [r7, #0x14]
 	ldr r1, [r0, #0x40]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #1
 	eors r0, r1
 	lsls r0, r0, #0x18
@@ -50514,7 +50514,7 @@ _0802CEFE:
 	ldr r2, [r0, #0x40]
 	adds r0, r5, #0
 	ldr r1, [sp, #0x74]
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r3, r0, #0
 	str r3, [sp, #0x78]
 	cmp r3, #0
@@ -50527,7 +50527,7 @@ _0802CEFE:
 	add r0, sp, #0x2c
 	ldr r2, [r1, #0xc]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [sp, #0x2c]
 	ldr r1, [sp, #0x30]
 	str r0, [sp, #0x34]
@@ -50608,7 +50608,7 @@ _0802CFC0:
 	adds r0, r6, #0
 	ldr r1, [sp, #0x60]
 	ldr r2, [sp, #0x64]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r1, r7, #0
 	adds r1, #0xb3
 	movs r0, #8
@@ -50648,7 +50648,7 @@ _0802D014:
 	ldr r2, [r0, #0x2c]
 	adds r0, r3, #0
 	ldr r1, [sp, #0x58]
-	bl sub_80D3914
+	bl _call_via_r2
 	lsls r0, r0, #0x10
 	cmp r8, r0
 	ble _0802D02A
@@ -50665,7 +50665,7 @@ _0802D034:
 	ldr r2, [r0, #0x30]
 	adds r0, r1, #0
 	ldr r1, [sp, #0x58]
-	bl sub_80D3914
+	bl _call_via_r2
 	lsls r0, r0, #0x10
 	cmp sb, r0
 	ble _0802D04A
@@ -50686,12 +50686,12 @@ _0802D04A:
 	ldr r3, [r1, #0x34]
 	adds r1, r4, #0
 	ldr r2, [sp, #0x58]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r1, [r7, #0x14]
 	add r0, sp, #0x3c
 	ldr r2, [r1, #0xc]
 	adds r1, r7, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [sp, #0x3c]
 	ldr r1, [sp, #0x40]
 	str r0, [sp, #0x44]
@@ -50782,7 +50782,7 @@ _0802D122:
 	ldr r0, [r7, #0x14]
 	ldr r1, [r0, #0x40]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0802D148
@@ -50791,7 +50791,7 @@ _0802D122:
 	ldr r2, [r0, #0x40]
 	adds r0, r4, #0
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r7, #8]
 	str r1, [r0, #8]
 	ldr r1, [r7, #0xc]
@@ -51172,7 +51172,7 @@ _0802D472:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	adds r0, r5, #0
 	adds r0, #0x3e
@@ -51213,7 +51213,7 @@ _0802D4BC:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _0802D4D4 @ =0x0000077A
 	b _0802D53E
@@ -51225,7 +51225,7 @@ _0802D4D8:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _0802D4EC @ =0x0000077A
 	b _0802D53E
@@ -51274,7 +51274,7 @@ _0802D52C:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, _0802D54C @ =0x00000792
 _0802D53E:
@@ -51468,7 +51468,7 @@ _0802D68E:
 	ldr r3, [r1]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x34]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp]
 	lsls r0, r0, #6
 	asrs r5, r0, #0x13
@@ -51529,7 +51529,7 @@ _0802D6EA:
 	str r4, [r1, #4]
 	ldr r3, [r3]
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	b _0802D832
 	.align 2, 0
 _0802D718: .4byte 0x0000FFFE
@@ -51677,7 +51677,7 @@ _0802D814:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r0, #0
 	adds r0, #0x20
 	ldrb r0, [r0]
@@ -51865,7 +51865,7 @@ _0802D960:
 	ldr r3, [r2]
 	mov r1, sp
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r5, #0
 	adds r0, #0x3c
 	strb r4, [r0]
@@ -52025,7 +52025,7 @@ _0802DAAE:
 	str r4, [r1, #4]
 	ldr r3, [r3]
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r6, #0
 	adds r0, #0x3c
 	strb r4, [r0]
@@ -52074,7 +52074,7 @@ _0802DAD4:
 	ldr r3, [r5, #0x64]
 	adds r0, r6, #0
 	adds r1, r4, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sp
 	bl IsDrink__C4Food
 	cmp r0, #0
@@ -52089,7 +52089,7 @@ _0802DAD4:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -52124,7 +52124,7 @@ _0802DB6E:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -52244,7 +52244,7 @@ _0802DC46:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -52292,7 +52292,7 @@ _0802DCA4:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -52379,7 +52379,7 @@ _0802DD3A:
 	ldr r3, [r5, #0x64]
 	adds r0, r6, #0
 	adds r1, r4, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sp
 	bl IsDrink__C4Food
 	cmp r0, #0
@@ -52394,7 +52394,7 @@ _0802DD3A:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -52429,7 +52429,7 @@ _0802DDC6:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -52497,7 +52497,7 @@ _0802DE32:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -52674,7 +52674,7 @@ _0802DF86:
 	str r4, [r1, #4]
 	ldr r3, [r3]
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	b _0802E0D8
 	.align 2, 0
 _0802DFAC: .4byte 0x000003CE
@@ -52724,7 +52724,7 @@ _0802DFD6:
 	ldr r3, [r5, #0x64]
 	adds r0, r6, #0
 	adds r1, r4, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sp
 	bl IsDrink__C4Food
 	cmp r0, #0
@@ -52739,7 +52739,7 @@ _0802DFD6:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -52774,7 +52774,7 @@ _0802E062:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -52895,7 +52895,7 @@ _0802E12E:
 	str r4, [r1, #4]
 	ldr r3, [r3]
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r7, #0
 	adds r0, #0x3c
 	strb r4, [r0]
@@ -52966,7 +52966,7 @@ _0802E1BA:
 	ldr r3, [r0]
 	mov r0, sb
 	mov r1, sp
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r6, r0, #0
 	movs r0, #0
 	str r0, [sp, #0x6c]
@@ -53071,7 +53071,7 @@ _0802E32E:
 	mov r0, r8
 	ldr r3, [r1, #0x34]
 	mov r1, sb
-	bl sub_80D3918
+	bl _call_via_r3
 	movs r0, #0xa
 	ldrsh r5, [r7, r0]
 	movs r1, #0xe
@@ -53141,7 +53141,7 @@ _0802E3C0:
 	ldr r2, [r0, #0x40]
 	mov r0, sb
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	bl sub_8021EE0
 	str r6, [r4, #8]
@@ -53249,7 +53249,7 @@ _0802E49C:
 	ldr r2, [r0]
 	adds r0, r5, #0
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r0, #0xe
 	ldr r2, [sp, #0x7c]
 	strb r0, [r2]
@@ -53259,7 +53259,7 @@ _0802E49C:
 	ldr r2, [r0, #0x40]
 	adds r0, r5, #0
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _0802E4E4
@@ -53268,7 +53268,7 @@ _0802E49C:
 	ldr r2, [r0]
 	adds r0, r4, #0
 	movs r1, #0x3c
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r0, r4, #0
 	movs r1, #5
 	movs r2, #0
@@ -53280,7 +53280,7 @@ _0802E4E4:
 	adds r0, r0, r1
 	ldr r1, [r0]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -53313,7 +53313,7 @@ _0802E526:
 	ldr r2, [r0, #0x40]
 	adds r0, r4, #0
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r0, #0
 	cmp r1, #0
 	beq _0802E548
@@ -53322,13 +53322,13 @@ _0802E526:
 	ldr r2, [r0]
 	adds r0, r1, #0
 	movs r1, #0x3c
-	bl sub_80D3914
+	bl _call_via_r2
 _0802E548:
 	ldr r0, [r4]
 	ldr r2, [r0, #0x3c]
 	adds r0, r4, #0
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r0, r7, #0
 	bl sub_8025E38
 	b _0802EBE6
@@ -53343,7 +53343,7 @@ _0802E55C:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x3c]
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r0, r7, #0
 	bl sub_8025FC4
 	b _0802EBE6
@@ -53366,7 +53366,7 @@ _0802E59A:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x4a
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r5, r0, #0
 	ldr r0, [r5, #0x18]
 	bl sub_800FFD0
@@ -53391,7 +53391,7 @@ _0802E5B6:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -53432,7 +53432,7 @@ _0802E61C:
 	ldr r2, [r0, #0x40]
 	adds r0, r4, #0
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r0, #0
 	cmp r1, #0
 	beq _0802E63E
@@ -53441,13 +53441,13 @@ _0802E61C:
 	ldr r2, [r0]
 	adds r0, r1, #0
 	movs r1, #0x3c
-	bl sub_80D3914
+	bl _call_via_r2
 _0802E63E:
 	ldr r0, [r4]
 	ldr r2, [r0, #0x3c]
 	adds r0, r4, #0
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r6, #0
 	subs r1, #0x2e
 	lsls r1, r1, #0x18
@@ -53545,7 +53545,7 @@ _0802E6FC:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x3c]
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [r7, #0x34]
 	movs r1, #0x82
 	lsls r1, r1, #3
@@ -53582,7 +53582,7 @@ _0802E740:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x4b
-	bl sub_80D3914
+	bl _call_via_r2
 	bl sub_8038108
 	lsls r0, r0, #0x18
 	cmp r0, #0
@@ -53591,7 +53591,7 @@ _0802E740:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x3c]
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	add r5, sp, #8
 	mov r4, sp
 	adds r4, #0x5e
@@ -53615,14 +53615,14 @@ _0802E792:
 	adds r1, r1, r2
 	ldr r2, [r1]
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	cmp r2, #0
 	beq _0802E7BA
 	ldr r0, [r2, #0x14]
 	ldr r1, [r0, #0x34]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x10
 	lsrs r0, r0, #0x10
 	str r0, [sp, #0x6c]
@@ -53749,7 +53749,7 @@ _0802E89A:
 	ldr r3, [r1]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x34]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #8]
 	lsls r0, r0, #6
 	asrs r5, r0, #0x13
@@ -53811,7 +53811,7 @@ _0802E906:
 	str r4, [r1, #4]
 	ldr r3, [r2]
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x7c]
 	strb r4, [r0]
 	b _0802EBE6
@@ -53903,7 +53903,7 @@ _0802E9B4:
 	lsls r3, r3, #1
 	adds r1, r1, r3
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -53990,7 +53990,7 @@ _0802EA56:
 	lsls r3, r3, #1
 	adds r1, r1, r3
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -54031,12 +54031,12 @@ _0802EA86:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x38]
 	movs r1, #0x4b
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [r7]
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x4b
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	bne _0802EAD0
 	b _0802EBE6
@@ -54050,7 +54050,7 @@ _0802EAD0:
 	lsls r3, r3, #1
 	adds r1, r1, r3
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -54171,7 +54171,7 @@ _0802EB4E:
 	ldr r5, [sp, #0x74]
 	ldr r3, [r5]
 	add r2, sp, #8
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #8
 	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
@@ -54225,7 +54225,7 @@ sub_802EC00: @ 0x0802EC00
 	ldr r0, [r7, #0x14]
 	ldr r1, [r0, #0x6c]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	b _0802F0DC
 _0802EC40:
 	adds r0, r7, #0
@@ -54338,7 +54338,7 @@ _0802ED00:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	movs r3, #0x3c
@@ -54597,14 +54597,14 @@ _0802EEEE:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	cmp r2, #0
 	beq _0802EF0A
 	ldr r0, [r2, #0x14]
 	ldr r1, [r0, #0x40]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _0802EF0A:
 	adds r4, #1
 	cmp r4, #0x45
@@ -54723,7 +54723,7 @@ _0802EFA2:
 	ldr r2, [r4]
 	adds r0, r6, #0
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0802F07A
@@ -54743,7 +54743,7 @@ _0802EFF4:
 	lsls r3, r3, #1
 	adds r1, r1, r3
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -54776,7 +54776,7 @@ _0802F040:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -54807,7 +54807,7 @@ _0802F07A:
 	lsls r3, r3, #1
 	adds r1, r1, r3
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -55042,7 +55042,7 @@ _0802F2A2:
 	str r4, [r1, #4]
 	ldr r3, [r2]
 	movs r2, #2
-	bl sub_80D3918
+	bl _call_via_r3
 	strb r4, [r5]
 	ldr r0, [r6, #0x14]
 	ldr r1, [r0, #0x6c]
@@ -55091,7 +55091,7 @@ _0802F31C:
 	ldr r3, [r0, #0x64]
 	mov r0, sl
 	movs r1, #1
-	bl sub_80D3918
+	bl _call_via_r3
 	bl _08031F0E
 _0802F332:
 	movs r1, #0
@@ -55313,7 +55313,7 @@ _0802F45C:
 	ldr r3, [r2]
 	mov r1, sp
 	ldr r2, [sp, #0x128]
-	bl sub_80D3918
+	bl _call_via_r3
 	bl _08031D78
 	.align 2, 0
 _0802F4F8: .4byte 0x000003FF
@@ -55406,12 +55406,12 @@ _0802F5AC:
 	ldr r2, [r0, #0x38]
 	adds r0, r5, #0
 	movs r1, #0x2b
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [r5]
 	ldr r2, [r0, #0x40]
 	adds r0, r5, #0
 	movs r1, #0x2b
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	bne _0802F5D2
@@ -55421,7 +55421,7 @@ _0802F5D2:
 	ldr r0, [r7, #0x14]
 	ldr r1, [r0, #0x28]
 	mov r0, sl
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0802F5F8
@@ -55439,7 +55439,7 @@ _0802F5F8:
 	ldr r2, [r0]
 	adds r0, r4, #0
 	movs r1, #0x3c
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r6, #0
 	beq _0802F614
 	adds r0, r4, #0
@@ -55453,7 +55453,7 @@ _0802F614:
 	adds r0, r0, r1
 	ldr r1, [r0]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -55570,12 +55570,12 @@ _0802F706:
 	ldr r2, [r0, #0x38]
 	adds r0, r5, #0
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [r5]
 	ldr r2, [r0, #0x40]
 	adds r0, r5, #0
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	bne _0802F730
@@ -55585,7 +55585,7 @@ _0802F730:
 	ldr r0, [r1, #0x14]
 	ldr r1, [r0, #0x28]
 	mov r0, sl
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0802F758
@@ -55593,7 +55593,7 @@ _0802F742:
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x20]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	bl _08031D78
 	.align 2, 0
 _0802F750: .4byte 0x000003FF
@@ -55604,7 +55604,7 @@ _0802F758:
 	ldr r2, [r0]
 	adds r0, r4, #0
 	movs r1, #0x3c
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [sp, #0xf8]
 	bl IsSick__C9Livestock
 	lsls r0, r0, #0x18
@@ -55642,7 +55642,7 @@ _0802F7A4:
 	adds r0, r0, r2
 	ldr r1, [r0]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -55738,7 +55738,7 @@ _0802F7E6:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x38]
 	movs r1, #0x4a
-	bl sub_80D3914
+	bl _call_via_r2
 	bl _08031D78
 	.align 2, 0
 _0802F87C: .4byte 0x000003FF
@@ -55950,7 +55950,7 @@ _0802F9AA:
 	ldr r3, [r1]
 	adds r1, r7, #0
 	mov r2, sp
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r1, sl
 	adds r1, #0xc5
 	strb r0, [r1]
@@ -56047,7 +56047,7 @@ _0802FABC:
 	adds r1, r1, r6
 	ldr r3, [r1]
 	mov r1, sp
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r3, r0, #0
 	subs r0, r3, #1
 	cmp r0, #0x29
@@ -56060,7 +56060,7 @@ _0802FABC:
 	adds r1, r1, r2
 	ldr r2, [r1]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	cmp r2, #0
 	bne _0802FB16
@@ -56069,7 +56069,7 @@ _0802FB16:
 	ldr r0, [r2, #0x14]
 	ldr r1, [r0, #0x34]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r3, r0, #0
 	cmp r3, #0
 	bne _0802FB2A
@@ -56193,7 +56193,7 @@ _0802FBFE:
 	ldr r3, [r2]
 _0802FC00:
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	bl _08031F0E
 	.align 2, 0
 _0802FC0C: .4byte 0xFC0003FF
@@ -56262,7 +56262,7 @@ _0802FC7E:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	b _0802FC9E
 	.align 2, 0
@@ -56276,14 +56276,14 @@ _0802FC9E:
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x44]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0802FCBC
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x64]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _0802FCBC:
 	mov r2, sl
 	ldr r4, [r2, #0x38]
@@ -56342,7 +56342,7 @@ _0802FCE4:
 	str r4, [r1, #4]
 	ldr r3, [r2]
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	b _0802FD9A
 	.align 2, 0
 _0802FD40: .4byte 0x000003DE
@@ -56384,7 +56384,7 @@ _0802FD44:
 	str r4, [r1, #4]
 	ldr r3, [r2]
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 _0802FD9A:
 	ldrb r0, [r7]
 	cmp r0, #0xd
@@ -56539,7 +56539,7 @@ _0802FECA:
 	ldr r7, [sp, #0x140]
 	ldrb r2, [r7]
 	ldr r3, [r3]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r1, [sp, #0x160]
 	strb r0, [r1]
 	b _0802FFAA
@@ -56639,7 +56639,7 @@ _0802FF26:
 	ldr r4, [sp, #0x100]
 	ldr r3, [r4]
 	mov r1, sp
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r5, [sp, #0x160]
 	strb r0, [r5]
 _0802FFAA:
@@ -56900,7 +56900,7 @@ _0803011E:
 	ldr r3, [r1]
 	mov r1, sp
 	adds r2, r4, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r2, [sp, #0x160]
 	strb r0, [r2]
 	mov r3, sl
@@ -56933,7 +56933,7 @@ _080301C8:
 	ldr r1, [r0]
 	adds r1, #0xf4
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r1, _08030218 @ =0x080F1178
 	mov r2, sl
 	adds r2, #0x40
@@ -57098,7 +57098,7 @@ _0803029E:
 	ldr r3, [r1]
 	mov r1, sp
 	adds r2, r4, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r2, [sp, #0x160]
 	strb r0, [r2]
 	mov r3, sl
@@ -57279,7 +57279,7 @@ _080303F4:
 	mov r4, ip
 	ldr r3, [r4]
 	mov r1, sp
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r5, [sp, #0x160]
 	ldrb r1, [r5]
 	rsbs r2, r1, #0
@@ -57401,7 +57401,7 @@ _080304E2:
 	ldr r3, [r4]
 	mov r1, sp
 _08030560:
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r5, [sp, #0x160]
 	strb r0, [r5]
 _08030568:
@@ -57499,7 +57499,7 @@ _08030606:
 	ldr r3, [r1, #0x34]
 	mov r1, sb
 	ldr r2, [sp, #0x114]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r1, sp
 	mov r5, r8
 	asrs r4, r5, #3
@@ -57547,7 +57547,7 @@ _0803065E:
 	adds r0, r0, r1
 	ldr r1, [r0]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	mov r2, sl
@@ -57638,7 +57638,7 @@ _080306B0:
 	adds r0, r0, r3
 	ldr r1, [r0]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r2, r0, #0
 	adds r2, #0xa
 	ldr r0, [sp, #0x164]
@@ -57697,7 +57697,7 @@ _080306B0:
 	ldr r3, [r2]
 	mov r0, sb
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	movs r7, #0
 	ldr r6, [sp, #0x13c]
 	strb r7, [r6]
@@ -57850,7 +57850,7 @@ _08030844:
 	mov r6, r8
 	ldr r3, [r6]
 	mov r1, sp
-	bl sub_80D3918
+	bl _call_via_r3
 	movs r0, #1
 	add sb, r0
 	mov r1, sb
@@ -57955,7 +57955,7 @@ _08030942:
 	ldr r3, [r6]
 	mov r1, sp
 	ldr r2, [sp, #0x118]
-	bl sub_80D3918
+	bl _call_via_r3
 	movs r5, #1
 	add r8, r5
 	mov r6, r8
@@ -57995,7 +57995,7 @@ _08030A08:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r5, r0, #0
 	b _08030A20
 _08030A1E:
@@ -58006,7 +58006,7 @@ _08030A20:
 	ldr r0, [r5, #0x14]
 	ldr r1, [r0, #0x48]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08030A74
@@ -58027,7 +58027,7 @@ _08030A20:
 	ldr r0, [r5, #0x14]
 	ldr r1, [r0, #0x68]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	mov r1, sl
 	ldr r0, [r1, #0x34]
 	adds r0, r0, r7
@@ -58053,7 +58053,7 @@ _08030A74:
 	str r4, [r1, #4]
 	ldr r3, [r2]
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r6, sl
 	ldr r0, [r6, #0x38]
 	adds r0, #0x5c
@@ -58083,7 +58083,7 @@ _08030ABE:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r5, r0, #0
 	b _08030AD6
 _08030AD4:
@@ -58094,7 +58094,7 @@ _08030AD6:
 	ldr r0, [r5, #0x14]
 	ldr r1, [r0, #0x4c]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08030B2A
@@ -58115,7 +58115,7 @@ _08030AD6:
 	ldr r0, [r5, #0x14]
 	ldr r1, [r0, #0x6c]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	mov r3, sl
 	ldr r0, [r3, #0x34]
 	adds r0, r0, r7
@@ -58141,7 +58141,7 @@ _08030B2A:
 	str r4, [r1, #4]
 	ldr r3, [r2]
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [r5, #0x38]
 	adds r0, #0x5c
 	movs r1, #1
@@ -58168,7 +58168,7 @@ _08030B6E:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	b _08030B86
 _08030B84:
@@ -58179,14 +58179,14 @@ _08030B86:
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x5c]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08030BA6
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x7c]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r5, #2
 _08030BA6:
 	mov r2, sl
@@ -58201,7 +58201,7 @@ _08030BA6:
 	str r4, [r1, #4]
 	ldr r3, [r2]
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r5, sl
 	ldr r0, [r5, #0x38]
 	adds r0, #0x5c
@@ -58228,7 +58228,7 @@ _08030BE8:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	b _08030C00
 _08030BFE:
@@ -58241,7 +58241,7 @@ _08030C08:
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x50]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08030C1C
@@ -58250,7 +58250,7 @@ _08030C1C:
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x70]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	bl _08031C7C
 _08030C2A:
 	mov r0, sl
@@ -58270,7 +58270,7 @@ _08030C3C:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	b _08030C54
 _08030C52:
@@ -58281,14 +58281,14 @@ _08030C54:
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x54]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08030CEA
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x74]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x1c
 	cmp r0, #5
 	bhi _08030CB6
@@ -58346,7 +58346,7 @@ _08030CB6:
 	mov r0, sl
 	mov r1, sp
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 _08030CEA:
 	mov r4, sl
 	ldr r0, [r4, #0x34]
@@ -58379,7 +58379,7 @@ _08030D1A:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	b _08030D32
 _08030D30:
@@ -58390,14 +58390,14 @@ _08030D32:
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x58]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08030DB2
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x78]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #5
 	cmp r0, #5
 	bhi _08030D92
@@ -58445,7 +58445,7 @@ _08030D92:
 	mov r0, sl
 	mov r1, sp
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 _08030DB2:
 	mov r1, sl
 	ldr r0, [r1, #0x34]
@@ -58473,7 +58473,7 @@ _08030DE0:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r0, #0
 	cmp r1, #0
 	beq _08030E00
@@ -58481,7 +58481,7 @@ _08030DE0:
 	ldr r2, [r0, #0x3c]
 	adds r0, r1, #0
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 _08030E00:
 	adds r4, #1
 	cmp r4, #0x45
@@ -58870,7 +58870,7 @@ _080310F2:
 	lsls r5, r5, #1
 	adds r1, r1, r5
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -58970,7 +58970,7 @@ _080311B2:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -59021,7 +59021,7 @@ _08031208:
 	str r4, [r1, #4]
 	ldr r3, [r2]
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x13c]
 	strb r4, [r0]
 	mov r0, sl
@@ -59164,7 +59164,7 @@ _080312AA:
 	adds r0, r4, #0
 	ldr r3, [r1, #0x34]
 	adds r1, r6, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp]
 	lsls r0, r0, #6
 	asrs r0, r0, #0x10
@@ -59237,7 +59237,7 @@ _080313B4:
 	ldr r2, [r0]
 	adds r0, r3, #0
 	mov r1, sp
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #4
 	bne _080313DC
@@ -59358,7 +59358,7 @@ _0803149E:
 	adds r0, #0x80
 	ldr r1, [r0]
 	mov r0, sl
-	bl sub_80D3910
+	bl _call_via_r1
 	b _080314D4
 	.align 2, 0
 _080314B8: .4byte 0x000034C4
@@ -59381,7 +59381,7 @@ _080314D4:
 	adds r0, #0xf8
 	ldr r1, [r0]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	bl _08031F0E
 _080314E6:
 	mov r3, sl
@@ -59527,7 +59527,7 @@ _08031572:
 	adds r1, #0xd4
 	ldr r2, [r1]
 	mov r1, sp
-	bl sub_80D3914
+	bl _call_via_r2
 	mov r3, sl
 	adds r3, #0x78
 	ldrb r1, [r3]
@@ -59783,7 +59783,7 @@ _08031766:
 	ldr r3, [sp, #0x124]
 	ldr r2, [r3]
 	mov r1, sp
-	bl sub_80D3914
+	bl _call_via_r2
 	mov r4, sl
 	adds r4, #0x78
 	ldrb r1, [r4]
@@ -59902,7 +59902,7 @@ _080318B2:
 	ldr r2, [r0, #0x40]
 	adds r0, r5, #0
 	movs r1, #0x2b
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	beq _080318F0
 	mov r1, sp
@@ -59917,7 +59917,7 @@ _080318F0:
 	ldr r2, [r0, #0x40]
 	adds r0, r5, #0
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	beq _08031910
 	mov r1, sp
@@ -59929,7 +59929,7 @@ _08031912:
 	ldr r2, [r0, #0x40]
 	adds r0, r5, #0
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	beq _08031928
 	mov r1, sp
@@ -59986,7 +59986,7 @@ _08031962:
 	lsls r7, r7, #1
 	adds r1, r1, r7
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -60056,7 +60056,7 @@ _080319EC:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [r0, #8]
 	str r1, [r7, #8]
 	ldr r1, [r0, #0xc]
@@ -60104,7 +60104,7 @@ _08031A4A:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2c
-	bl sub_80D3914
+	bl _call_via_r2
 	bl sub_8021F3C
 _08031A5C:
 	movs r0, #0
@@ -60196,7 +60196,7 @@ _08031AD2:
 	str r4, [r1, #4]
 	ldr r3, [r3]
 	movs r2, #2
-	bl sub_80D3918
+	bl _call_via_r3
 	b _08031F0E
 	.align 2, 0
 _08031AF8: .4byte 0x000002B6
@@ -60473,7 +60473,7 @@ _08031CC8:
 	lsls r6, r6, #1
 	adds r1, r1, r6
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -60534,7 +60534,7 @@ _08031D3C:
 	lsls r4, r4, #1
 	adds r1, r1, r4
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -60614,7 +60614,7 @@ _08031DCA:
 	lsls r3, r3, #1
 	adds r1, r1, r3
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r5, [r0]
 	ldr r6, [r0, #4]
 	mov r4, sl
@@ -60683,7 +60683,7 @@ _08031E34:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r5, [r0]
 	ldr r6, [r0, #4]
 	mov r4, sl
@@ -60729,7 +60729,7 @@ _08031EA4:
 	ldr r1, [r0, #0x70]
 _08031EA6:
 	mov r0, sl
-	bl sub_80D3910
+	bl _call_via_r1
 	b _08031F0E
 _08031EAE:
 	mov r0, sl
@@ -60847,7 +60847,7 @@ sub_8032090: @ 0x08032090
 	mov r0, sp
 	ldr r3, [r1, #0xc]
 	adds r1, r4, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp]
 	ldr r1, [sp, #4]
 	str r0, [sp, #8]
@@ -61028,7 +61028,7 @@ _080321EE:
 	ldr r0, [r5]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x68]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r6, #0
 	bl sub_8032090
 	strh r0, [r5, #0x24]
@@ -61351,7 +61351,7 @@ sub_80324BC: @ 0x080324BC
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x68]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	ldrh r2, [r4, #0x22]
 	adds r0, r4, #0
@@ -61371,7 +61371,7 @@ sub_80324BC: @ 0x080324BC
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x6c]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	ldr r3, [r4]
 	adds r0, r7, #0
@@ -61432,7 +61432,7 @@ sub_8032560: @ 0x08032560
 	ldr r0, [r5]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x68]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	ldrh r2, [r5, #0x22]
 	adds r0, r5, #0
@@ -61453,7 +61453,7 @@ sub_8032560: @ 0x08032560
 	ldr r0, [r5]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x6c]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	ldr r3, [r5]
 	adds r0, r7, #0
@@ -61650,7 +61650,7 @@ sub_8032690: @ 0x08032690
 	ldrh r2, [r0]
 	add r0, sp, #0x14
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r7, sp, #0x14
 	ldr r3, [sp, #0x38]
 	ldr r2, [r6, #0x48]
@@ -61674,7 +61674,7 @@ sub_8032690: @ 0x08032690
 	mov r2, sb
 	movs r3, #0x55
 	ldr r4, _08032768 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _0803276E
 	.align 2, 0
 _08032764: .4byte 0x080F1328
@@ -61765,7 +61765,7 @@ _080327F2:
 	ldrh r2, [r0]
 	add r0, sp, #0x14
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r7, sp, #0x14
 	mov r3, r8
 	ldr r3, [r3, #4]
@@ -61791,7 +61791,7 @@ _080327F2:
 	ldr r2, [sp, #0x44]
 	adds r3, r4, #0
 	ldr r4, _08032848 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _0803284E
 	.align 2, 0
 _08032848: .4byte 0x030004DC
@@ -61870,7 +61870,7 @@ _080328CC:
 	ldr r0, [r2]
 	ldr r1, [r0, #0x58]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	mov r3, sl
 	ldr r1, [r3, #8]
 	adds r2, r6, #0
@@ -62001,7 +62001,7 @@ _08032A40:
 	ldr r0, [r2, #4]
 	ldr r1, [r0, #0xc]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _08032A52:
 	pop {r0}
 	bx r0
@@ -62178,7 +62178,7 @@ _08032CBC:
 	adds r1, #0x36
 	ldr r2, [r0, #0x44]
 	mov r0, sl
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	beq _08032D00
 	ldrh r0, [r0, #4]
@@ -62386,7 +62386,7 @@ _08032E4A:
 	adds r1, #0x2e
 	ldr r2, [r0, #0x44]
 	mov r0, sl
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	beq _08032E82
 	ldrh r0, [r0, #4]
@@ -62552,7 +62552,7 @@ _08032F92:
 	ldr r2, [r0, #0x44]
 	mov r0, sl
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _0803303A
@@ -62563,21 +62563,21 @@ _08032F92:
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x50]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08032FDE
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x54]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08032FDE
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x58]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0803303A
@@ -62639,7 +62639,7 @@ _08033042:
 	ldr r2, [r0, #0x44]
 	mov r0, sl
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, #1
 	cmp r4, #0x35
 	bls _08033042
@@ -62652,7 +62652,7 @@ _0803305C:
 	ldr r2, [r0, #0x44]
 	mov r0, sl
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	cmp r2, #0
 	beq _080330D4
@@ -63507,7 +63507,7 @@ _08033708:
 	ldr r0, [r3]
 	ldr r2, [r0, #0x44]
 	adds r0, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	movs r5, #0
 	cmp r4, #0
@@ -63515,21 +63515,21 @@ _08033708:
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x50]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0803374E
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x54]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0803374E
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x58]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08033750
@@ -63544,7 +63544,7 @@ _08033754:
 	ldr r0, [r3]
 	ldr r2, [r0, #0x44]
 	adds r0, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	b _08033648
 _08033764:
 	ldrb r1, [r4, #1]
@@ -63552,7 +63552,7 @@ _08033764:
 	ldr r0, [r3]
 	ldr r2, [r0, #0x44]
 	adds r0, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r0, #0
 	rsbs r0, r1, #0
 	orrs r0, r1
@@ -63615,7 +63615,7 @@ _080337E4:
 	ldr r0, [r4]
 	ldr r2, [r0, #0x44]
 	adds r0, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	bne _080337F8
 _080337F2:
@@ -63637,7 +63637,7 @@ sub_8033800: @ 0x08033800
 	adds r1, r2, #0
 	ldr r2, [r0]
 	ldr r2, [r2, #0x44]
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r1, r0, #0
 	cmp r1, #0
 	beq _08033822
@@ -64524,7 +64524,7 @@ _0803445C:
 	ldr r2, [r5]
 	ldr r0, [sp, #0x28]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r6, #1
 	mov r8, r4
 	b _080348FE
@@ -64589,7 +64589,7 @@ _080344E4:
 	ldr r0, [sp, #0x28]
 	adds r1, r7, #0
 	mov r2, sb
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sb
 	bl IsEmpty__C12RucksackItem
 	lsls r0, r0, #0x18
@@ -64633,7 +64633,7 @@ _08034584:
 	ldr r2, [r4]
 	ldr r0, [sp, #0x28]
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	b _080345E6
 _080345C0:
 	ldr r2, [sp, #0x28]
@@ -64651,7 +64651,7 @@ _080345C0:
 	ldr r2, [r4]
 	ldr r0, [sp, #0x28]
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 _080345E6:
 	movs r6, #0
 	b _080348FE
@@ -64720,7 +64720,7 @@ _08034644:
 	ldr r2, [r2]
 _0803466E:
 	adds r0, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r6, #2
 	add r5, sp, #8
 	mov r8, r5
@@ -64735,7 +64735,7 @@ _08034680:
 	ldr r0, [r2]
 	ldr r2, [r0, #0x40]
 	ldr r0, [sp, #0x28]
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r7, r0, #0
 	cmp r7, #0
 	bne _0803469A
@@ -64744,19 +64744,19 @@ _0803469A:
 	ldr r0, [r7, #0x14]
 	ldr r1, [r0, #0x50]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080346B4
 	ldr r0, [r7, #0x14]
 	ldr r1, [r0, #0x70]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _080346B4:
 	ldr r0, [r7, #0x14]
 	ldr r1, [r0, #0x54]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	add r4, sp, #8
 	mov r8, r4
@@ -64765,7 +64765,7 @@ _080346B4:
 	ldr r0, [r7, #0x14]
 	ldr r1, [r0, #0x74]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #0x1c
 	cmp r0, #5
 	bhi _08034716
@@ -64827,20 +64827,20 @@ _08034716:
 	ldr r2, [r4]
 	ldr r0, [sp, #0x28]
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	mov r8, r5
 _08034754:
 	ldr r0, [r7, #0x14]
 	ldr r1, [r0, #0x58]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080347DA
 	ldr r0, [r7, #0x14]
 	ldr r1, [r0, #0x78]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r1, #5
 	cmp r0, #5
 	bhi _080347B2
@@ -64892,14 +64892,14 @@ _080347B2:
 	ldr r2, [r5]
 	ldr r0, [sp, #0x28]
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 _080347DA:
 	ldr r0, [r7, #0x14]
 	adds r0, #0x88
 	ldr r2, [r0]
 	adds r0, r7, #0
 	movs r1, #0x3c
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r6, #2
 	b _080348FE
 _080347EC:
@@ -64910,28 +64910,28 @@ _080347EC:
 	ldr r0, [r5]
 	ldr r2, [r0, #0x40]
 	adds r0, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _080348FA
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x50]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0803481E
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x70]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _0803481E:
 	ldr r0, [r4, #0x14]
 	adds r0, #0x88
 	ldr r2, [r0]
 	adds r0, r4, #0
 	movs r1, #0x3c
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r6, #2
 	add r0, sp, #8
 	mov r8, r0
@@ -64992,7 +64992,7 @@ _08034896:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x3c]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r2, [sp, #0x24]
 	ldr r0, [r2, #0x3c]
 	movs r4, #0xff
@@ -65028,7 +65028,7 @@ _08034896:
 	ldr r2, [r4]
 	ldr r0, [sp, #0x28]
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r6, #2
 	mov r8, r5
 	b _080348FE
@@ -65079,7 +65079,7 @@ sub_8034940: @ 0x08034940
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldrh r2, [r0, #0xa]
 	lsls r0, r2, #0x1b
 	lsrs r0, r0, #0x1b
@@ -65207,7 +65207,7 @@ sub_8034A14: @ 0x08034A14
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x68]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	ldr r2, _08034A9C @ =0x080F14F0
 	ldrb r5, [r5]
@@ -65312,7 +65312,7 @@ sub_8034C64: @ 0x08034C64
 	adds r6, r1, #0
 	ldr r4, _08034CDC @ =0x080F29C0
 	ldr r1, [r4]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r1, [r4, #8]
 	lsls r0, r0, #2
 	adds r0, r0, r1
@@ -65565,7 +65565,7 @@ _08034E4C:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08034E62:
 	movs r0, #1
 	ands r0, r6
@@ -65604,7 +65604,7 @@ sub_8034EA0: @ 0x08034EA0
 	ldr r1, [r0, #0x14]
 	ldr r2, [r1, #0x3c]
 	movs r1, #1
-	bl sub_80D3914
+	bl _call_via_r2
 	pop {r0}
 	bx r0
 
@@ -65628,7 +65628,7 @@ _08034EC8:
 	ldr r0, [r2, #4]
 	ldr r1, [r0, #0xc]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _08034EDA:
 	pop {r4}
 	pop {r0}
@@ -65687,7 +65687,7 @@ _08034F2A:
 	ble _08034F3C
 	ldr r0, [r6, #0x34]
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	mov r4, r8
 	strb r0, [r4]
 _08034F3C:
@@ -65708,7 +65708,7 @@ _08034F50:
 	lsls r3, r3, #1
 	adds r1, r1, r3
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldrh r3, [r0, #0xa]
 	lsls r0, r3, #0x1b
 	lsrs r0, r0, #0x1b
@@ -66211,7 +66211,7 @@ _080352E2:
 	ldr r0, [r6, #0x14]
 	ldr r1, [r0, #0x28]
 	adds r0, r6, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080352FE
@@ -66338,7 +66338,7 @@ _080353D0:
 	adds r0, r0, r4
 	ldr r1, [r0]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	ldrh r3, [r0, #0xa]
 	lsls r0, r3, #0x1b
 	lsrs r0, r0, #0x1b
@@ -66469,7 +66469,7 @@ _080354BE:
 	ldr r2, [r0, #0x40]
 	adds r0, r5, #0
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _080355A0
@@ -66481,7 +66481,7 @@ _080354BE:
 	add r0, sp, #0x10
 	ldr r2, [r1, #0xc]
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [sp, #0x10]
 	ldr r1, [sp, #0x14]
 	str r0, [sp, #0x18]
@@ -66491,7 +66491,7 @@ _080354BE:
 	add r0, sp, #0x20
 	ldr r2, [r1, #0xc]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [sp, #0x20]
 	ldr r1, [sp, #0x24]
 	str r0, [sp, #0x28]
@@ -66690,7 +66690,7 @@ _08035664:
 	ldr r0, [r5]
 	ldr r1, [r0, #0x14]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	cmp r4, r0
 	beq _08035682
 	movs r0, #0
@@ -66777,7 +66777,7 @@ _08035702:
 	ldr r2, [r0, #0x40]
 	adds r0, r5, #0
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _080357E8
@@ -66789,7 +66789,7 @@ _08035702:
 	add r0, sp, #0x48
 	ldr r2, [r1, #0xc]
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [sp, #0x48]
 	ldr r1, [sp, #0x4c]
 	str r0, [sp, #0x50]
@@ -66799,7 +66799,7 @@ _08035702:
 	add r0, sp, #0x58
 	ldr r2, [r1, #0xc]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, [sp, #0x58]
 	ldr r1, [sp, #0x5c]
 	str r0, [sp, #0x60]
@@ -67032,7 +67032,7 @@ _080358EC:
 	ldr r2, [r0, #0x3c]
 	adds r0, r6, #0
 	ldr r1, [sp, #0x78]
-	bl sub_80D3914
+	bl _call_via_r2
 _080358F8:
 	add sp, #0xbc
 	pop {r3, r4, r5}
@@ -67056,7 +67056,7 @@ sub_8035908: @ 0x08035908
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x28]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0803593A
@@ -67086,7 +67086,7 @@ sub_8035940: @ 0x08035940
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x28]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08035972
@@ -67112,7 +67112,7 @@ sub_8035978: @ 0x08035978
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x28]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08035A3A
@@ -67147,7 +67147,7 @@ sub_8035978: @ 0x08035978
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldrh r1, [r0, #0xa]
 	lsls r0, r1, #0x1b
 	lsrs r0, r0, #0x1b
@@ -67267,7 +67267,7 @@ _08035A98:
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x28]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08035AD6
@@ -67283,7 +67283,7 @@ _08035A98:
 	ldr r2, [r0, #0x3c]
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_80D3914
+	bl _call_via_r2
 _08035AD6:
 	pop {r4, r5}
 	pop {r0}
@@ -67493,7 +67493,7 @@ _08035C5C:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r1, #0xa
 	adds r0, r5, #0
@@ -68056,7 +68056,7 @@ _080360DC:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r1, #0xa
 	adds r0, r5, #0
@@ -68514,7 +68514,7 @@ _08036488:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r1, #0xa
 	adds r0, r5, #0
@@ -68713,7 +68713,7 @@ _08036624:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r1, #0xa
 	adds r0, r5, #0
@@ -69123,7 +69123,7 @@ _08036968:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r1, #0xa
 	adds r0, r5, #0
@@ -69432,7 +69432,7 @@ _08036BD0:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 _08036BF0:
 	pop {r4, r5, r6}
 	pop {r0}
@@ -69475,7 +69475,7 @@ _08036C20:
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 _08036C40:
 	pop {r4, r5, r6, r7}
 	pop {r0}
@@ -69878,7 +69878,7 @@ sub_8037048: @ 0x08037048
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0803707A:
 	movs r0, #1
 	ands r0, r6
@@ -70133,7 +70133,7 @@ sub_803726C: @ 0x0803726C
 	ldr r0, [r4]
 	ldr r1, [r0, #0x14]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	cmp r0, r8
 	beq _0803728E
 	b _08037402
@@ -70143,12 +70143,12 @@ _0803728E:
 	ldr r3, [r1, #0x34]
 	adds r1, r4, #0
 	mov r2, r8
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r1, [r7, #0x14]
 	add r0, sp, #0x40
 	ldr r2, [r1, #0xc]
 	adds r1, r7, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [sp, #0x40]
 	ldr r2, [sp, #0x44]
 	str r1, [sp, #0x58]
@@ -70180,7 +70180,7 @@ _0803728E:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r3, r0, #0
 	mov sb, r4
 	cmp r3, #0
@@ -70193,7 +70193,7 @@ _0803728E:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	mov r0, sb
 	adds r1, r4, #0
 	movs r2, #0
@@ -70203,7 +70203,7 @@ _08037310:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x4a
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r3, r0, #0
 	cmp r3, #0
 	beq _08037340
@@ -70215,7 +70215,7 @@ _08037310:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	mov r0, sb
 	adds r1, r4, #0
 	movs r2, #0
@@ -70320,7 +70320,7 @@ _080373EC:
 	ldr r0, [r7, #0x14]
 	ldr r1, [r0, #0x40]
 	adds r0, r7, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r4, r0, #0
 _080373F8:
 	strh r4, [r7, #0x3e]
@@ -70343,7 +70343,7 @@ _0803740E:
 	ldr r0, [r2, #4]
 	ldr r1, [r0, #0xc]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _08037420:
 	add sp, #0x60
 	pop {r3, r4}
@@ -70370,7 +70370,7 @@ sub_8037434: @ 0x08037434
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x3c]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _0803744A:
 	movs r0, #0
 	strh r0, [r4, #0x3e]
@@ -70424,7 +70424,7 @@ sub_8037494: @ 0x08037494
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldrb r0, [r0, #0xa]
 	lsls r0, r0, #0x1b
 	lsrs r0, r0, #0x1b
@@ -70529,7 +70529,7 @@ sub_8037568: @ 0x08037568
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r5, r1, #0
 	ldrb r0, [r1, #0xa]
@@ -70638,7 +70638,7 @@ sub_803763C: @ 0x0803763C
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldrb r0, [r0, #0xa]
 	lsls r0, r0, #0x1b
 	lsrs r0, r0, #0x1b
@@ -70745,7 +70745,7 @@ sub_8037714: @ 0x08037714
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r5, r1, #0
 	ldrb r0, [r1, #0xa]
@@ -70854,7 +70854,7 @@ sub_80377E8: @ 0x080377E8
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldrb r0, [r0, #0xa]
 	lsls r0, r0, #0x1b
 	lsrs r0, r0, #0x1b
@@ -71385,7 +71385,7 @@ sub_8037D08: @ 0x08037D08
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r5, r0, #0
 	ldr r1, [r4]
 	adds r4, r7, #0
@@ -71403,13 +71403,13 @@ sub_8037D08: @ 0x08037D08
 	ldr r3, [r4, #0xc]
 	adds r1, r5, #0
 	movs r2, #0x7d
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp]
 	ldrh r2, [r0]
 	adds r0, r6, #0
 	ldr r3, [r4, #0x10]
 	adds r1, r5, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r1, r7, #0
 	adds r1, #0x50
 	movs r0, #1
@@ -71475,7 +71475,7 @@ sub_8037D74: @ 0x08037D74
 	mov r2, ip
 	movs r3, #0xaa
 	ldr r4, _08037DDC @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _08037DE2
 	.align 2, 0
 _08037DDC: .4byte 0x030004DC
@@ -71558,7 +71558,7 @@ sub_8037E48: @ 0x08037E48
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08037E7C:
 	movs r0, #1
 	ands r0, r6
@@ -71635,7 +71635,7 @@ sub_8037EF0: @ 0x08037EF0
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r5, r0, #0
 	ldr r1, [r4]
 	adds r4, r7, #0
@@ -71653,13 +71653,13 @@ sub_8037EF0: @ 0x08037EF0
 	ldr r3, [r4, #0xc]
 	adds r1, r5, #0
 	movs r2, #0x35
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp]
 	ldrh r2, [r0]
 	adds r0, r6, #0
 	ldr r3, [r4, #0x10]
 	adds r1, r5, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r1, r7, #0
 	adds r1, #0x50
 	movs r2, #0
@@ -71754,7 +71754,7 @@ _08037FB4:
 	mov r1, r8
 	movs r3, #0xaa
 	ldr r4, _08037FEC @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _08037FF2
 	.align 2, 0
 _08037FEC: .4byte 0x030004DC
@@ -71812,7 +71812,7 @@ sub_8038028: @ 0x08038028
 	ldr r2, [r0, #0x40]
 	adds r0, r5, #0
 	movs r1, #0x2b
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _08038088
@@ -71868,7 +71868,7 @@ sub_8038098: @ 0x08038098
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080380CE:
 	movs r0, #1
 	ands r0, r6
@@ -71929,7 +71929,7 @@ _08038126:
 	mov r0, sp
 	ldr r3, [r1, #0x34]
 	adds r1, r7, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r8, sp
 	ldr r1, [r6, #0x20]
 	ldr r0, _080381A0 @ =0xFFFFB85D
@@ -71946,7 +71946,7 @@ _0803814C:
 	add r0, sp, #0x34
 	ldr r2, [r1, #0xc]
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, [sp, #0x34]
 	ldr r2, [sp, #0x38]
 	str r1, [sp, #0x3c]
@@ -72136,7 +72136,7 @@ _080382AA:
 	ldr r2, [r0]
 	adds r0, r7, #0
 	movs r1, #1
-	bl sub_80D3914
+	bl _call_via_r2
 	b _080382F4
 _080382C2:
 	ldr r0, [r0]
@@ -72150,14 +72150,14 @@ _080382C2:
 	ldr r2, [r0]
 	adds r0, r7, #0
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	b _080382F4
 _080382DE:
 	ldr r0, [r6]
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x2b
-	bl sub_80D3914
+	bl _call_via_r2
 	cmp r0, #0
 	beq _080382F4
 	adds r1, r4, #0
@@ -72180,7 +72180,7 @@ sub_8038300: @ 0x08038300
 	ldr r0, [r2, #4]
 	ldr r1, [r0, #0xc]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _08038314:
 	adds r0, r4, #0
 	bl sub_8038110
@@ -72433,7 +72433,7 @@ sub_803853C: @ 0x0803853C
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x64]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	ldr r3, [r4]
 	adds r0, r6, #0
@@ -72584,7 +72584,7 @@ _08038646:
 	ldrh r2, [r0]
 	add r0, sp, #0x14
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r7, sp, #0x14
 	ldr r1, [sp, #0x4c]
 	ldr r3, [r1, #4]
@@ -72609,7 +72609,7 @@ _08038646:
 	ldr r2, [sp, #0x48]
 	adds r3, r4, #0
 	ldr r4, _080386B4 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _080386BA
 	.align 2, 0
 _080386AC: .4byte 0xFFFFFEF0
@@ -72667,7 +72667,7 @@ _0803870E:
 	ldr r0, [r2]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x58]
-	bl sub_80D3910
+	bl _call_via_r1
 	mov r3, sl
 	ldr r1, [r3, #8]
 	ldr r5, [sp, #0x44]
@@ -72847,7 +72847,7 @@ sub_8038820: @ 0x08038820
 	ldr r0, [r4]
 	ldr r1, [r0, #0x74]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r5, r0, #0
 	adds r0, r6, #0
 	adds r1, r4, #0
@@ -72864,13 +72864,13 @@ sub_8038820: @ 0x08038820
 	ldr r3, [r4, #0xc]
 	adds r1, r5, #0
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp]
 	ldrh r2, [r0]
 	mov r0, r8
 	ldr r3, [r4, #0x10]
 	adds r1, r5, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r6, #0
 	adds r0, #0x48
 	mov r5, sl
@@ -73107,7 +73107,7 @@ _08038A44:
 	ldr r2, [r0, #8]
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, #0x40
 	cmp r4, r5
 	bne _08038A44
@@ -73199,7 +73199,7 @@ _08038ABE:
 	ldrh r2, [r0]
 	add r0, sp, #0x14
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r7, sp, #0x14
 	mov r2, r8
 	ldr r3, [r2, #4]
@@ -73223,7 +73223,7 @@ _08038ABE:
 	adds r2, r4, #0
 	movs r3, #0xff
 	ldr r4, _08038B34 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _08038B3A
 	.align 2, 0
 _08038B30: .4byte 0x00007FFF
@@ -73330,7 +73330,7 @@ _08038BA2:
 	mov r2, r8
 	movs r3, #0xff
 	ldr r4, _08038C00 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _08038C06
 	.align 2, 0
 _08038C00: .4byte 0x030004DC
@@ -73405,7 +73405,7 @@ _08038C30:
 	mov r2, r8
 	movs r3, #0xff
 	ldr r4, _08038C98 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _08038C9E
 	.align 2, 0
 _08038C98: .4byte 0x030004DC
@@ -73485,7 +73485,7 @@ _08038CEE:
 	ldrh r2, [r0]
 	add r0, sp, #0x14
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r7, sp, #0x14
 	mov r1, r8
 	ldr r3, [r1, #4]
@@ -73509,7 +73509,7 @@ _08038CEE:
 	adds r2, r4, #0
 	movs r3, #0xff
 	ldr r4, _08038D6C @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _08038D72
 	.align 2, 0
 _08038D68: .4byte 0x080F165E
@@ -73598,7 +73598,7 @@ sub_8038DF0: @ 0x08038DF0
 	ldr r0, [r4]
 	ldr r1, [r0, #0x70]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r5, r0, #0
 	adds r0, r7, #0
 	adds r1, r4, #0
@@ -73614,13 +73614,13 @@ sub_8038DF0: @ 0x08038DF0
 	ldr r3, [r4, #0xc]
 	adds r1, r5, #0
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp]
 	ldrh r2, [r0]
 	adds r0, r6, #0
 	ldr r3, [r4, #0x10]
 	adds r1, r5, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r1, r7, #0
 	adds r1, #0x48
 	movs r2, #0
@@ -73748,7 +73748,7 @@ _08038F2C:
 	ldr r0, [r6]
 	ldr r1, [r0, #0x78]
 	adds r0, r6, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	movs r0, #4
 	str r0, [sp]
@@ -73764,7 +73764,7 @@ _08038F4C:
 	ldr r0, [r6]
 	ldr r1, [r0, #0x78]
 	adds r0, r6, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	movs r0, #4
 	str r0, [sp]
@@ -73835,7 +73835,7 @@ _08038FDC:
 	ldr r0, [r6]
 	ldr r1, [r0, #0x78]
 	adds r0, r6, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	movs r0, #4
 	str r0, [sp]
@@ -73934,7 +73934,7 @@ _0803909E:
 	ldr r2, [r0, #8]
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, #0x40
 	cmp r4, r5
 	bne _0803909E
@@ -73993,7 +73993,7 @@ _08039150:
 	ldr r2, [r0, #0x40]
 	adds r0, r6, #0
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _080391A6
@@ -74004,7 +74004,7 @@ _08039150:
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x60]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080391A6
@@ -74270,7 +74270,7 @@ _08039344:
 	ldrb r1, [r2, #7]
 	ldr r2, [r0, #0x40]
 	adds r0, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	bne _0803935A
@@ -74285,7 +74285,7 @@ _08039364:
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x60]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08039376
@@ -74576,7 +74576,7 @@ _080395AC:
 	ldr r0, [r4]
 	ldr r2, [r0, #0x40]
 	adds r0, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _08039602
@@ -74586,7 +74586,7 @@ _080395AC:
 	ldr r0, [r4, #0x14]
 	ldr r1, [r0, #0x60]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08039602
@@ -74614,7 +74614,7 @@ _080395F2:
 	adds r0, #0x80
 	ldr r1, [r0]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _08039602:
 	mov r0, r8
 	movs r1, #4
@@ -74790,7 +74790,7 @@ _08039746:
 _08039758:
 	ldr r2, [r2, #0x40]
 	adds r0, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r3, r0, #0
 	cmp r3, #0
 	beq _080397C6
@@ -75037,7 +75037,7 @@ _08039952:
 	ldr r1, [r0]
 	ldr r2, [r1, #0xc]
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	adds r0, r6, #0
 	adds r1, r4, #0
@@ -75114,7 +75114,7 @@ _080399FC:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08039A12:
 	movs r0, #1
 	ands r0, r7
@@ -75187,7 +75187,7 @@ _08039A82:
 	adds r0, r0, r2
 	ldr r1, [r0]
 	mov r0, sl
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r2, r0, #0
 	ldrh r1, [r2, #0xa]
 	ldr r0, _08039AC0 @ =0x000007FF
@@ -75338,12 +75338,12 @@ _08039BB8:
 	ldr r3, [r1, #0x34]
 	mov r1, sl
 	adds r2, r5, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r1, [r7, #0x14]
 	add r0, sp, #0x54
 	ldr r2, [r1, #0xc]
 	adds r1, r7, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	add r4, sp, #0x10
 	movs r1, #0x20
 	mov r8, r1
@@ -75373,7 +75373,7 @@ _08039BB8:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r3, r0, #0
 	mov r8, r4
 	cmp r3, #0
@@ -75386,7 +75386,7 @@ _08039BB8:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	mov r0, r8
 	adds r1, r4, #0
 	movs r2, #0
@@ -75396,7 +75396,7 @@ _08039C38:
 	ldr r1, [r0]
 	ldr r2, [r1, #0x40]
 	movs r1, #0x4a
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r3, r0, #0
 	cmp r3, #0
 	beq _08039C68
@@ -75408,7 +75408,7 @@ _08039C38:
 	adds r0, r4, #0
 	ldr r2, [r1, #0xc]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	mov r0, r8
 	adds r1, r4, #0
 	movs r2, #0
@@ -75423,7 +75423,7 @@ _08039C68:
 	ldr r3, [r1, #8]
 	adds r1, r7, #0
 	mov r2, r8
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [r7, #0x34]
 	ldr r0, [r0, #0xc]
 	lsls r0, r0, #2
@@ -75432,7 +75432,7 @@ _08039C68:
 	ldr r1, [r0]
 	ldr r2, [r1, #0xc]
 	adds r1, r7, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, r0, #0
 	adds r0, r7, #0
 	adds r0, #0x20
@@ -75514,7 +75514,7 @@ _08039D2A:
 	ldr r0, [r2, #4]
 	ldr r1, [r0, #0xc]
 	adds r0, r2, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _08039D3C:
 	add sp, #0x70
 	pop {r3, r4, r5}
@@ -75705,7 +75705,7 @@ sub_8039E98: @ 0x08039E98
 	ldr r0, [r6]
 	ldr r1, [r0, #0x68]
 	adds r0, r6, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r1, r0, #0
 	adds r0, r7, #0
 	adds r0, #8
@@ -75727,7 +75727,7 @@ sub_8039E98: @ 0x08039E98
 	ldr r0, [r6]
 	ldr r1, [r0, #0x68]
 	adds r0, r6, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r4, r0, #0
 	adds r0, r5, #0
 	adds r1, r6, #0
@@ -75744,13 +75744,13 @@ sub_8039E98: @ 0x08039E98
 	ldr r3, [r6, #0xc]
 	adds r1, r4, #0
 	ldr r2, _08039F38 @ =0x0000091A
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0xc]
 	ldrh r2, [r0]
 	mov r0, r8
 	ldr r3, [r6, #0x10]
 	adds r1, r4, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r5, #0
 	adds r0, #0x48
 	mov r1, sb
@@ -75787,7 +75787,7 @@ sub_8039F50: @ 0x08039F50
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08039F6C:
 	adds r0, r4, #0
 	adds r0, #8
@@ -75824,13 +75824,13 @@ sub_8039F90: @ 0x08039F90
 	ldr r0, [r4]
 	ldr r1, [r0, #0x18]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	subs r5, r5, r0
 	str r5, [sp, #0x3c]
 	ldr r0, [r4]
 	ldr r1, [r0, #0x1c]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	subs r0, r6, r0
 	str r0, [sp, #0x40]
 	movs r0, #0x80
@@ -75872,7 +75872,7 @@ _08039FE2:
 	ldrh r2, [r0]
 	add r0, sp, #0x14
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r7, sp, #0x14
 	mov r1, sb
 	ldr r1, [r1, #4]
@@ -75899,7 +75899,7 @@ _08039FE2:
 	mov r2, r8
 	adds r3, r4, #0
 	ldr r4, _0803A050 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _0803A056
 	.align 2, 0
 _0803A050: .4byte 0x030004DC
@@ -75989,7 +75989,7 @@ _0803A0AA:
 	ldr r1, [sp, #0x3c]
 	ldr r2, [sp, #0x40]
 	ldr r4, _0803A104 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	b _0803A10A
 	.align 2, 0
 _0803A104: .4byte 0x030004DC
@@ -76075,7 +76075,7 @@ sub_803A180: @ 0x0803A180
 	mov r0, sp
 	ldr r3, [r2, #0x34]
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	movs r6, #4
 	ldrsh r1, [r4, r6]
 	movs r7, #6
@@ -76316,7 +76316,7 @@ sub_803A350: @ 0x0803A350
 	lsls r2, r2, #1
 	adds r1, r1, r2
 	ldr r1, [r1]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r4, [r0]
 	ldr r5, [r0, #4]
 	cmp r4, r5
@@ -77298,7 +77298,7 @@ _0803AB54:
 	ldr r2, [r0, #0x48]
 	mov r0, sl
 	movs r1, #0xf
-	bl sub_80D3914
+	bl _call_via_r2
 	mov r3, r8
 	strb r0, [r3]
 	adds r5, r6, #0
@@ -77342,7 +77342,7 @@ _0803ABEA:
 	ldr r0, [r3]
 	ldr r1, [r0, #0x68]
 	mov r0, sl
-	bl sub_80D3910
+	bl _call_via_r1
 	mov r8, r0
 	movs r7, #0
 _0803ABFA:
@@ -77357,13 +77357,13 @@ _0803ABFA:
 	ldr r5, [r1]
 	ldr r0, [sp, #0x2c]
 	ldr r3, [r5, #0xc]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x24]
 	ldrh r2, [r0]
 	mov r0, sp
 	ldr r3, [r5, #0x10]
 	mov r1, r8
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sp
 	mov r1, sp
 	movs r2, #0x20
@@ -77418,7 +77418,7 @@ sub_803AC78: @ 0x0803AC78
 	adds r1, #0x8c
 	ldrb r1, [r1]
 	ldr r2, [r2, #0x4c]
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r0, r6, #4
 	cmp r0, #0
 	beq _0803ACBE
@@ -77653,7 +77653,7 @@ _0803AE30:
 	ldrb r2, [r6]
 	ldr r4, [r3, #0x54]
 	movs r3, #1
-	bl sub_80D391C
+	bl _call_via_r4
 	add sp, #0x28
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -77692,7 +77692,7 @@ sub_803AE58: @ 0x0803AE58
 	adds r2, r3, #0
 	movs r3, #0xaa
 	ldr r4, _0803AE9C @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	add sp, #0x14
 	pop {r3}
 	mov r8, r3
@@ -77740,7 +77740,7 @@ sub_803AEA0: @ 0x0803AEA0
 	ldr r3, [r1, #0xc]
 	mov r1, sl
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x48]
 	movs r1, #0
 	cmp r0, #0
@@ -77769,7 +77769,7 @@ _0803AF0C:
 	mov r0, r8
 	ldr r3, [r3, #0x10]
 	mov r1, sl
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r1, sp
 	mov r0, r8
 	ldm r0!, {r3, r4, r7}
@@ -77843,7 +77843,7 @@ _0803AFAE:
 	ldr r0, [r2]
 	ldr r2, [r0, #0x48]
 	mov r0, sb
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r0, #0
 	ldr r1, [sp, #0x60]
 	ldr r0, [r1]
@@ -77880,13 +77880,13 @@ _0803AFE8:
 _0803AFF6:
 	ldr r1, [r3, #0x18]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	str r0, [sp, #0x5c]
 	mov r7, sb
 	ldr r0, [r7]
 	ldr r1, [r0, #0x1c]
 	mov r0, sb
-	bl sub_80D3910
+	bl _call_via_r1
 	mov sb, r0
 	movs r0, #0
 	str r0, [sp, #0x64]
@@ -77981,7 +77981,7 @@ sub_803B0A8: @ 0x0803B0A8
 	adds r1, #0xd4
 	ldrb r1, [r1]
 	ldr r2, [r2, #0x4c]
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r2, r7, #0
 	adds r2, #0xe8
 	ldr r1, [r2]
@@ -78237,7 +78237,7 @@ _0803B280:
 	ldrb r2, [r2]
 	ldr r4, [r3, #0x54]
 	movs r3, #1
-	bl sub_80D391C
+	bl _call_via_r4
 	add sp, #0x28
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -78283,12 +78283,12 @@ _0803B2E0:
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x18]
-	bl sub_80D3910
+	bl _call_via_r1
 	str r0, [sp, #4]
 	ldr r0, [r4]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x1c]
-	bl sub_80D3910
+	bl _call_via_r1
 	str r0, [sp, #8]
 	adds r0, r4, #0
 	adds r0, #0xe8
@@ -78385,13 +78385,13 @@ _0803B39A:
 	ldr r0, [r1]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x18]
-	bl sub_80D3910
+	bl _call_via_r1
 	str r0, [sp, #0x18]
 	mov r2, sb
 	ldr r0, [r2]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x1c]
-	bl sub_80D3910
+	bl _call_via_r1
 	str r0, [sp, #0x1c]
 	mov r8, r4
 	cmp r8, sl
@@ -78453,7 +78453,7 @@ _0803B3D4:
 	adds r2, r5, #0
 	movs r3, #0x55
 	ldr r4, _0803B450 @ =0x030004DC
-	bl sub_80D391C
+	bl _call_via_r4
 	adds r7, #0x1c
 	movs r1, #1
 	add r8, r1
@@ -78733,7 +78733,7 @@ sub_803B718: @ 0x0803B718
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0803B7FE:
 	str r5, [sp]
 	mov r0, sp
@@ -78748,7 +78748,7 @@ _0803B7FE:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0803B81C:
 	adds r0, r7, #0
 	add sp, #0x14
@@ -79143,7 +79143,7 @@ _0803BB2A:
 	ldr r2, [r0, #0x1c]
 	adds r0, r4, #0
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 _0803BB3A:
 	ldrb r0, [r7, #0xb]
 	lsrs r0, r0, #7
@@ -79324,7 +79324,7 @@ _0803BC80:
 	ldr r2, [r0, #0x10]
 	mov r0, sl
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	b _0803BCD8
 	.align 2, 0
 _0803BCA4: .4byte 0x08083F40
@@ -79351,7 +79351,7 @@ _0803BCA8:
 	ldr r2, [r0, #0x14]
 	mov r0, sl
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 _0803BCD8:
 	ldrb r1, [r7, #0xb]
 	lsrs r1, r1, #7
@@ -79886,7 +79886,7 @@ _0803C0DC:
 	ldrh r2, [r0]
 	add r0, sp, #4
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r5, [sp, #0x14]
 	adds r0, r4, #0
 	adds r0, #0x30
@@ -79912,7 +79912,7 @@ _0803C116:
 	ldr r0, [r3, #8]
 	ldr r2, [r0, #0x10]
 	adds r0, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, _0803C4D4 @ =0x080F1A34
 	ldrb r0, [r7, #0xc]
 	lsls r0, r0, #2
@@ -79961,7 +79961,7 @@ _0803C152:
 	ldrh r2, [r0]
 	add r0, sp, #4
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	cmp r4, #0
 	beq _0803C1CE
 	ldr r4, [sp, #0xc]
@@ -79988,7 +79988,7 @@ _0803C1B2:
 	ldr r0, [r2, #8]
 	ldr r2, [r0, #0x10]
 	ldr r0, [sp, #0x94]
-	bl sub_80D3914
+	bl _call_via_r2
 _0803C1CE:
 	ldr r0, [sp, #4]
 	ldr r1, [r0, #4]
@@ -80096,7 +80096,7 @@ _0803C26C:
 	ldrh r2, [r0]
 	add r0, sp, #4
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	cmp r4, #0
 	beq _0803C2E0
 	ldr r4, [sp, #0xc]
@@ -80123,7 +80123,7 @@ _0803C2C4:
 	ldr r0, [r3, #8]
 	ldr r2, [r0, #0x10]
 	adds r0, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 _0803C2E0:
 	ldr r0, [sp, #4]
 	ldr r1, [r0, #4]
@@ -80333,7 +80333,7 @@ _0803C46C:
 	adds r0, r1, #0
 	adds r1, r5, #0
 	str r3, [sp, #0x70]
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r4, #0x18
 	adds r7, #0x80
 	movs r2, #0xc0
@@ -80794,7 +80794,7 @@ _0803C7EC:
 	ldr r2, [r0, #0x10]
 	ldr r0, [sp, #0x8c]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	strb r5, [r7]
 _0803C83A:
 	mov r0, sb
@@ -80845,7 +80845,7 @@ _0803C83A:
 	ldr r2, [r0, #0x10]
 	adds r0, r1, #0
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	strb r4, [r5]
 _0803C8A2:
 	movs r0, #0
@@ -80960,7 +80960,7 @@ _0803C922:
 	ldr r2, [r0, #0x10]
 	adds r0, r1, #0
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	strb r4, [r7]
 _0803C988:
 	movs r0, #0
@@ -81073,13 +81073,13 @@ _0803CA06:
 	add r0, sp, #0x30
 	ldr r3, [r4, #0xc]
 	adds r1, r6, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x30]
 	ldrh r2, [r0]
 	mov r0, sp
 	ldr r3, [r4, #0x10]
 	adds r1, r6, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r2, [sp, #8]
 	mov r1, sl
 	lsls r0, r1, #5
@@ -81094,7 +81094,7 @@ _0803CA06:
 	ldr r2, [r0, #0x10]
 	ldr r0, [sp, #0x8c]
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	mov r0, sb
 	strb r7, [r0]
 _0803CA9A:
@@ -81221,13 +81221,13 @@ _0803CB5A:
 	add r0, sp, #0x40
 	ldr r3, [r4, #0xc]
 	adds r1, r5, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x40]
 	ldrh r2, [r0]
 	mov r0, sp
 	ldr r3, [r4, #0x10]
 	adds r1, r5, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	movs r2, #0xc7
 	lsls r2, r2, #2
 	adds r3, r6, r2
@@ -81264,7 +81264,7 @@ _0803CBF4:
 	ldr r2, [r0, #0x10]
 	ldr r0, [sp, #0x8c]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 _0803CBFE:
 	movs r0, #0xbf
 	lsls r0, r0, #2
@@ -81288,7 +81288,7 @@ _0803CBFE:
 	ldr r2, [r0, #0x10]
 	ldr r0, [sp, #0x8c]
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 _0803CC2E:
 	movs r0, #0
 	strb r0, [r7]
@@ -81359,13 +81359,13 @@ _0803CC72:
 	ldr r3, [r4, #0xc]
 	adds r1, r6, #0
 	movs r2, #5
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x50]
 	ldrh r2, [r0]
 	mov r0, sp
 	ldr r3, [r4, #0x10]
 	adds r1, r6, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r2, [sp, #8]
 	lsls r0, r7, #5
 	ldr r1, _0803CD44 @ =0x06010000
@@ -81379,7 +81379,7 @@ _0803CC72:
 	ldr r2, [r0, #0x10]
 	ldr r0, [sp, #0x8c]
 	adds r1, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	mov r1, sb
 	mov r0, sl
 	strb r1, [r0]
@@ -82370,12 +82370,12 @@ sub_803D4D8: @ 0x0803D4D8
 	ldr r0, [r5, #4]
 	ldr r1, [r0, #0x1c]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r4, r0, #0
 	ldr r0, [r5, #4]
 	ldr r1, [r0, #0x20]
 	adds r0, r5, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r2, r0, #0
 	adds r0, r5, #0
 	adds r0, #8
@@ -82591,7 +82591,7 @@ sub_803D688: @ 0x0803D688
 	adds r4, r1, #0
 	adds r0, r2, #0
 	ldr r1, [r4]
-	bl sub_80D3910
+	bl _call_via_r1
 	mov sl, r0
 	movs r0, #0
 	mov ip, r0
@@ -86816,7 +86816,7 @@ _0803F740:
 	ldr r0, [r0]
 	ldr r2, [r0, #0x10]
 	adds r0, r5, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	b _0803F7D6
 _0803F762:
 	ldr r1, [r5, #8]
@@ -117537,7 +117537,7 @@ _0804F9AE:
 	ldr r2, [r0, #0x1c]
 	adds r0, r4, #0
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 _0804F9C0:
 	ldr r0, [r7, #8]
 	cmp r0, #0
@@ -117577,7 +117577,7 @@ _0804F9E2:
 	ldrh r2, [r0]
 	adds r0, r5, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r6, r8
 	lsls r0, r6, #0x1e
 	str r5, [sp, #0x90]
@@ -118010,7 +118010,7 @@ _0804FD66:
 	adds r1, r7, r4
 	ldr r2, [r0, #0x10]
 	adds r0, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r0, #0xf0
 	ldr r5, [sp, #0x90]
 	strh r0, [r5]
@@ -118086,7 +118086,7 @@ _0804FDE2:
 	ldrh r2, [r0]
 	ldr r0, [sp, #0x90]
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	lsls r5, r5, #0x1e
 	cmp r5, #0
 	bge _0804FEBC
@@ -118734,14 +118734,14 @@ _08050310:
 	ldr r2, [r0, #0x10]
 	adds r0, r1, #0
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 _08050332:
 	ldr r2, [sp, #0xd8]
 	ldr r0, [r2, #8]
 	ldr r2, [r0, #0x10]
 	ldr r0, [sp, #0xd8]
 	ldr r1, [sp, #0xb0]
-	bl sub_80D3914
+	bl _call_via_r2
 	b _08050382
 
 	non_word_aligned_thumb_func_start sub_08050342
@@ -118776,7 +118776,7 @@ sub_08050342: @ 0x08050342
 	ldr r2, [r0, #0x14]
 	adds r0, r6, #0
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 _08050382:
 	ldr r0, [r7, #8]
 	ldr r1, _08050398 @ =0x080E78F0
@@ -120675,7 +120675,7 @@ sub_8051504: @ 0x08051504
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, _080515A8 @ =0x000008BC
 	adds r0, r6, r1
 	str r5, [r0]
@@ -120806,7 +120806,7 @@ _08051664:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r0, #3
 	str r0, [r5]
 	b _0805169A
@@ -120843,7 +120843,7 @@ _080516A6:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080516CA:
 	ldr r1, [sp, #4]
 	cmp r1, #0
@@ -120852,7 +120852,7 @@ _080516CA:
 	ldr r2, [r0, #0xc]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080516DC:
 	mov r0, sb
 	add sp, #0x14
@@ -121517,7 +121517,7 @@ _08051C54:
 	ldrh r2, [r0]
 	add r0, sp, #0xc
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r4, [sp, #0x1c]
 	movs r2, #0xa4
 	lsls r2, r2, #4
@@ -121665,7 +121665,7 @@ _08051DBE:
 	ldrh r2, [r0]
 	add r0, sp, #0x3c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r6, sp, #0x3c
 	adds r0, r6, #0
 	adds r1, r6, #0
@@ -121914,7 +121914,7 @@ _08051FA0:
 	ldrh r2, [r0]
 	add r0, sp, #0x3c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r6, sp, #0x3c
 	adds r0, r6, #0
 	adds r1, r6, #0
@@ -122193,7 +122193,7 @@ sub_80521BC: @ 0x080521BC
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080521D8:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -122202,7 +122202,7 @@ _080521D8:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080521EA:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -122229,7 +122229,7 @@ sub_80521FC: @ 0x080521FC
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0805221E:
 	ldr r1, [r4, #8]
 	movs r0, #0
@@ -123338,7 +123338,7 @@ _08052BA6:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	bl _08053462
 	.align 2, 0
 _08052BF0: .4byte 0x00002328
@@ -124182,7 +124182,7 @@ _080532B8:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, _080532E8 @ =0x00002328
 	adds r1, r5, r0
 _080532DA:
@@ -124594,7 +124594,7 @@ _080535EA:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0805360E:
 	ldr r1, [sp, #4]
 	cmp r1, #0
@@ -124603,7 +124603,7 @@ _0805360E:
 	ldr r2, [r0, #0xc]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08053620:
 	ldr r0, [sp, #0x2c]
 	add sp, #0x48
@@ -126839,7 +126839,7 @@ _08054918:
 	ldrh r2, [r0]
 	mov r0, sp
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r6, #0
 	bl sub_8008910
 	adds r4, r0, #0
@@ -128019,7 +128019,7 @@ sub_8055264: @ 0x08055264
 	ldrh r2, [r0]
 	add r0, sp, #0x20
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0x20
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -128069,7 +128069,7 @@ _080552F0:
 	ldrh r2, [r0]
 	mov r0, sl
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sl
 	mov r1, sl
 	movs r2, #0x20
@@ -128142,7 +128142,7 @@ _0805538E:
 	ldrh r2, [r0]
 	add r0, sp, #0x20
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
@@ -128204,7 +128204,7 @@ _08055408:
 	ldrh r2, [r0]
 	mov r0, sb
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sl
 	mov r1, sl
 	movs r2, #0x20
@@ -128303,7 +128303,7 @@ _080554CE:
 	ldrh r2, [r0]
 	mov r0, sb
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r4, sl
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -128373,7 +128373,7 @@ _0805556E:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
@@ -128415,7 +128415,7 @@ _080555CA:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
@@ -128464,7 +128464,7 @@ _08055628:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
@@ -128552,7 +128552,7 @@ _080556DC:
 	ldrh r2, [r0]
 	add r0, sp, #0x20
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sl
 	mov r1, sl
 	movs r2, #0x20
@@ -128675,7 +128675,7 @@ _080557E8:
 	ldrh r2, [r0]
 	mov r0, sl
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sl
 	mov r1, sl
 	movs r2, #0x20
@@ -130346,7 +130346,7 @@ sub_08056442: @ 0x08056442
 	ldrh r2, [r0]
 	add r0, sp, #0x40
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
@@ -130460,7 +130460,7 @@ _08056536:
 	ldrh r2, [r0]
 	add r0, sp, #0x40
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, r8
 	mov r1, r8
 	movs r2, #0x20
@@ -130550,7 +130550,7 @@ _080565F2:
 	ldrh r2, [r0]
 	mov r0, r8
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, r8
 	mov r1, r8
 	movs r2, #0x20
@@ -130639,7 +130639,7 @@ _080566B4:
 	ldrh r2, [r0]
 	add r0, sp, #0x40
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
@@ -131241,7 +131241,7 @@ _08056B2A:
 	ldrh r2, [r0]
 	add r0, sp, #0x40
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
@@ -131499,7 +131499,7 @@ _08056D26:
 	ldrh r2, [r0]
 	add r0, sp, #0x40
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
@@ -131768,7 +131768,7 @@ _08056F30:
 	ldrh r2, [r0]
 	add r0, sp, #0x40
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
@@ -132038,7 +132038,7 @@ _08057144:
 	ldrh r2, [r0]
 	add r0, sp, #0x40
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
@@ -132315,7 +132315,7 @@ _08057366:
 	ldrh r2, [r0]
 	add r0, sp, #0x40
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
@@ -132584,7 +132584,7 @@ _08057572:
 	ldrh r2, [r0]
 	add r0, sp, #0x40
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
@@ -132850,7 +132850,7 @@ _0805776E:
 	ldrh r2, [r0]
 	add r0, sp, #0x40
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
@@ -132933,7 +132933,7 @@ _08057824:
 	ldrh r2, [r0]
 	add r0, sp, #0x40
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r4, sb
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -133026,7 +133026,7 @@ _080578DE:
 	ldrh r2, [r0]
 	mov r0, sb
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
@@ -133672,7 +133672,7 @@ sub_8057E1C: @ 0x08057E1C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08057E38:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -133681,7 +133681,7 @@ _08057E38:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08057E4A:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -133708,7 +133708,7 @@ sub_8057E5C: @ 0x08057E5C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08057E7E:
 	ldr r1, [r4, #8]
 	movs r0, #0
@@ -135053,7 +135053,7 @@ _080589BC:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 _080589EE:
 	ldr r3, _08058A24 @ =0x00001424
 	adds r0, r6, r3
@@ -135479,7 +135479,7 @@ _08058D54:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r4, _08058D84 @ =0x00001424
 	adds r1, r6, r4
 _08058D76:
@@ -135555,7 +135555,7 @@ _08058DD4:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08058E10:
 	ldr r1, [sp, #4]
 	cmp r1, #0
@@ -135566,7 +135566,7 @@ _08058E1A:
 	ldr r2, [r0, #0xc]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	bl _08059764
 	.align 2, 0
 _08058E2C: .4byte 0x00002C4A
@@ -135680,7 +135680,7 @@ _08058E4C:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r1, _08058FB4 @ =0x00001424
 	adds r0, r6, r1
 	movs r2, #0
@@ -136120,7 +136120,7 @@ _080592FC:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r3, _08059324 @ =0x00001424
 	adds r1, r6, r3
 	b _08059338
@@ -136254,7 +136254,7 @@ _08059370:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	subs r7, #0x32
 	b _08059722
 	.align 2, 0
@@ -136553,7 +136553,7 @@ _080596BC:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r2, _080596EC @ =0x00001424
 	adds r1, r6, r2
 _080596DE:
@@ -136612,7 +136612,7 @@ _0805972E:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08059752:
 	ldr r1, [sp, #4]
 	cmp r1, #0
@@ -136621,7 +136621,7 @@ _08059752:
 	ldr r2, [r0, #0xc]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08059764:
 	ldr r0, [sp, #0x1c]
 	add sp, #0x24
@@ -137290,7 +137290,7 @@ sub_8059C94: @ 0x08059C94
 	ldrh r2, [r0]
 	add r0, sp, #0x2c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0x2c
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -137314,7 +137314,7 @@ sub_8059C94: @ 0x08059C94
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r4, #0
 	adds r1, r4, #0
 	movs r2, #0x20
@@ -137375,7 +137375,7 @@ _08059D76:
 	ldrh r2, [r0]
 	add r0, sp, #0x2c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, r8
 	mov r1, r8
 	movs r2, #0x20
@@ -138578,7 +138578,7 @@ sub_805A744: @ 0x0805A744
 	ldrh r2, [r0]
 	adds r0, r7, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r7, #0
 	adds r1, r7, #0
 	movs r2, #0x20
@@ -138686,7 +138686,7 @@ _0805A874:
 	ldrh r2, [r0]
 	add r0, sp, #0x3c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x64]
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -140118,7 +140118,7 @@ sub_805B38C: @ 0x0805B38C
 	ldrh r2, [r0]
 	add r0, sp, #0x20
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0x20
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -140212,7 +140212,7 @@ _0805B47A:
 	ldrh r2, [r0]
 	add r0, sp, #0x20
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
@@ -140269,7 +140269,7 @@ _0805B4E8:
 	ldrh r2, [r0]
 	mov r0, sb
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #0x20
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -140340,7 +140340,7 @@ _0805B57E:
 	ldrh r2, [r0]
 	add r0, sp, #0x20
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #0x20
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -140417,7 +140417,7 @@ _0805B610:
 	ldrh r2, [r0]
 	add r0, sp, #0x20
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #0x20
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -140497,7 +140497,7 @@ _0805B6D0:
 	ldrh r2, [r0]
 	add r0, sp, #0x20
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #0x20
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -140568,7 +140568,7 @@ _0805B766:
 	ldrh r2, [r0]
 	add r0, sp, #0x20
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #0x20
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -140735,7 +140735,7 @@ _0805B8A8:
 	ldrh r2, [r0]
 	add r0, sp, #0x20
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #0x20
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -140786,7 +140786,7 @@ _0805B93A:
 	ldr r3, [r4, #0xc]
 	adds r1, r5, #0
 	mov r2, sl
-	bl sub_80D3918
+	bl _call_via_r3
 	lsls r1, r6, #2
 	ldr r0, [sp, #0x40]
 	adds r0, r0, r1
@@ -140794,7 +140794,7 @@ _0805B93A:
 	add r0, sp, #0x20
 	ldr r3, [r4, #0x10]
 	adds r1, r5, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
@@ -140910,7 +140910,7 @@ _0805BA32:
 	ldr r3, [r4, #0xc]
 	adds r1, r6, #0
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	lsls r1, r5, #2
 	ldr r0, [sp, #0x48]
 	adds r0, r0, r1
@@ -140918,7 +140918,7 @@ _0805BA32:
 	add r0, sp, #0x20
 	ldr r3, [r4, #0x10]
 	adds r1, r6, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
@@ -140975,7 +140975,7 @@ _0805BAAA:
 	ldrh r2, [r0]
 	mov r0, sb
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #0x20
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -141026,7 +141026,7 @@ _0805BB24:
 	ldr r3, [r4, #0xc]
 	adds r1, r6, #0
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	lsls r1, r5, #2
 	ldr r0, [sp, #0x50]
 	adds r0, r0, r1
@@ -141043,7 +141043,7 @@ _0805BB60:
 	add r0, sp, #0x20
 	ldr r3, [r4, #0x10]
 	adds r1, r6, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sb
 	mov r1, sb
 	movs r2, #0x20
@@ -141100,7 +141100,7 @@ _0805BBB8:
 	ldrh r2, [r0]
 	mov r0, sb
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #0x20
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -141290,7 +141290,7 @@ _0805BD40:
 	ldrh r2, [r0]
 	add r0, sp, #0x40
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r6, #0
 	adds r1, r6, #0
 	movs r2, #0x20
@@ -141622,7 +141622,7 @@ _0805BFEC:
 	ldrh r2, [r0]
 	add r0, sp, #0x40
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x84]
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -141731,7 +141731,7 @@ _0805C0BE:
 	ldrh r2, [r0]
 	ldr r0, [sp, #0x84]
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x84]
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -141868,7 +141868,7 @@ _0805C1E4:
 	ldrh r2, [r0]
 	add r0, sp, #0x40
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x84]
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -142140,7 +142140,7 @@ _0805C3C8:
 	ldrh r2, [r0]
 	add r0, sp, #0x40
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x84]
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -142227,7 +142227,7 @@ _0805C4A2:
 	ldrh r2, [r0]
 	add r0, sp, #0x40
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x84]
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -143567,7 +143567,7 @@ sub_805CEFC: @ 0x0805CEFC
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0805CF18:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -143576,7 +143576,7 @@ _0805CF18:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0805CF2A:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -143603,7 +143603,7 @@ sub_805CF3C: @ 0x0805CF3C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0805CF5E:
 	ldr r1, [r4, #8]
 	movs r0, #0
@@ -143946,7 +143946,7 @@ _0805D204:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r3, #0
 	mov r8, r3
 _0805D254:
@@ -144478,7 +144478,7 @@ _0805D6A8:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r3, _0805D6D8 @ =0x00000ADA
 	adds r1, r6, r3
 _0805D6CA:
@@ -144534,7 +144534,7 @@ _0805D71A:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0805D73C:
 	ldr r1, [sp, #4]
 	cmp r1, #0
@@ -144543,7 +144543,7 @@ _0805D73C:
 	ldr r2, [r0, #0xc]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0805D74E:
 	mov r0, sb
 	add sp, #0x1c
@@ -145133,7 +145133,7 @@ sub_805DC24: @ 0x0805DC24
 	ldrh r2, [r0]
 	add r0, sp, #0x2c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0x2c
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -145617,7 +145617,7 @@ sub_805DFC4: @ 0x0805DFC4
 	ldrh r2, [r0]
 	add r0, sp, #0x3c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0x3c
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -145715,7 +145715,7 @@ _0805E0DC:
 	ldrh r2, [r0]
 	add r0, sp, #0x3c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r7, sp, #0x3c
 	adds r0, r7, #0
 	adds r1, r7, #0
@@ -145974,7 +145974,7 @@ _0805E2D6:
 	ldrh r2, [r0]
 	add r0, sp, #0x3c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r7, sp, #0x3c
 	adds r0, r7, #0
 	adds r1, r7, #0
@@ -146415,7 +146415,7 @@ sub_805E658: @ 0x0805E658
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0805E674:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -146424,7 +146424,7 @@ _0805E674:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0805E686:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -146451,7 +146451,7 @@ sub_805E698: @ 0x0805E698
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0805E6BA:
 	ldr r1, [r4, #8]
 	movs r0, #0
@@ -146656,7 +146656,7 @@ sub_805E824: @ 0x0805E824
 	stm r0!, {r1}
 	ldr r3, [r1]
 	ldr r3, [r3, #0xc]
-	bl sub_80D3918
+	bl _call_via_r3
 	movs r0, #0
 	strh r0, [r4, #0xc]
 	ldr r0, [r4, #4]
@@ -146692,7 +146692,7 @@ sub_805E860: @ 0x0805E860
 	ldr r3, [r1]
 	mov r0, sp
 	ldr r3, [r3, #0xc]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp]
 	ldr r1, [sp, #4]
 	str r0, [r4, #4]
@@ -147514,7 +147514,7 @@ sub_805EE44: @ 0x0805EE44
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r3, _0805EF08 @ =0x00006422
 	adds r1, r5, r3
 	movs r0, #4
@@ -147573,7 +147573,7 @@ _0805EF38:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r2, _0805EF60 @ =0x00006422
 	adds r1, r5, r2
 	b _0805F090
@@ -147611,7 +147611,7 @@ _0805EF88:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r2, _0805EFB0 @ =0x00006422
 	adds r1, r5, r2
 	b _0805F090
@@ -147847,7 +147847,7 @@ _0805F15C:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	b _0805F1C2
 	.align 2, 0
 _0805F19C: .4byte 0x00006420
@@ -147864,7 +147864,7 @@ _0805F1A4:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 _0805F1C2:
 	ldr r0, _0805F1D0 @ =0x00006422
 	adds r1, r5, r0
@@ -147885,7 +147885,7 @@ _0805F1D4:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r2, _0805F230 @ =0x00006422
 	adds r1, r5, r2
 	movs r0, #0xa
@@ -148396,7 +148396,7 @@ _0805F5AC:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0805F5D0:
 	ldr r1, [sp, #4]
 	cmp r1, #0
@@ -148405,7 +148405,7 @@ _0805F5D0:
 	ldr r2, [r0, #0xc]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0805F5E2:
 	ldr r0, [sp, #0x30]
 	add sp, #0x50
@@ -149175,7 +149175,7 @@ sub_805FD04: @ 0x0805FD04
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0805FD20:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -149184,7 +149184,7 @@ _0805FD20:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0805FD32:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -149211,7 +149211,7 @@ sub_805FD44: @ 0x0805FD44
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0805FD66:
 	ldr r1, [r4, #8]
 	movs r0, #0
@@ -169605,13 +169605,13 @@ _0806947E:
 	adds r0, r5, #0
 	ldr r3, [r6, #0xc]
 	adds r1, r4, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [r5]
 	ldrh r2, [r0]
 	mov r0, r8
 	ldr r3, [r6, #0x10]
 	adds r1, r4, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	movs r0, #0x10
 	str r0, [sp, #0xc]
 	add r1, sp, #8
@@ -170708,7 +170708,7 @@ _08069D2C:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08069D4A:
 	str r5, [r6]
 _08069D4C:
@@ -170728,7 +170728,7 @@ _08069D4C:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08069D72:
 	add sp, #8
 	pop {r4, r5, r6}
@@ -170861,7 +170861,7 @@ sub_8069E58: @ 0x08069E58
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08069E74:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -170870,7 +170870,7 @@ _08069E74:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08069E86:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -171228,7 +171228,7 @@ _0806A184:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0806A1D6:
 	adds r0, r7, #0
 	add sp, #0x14
@@ -175383,7 +175383,7 @@ _0806C162:
 	ldrh r2, [r0]
 	ldr r0, [sp, #0x2c4]
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r7, #0
 	bl sub_8008910
 	adds r4, r0, #0
@@ -175564,7 +175564,7 @@ _0806C2E4:
 	ldrh r2, [r0]
 	ldr r0, [sp, #0x2d0]
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r7, #0
 	bl sub_8008910
 	adds r4, r0, #0
@@ -175767,7 +175767,7 @@ _0806C43C:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0x60]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r3, #0
 	str r3, [sp, #0x25c]
 
@@ -175876,7 +175876,7 @@ _0806C562:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0806C574:
 	ldr r1, [sp, #0x60]
 	cmp r1, #0
@@ -175887,7 +175887,7 @@ _0806C57E:
 	ldr r2, [r0, #0xc]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	bl sub_0806D8B2
 _0806C58E:
 	movs r6, #0x18
@@ -176892,7 +176892,7 @@ _0806CD58:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0x60]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	b _0806CDEA
 	.align 2, 0
 _0806CD9C: .4byte 0x00004174
@@ -176925,7 +176925,7 @@ _0806CDA4:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0x60]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, _0806CE2C @ =0x00004174
 	adds r1, r7, r0
 	movs r0, #9
@@ -177027,7 +177027,7 @@ _0806CE8A:
 	ldrh r2, [r0]
 	adds r0, r6, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r1, sl
 	movs r5, #0x88
 	lsls r5, r5, #1
@@ -177277,7 +177277,7 @@ _0806D076:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r1, sl
 	adds r0, r7, #0
 	adds r0, #0x9c
@@ -177511,7 +177511,7 @@ _0806D23A:
 	ldrh r2, [r0]
 	adds r0, r6, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r4, sl
 	adds r1, r4, #0
 	adds r0, r7, #0
@@ -178417,7 +178417,7 @@ sub_806D8C8: @ 0x0806D8C8
 	ldr r2, [r0, #8]
 	adds r0, r4, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0806D904:
 	adds r0, r7, #0
 	add sp, #4
@@ -178442,7 +178442,7 @@ sub_806D918: @ 0x0806D918
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0806D934:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -178476,7 +178476,7 @@ sub_806D948: @ 0x0806D948
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0806D978:
 	adds r0, r4, #0
 	add sp, #0xc
@@ -178738,7 +178738,7 @@ sub_806DB38: @ 0x0806DB38
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r0, #0
 	mov r8, r0
 	add r1, sp, #8
@@ -178912,7 +178912,7 @@ _0806DCF8:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 _0806DD16:
 	ldr r0, _0806DD28 @ =0x0000044C
 	adds r1, r5, r0
@@ -178959,7 +178959,7 @@ _0806DD50:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0806DD76:
 	ldr r1, [sp, #4]
 	cmp r1, #0
@@ -178968,7 +178968,7 @@ _0806DD76:
 	ldr r2, [r0, #0xc]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0806DD88:
 	mov r0, sl
 	add sp, #0x18
@@ -180551,7 +180551,7 @@ sub_806EA00: @ 0x0806EA00
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0806EA1C:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -180585,7 +180585,7 @@ sub_806EA30: @ 0x0806EA30
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0806EA60:
 	adds r0, r4, #0
 	add sp, #0xc
@@ -180635,7 +180635,7 @@ sub_806EA78: @ 0x0806EA78
 	ldr r1, [r0, #8]
 	ldr r2, [r1, #0x10]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	b _0806EAD8
 	.align 2, 0
 _0806EAC4: .4byte 0x080E5B80
@@ -180692,7 +180692,7 @@ sub_806EAF4: @ 0x0806EAF4
 	ldr r1, [r0, #8]
 	ldr r2, [r1, #0x10]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	b _0806EB54
 	.align 2, 0
 _0806EB40: .4byte 0x080E5B80
@@ -181348,7 +181348,7 @@ _0806F016:
 	ldrh r2, [r0]
 	add r0, sp, #8
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #8
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -181376,7 +181376,7 @@ _0806F09C:
 	ldrh r2, [r0]
 	add r0, sp, #4
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #4
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -181403,7 +181403,7 @@ _0806F0D6:
 	ldrh r2, [r0]
 	add r0, sp, #4
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #4
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -181431,7 +181431,7 @@ _0806F110:
 	ldrh r2, [r0]
 	add r0, sp, #4
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #4
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -183585,7 +183585,7 @@ _0807015A:
 	ldrh r2, [r0]
 	add r0, sp, #4
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #4
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -184558,7 +184558,7 @@ _08070988:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080709A8:
 	ldr r1, [sp, #0x30]
 	str r7, [r1, #4]
@@ -184570,7 +184570,7 @@ _080709A8:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080709C0:
 	ldr r0, [sp, #0x30]
 	add sp, #0x48
@@ -184598,7 +184598,7 @@ sub_80709D8: @ 0x080709D8
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080709F4:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -184779,7 +184779,7 @@ _08070B1A:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08070B5E:
 	mov r0, sl
 	add sp, #0x18
@@ -185355,14 +185355,14 @@ _08070F88:
 	add r0, sp, #0xb4
 	ldr r3, [r4, #0xc]
 	add r1, sp, #0x18
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #0xb4
 	ldr r0, [r0]
 	ldrh r2, [r0]
 	adds r0, r5, #0
 	ldr r3, [r4, #0x10]
 	add r1, sp, #0x18
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x50]
 	str r0, [sp, #0x10]
 	ldr r0, [sp, #0x58]
@@ -187183,14 +187183,14 @@ _08071D32:
 	add r0, sp, #0xe8
 	ldr r3, [r4, #0xc]
 	add r1, sp, #0x18
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #0xe8
 	ldr r0, [r0]
 	ldrh r2, [r0]
 	adds r0, r5, #0
 	ldr r3, [r4, #0x10]
 	add r1, sp, #0x18
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x50]
 	str r0, [sp, #0x10]
 	ldr r0, [sp, #0x58]
@@ -194013,14 +194013,14 @@ _08075136:
 	ldr r3, [r4, #0xc]
 	add r1, sp, #0x18
 	ldr r2, _08075218 @ =0x0000086B
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #0x200
 	ldr r0, [r0]
 	ldrh r2, [r0]
 	add r0, sp, #0x78
 	ldr r3, [r4, #0x10]
 	add r1, sp, #0x18
-	bl sub_80D3918
+	bl _call_via_r3
 	add r1, sp, #0x78
 	adds r0, r1, #0
 	movs r2, #0x20
@@ -194492,7 +194492,7 @@ _08075504:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08075522:
 	str r5, [r6]
 _08075524:
@@ -194512,7 +194512,7 @@ _08075524:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0807554A:
 	add sp, #8
 	pop {r4, r5, r6}
@@ -194636,7 +194636,7 @@ sub_807561C: @ 0x0807561C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08075638:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -194645,7 +194645,7 @@ _08075638:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0807564A:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -195313,7 +195313,7 @@ _08075BEE:
 	ldr r1, [r0, #8]
 	ldr r2, [r1, #0x10]
 	adds r1, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	b _08075C68
 _08075C3A:
 	ldr r3, [r7, #0x18]
@@ -195337,7 +195337,7 @@ _08075C3A:
 	ldr r0, [r7]
 	ldr r2, [r0, #8]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 _08075C68:
 	movs r1, #0xc
 	ldrsh r0, [r7, r1]
@@ -195910,7 +195910,7 @@ _080760C6:
 	ldrh r2, [r0]
 	ldr r0, [sp, #0x90]
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r7, #0
 	bl sub_8008910
 	adds r2, r0, #0
@@ -196168,7 +196168,7 @@ _080762D4:
 	ldrh r2, [r0]
 	mov r0, r8
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r1, sp
 	adds r0, r7, #0
 	adds r0, #0xfc
@@ -196425,7 +196425,7 @@ _080764E4:
 	ldrh r2, [r0]
 	ldr r0, [sp, #0xb8]
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r1, sp
 	ldr r0, [sp, #0xb0]
 	ldm r0!, {r2, r3, r6}
@@ -196635,7 +196635,7 @@ _08076678:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r1, sp
 	adds r0, r7, #0
 	adds r0, #0x54
@@ -196842,7 +196842,7 @@ _080767FE:
 	ldrh r2, [r0]
 	adds r0, r4, #0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r1, sp
 	adds r0, r7, #0
 	adds r0, #0x8c
@@ -197039,7 +197039,7 @@ _0807697E:
 	adds r1, r0, r3
 	ldr r1, [r1]
 	ldr r1, [r1, #0xc]
-	bl sub_80D3910
+	bl _call_via_r1
 	add sp, #0xe4
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -197086,7 +197086,7 @@ sub_80769A0: @ 0x080769A0
 	ldr r1, [r0, #8]
 	ldr r2, [r1, #0x10]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r0, #0
 	mov r8, r0
 	adds r0, r6, #0
@@ -197133,7 +197133,7 @@ _08076A34:
 	ldr r1, [r0, #8]
 	ldr r2, [r1, #0x10]
 	mov r1, sb
-	bl sub_80D3914
+	bl _call_via_r2
 	b _08076A9C
 	.align 2, 0
 _08076A60: .4byte 0x080E5B80
@@ -197161,7 +197161,7 @@ _08076A68:
 	ldr r1, [r0, #8]
 	ldr r2, [r1, #0x10]
 	mov r1, sb
-	bl sub_80D3914
+	bl _call_via_r2
 _08076A9C:
 	add r3, sp, #0x14
 	ldrb r1, [r3]
@@ -197250,7 +197250,7 @@ _08076B20:
 	bics r1, r0
 	ldr r2, [r2, #0xc]
 	adds r0, r6, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r0, r6, #0
 	bl sub_8076BEC
 	lsls r5, r0, #4
@@ -197287,7 +197287,7 @@ sub_8076B64: @ 0x08076B64
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08076B86:
 	str r5, [r4]
 	pop {r4, r5}
@@ -197317,7 +197317,7 @@ sub_8076B94: @ 0x08076B94
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08076BBE:
 	str r5, [r6]
 	ldr r1, [r4]
@@ -197329,7 +197329,7 @@ _08076BBE:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08076BD6:
 	pop {r4, r5, r6}
 	pop {r0}
@@ -198547,7 +198547,7 @@ sub_8077490: @ 0x08077490
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r7, #0
 	add r0, sp, #8
 	mov r8, r0
@@ -198678,7 +198678,7 @@ _080775FE:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r4, _0807764C @ =0x0000072A
 	adds r1, r5, r4
 	movs r0, #7
@@ -198726,7 +198726,7 @@ _0807765E:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	b _08077796
 	.align 2, 0
 _080776A0: .4byte 0x0000072A
@@ -198828,7 +198828,7 @@ _08077758:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, _08077784 @ =0x0000072A
 	adds r1, r5, r0
 	movs r0, #6
@@ -198882,7 +198882,7 @@ _080777C0:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080777E4:
 	ldr r1, [sp, #4]
 	cmp r1, #0
@@ -198891,7 +198891,7 @@ _080777E4:
 	ldr r2, [r0, #0xc]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080777F6:
 	mov r0, sb
 	add sp, #0x14
@@ -199496,7 +199496,7 @@ sub_8077CE0: @ 0x08077CE0
 	ldr r1, [r0, #8]
 	ldr r2, [r1, #0x10]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	b _08077D40
 	.align 2, 0
 _08077D2C: .4byte 0x080E5B80
@@ -199553,7 +199553,7 @@ sub_8077D5C: @ 0x08077D5C
 	ldr r1, [r0, #8]
 	ldr r2, [r1, #0x10]
 	adds r1, r4, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	b _08077DBC
 	.align 2, 0
 _08077DA8: .4byte 0x080E5B80
@@ -199975,7 +199975,7 @@ _080780B2:
 	ldrh r2, [r0]
 	add r0, sp, #4
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #4
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -200666,7 +200666,7 @@ _080785E0:
 	ldrh r2, [r0]
 	add r0, sp, #4
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #4
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -201224,7 +201224,7 @@ _08078AA6:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08078AB8:
 	ldr r1, [sp, #0x78]
 	str r7, [r1, #4]
@@ -201236,7 +201236,7 @@ _08078AB8:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08078AD0:
 	ldr r0, [sp, #0x78]
 	add sp, #0x90
@@ -201694,7 +201694,7 @@ _08079154:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r4, #0
 _0807919E:
 	adds r0, r5, #0
@@ -202036,7 +202036,7 @@ _0807945C:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r6, _08079488 @ =0x00000A58
 	adds r1, r5, r6
 	movs r0, #6
@@ -202124,7 +202124,7 @@ _08079504:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r7, #0
 _08079530:
 	adds r0, r5, #0
@@ -202429,7 +202429,7 @@ _08079790:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r4, _080797BC @ =0x00000A58
 	adds r1, r5, r4
 	movs r0, #0xe
@@ -202499,7 +202499,7 @@ _08079814:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08079838:
 	ldr r1, [sp, #4]
 	cmp r1, #0
@@ -202508,7 +202508,7 @@ _08079838:
 	ldr r2, [r0, #0xc]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0807984A:
 	mov r0, sl
 	add sp, #0x20
@@ -204594,7 +204594,7 @@ sub_807A878: @ 0x0807A878
 	ldrh r2, [r0]
 	add r0, sp, #0x20
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0x20
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -204845,7 +204845,7 @@ _0807AAA4:
 	ldrh r2, [r0]
 	add r0, sp, #0x3c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r7, sp, #0x3c
 	adds r0, r7, #0
 	adds r1, r7, #0
@@ -205106,7 +205106,7 @@ _0807ACC2:
 	ldrh r2, [r0]
 	add r0, sp, #0x3c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r7, sp, #0x3c
 	adds r0, r7, #0
 	adds r1, r7, #0
@@ -205351,7 +205351,7 @@ _0807AE9C:
 	ldrh r2, [r0]
 	add r0, sp, #0x3c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0x3c
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -205802,7 +205802,7 @@ _0807B2AA:
 	ldrh r2, [r0]
 	add r0, sp, #0xb4
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0xb4
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -207707,7 +207707,7 @@ _0807C10A:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0xc]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r5, #0
 	str r5, [sp, #0x90]
 
@@ -207732,7 +207732,7 @@ _0807C1B0:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r0, #1
 	rsbs r0, r0, #0
 	bl _0807D05E
@@ -209183,7 +209183,7 @@ _0807CD5E:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0xc]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r3, _0807CE40 @ =0x000006A4
 	adds r1, r7, r3
 	movs r0, #0xa
@@ -209423,7 +209423,7 @@ _0807CFEC:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0xc]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	b _0807D054
 	.align 2, 0
 _0807D028: .4byte 0x00000889
@@ -209441,7 +209441,7 @@ _0807D02C:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r0, r4, #0
 	b _0807D05E
 	.align 2, 0
@@ -210069,7 +210069,7 @@ _0807D58E:
 	ldrh r2, [r0]
 	add r0, sp, #0xa0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0xe4]
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -210187,7 +210187,7 @@ _0807D666:
 	ldr r3, [sp, #0xe4]
 	ldr r1, [r3]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r4, #0
 	str r4, [sp, #0xdc]
 _0807D6E0:
@@ -210920,7 +210920,7 @@ _0807DCCC:
 	ldr r2, [r0, #8]
 	ldr r1, [r4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 _0807DD08:
 	adds r0, r7, #0
 	bl sub_80C96C4
@@ -210932,7 +210932,7 @@ _0807DD14:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, _0807DD34 @ =0x080E5A28
 	str r0, [sp, #0x18]
 	add sp, #0xe8
@@ -210985,7 +210985,7 @@ sub_807DD68: @ 0x0807DD68
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0807DD84:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -210994,7 +210994,7 @@ _0807DD84:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0807DD96:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -211147,7 +211147,7 @@ sub_807DE3C: @ 0x0807DE3C
 	ldrh r2, [r0]
 	add r0, sp, #0xa4
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0xa4
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -211243,7 +211243,7 @@ _0807DF50:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0xa0]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r4, #0
 	str r4, [sp, #0xcc]
 	ldr r1, _0807E1F4 @ =0x000006A4
@@ -211736,7 +211736,7 @@ _0807E3D0:
 	ldr r3, [sp, #0xd4]
 	ldr r1, [r3]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 _0807E406:
 	adds r0, r7, #0
 	bl sub_80C96C4
@@ -211748,7 +211748,7 @@ _0807E414:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, _0807E434 @ =0x080E5A28
 	str r0, [sp, #0x18]
 	add sp, #0xd8
@@ -212093,7 +212093,7 @@ _0807E6B4:
 	ldrh r2, [r0]
 	add r0, sp, #0xa4
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0xa4
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -212211,7 +212211,7 @@ _0807E78A:
 	ldr r3, [sp, #0xe8]
 	ldr r1, [r3]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r4, #0
 	str r4, [sp, #0xd4]
 _0807E804:
@@ -212908,7 +212908,7 @@ _0807ED9C:
 	ldr r3, [sp, #0xe8]
 	ldr r1, [r3]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 _0807EDE4:
 	adds r0, r7, #0
 	bl sub_80C96C4
@@ -212920,7 +212920,7 @@ _0807EDF0:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, _0807EE10 @ =0x080E5A28
 	str r0, [sp, #0x18]
 	add sp, #0xec
@@ -212973,7 +212973,7 @@ sub_807EE44: @ 0x0807EE44
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0807EE60:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -212982,7 +212982,7 @@ _0807EE60:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0807EE72:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -213423,7 +213423,7 @@ _0807F19E:
 	ldrh r2, [r0]
 	add r0, sp, #0xc0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0xc0
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -213541,7 +213541,7 @@ _0807F24C:
 	ldr r2, [r0, #8]
 	ldr r1, [r6]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r4, #0
 	str r4, [sp, #0xec]
 	mov sb, r6
@@ -213852,7 +213852,7 @@ _0807F520:
 	mov r3, sb
 	ldr r1, [r3]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 _0807F54E:
 	adds r0, r7, #0
 	bl sub_80C96C4
@@ -213864,7 +213864,7 @@ _0807F55C:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, _0807F57C @ =0x080E5A28
 	str r0, [sp, #0x34]
 	add sp, #0xf4
@@ -213917,7 +213917,7 @@ sub_807F5B0: @ 0x0807F5B0
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0807F5CC:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -213926,7 +213926,7 @@ _0807F5CC:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0807F5DE:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -214199,7 +214199,7 @@ _0807F7FE:
 	ldrh r2, [r0]
 	add r0, sp, #0xa0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0xa0
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -214667,7 +214667,7 @@ _0807FB3C:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r0, #0
 	str r0, [sp, #0x3c]
 _0807FBBA:
@@ -215674,7 +215674,7 @@ _080803EC:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 _08080430:
 	adds r0, r6, #0
 	bl sub_80C96C4
@@ -215688,7 +215688,7 @@ sub_08080440: @ 0x08080440
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	add sp, #0x44
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -215737,7 +215737,7 @@ sub_808048C: @ 0x0808048C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080804A8:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -215746,7 +215746,7 @@ _080804A8:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080804BA:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -215961,7 +215961,7 @@ _08080620:
 	ldrh r2, [r0]
 	add r0, sp, #0xa4
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0xa4
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -216094,7 +216094,7 @@ _080806F6:
 	ldr r3, [sp, #0xe8]
 	ldr r1, [r3]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r4, #0
 	str r4, [sp, #0xd4]
 _08080792:
@@ -216780,7 +216780,7 @@ _08080D28:
 	ldr r2, [r0, #8]
 	ldr r1, [r4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 _08080D64:
 	adds r0, r7, #0
 	bl sub_80C96C4
@@ -216792,7 +216792,7 @@ _08080D70:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, _08080D90 @ =0x080E5A28
 	str r0, [sp, #0x18]
 	add sp, #0xec
@@ -216845,7 +216845,7 @@ sub_8080DC4: @ 0x08080DC4
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08080DE0:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -216854,7 +216854,7 @@ _08080DE0:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08080DF2:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -217056,7 +217056,7 @@ _08080F2C:
 	ldrh r2, [r0]
 	add r0, sp, #0xa0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r6, #0
 	adds r1, r6, #0
 	movs r2, #0x20
@@ -217137,7 +217137,7 @@ _08080FD0:
 	ldrh r2, [r0]
 	add r0, sp, #0xa0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r6, #0
 	adds r1, r6, #0
 	movs r2, #0x20
@@ -217466,7 +217466,7 @@ _0808124E:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r2, #0
 	str r2, [sp, #0x24]
 _080812BE:
@@ -218329,7 +218329,7 @@ _080819DC:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 _08081A16:
 	adds r0, r6, #0
 	bl sub_80C96C4
@@ -218341,7 +218341,7 @@ _08081A24:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	add sp, #0x2c
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -218390,7 +218390,7 @@ sub_8081A70: @ 0x08081A70
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08081A8C:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -218399,7 +218399,7 @@ _08081A8C:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08081A9E:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -218764,7 +218764,7 @@ _08081D42:
 	ldrh r2, [r0]
 	add r0, sp, #0xc0
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0xc0
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -218882,7 +218882,7 @@ _08081DF0:
 	ldr r2, [r0, #8]
 	ldr r1, [r6]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r4, #0
 	str r4, [sp, #0xec]
 	str r6, [sp, #0xf0]
@@ -219184,7 +219184,7 @@ _080820B4:
 	ldr r3, [sp, #0xf0]
 	ldr r1, [r3]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 _080820E2:
 	adds r0, r7, #0
 	bl sub_80C96C4
@@ -219196,7 +219196,7 @@ _080820F0:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, _08082110 @ =0x080E5A28
 	str r0, [sp, #0x34]
 	add sp, #0xf8
@@ -219249,7 +219249,7 @@ sub_8082144: @ 0x08082144
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08082160:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -219258,7 +219258,7 @@ _08082160:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08082172:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -219431,7 +219431,7 @@ sub_8082264: @ 0x08082264
 	ldrh r2, [r0]
 	add r0, sp, #0x98
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0x98
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -219552,7 +219552,7 @@ sub_808234C: @ 0x0808234C
 	ldrh r2, [r0]
 	add r0, sp, #0x90
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0x90
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -221035,7 +221035,7 @@ _08082EDE:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0x28]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r5, #0
 	mov r8, r5
 	mov sb, r6
@@ -221061,7 +221061,7 @@ _08082F6C:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r0, #0
 	bl _08083A6E
 	.align 2, 0
@@ -221889,7 +221889,7 @@ _08083778:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0x28]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r5, _080837A4 @ =0x000006A4
 	adds r1, r7, r5
 	movs r0, #0xc
@@ -222184,7 +222184,7 @@ _080839EC:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0x28]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	b _08083A64
 	.align 2, 0
 _08083A28: .4byte 0x00000889
@@ -222205,7 +222205,7 @@ _08083A2C:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r0, #2
 	b _08083A6E
 _08083A54:
@@ -222213,7 +222213,7 @@ _08083A54:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r0, #1
 	b _08083A6E
 _08083A64:
@@ -222298,7 +222298,7 @@ sub_8083AEC: @ 0x08083AEC
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08083B08:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -222307,7 +222307,7 @@ _08083B08:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08083B1A:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -222361,7 +222361,7 @@ _08083B48:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	b _08083BC6
 	.align 2, 0
 _08083B88: .4byte 0x080E7CF4
@@ -222392,7 +222392,7 @@ _08083B8C:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08083BC6:
 	adds r0, r7, #0
 	add sp, #0x18
@@ -222900,7 +222900,7 @@ _08083F7C:
 	ldrh r2, [r0]
 	add r0, sp, #0xb4
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0xb4
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -223454,7 +223454,7 @@ _080843F8:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0x10]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r7, #0
 	str r7, [sp, #0x5c]
 	ldr r0, [r6, #8]
@@ -224673,7 +224673,7 @@ _08085484:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0x10]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 _080854C8:
 	adds r0, r6, #0
 	bl sub_80C96C4
@@ -224687,7 +224687,7 @@ sub_080854D8: @ 0x080854D8
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	add sp, #0x70
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -224736,7 +224736,7 @@ sub_8085528: @ 0x08085528
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08085544:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -224745,7 +224745,7 @@ _08085544:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08085556:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -225031,7 +225031,7 @@ _08085766:
 	ldrh r2, [r0]
 	add r0, sp, #0xb4
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0xb4
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -227905,7 +227905,7 @@ _08086D66:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0xc]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r6, #0
 	str r6, [sp, #0xa0]
 
@@ -227930,7 +227930,7 @@ _08086E16:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r0, #1
 	rsbs r0, r0, #0
 	bl _08088156
@@ -229839,7 +229839,7 @@ _08087E20:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0xc]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r5, _08087E58 @ =0x000006A4
 	adds r1, r7, r5
 	movs r0, #0xc
@@ -230184,7 +230184,7 @@ _080880E4:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0xc]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	b _0808814C
 	.align 2, 0
 _08088120: .4byte 0x00000889
@@ -230202,7 +230202,7 @@ _08088124:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r0, r4, #0
 	b _08088156
 	.align 2, 0
@@ -230270,7 +230270,7 @@ sub_80881AC: @ 0x080881AC
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080881C8:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -230279,7 +230279,7 @@ _080881C8:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080881DA:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -230364,7 +230364,7 @@ _08088238:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	b _0808829A
 	.align 2, 0
 _08088288: .4byte 0x080E5D94
@@ -234454,7 +234454,7 @@ sub_808A55C: @ 0x0808A55C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0808A5D4:
 	str r5, [r6]
 	ldr r0, [r7, #0x78]
@@ -234496,7 +234496,7 @@ _0808A5D4:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0808A634:
 	str r4, [r5]
 	ldr r0, [r7, #0x7c]
@@ -234639,7 +234639,7 @@ _0808A720:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0x14]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r1, #0
 	mov r8, r1
 _0808A786:
@@ -234946,7 +234946,7 @@ _0808A9F2:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0x14]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	b _0808AA40
 	.align 2, 0
 _0808AA24: .4byte 0x00000889
@@ -235079,7 +235079,7 @@ _0808AB1C:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	add sp, #0x1c
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -235128,7 +235128,7 @@ sub_808AB68: @ 0x0808AB68
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0808AB84:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -235137,7 +235137,7 @@ _0808AB84:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0808AB96:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -237646,7 +237646,7 @@ sub_808C0BC: @ 0x0808C0BC
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0808C134:
 	str r5, [r6]
 	ldr r0, [r7, #0x78]
@@ -237688,7 +237688,7 @@ _0808C134:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0808C194:
 	str r4, [r5]
 	ldr r0, [r7, #0x7c]
@@ -237805,7 +237805,7 @@ _0808C246:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0xc]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r0, #0
 	mov sl, r0
 _0808C2AC:
@@ -238063,7 +238063,7 @@ _0808C49E:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0xc]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	b _0808C4EE
 	.align 2, 0
 _0808C4D0: .4byte 0x00000889
@@ -238135,7 +238135,7 @@ _0808C550:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	add sp, #0x10
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -238184,7 +238184,7 @@ sub_808C59C: @ 0x0808C59C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0808C5B8:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -238193,7 +238193,7 @@ _0808C5B8:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0808C5CA:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -242039,7 +242039,7 @@ sub_808E6FC: @ 0x0808E6FC
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0808E774:
 	str r5, [r6]
 	ldr r0, [r7, #0x78]
@@ -242081,7 +242081,7 @@ _0808E774:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0808E7D4:
 	str r4, [r5]
 	ldr r0, [r7, #0x7c]
@@ -242224,7 +242224,7 @@ _0808E8C0:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0x14]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r1, #0
 	mov r8, r1
 _0808E926:
@@ -242531,7 +242531,7 @@ _0808EB92:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0x14]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	b _0808EBE0
 	.align 2, 0
 _0808EBC4: .4byte 0x00000889
@@ -242664,7 +242664,7 @@ _0808ECBC:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	add sp, #0x1c
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -242713,7 +242713,7 @@ sub_808ED08: @ 0x0808ED08
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0808ED24:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -242722,7 +242722,7 @@ _0808ED24:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0808ED36:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -245949,7 +245949,7 @@ sub_8090960: @ 0x08090960
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080909D8:
 	str r5, [r6]
 	ldr r0, [r7, #0x78]
@@ -245991,7 +245991,7 @@ _080909D8:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08090A38:
 	str r4, [r5]
 	ldr r0, [r7, #0x7c]
@@ -246134,7 +246134,7 @@ _08090B24:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0xc]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r1, #0
 	mov r8, r1
 _08090B8A:
@@ -246417,7 +246417,7 @@ _08090DBE:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0xc]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	b _08090E0C
 	.align 2, 0
 _08090DF0: .4byte 0x00000889
@@ -246461,7 +246461,7 @@ _08090E38:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	add sp, #0x14
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -246510,7 +246510,7 @@ sub_8090E84: @ 0x08090E84
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08090EA0:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -246519,7 +246519,7 @@ _08090EA0:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08090EB2:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -246624,7 +246624,7 @@ sub_8090F58: @ 0x08090F58
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08090F7A:
 	movs r1, #0x86
 	lsls r1, r1, #1
@@ -247380,7 +247380,7 @@ sub_809152C: @ 0x0809152C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080915A8:
 	str r5, [r6]
 	ldr r0, [r7, #0x78]
@@ -247422,7 +247422,7 @@ _080915A8:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08091608:
 	str r4, [r5]
 	ldr r0, [r7, #0x7c]
@@ -247575,7 +247575,7 @@ _0809170E:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0x14]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r2, #0
 	str r2, [sp, #0x44]
 	movs r0, #0
@@ -249067,7 +249067,7 @@ _08092424:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0x14]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r2, #0x84
 	lsls r2, r2, #1
 	adds r1, r7, r2
@@ -249164,7 +249164,7 @@ _080924F4:
 	ldr r2, [r0, #0xc]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	b _0809255C
 	.align 2, 0
 _08092510: .4byte 0x080E5E14
@@ -249197,7 +249197,7 @@ _08092532:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0x14]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	bl _0809178A
 	.align 2, 0
 _08092558: .4byte 0x00000889
@@ -249269,7 +249269,7 @@ sub_80925C4: @ 0x080925C4
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080925E0:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -249278,7 +249278,7 @@ _080925E0:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080925F2:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -249312,7 +249312,7 @@ sub_8092604: @ 0x08092604
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08092634:
 	adds r0, r4, #0
 	add sp, #0xc
@@ -250237,7 +250237,7 @@ sub_8092D64: @ 0x08092D64
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08092DDC:
 	str r5, [r6]
 	ldr r0, [r7, #0x78]
@@ -250279,7 +250279,7 @@ _08092DDC:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08092E3C:
 	str r4, [r5]
 	ldr r0, [r7, #0x7c]
@@ -250396,7 +250396,7 @@ _08092EEE:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0xc]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r2, #0
 	str r2, [sp, #0x10]
 	mov sl, r2
@@ -250654,7 +250654,7 @@ _08093134:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0xc]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 _08093170:
 	mov r2, r8
 	str r4, [r2]
@@ -250679,7 +250679,7 @@ _08093194:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	add sp, #0x14
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -250728,7 +250728,7 @@ sub_80931E0: @ 0x080931E0
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080931FC:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -250737,7 +250737,7 @@ _080931FC:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0809320E:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -251039,7 +251039,7 @@ sub_8093364: @ 0x08093364
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0x14]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r3, #0
 	str r3, [sp, #0x50]
 _080934B8:
@@ -251053,7 +251053,7 @@ _080934B8:
 	mov sl, r1
 	ldr r1, [r0, #0xc]
 	mov r0, sl
-	bl sub_80D3910
+	bl _call_via_r1
 	movs r2, #0xe8
 	lsls r2, r2, #1
 	adds r2, r2, r7
@@ -251144,7 +251144,7 @@ _080935BC:
 	ldr r0, [r7, #8]
 	ldr r1, [r0, #0x18]
 	ldr r0, [sp, #0x58]
-	bl sub_80D3910
+	bl _call_via_r1
 	cmp r0, #1
 	beq _080935D8
 	cmp r0, #1
@@ -251371,7 +251371,7 @@ _08093758:
 	ldr r1, [sp, #0x54]
 	mov r2, sl
 	mov r3, sb
-	bl sub_80D391C
+	bl _call_via_r4
 	movs r1, #5
 	movs r3, #0xfa
 	lsls r3, r3, #2
@@ -251393,7 +251393,7 @@ _080937CA:
 	ldr r0, [r7, #8]
 	ldr r1, [r0, #0x14]
 	ldr r0, [sp, #0x58]
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080937E6
@@ -251402,7 +251402,7 @@ _080937E6:
 	ldr r0, [r7, #8]
 	ldr r1, [r0, #0x18]
 	ldr r0, [sp, #0x58]
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r5, r0, #0
 	cmp r5, #0
 	beq _080937F8
@@ -251569,7 +251569,7 @@ _08093940:
 	ldr r0, [r7, #8]
 	ldr r1, [r0, #0x18]
 	ldr r0, [sp, #0x58]
-	bl sub_80D3910
+	bl _call_via_r1
 	cmp r0, #2
 	beq _08093998
 	cmp r0, #3
@@ -251645,7 +251645,7 @@ _080939CC:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0x14]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r1, #8
 	movs r2, #0xfa
 	lsls r2, r2, #2
@@ -251662,7 +251662,7 @@ _08093A14:
 	ldr r0, [r7, #8]
 	ldr r1, [r0, #0x10]
 	ldr r0, [sp, #0x58]
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r3, [sp, #0x14]
 	ldr r1, [r3]
 	rsbs r0, r1, #0
@@ -251681,7 +251681,7 @@ _08093A36:
 	ldr r2, [r0, #0xc]
 	adds r0, r3, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 	add sp, #0x5c
 	pop {r3, r4, r5}
 	mov r8, r3
@@ -251732,7 +251732,7 @@ sub_8093A88: @ 0x08093A88
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08093AA4:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -251741,7 +251741,7 @@ _08093AA4:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08093AB6:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -251858,7 +251858,7 @@ sub_8093DEC: @ 0x08093DEC
 	ldr r0, [r4]
 	ldr r3, [r0, #0x20]
 	adds r0, r4, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	str r5, [r4, #0x14]
 	str r6, [r4, #0x18]
 	str r7, [r4, #0x1c]
@@ -251883,7 +251883,7 @@ sub_8093E20: @ 0x08093E20
 	ldr r0, [r4]
 	ldr r1, [r0, #0x24]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r1, [r4, #8]
 	cmp r1, #0
 	beq _08093E8C
@@ -251910,7 +251910,7 @@ _08093E56:
 	movs r2, #0x10
 	ldrsh r0, [r0, r2]
 	adds r0, r4, r0
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r0, [r4, #4]
 	movs r3, #2
 	ldrsh r2, [r0, r3]
@@ -251932,7 +251932,7 @@ _08093E80:
 	movs r2, #0
 	ldrsh r0, [r0, r2]
 	adds r0, r4, r0
-	bl sub_80D3910
+	bl _call_via_r1
 _08093E8C:
 	ldr r0, [r4, #4]
 	movs r3, #0x1a
@@ -251955,7 +251955,7 @@ _08093EAA:
 	movs r2, #0x18
 	ldrsh r0, [r0, r2]
 	adds r0, r4, r0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r3, r0, #0
 	ldr r0, [r4, #4]
 	movs r1, #0xa
@@ -251979,7 +251979,7 @@ _08093ED6:
 	ldrsh r0, [r0, r1]
 	adds r0, r4, r0
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	pop {r4}
 	pop {r0}
 	bx r0
@@ -252010,7 +252010,7 @@ _08093F0E:
 	movs r3, #0x20
 	ldrsh r0, [r0, r3]
 	adds r0, r2, r0
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -252032,11 +252032,11 @@ sub_8093F28: @ 0x08093F28
 	ldr r0, [r4]
 	ldr r1, [r0, #0x28]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r0, [r4]
 	ldr r1, [r0, #0x30]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r4}
 	pop {r0}
 	bx r0
@@ -252051,19 +252051,19 @@ sub_8093F48: @ 0x08093F48
 	ldr r0, [r4]
 	ldr r1, [r0, #0x3c]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _08093F5A:
 	ldr r0, [r4]
 	ldr r1, [r0, #0x40]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08093FA4
 	ldr r0, [r4]
 	ldr r1, [r0, #0x48]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08093F84
@@ -252075,7 +252075,7 @@ _08093F84:
 	ldr r0, [r4]
 	ldr r1, [r0, #0x44]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08093FA0
@@ -252104,7 +252104,7 @@ sub_8093FB0: @ 0x08093FB0
 	ldr r1, [r1]
 	ldr r3, [r2, #0x38]
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	pop {r0}
 	bx r0
 
@@ -252115,14 +252115,14 @@ sub_8093FC4: @ 0x08093FC4
 	ldr r0, [r4]
 	ldr r1, [r0, #0x40]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08093FF4
 	ldr r0, [r4]
 	ldr r1, [r0, #0x48]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08093FF0
@@ -252148,13 +252148,13 @@ sub_8094000: @ 0x08094000
 	ldr r0, [r4]
 	ldr r1, [r0, #0x4c]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r1, [r4, #0x14]
 	str r0, [r1, #8]
 	ldr r0, [r4]
 	ldr r1, [r0, #0x50]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08094032
@@ -252163,7 +252163,7 @@ sub_8094000: @ 0x08094000
 	adds r0, r4, #0
 	movs r1, #0
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	b _08094040
 _08094032:
 	ldr r0, [r4]
@@ -252171,7 +252171,7 @@ _08094032:
 	adds r0, r4, #0
 	movs r1, #1
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 _08094040:
 	pop {r4}
 	pop {r0}
@@ -252185,14 +252185,14 @@ sub_8094048: @ 0x08094048
 	ldr r0, [r4]
 	ldr r1, [r0, #0x40]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080940B0
 	ldr r0, [r4]
 	ldr r1, [r0, #0x48]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08094074
@@ -252204,14 +252204,14 @@ _08094074:
 	ldr r0, [r4]
 	ldr r1, [r0, #0x54]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080940A8
 	ldr r0, [r4]
 	ldr r1, [r0, #0x58]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0809409C
@@ -252277,7 +252277,7 @@ sub_80940E4: @ 0x080940E4
 	adds r0, r1, #0
 	movs r1, #0
 	movs r2, #1
-	bl sub_80D3918
+	bl _call_via_r3
 	b _0809410C
 _080940FE:
 	ldr r0, [r1]
@@ -252285,7 +252285,7 @@ _080940FE:
 	adds r0, r1, #0
 	movs r1, #1
 	movs r2, #1
-	bl sub_80D3918
+	bl _call_via_r3
 _0809410C:
 	pop {r0}
 	bx r0
@@ -252299,19 +252299,19 @@ sub_8094110: @ 0x08094110
 	ldr r0, [r4]
 	ldr r1, [r0, #0x3c]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _08094122:
 	ldr r0, [r4]
 	ldr r1, [r0, #0x40]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0809419C
 	ldr r0, [r4]
 	ldr r1, [r0, #0x48]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0809414C
@@ -252323,7 +252323,7 @@ _0809414C:
 	ldr r0, [r4]
 	ldr r1, [r0, #0x44]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08094168
@@ -252347,7 +252347,7 @@ _0809417C:
 	ldr r0, [r4]
 	ldr r1, [r0, #0x5c]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08094198
@@ -252379,7 +252379,7 @@ sub_80941A8: @ 0x080941A8
 	ldr r4, [r0, #0x24]
 	str r4, [sp]
 	ldr r4, [r5, #0x34]
-	bl sub_80D391C
+	bl _call_via_r4
 	add sp, #4
 	pop {r4, r5}
 	pop {r0}
@@ -252393,14 +252393,14 @@ sub_80941C8: @ 0x080941C8
 	ldr r0, [r4]
 	ldr r1, [r0, #0x40]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080941FE
 	ldr r0, [r4]
 	ldr r1, [r0, #0x48]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	lsrs r0, r0, #0x18
 	cmp r0, #0
@@ -252470,7 +252470,7 @@ sub_8094288: @ 0x08094288
 	ldr r0, [r4]
 	ldr r3, [r0, #0x20]
 	adds r0, r4, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	str r5, [r4, #0x14]
 	str r6, [r4, #0x20]
 	str r7, [r4, #0x24]
@@ -252495,7 +252495,7 @@ sub_80942BC: @ 0x080942BC
 	ldr r0, [r4]
 	ldr r1, [r0, #0x24]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r1, [r4, #8]
 	cmp r1, #0
 	beq _08094328
@@ -252522,7 +252522,7 @@ _080942F2:
 	movs r2, #0x10
 	ldrsh r0, [r0, r2]
 	adds r0, r4, r0
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r0, [r4, #4]
 	movs r3, #2
 	ldrsh r2, [r0, r3]
@@ -252544,7 +252544,7 @@ _0809431C:
 	movs r2, #0
 	ldrsh r0, [r0, r2]
 	adds r0, r4, r0
-	bl sub_80D3910
+	bl _call_via_r1
 _08094328:
 	ldr r0, [r4, #4]
 	movs r3, #0x1a
@@ -252567,7 +252567,7 @@ _08094346:
 	movs r2, #0x18
 	ldrsh r0, [r0, r2]
 	adds r0, r4, r0
-	bl sub_80D3910
+	bl _call_via_r1
 	adds r3, r0, #0
 	ldr r0, [r4, #4]
 	movs r1, #0xa
@@ -252591,7 +252591,7 @@ _08094372:
 	ldrsh r0, [r0, r1]
 	adds r0, r4, r0
 	adds r1, r3, #0
-	bl sub_80D3914
+	bl _call_via_r2
 	pop {r4}
 	pop {r0}
 	bx r0
@@ -252622,7 +252622,7 @@ _080943AA:
 	movs r3, #0x20
 	ldrsh r0, [r0, r3]
 	adds r0, r2, r0
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -252644,11 +252644,11 @@ sub_80943C4: @ 0x080943C4
 	ldr r0, [r4]
 	ldr r1, [r0, #0x28]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	ldr r0, [r4]
 	ldr r1, [r0, #0x30]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r4}
 	pop {r0}
 	bx r0
@@ -252663,19 +252663,19 @@ sub_80943E4: @ 0x080943E4
 	ldr r0, [r4]
 	ldr r1, [r0, #0x3c]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _080943F6:
 	ldr r0, [r4]
 	ldr r1, [r0, #0x40]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08094440
 	ldr r0, [r4]
 	ldr r1, [r0, #0x48]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08094420
@@ -252687,7 +252687,7 @@ _08094420:
 	ldr r0, [r4]
 	ldr r1, [r0, #0x44]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0809443C
@@ -252719,7 +252719,7 @@ sub_809444C: @ 0x0809444C
 	movs r2, #8
 	str r2, [sp]
 	ldr r4, [r4, #0x34]
-	bl sub_80D391C
+	bl _call_via_r4
 	add sp, #4
 	pop {r4}
 	pop {r0}
@@ -252733,14 +252733,14 @@ sub_809446C: @ 0x0809446C
 	ldr r0, [r4]
 	ldr r1, [r0, #0x40]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0809449C
 	ldr r0, [r4]
 	ldr r1, [r0, #0x48]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08094498
@@ -252769,7 +252769,7 @@ sub_80944A8: @ 0x080944A8
 	ldr r0, [r4]
 	ldr r1, [r0, #0x50]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080944D2
@@ -252778,7 +252778,7 @@ sub_80944A8: @ 0x080944A8
 	adds r0, r4, #0
 	movs r1, #0
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	b _080944E0
 _080944D2:
 	ldr r0, [r4]
@@ -252786,7 +252786,7 @@ _080944D2:
 	adds r0, r4, #0
 	movs r1, #1
 	movs r2, #0
-	bl sub_80D3918
+	bl _call_via_r3
 _080944E0:
 	pop {r4}
 	pop {r0}
@@ -252800,14 +252800,14 @@ sub_80944E8: @ 0x080944E8
 	ldr r0, [r4]
 	ldr r1, [r0, #0x40]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08094550
 	ldr r0, [r4]
 	ldr r1, [r0, #0x48]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08094514
@@ -252819,14 +252819,14 @@ _08094514:
 	ldr r0, [r4]
 	ldr r1, [r0, #0x54]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08094548
 	ldr r0, [r4]
 	ldr r1, [r0, #0x58]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0809453C
@@ -252892,7 +252892,7 @@ sub_8094584: @ 0x08094584
 	adds r0, r1, #0
 	movs r1, #0
 	movs r2, #1
-	bl sub_80D3918
+	bl _call_via_r3
 	b _080945AC
 _0809459E:
 	ldr r0, [r1]
@@ -252900,7 +252900,7 @@ _0809459E:
 	adds r0, r1, #0
 	movs r1, #1
 	movs r2, #1
-	bl sub_80D3918
+	bl _call_via_r3
 _080945AC:
 	pop {r0}
 	bx r0
@@ -252914,19 +252914,19 @@ sub_80945B0: @ 0x080945B0
 	ldr r0, [r4]
 	ldr r1, [r0, #0x3c]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 _080945C2:
 	ldr r0, [r4]
 	ldr r1, [r0, #0x40]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0809463C
 	ldr r0, [r4]
 	ldr r1, [r0, #0x48]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _080945EC
@@ -252938,7 +252938,7 @@ _080945EC:
 	ldr r0, [r4]
 	ldr r1, [r0, #0x44]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _08094608
@@ -252962,7 +252962,7 @@ _0809461C:
 	ldr r0, [r4]
 	ldr r1, [r0, #0x5c]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08094638
@@ -252994,7 +252994,7 @@ sub_8094648: @ 0x08094648
 	ldr r4, [r0, #0x2c]
 	str r4, [sp]
 	ldr r4, [r5, #0x34]
-	bl sub_80D391C
+	bl _call_via_r4
 	add sp, #4
 	pop {r4, r5}
 	pop {r0}
@@ -253008,14 +253008,14 @@ sub_8094668: @ 0x08094668
 	ldr r0, [r4]
 	ldr r1, [r0, #0x40]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	beq _0809469E
 	ldr r0, [r4]
 	ldr r1, [r0, #0x48]
 	adds r0, r4, #0
-	bl sub_80D3910
+	bl _call_via_r1
 	lsls r0, r0, #0x18
 	lsrs r0, r0, #0x18
 	cmp r0, #0
@@ -253043,7 +253043,7 @@ sub_80946A8: @ 0x080946A8
 	strb r1, [r0, #0xd]
 	ldr r1, [r0]
 	ldr r1, [r1, #0x2c]
-	bl sub_80D3910
+	bl _call_via_r1
 	pop {r0}
 	bx r0
 	.align 2, 0
@@ -253473,7 +253473,7 @@ _08094A50:
 	adds r0, r4, #0
 	adds r1, r5, #0
 	ldr r2, _08094ABC @ =0x03000C08
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r6, #1
 	cmp r4, r5
 	beq _08094AA2
@@ -254366,7 +254366,7 @@ _0809517C:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080951A2:
 	mov r0, r8
 	add sp, #0xc
@@ -254445,7 +254445,7 @@ sub_80951B4: @ 0x080951B4
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	adds r0, r6, #0
 	bl sub_8095580
 	movs r4, #0
@@ -254772,7 +254772,7 @@ _080954D2:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r7, #4
 	b _08095508
 	.align 2, 0
@@ -254831,7 +254831,7 @@ _08095532:
 	ldr r2, [r0, #0xc]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08095568:
 	adds r0, r4, #0
 	add sp, #0x1c
@@ -255352,7 +255352,7 @@ _08095916:
 	ldr r2, [r0, #8]
 	ldr r1, [sp]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, _080959B8 @ =0x000033D2
 	adds r1, r6, r0
 	movs r0, #2
@@ -255488,7 +255488,7 @@ _08095A90:
 	ldr r2, [r0, #8]
 	ldr r1, [sp]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r7, #3
 	b _08095D10
 	.align 2, 0
@@ -255544,7 +255544,7 @@ _08095AEA:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08095B1E:
 	str r5, [r4]
 	adds r4, r6, #0
@@ -255562,7 +255562,7 @@ _08095B1E:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08095B42:
 	str r5, [r4]
 	movs r1, #0xa0
@@ -255582,7 +255582,7 @@ _08095B42:
 	ldr r2, [r0, #8]
 	ldr r1, [sp]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r7, #5
 	b _08095D10
 	.align 2, 0
@@ -255779,7 +255779,7 @@ _08095CCC:
 	ldr r2, [r0, #8]
 	ldr r1, [sp]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r7, #0xa
 	b _08095D10
 	.align 2, 0
@@ -255836,7 +255836,7 @@ _08095D44:
 	ldr r2, [r0, #0xc]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08095D6A:
 	adds r0, r4, #0
 	add sp, #0x10
@@ -255920,7 +255920,7 @@ sub_8095D80: @ 0x08095D80
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r1, #0
 	mov sb, r1
 	movs r2, #0
@@ -256443,7 +256443,7 @@ _08096240:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r3, #6
 	mov sl, r3
 	b _08096278
@@ -256502,7 +256502,7 @@ _080962A4:
 	ldr r2, [r0, #0xc]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080962DA:
 	adds r0, r4, #0
 	add sp, #0x1c
@@ -256622,7 +256622,7 @@ sub_80962F0: @ 0x080962F0
 	ldr r2, [r0, #8]
 	ldr r1, [r5]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, _0809641C @ =0x000033D2
 	adds r1, r7, r0
 	movs r0, #2
@@ -257501,7 +257501,7 @@ _08096ADC:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #0x90]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r0, #4
 	str r0, [sp, #0xac]
 	b _08096B14
@@ -257558,7 +257558,7 @@ _08096B2E:
 	ldr r2, [r0, #0xc]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08096B74:
 	adds r0, r4, #0
 	add sp, #0xcc
@@ -258550,7 +258550,7 @@ sub_80972AC: @ 0x080972AC
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r3, _08097374 @ =0x000033D2
 	adds r1, r6, r3
 	movs r0, #2
@@ -258658,7 +258658,7 @@ _08097414:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r7, #3
 	b _08097584
 	.align 2, 0
@@ -258714,7 +258714,7 @@ _0809746E:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080974A2:
 	str r5, [r4]
 	adds r4, r6, #0
@@ -258732,7 +258732,7 @@ _080974A2:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080974C6:
 	str r5, [r4]
 	movs r1, #0xa0
@@ -258752,7 +258752,7 @@ _080974C6:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r7, #5
 	b _08097584
 	.align 2, 0
@@ -258807,7 +258807,7 @@ _0809754C:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r7, #8
 	b _08097584
 	.align 2, 0
@@ -258863,7 +258863,7 @@ _080975B8:
 	ldr r2, [r0, #0xc]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080975DE:
 	adds r0, r4, #0
 	add sp, #0xc
@@ -259605,7 +259605,7 @@ _08097B34:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	ldr r0, _08097BB4 @ =0x000033D2
 	adds r1, r6, r0
 	movs r0, #2
@@ -259736,7 +259736,7 @@ _08097C66:
 	ldr r2, [r0, #8]
 	ldr r1, [sp, #4]
 	ldr r2, [r2, #0x10]
-	bl sub_80D3914
+	bl _call_via_r2
 	movs r7, #3
 	b _08097CAA
 	.align 2, 0
@@ -259807,7 +259807,7 @@ _08097CFC:
 	ldr r2, [r0, #0xc]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08097D22:
 	adds r0, r4, #0
 	add sp, #8
@@ -260394,7 +260394,7 @@ _08098192:
 	ldrh r2, [r0]
 	add r0, sp, #0x30
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r4, sb
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -260865,7 +260865,7 @@ _080985D0:
 	ldrh r2, [r0]
 	add r0, sp, #0x3c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x80]
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -261123,7 +261123,7 @@ _080987E4:
 	ldrh r2, [r0]
 	add r0, sp, #0x3c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r4, [sp, #0x80]
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -261386,7 +261386,7 @@ sub_80989DC: @ 0x080989DC
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08098A12:
 	str r5, [r4]
 	movs r0, #0xa7
@@ -261424,7 +261424,7 @@ _08098A12:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08098A66:
 	str r5, [r6]
 	ldr r0, [r7, #0x78]
@@ -261493,7 +261493,7 @@ _08098AC8:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08098AF0:
 	str r5, [r4]
 	movs r0, #0xcb
@@ -261529,7 +261529,7 @@ _08098AF0:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08098B40:
 	str r4, [r5]
 	ldr r0, [r7, #0x7c]
@@ -261678,13 +261678,13 @@ _08098C4E:
 	ldr r3, [r4, #0xc]
 	ldr r1, [sp, #0x64]
 	movs r2, #1
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x58]
 	ldrh r2, [r0]
 	add r0, sp, #0x34
 	ldr r3, [r4, #0x10]
 	ldr r1, [sp, #0x64]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r0, [sp, #0x80]
 	adds r1, r0, #0
 	movs r2, #0x20
@@ -261752,7 +261752,7 @@ sub_8098CE8: @ 0x08098CE8
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08098D1E:
 	str r5, [r4]
 	movs r0, #0xa7
@@ -261790,7 +261790,7 @@ _08098D1E:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08098D72:
 	str r4, [r5]
 	mov r3, r8
@@ -261864,7 +261864,7 @@ _08098DDC:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08098E06:
 	str r5, [r4]
 	add r1, sp, #0xc
@@ -261885,14 +261885,14 @@ _08098E06:
 	ldr r3, [r4, #0xc]
 	adds r1, r7, #0
 	movs r2, #1
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #0x90
 	ldr r0, [r0]
 	ldrh r2, [r0]
 	add r0, sp, #0x2c
 	ldr r3, [r4, #0x10]
 	adds r1, r7, #0
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r4, sb
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -262313,7 +262313,7 @@ sub_8099144: @ 0x08099144
 	ldrh r2, [r0]
 	add r0, sp, #0x3c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0x3c
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -262660,7 +262660,7 @@ _08099432:
 	ldrh r2, [r0]
 	add r0, sp, #0x3c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0x3c
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -262946,7 +262946,7 @@ sub_809964C: @ 0x0809964C
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08099680:
 	str r5, [r4]
 	movs r0, #0xa7
@@ -262984,7 +262984,7 @@ _08099680:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080996D4:
 	str r5, [r6]
 	ldr r0, [r7, #0x78]
@@ -263073,7 +263073,7 @@ _0809976A:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _08099792:
 	str r5, [r4]
 	movs r0, #0xcb
@@ -263109,7 +263109,7 @@ _08099792:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _080997E2:
 	str r4, [r5]
 	ldr r0, [r7, #0x7c]
@@ -263155,7 +263155,7 @@ _080997E2:
 	ldrh r2, [r0]
 	add r0, sp, #0x30
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	ldr r5, [sp, #0xc4]
 	adds r0, r5, #0
 	adds r1, r5, #0
@@ -263194,14 +263194,14 @@ _08099882:
 	ldr r3, [r4, #0xc]
 	mov r1, sl
 	movs r2, #1
-	bl sub_80D3918
+	bl _call_via_r3
 	add r0, sp, #0x98
 	ldr r0, [r0]
 	ldrh r2, [r0]
 	adds r0, r5, #0
 	ldr r3, [r4, #0x10]
 	mov r1, sl
-	bl sub_80D3918
+	bl _call_via_r3
 	adds r0, r5, #0
 	adds r1, r5, #0
 	movs r2, #0x20
@@ -263805,7 +263805,7 @@ _08099D7C:
 	ldrh r2, [r0]
 	add r0, sp, #0x3c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sl
 	mov r1, sl
 	movs r2, #0x20
@@ -264125,7 +264125,7 @@ _08099FEC:
 	ldrh r2, [r0]
 	add r0, sp, #0x3c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r0, sl
 	mov r1, sl
 	movs r2, #0x20
@@ -264379,7 +264379,7 @@ _0809A1DE:
 	ldrh r2, [r0]
 	add r0, sp, #0x3c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	mov r4, sl
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -264668,7 +264668,7 @@ sub_809A3E0: @ 0x0809A3E0
 	ldrh r2, [r0]
 	add r0, sp, #0x3c
 	ldr r3, [r3, #0x10]
-	bl sub_80D3918
+	bl _call_via_r3
 	add r4, sp, #0x3c
 	adds r0, r4, #0
 	adds r1, r4, #0
@@ -264787,7 +264787,7 @@ sub_809A518: @ 0x0809A518
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0809A534:
 	ldr r1, [r4, #4]
 	cmp r1, #0
@@ -264796,7 +264796,7 @@ _0809A534:
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0809A546:
 	adds r0, r4, #0
 	adds r1, r5, #0
@@ -264823,7 +264823,7 @@ sub_809A558: @ 0x0809A558
 	ldr r2, [r0, #8]
 	adds r0, r1, #0
 	movs r1, #3
-	bl sub_80D3914
+	bl _call_via_r2
 _0809A57A:
 	ldr r1, [r4, #8]
 	movs r0, #0
