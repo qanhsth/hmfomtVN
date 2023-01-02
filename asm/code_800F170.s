@@ -2133,7 +2133,7 @@ sub_8010158: @ 0x08010158
 	adds r5, r1, #0
 	ldr r0, _08010198 @ =0x080E5BF8
 	str r0, [r4]
-	ldr r1, _0801019C @ =0x0300040C
+	ldr r1, _0801019C @ =gUnk_0300040C
 	movs r0, #0
 	str r0, [r1]
 	movs r1, #0xde
@@ -2159,7 +2159,7 @@ _0801018A:
 	bx r0
 	.align 2, 0
 _08010198: .4byte 0x080E5BF8
-_0801019C: .4byte 0x0300040C
+_0801019C: .4byte gUnk_0300040C
 _080101A0:
 	.byte 0xF0, 0xB5, 0x47, 0x46, 0x80, 0xB4, 0x06, 0x1C, 0x88, 0x46, 0x2A, 0x48, 0x30, 0x60, 0x09, 0x68
 	.byte 0x00, 0x24, 0x40, 0x46, 0x04, 0x60, 0x71, 0x60, 0x30, 0x1C, 0x08, 0x30, 0x2F, 0xF0, 0x22, 0xFB
@@ -4562,14 +4562,14 @@ sub_80115B0: @ 0x080115B0
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080115E8
-	ldr r0, _080115E4 @ =0x03000400
+	ldr r0, _080115E4 @ =gUnk_03000400
 	ldrh r0, [r0]
 	movs r1, #0x80
 	lsls r1, r1, #9
 	b _0801163C
 	.align 2, 0
 _080115E0: .4byte 0x000034F4
-_080115E4: .4byte 0x03000400
+_080115E4: .4byte gUnk_03000400
 _080115E8:
 	adds r4, #4
 	adds r0, r5, #0
@@ -4580,13 +4580,13 @@ _080115E8:
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _0801160C
-	ldr r0, _08011608 @ =0x03000400
+	ldr r0, _08011608 @ =gUnk_03000400
 	ldrh r0, [r0]
 	movs r1, #0x80
 	lsls r1, r1, #0xa
 	b _0801163C
 	.align 2, 0
-_08011608: .4byte 0x03000400
+_08011608: .4byte gUnk_03000400
 _0801160C:
 	ldr r4, _08011630 @ =0x000034F8
 	add r4, r8
@@ -4607,7 +4607,7 @@ _0801160C:
 	.align 2, 0
 _08011630: .4byte 0x000034F8
 _08011634:
-	ldr r0, _0801164C @ =0x03000400
+	ldr r0, _0801164C @ =gUnk_03000400
 	ldrh r0, [r0]
 	movs r1, #0xc0
 	lsls r1, r1, #0xa
@@ -4621,7 +4621,7 @@ _0801163E:
 	pop {r1}
 	bx r1
 	.align 2, 0
-_0801164C: .4byte 0x03000400
+_0801164C: .4byte gUnk_03000400
 
 	thumb_func_start sub_8011650
 sub_8011650: @ 0x08011650
@@ -4878,7 +4878,7 @@ _0801180A:
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _080118D8
-	ldr r2, _080118D4 @ =0x03000400
+	ldr r2, _080118D4 @ =gUnk_03000400
 	ldr r0, [r6]
 	movs r1, #0x80
 	lsls r1, r1, #0xa
@@ -4909,7 +4909,7 @@ _080118C4: .4byte 0x000034C8
 _080118C8: .4byte 0x000034D8
 _080118CC: .4byte 0x000034DC
 _080118D0: .4byte 0x000034F4
-_080118D4: .4byte 0x03000400
+_080118D4: .4byte gUnk_03000400
 _080118D8:
 	ldr r2, _080118F8 @ =0x000034F8
 	add r2, sl
@@ -4921,14 +4921,14 @@ _080118D8:
 	lsls r0, r0, #0x18
 	cmp r0, #0
 	bne _08011900
-	ldr r2, _080118FC @ =0x03000400
+	ldr r2, _080118FC @ =gUnk_03000400
 	ldr r0, [r6]
 	movs r1, #0xc0
 	lsls r1, r1, #0xa
 	b _08011916
 	.align 2, 0
 _080118F8: .4byte 0x000034F8
-_080118FC: .4byte 0x03000400
+_080118FC: .4byte gUnk_03000400
 _08011900:
 	adds r0, r7, #0
 	adds r1, r4, #0
@@ -4937,7 +4937,7 @@ _08011900:
 	cmp r0, r1
 	beq _0801191E
 _0801190E:
-	ldr r2, _08011930 @ =0x03000400
+	ldr r2, _08011930 @ =gUnk_03000400
 	ldr r0, [r6]
 	movs r1, #0x80
 	lsls r1, r1, #9
@@ -4957,7 +4957,7 @@ _0801191E:
 	pop {r1}
 	bx r1
 	.align 2, 0
-_08011930: .4byte 0x03000400
+_08011930: .4byte gUnk_03000400
 
 	thumb_func_start sub_8011934
 sub_8011934: @ 0x08011934
@@ -5617,7 +5617,7 @@ sub_8011DC4: @ 0x08011DC4
 	ldr r1, _08011ED0 @ =0x04000004
 	strh r0, [r1]
 	str r7, [r6, #4]
-	ldr r0, _08011ED4 @ =0x0300040C
+	ldr r0, _08011ED4 @ =gUnk_0300040C
 	ldr r0, [r0]
 	adds r0, #8
 	adds r1, r6, #0
@@ -5635,7 +5635,7 @@ _08011EC4: .4byte 0x080E5C08
 _08011EC8: .4byte 0x080E5BB4
 _08011ECC: .4byte 0x080E5BD8
 _08011ED0: .4byte 0x04000004
-_08011ED4: .4byte 0x0300040C
+_08011ED4: .4byte gUnk_0300040C
 _08011ED8:
 	.byte 0xF0, 0xB5, 0x85, 0xB0, 0x05, 0x1C, 0x0E, 0x1C
 	.byte 0x3B, 0x48, 0x28, 0x60, 0xF8, 0x20, 0xEE, 0xF7, 0x75, 0xFB, 0x07, 0x1C, 0x02, 0x20, 0x00, 0x90
@@ -5663,7 +5663,7 @@ sub_8011FE8: @ 0x08011FE8
 	adds r5, r1, #0
 	ldr r0, _08012020 @ =0x080E5E64
 	str r0, [r4]
-	ldr r0, _08012024 @ =0x0300040C
+	ldr r0, _08012024 @ =gUnk_0300040C
 	ldr r0, [r0]
 	adds r0, #8
 	bl sub_803F8AC
@@ -5686,7 +5686,7 @@ _08012012:
 	bx r0
 	.align 2, 0
 _08012020: .4byte 0x080E5E64
-_08012024: .4byte 0x0300040C
+_08012024: .4byte gUnk_0300040C
 
 	thumb_func_start sub_8012028
 sub_8012028: @ 0x08012028
@@ -7189,7 +7189,7 @@ sub_8012ADC: @ 0x08012ADC
 sub_8012B04: @ 0x08012B04
 	push {r4, lr}
 	ldr r4, [r0, #4]
-	ldr r0, _08012B20 @ =0x0300040C
+	ldr r0, _08012B20 @ =gUnk_0300040C
 	ldr r0, [r0]
 	adds r0, #8
 	bl sub_803F878
@@ -7199,12 +7199,12 @@ sub_8012B04: @ 0x08012B04
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08012B20: .4byte 0x0300040C
+_08012B20: .4byte gUnk_0300040C
 
 	thumb_func_start sub_8012B24
 sub_8012B24: @ 0x08012B24
 	push {r4, lr}
-	ldr r0, _08012B40 @ =0x0300040C
+	ldr r0, _08012B40 @ =gUnk_0300040C
 	ldr r3, [r0]
 	movs r0, #0xde
 	lsls r0, r0, #2
@@ -7217,7 +7217,7 @@ sub_8012B24: @ 0x08012B24
 	beq _08012B4A
 	b _08012BA0
 	.align 2, 0
-_08012B40: .4byte 0x0300040C
+_08012B40: .4byte gUnk_0300040C
 _08012B44:
 	cmp r2, #2
 	beq _08012B7E
@@ -11441,7 +11441,7 @@ _08014B74:
 	movs r1, #0
 	bl _call_via_r2
 	adds r4, r0, #0
-	ldr r0, _08014BB4 @ =0x0300040C
+	ldr r0, _08014BB4 @ =gUnk_0300040C
 	ldr r1, [r0]
 	movs r2, #0xdb
 	lsls r2, r2, #2
@@ -11459,7 +11459,7 @@ _08014B74:
 	movs r0, #6
 	b _08014BBA
 	.align 2, 0
-_08014BB4: .4byte 0x0300040C
+_08014BB4: .4byte gUnk_0300040C
 _08014BB8:
 	movs r0, #0x1e
 _08014BBA:
@@ -15834,7 +15834,7 @@ sub_8016D48: @ 0x08016D48
 	ldr r2, [r1, #0x40]
 	movs r1, #0
 	bl _call_via_r2
-	ldr r1, _08016D7C @ =0x0300040C
+	ldr r1, _08016D7C @ =gUnk_0300040C
 	ldr r1, [r1]
 	movs r2, #0xdb
 	lsls r2, r2, #2
@@ -15851,11 +15851,11 @@ sub_8016D48: @ 0x08016D48
 	pop {r0}
 	bx r0
 	.align 2, 0
-_08016D7C: .4byte 0x0300040C
+_08016D7C: .4byte gUnk_0300040C
 
 	thumb_func_start sub_8016D80
 sub_8016D80: @ 0x08016D80
-	ldr r0, _08016D98 @ =0x0300040C
+	ldr r0, _08016D98 @ =gUnk_0300040C
 	ldr r0, [r0]
 	movs r1, #0xdb
 	lsls r1, r1, #2
@@ -15867,11 +15867,11 @@ sub_8016D80: @ 0x08016D80
 	str r1, [r0, #4]
 	bx lr
 	.align 2, 0
-_08016D98: .4byte 0x0300040C
+_08016D98: .4byte gUnk_0300040C
 
 	thumb_func_start sub_8016D9C
 sub_8016D9C: @ 0x08016D9C
-	ldr r0, _08016DAC @ =0x0300040C
+	ldr r0, _08016DAC @ =gUnk_0300040C
 	ldr r0, [r0]
 	movs r1, #0xdb
 	lsls r1, r1, #2
@@ -15879,7 +15879,7 @@ sub_8016D9C: @ 0x08016D9C
 	ldr r0, [r0, #4]
 	bx lr
 	.align 2, 0
-_08016DAC: .4byte 0x0300040C
+_08016DAC: .4byte gUnk_0300040C
 
 	thumb_func_start sub_8016DB0
 sub_8016DB0: @ 0x08016DB0
@@ -17251,7 +17251,7 @@ _080178AE:
 	bl sub_801F614
 	adds r0, r7, #0
 	bl sub_801F77C
-	ldr r0, _080179B4 @ =0x0300040C
+	ldr r0, _080179B4 @ =gUnk_0300040C
 	ldr r0, [r0]
 	movs r3, #0
 	str r3, [sp, #0x24]
@@ -17364,7 +17364,7 @@ _080179A0:
 	pop {r1}
 	bx r1
 	.align 2, 0
-_080179B4: .4byte 0x0300040C
+_080179B4: .4byte gUnk_0300040C
 _080179B8: .4byte 0x00000DE4
 _080179BC: .4byte 0x000004DC
 _080179C0: .4byte 0x000010B0
@@ -18952,14 +18952,14 @@ _0801867C:
 	mov r1, r8
 	adds r2, r7, #0
 	movs r3, #0xff
-	ldr r4, _080186AC @ =0x030004DC
+	ldr r4, _080186AC @ =gUnk_030004DC
 	bl _call_via_r4
 	b _080186B2
 	.align 2, 0
 _080186A0: .4byte 0x0000105C
 _080186A4: .4byte 0x00000C38
 _080186A8: .4byte 0x01FFFFFF
-_080186AC: .4byte 0x030004DC
+_080186AC: .4byte gUnk_030004DC
 _080186B0:
 	movs r0, #0
 _080186B2:
@@ -19133,14 +19133,14 @@ _0801878C:
 	mov r1, r8
 	adds r2, r7, #0
 	movs r3, #0xff
-	ldr r4, _08018824 @ =0x030004DC
+	ldr r4, _08018824 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _0801882A
 	.align 2, 0
 _08018818: .4byte 0x0000105C
 _0801881C: .4byte 0x00000C38
 _08018820: .4byte 0x01FFFFFF
-_08018824: .4byte 0x030004DC
+_08018824: .4byte gUnk_030004DC
 _08018828:
 	movs r0, #0
 _0801882A:
@@ -19278,14 +19278,14 @@ _080188B4:
 	mov r1, r8
 	adds r2, r7, #0
 	movs r3, #0xaa
-	ldr r4, _0801894C @ =0x030004DC
+	ldr r4, _0801894C @ =gUnk_030004DC
 	bl _call_via_r4
 	b _08018952
 	.align 2, 0
 _08018940: .4byte 0x00001064
 _08018944: .4byte 0x00000C38
 _08018948: .4byte 0x01FFFFFF
-_0801894C: .4byte 0x030004DC
+_0801894C: .4byte gUnk_030004DC
 _08018950:
 	movs r0, #0
 _08018952:
@@ -19416,7 +19416,7 @@ _080189C4:
 	mov r1, r8
 	adds r2, r7, #0
 	movs r3, #0x55
-	ldr r4, _08018A70 @ =0x030004DC
+	ldr r4, _08018A70 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _08018A76
 	.align 2, 0
@@ -19425,7 +19425,7 @@ _08018A60: .4byte 0x0000106C
 _08018A64: .4byte 0x00000CD4
 _08018A68: .4byte 0x00000C38
 _08018A6C: .4byte 0x01FFFFFF
-_08018A70: .4byte 0x030004DC
+_08018A70: .4byte gUnk_030004DC
 _08018A74:
 	movs r0, #0
 _08018A76:
@@ -19587,13 +19587,13 @@ _08018B98:
 	mov r1, r8
 	adds r2, r7, #0
 	movs r3, #0x55
-	ldr r4, _08018BC4 @ =0x030004DC
+	ldr r4, _08018BC4 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _08018BCA
 	.align 2, 0
 _08018BBC: .4byte 0x00000C38
 _08018BC0: .4byte 0x01FFFFFF
-_08018BC4: .4byte 0x030004DC
+_08018BC4: .4byte gUnk_030004DC
 _08018BC8:
 	movs r0, #0
 _08018BCA:
@@ -19755,13 +19755,13 @@ _08018C8E:
 	mov r1, r8
 	adds r2, r7, #0
 	movs r3, #0x55
-	ldr r4, _08018D1C @ =0x030004DC
+	ldr r4, _08018D1C @ =gUnk_030004DC
 	bl _call_via_r4
 	b _08018D22
 	.align 2, 0
 _08018D14: .4byte 0x00000C38
 _08018D18: .4byte 0x01FFFFFF
-_08018D1C: .4byte 0x030004DC
+_08018D1C: .4byte gUnk_030004DC
 _08018D20:
 	movs r0, #0
 _08018D22:
@@ -19872,7 +19872,7 @@ _08018D76:
 	mov r1, r8
 	adds r2, r7, #0
 	movs r3, #0x55
-	ldr r4, _08018E14 @ =0x030004DC
+	ldr r4, _08018E14 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _08018E1A
 	.align 2, 0
@@ -19880,7 +19880,7 @@ _08018E04: .4byte 0x00001078
 _08018E08: .4byte 0x00000235
 _08018E0C: .4byte 0x00000C38
 _08018E10: .4byte 0x01FFFFFF
-_08018E14: .4byte 0x030004DC
+_08018E14: .4byte gUnk_030004DC
 _08018E18:
 	movs r0, #0
 _08018E1A:
@@ -20046,7 +20046,7 @@ _08018ED4:
 	mov r1, r8
 	adds r2, r7, #0
 	movs r3, #0xaa
-	ldr r4, _08018F7C @ =0x030004DC
+	ldr r4, _08018F7C @ =gUnk_030004DC
 	bl _call_via_r4
 	b _08018F82
 	.align 2, 0
@@ -20054,7 +20054,7 @@ _08018F6C: .4byte 0x00001058
 _08018F70: .4byte 0x080F06FD
 _08018F74: .4byte 0x00000C38
 _08018F78: .4byte 0x01FFFFFF
-_08018F7C: .4byte 0x030004DC
+_08018F7C: .4byte gUnk_030004DC
 _08018F80:
 	movs r0, #0
 _08018F82:
@@ -20162,7 +20162,7 @@ _08018FCA:
 	mov r1, r8
 	adds r2, r7, #0
 	movs r3, #0xaa
-	ldr r4, _08019068 @ =0x030004DC
+	ldr r4, _08019068 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _0801906E
 	.align 2, 0
@@ -20170,7 +20170,7 @@ _08019058: .4byte 0x00001058
 _0801905C: .4byte 0x080F06FD
 _08019060: .4byte 0x00000C38
 _08019064: .4byte 0x01FFFFFF
-_08019068: .4byte 0x030004DC
+_08019068: .4byte gUnk_030004DC
 _0801906C:
 	movs r0, #0
 _0801906E:
@@ -20368,12 +20368,12 @@ _080191DA:
 	mov r1, r8
 	adds r2, r7, #0
 	movs r3, #0xaa
-	ldr r4, _08019200 @ =0x030004DC
+	ldr r4, _08019200 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _08019206
 	.align 2, 0
 _080191FC: .4byte 0x01FFFFFF
-_08019200: .4byte 0x030004DC
+_08019200: .4byte gUnk_030004DC
 _08019204:
 	movs r0, #0
 _08019206:
@@ -20597,14 +20597,14 @@ _0801933E:
 	ldr r1, [r5]
 	mov r2, sl
 	movs r3, #0xaa
-	ldr r4, _080193C8 @ =0x030004DC
+	ldr r4, _080193C8 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _080193CE
 	.align 2, 0
 _080193BC: .4byte 0x0000102C
 _080193C0: .4byte 0x00000C7C
 _080193C4: .4byte 0x00000C38
-_080193C8: .4byte 0x030004DC
+_080193C8: .4byte gUnk_030004DC
 _080193CC:
 	movs r0, #0
 _080193CE:
@@ -20707,12 +20707,12 @@ _08019430:
 	mov r1, sl
 	mov r2, r8
 	movs r3, #0xaa
-	ldr r4, _080194A0 @ =0x030004DC
+	ldr r4, _080194A0 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _080194A6
 	.align 2, 0
 _0801949C: .4byte 0x00000C38
-_080194A0: .4byte 0x030004DC
+_080194A0: .4byte gUnk_030004DC
 _080194A4:
 	movs r0, #0
 _080194A6:
@@ -20858,7 +20858,7 @@ _0801952A:
 	ldr r1, [r2]
 	mov r2, sl
 	movs r3, #0xaa
-	ldr r4, _080195E8 @ =0x030004DC
+	ldr r4, _080195E8 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _080195EE
 	.align 2, 0
@@ -20869,7 +20869,7 @@ _080195D8: .4byte 0x00000CCC
 _080195DC: .4byte 0x00000C88
 _080195E0: .4byte 0x00000C8C
 _080195E4: .4byte 0x00000C38
-_080195E8: .4byte 0x030004DC
+_080195E8: .4byte gUnk_030004DC
 _080195EC:
 	movs r0, #0
 _080195EE:
@@ -20935,7 +20935,7 @@ _0801964C:
 	bhi _08019668
 	b _08019518
 _08019668:
-	ldr r0, _08019760 @ =0x0300040C
+	ldr r0, _08019760 @ =gUnk_0300040C
 	ldr r0, [r0]
 	movs r2, #0
 	movs r3, #0xc9
@@ -21051,19 +21051,19 @@ _0801969E:
 	add r2, sp
 	ldr r1, [r2]
 	mov r2, ip
-	ldr r4, _08019778 @ =0x030004DC
+	ldr r4, _08019778 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _0801977E
 	.align 2, 0
 _08019758: .4byte 0x00000CCC
 _0801975C: .4byte 0x00000C84
-_08019760: .4byte 0x0300040C
+_08019760: .4byte gUnk_0300040C
 _08019764: .4byte 0x000004DC
 _08019768: .4byte 0x000003FF
 _0801976C: .4byte 0x000010B0
 _08019770: .4byte 0x00000C94
 _08019774: .4byte 0x00000CD8
-_08019778: .4byte 0x030004DC
+_08019778: .4byte gUnk_030004DC
 _0801977C:
 	movs r0, #0
 _0801977E:
@@ -21661,7 +21661,7 @@ _08019C20:
 	cmp r4, r5
 	bne _08019C10
 _08019C26:
-	ldr r0, _08019DF8 @ =0x0300040C
+	ldr r0, _08019DF8 @ =gUnk_0300040C
 	ldr r0, [r0]
 	ldr r1, _08019DFC @ =0x000004DC
 	adds r1, r1, r0
@@ -21887,7 +21887,7 @@ _08019DCA:
 	beq _08019E30
 	b _08019E34
 	.align 2, 0
-_08019DF8: .4byte 0x0300040C
+_08019DF8: .4byte gUnk_0300040C
 _08019DFC: .4byte 0x000004DC
 _08019E00: .4byte 0x0000107C
 _08019E04: .4byte 0x000010B0
@@ -22503,7 +22503,7 @@ _0801A2D2:
 	ldr r3, [r2]
 	mov r1, sp
 	adds r2, r5, #0
-	ldr r4, _0801A328 @ =0x03000C2C
+	ldr r4, _0801A328 @ =gUnk_03000C2C
 	bl _call_via_r4
 	movs r3, #9
 	add r2, sp, #0x28
@@ -22542,7 +22542,7 @@ _0801A314:
 	.align 2, 0
 _0801A320: .4byte 0xFFFFFC1F
 _0801A324: .4byte 0x00002529
-_0801A328: .4byte 0x03000C2C
+_0801A328: .4byte gUnk_03000C2C
 _0801A32C: .4byte 0x00001BAA
 _0801A330:
 	add r2, sp, #0x30
@@ -22567,7 +22567,7 @@ _0801A330:
 	mov r1, sp
 	add r4, sp, #0x20
 	adds r7, r6, #0
-	ldr r3, _0801A39C @ =0x03000C2C
+	ldr r3, _0801A39C @ =gUnk_03000C2C
 	mov ip, r3
 	adds r3, r5, #0
 	adds r3, #0x82
@@ -22597,7 +22597,7 @@ _0801A378:
 	.align 2, 0
 _0801A394: .4byte 0xFFFFFC1F
 _0801A398: .4byte 0x00001BAA
-_0801A39C: .4byte 0x03000C2C
+_0801A39C: .4byte gUnk_03000C2C
 _0801A3A0:
 	adds r4, r5, #0
 	adds r4, #0x20
@@ -22701,7 +22701,7 @@ _0801A460:
 	adds r0, r6, #0
 	mov r1, sp
 	adds r2, r5, #0
-	ldr r4, _0801A4B4 @ =0x03000C2C
+	ldr r4, _0801A4B4 @ =gUnk_03000C2C
 	bl _call_via_r4
 	movs r3, #0xa
 	add r2, sp, #0x48
@@ -22739,7 +22739,7 @@ _0801A4A4:
 	b _0801A6D8
 	.align 2, 0
 _0801A4B0: .4byte 0xFFFFFC1F
-_0801A4B4: .4byte 0x03000C2C
+_0801A4B4: .4byte gUnk_03000C2C
 _0801A4B8: .4byte 0x00002529
 _0801A4BC:
 	ldr r0, [sp, #0x98]
@@ -22811,7 +22811,7 @@ _0801A532:
 	adds r0, r6, #0
 	mov r1, sp
 	adds r2, r5, #0
-	ldr r4, _0801A588 @ =0x03000C2C
+	ldr r4, _0801A588 @ =gUnk_03000C2C
 	bl _call_via_r4
 	movs r3, #0xa
 	add r2, sp, #0x58
@@ -22850,7 +22850,7 @@ _0801A576:
 	.align 2, 0
 _0801A580: .4byte 0xFFFFFC1F
 _0801A584: .4byte 0x00002529
-_0801A588: .4byte 0x03000C2C
+_0801A588: .4byte gUnk_03000C2C
 _0801A58C: .4byte 0x00006A32
 _0801A590:
 	add r2, sp, #0x60
@@ -22900,7 +22900,7 @@ _0801A5E2:
 	mov r0, ip
 	mov r1, sp
 	adds r2, r5, #0
-	ldr r4, _0801A638 @ =0x03000C2C
+	ldr r4, _0801A638 @ =gUnk_03000C2C
 	bl _call_via_r4
 	movs r3, #0xa
 	add r2, sp, #0x68
@@ -22937,7 +22937,7 @@ _0801A624:
 	.align 2, 0
 _0801A630: .4byte 0xFFFFFC1F
 _0801A634: .4byte 0x00006A32
-_0801A638: .4byte 0x03000C2C
+_0801A638: .4byte gUnk_03000C2C
 _0801A63C:
 	add r2, sp, #0x70
 	movs r3, #0xa
@@ -22986,7 +22986,7 @@ _0801A68E:
 	mov r0, ip
 	mov r1, sp
 	adds r2, r5, #0
-	ldr r4, _0801A6F0 @ =0x03000C2C
+	ldr r4, _0801A6F0 @ =gUnk_03000C2C
 	bl _call_via_r4
 	movs r3, #0xa
 	add r2, sp, #0x78
@@ -23024,13 +23024,13 @@ _0801A6D8:
 	adds r0, r4, #0
 	mov r1, sp
 	adds r2, r5, #0
-	ldr r4, _0801A6F0 @ =0x03000C2C
+	ldr r4, _0801A6F0 @ =gUnk_03000C2C
 	bl _call_via_r4
 	b _0801A79E
 	.align 2, 0
 _0801A6E8: .4byte 0xFFFFFC1F
 _0801A6EC: .4byte 0x00006A32
-_0801A6F0: .4byte 0x03000C2C
+_0801A6F0: .4byte gUnk_03000C2C
 _0801A6F4:
 	add r2, sp, #0x80
 	movs r3, #0xa
@@ -23078,7 +23078,7 @@ _0801A744:
 	adds r0, r6, #0
 	mov r1, sp
 	adds r2, r5, #0
-	ldr r4, _0801A8A0 @ =0x03000C2C
+	ldr r4, _0801A8A0 @ =gUnk_03000C2C
 	bl _call_via_r4
 	movs r3, #0xa
 	add r2, sp, #0x88
@@ -23117,7 +23117,7 @@ _0801A790:
 	adds r0, r4, #0
 	mov r1, sp
 	adds r2, r5, #0
-	ldr r4, _0801A8A0 @ =0x03000C2C
+	ldr r4, _0801A8A0 @ =gUnk_03000C2C
 	bl _call_via_r4
 _0801A79E:
 	movs r0, #1
@@ -23223,7 +23223,7 @@ _0801A82C:
 	adds r1, r6, #0
 	adds r2, r7, #0
 	adds r3, r4, #0
-	ldr r4, _0801A8A0 @ =0x03000C2C
+	ldr r4, _0801A8A0 @ =gUnk_03000C2C
 	bl _call_via_r4
 	movs r0, #1
 	mov r2, r8
@@ -23249,7 +23249,7 @@ _0801A886:
 	.align 2, 0
 _0801A898: .4byte 0xFFFFFC1F
 _0801A89C: .4byte 0x00006A32
-_0801A8A0: .4byte 0x03000C2C
+_0801A8A0: .4byte gUnk_03000C2C
 _0801A8A4: .4byte 0x00002529
 _0801A8A8: .4byte 0x00001038
 _0801A8AC: .4byte 0x00001048
@@ -48872,11 +48872,11 @@ _0802C0C2:
 	ldr r1, [sp, #0x54]
 	ldr r2, [sp, #0x5c]
 	adds r3, r4, #0
-	ldr r4, _0802C130 @ =0x030004DC
+	ldr r4, _0802C130 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _0802C136
 	.align 2, 0
-_0802C130: .4byte 0x030004DC
+_0802C130: .4byte gUnk_030004DC
 _0802C134:
 	movs r0, #0
 _0802C136:
@@ -61673,12 +61673,12 @@ sub_8032690: @ 0x08032690
 	ldr r1, [sp, #0x4c]
 	mov r2, sb
 	movs r3, #0x55
-	ldr r4, _08032768 @ =0x030004DC
+	ldr r4, _08032768 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _0803276E
 	.align 2, 0
 _08032764: .4byte 0x080F1328
-_08032768: .4byte 0x030004DC
+_08032768: .4byte gUnk_030004DC
 _0803276C:
 	movs r0, #0
 _0803276E:
@@ -61790,11 +61790,11 @@ _080327F2:
 	ldr r1, [sp, #0x40]
 	ldr r2, [sp, #0x44]
 	adds r3, r4, #0
-	ldr r4, _08032848 @ =0x030004DC
+	ldr r4, _08032848 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _0803284E
 	.align 2, 0
-_08032848: .4byte 0x030004DC
+_08032848: .4byte gUnk_030004DC
 _0803284C:
 	movs r0, #0
 _0803284E:
@@ -71474,11 +71474,11 @@ sub_8037D74: @ 0x08037D74
 	mov r1, r8
 	mov r2, ip
 	movs r3, #0xaa
-	ldr r4, _08037DDC @ =0x030004DC
+	ldr r4, _08037DDC @ =gUnk_030004DC
 	bl _call_via_r4
 	b _08037DE2
 	.align 2, 0
-_08037DDC: .4byte 0x030004DC
+_08037DDC: .4byte gUnk_030004DC
 _08037DE0:
 	movs r0, #0
 _08037DE2:
@@ -71753,11 +71753,11 @@ _08037FB4:
 	mov r0, ip
 	mov r1, r8
 	movs r3, #0xaa
-	ldr r4, _08037FEC @ =0x030004DC
+	ldr r4, _08037FEC @ =gUnk_030004DC
 	bl _call_via_r4
 	b _08037FF2
 	.align 2, 0
-_08037FEC: .4byte 0x030004DC
+_08037FEC: .4byte gUnk_030004DC
 _08037FF0:
 	movs r0, #0
 _08037FF2:
@@ -72608,13 +72608,13 @@ _08038646:
 	ldr r1, [sp, #0x3c]
 	ldr r2, [sp, #0x48]
 	adds r3, r4, #0
-	ldr r4, _080386B4 @ =0x030004DC
+	ldr r4, _080386B4 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _080386BA
 	.align 2, 0
 _080386AC: .4byte 0xFFFFFEF0
 _080386B0: .4byte 0x000002AF
-_080386B4: .4byte 0x030004DC
+_080386B4: .4byte gUnk_030004DC
 _080386B8:
 	movs r0, #0
 _080386BA:
@@ -73222,12 +73222,12 @@ _08038ABE:
 	mov r1, sb
 	adds r2, r4, #0
 	movs r3, #0xff
-	ldr r4, _08038B34 @ =0x030004DC
+	ldr r4, _08038B34 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _08038B3A
 	.align 2, 0
 _08038B30: .4byte 0x00007FFF
-_08038B34: .4byte 0x030004DC
+_08038B34: .4byte gUnk_030004DC
 _08038B38:
 	movs r0, #0
 _08038B3A:
@@ -73329,11 +73329,11 @@ _08038BA2:
 	mov r1, sb
 	mov r2, r8
 	movs r3, #0xff
-	ldr r4, _08038C00 @ =0x030004DC
+	ldr r4, _08038C00 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _08038C06
 	.align 2, 0
-_08038C00: .4byte 0x030004DC
+_08038C00: .4byte gUnk_030004DC
 _08038C04:
 	movs r0, #0
 _08038C06:
@@ -73404,11 +73404,11 @@ _08038C30:
 	mov r1, sb
 	mov r2, r8
 	movs r3, #0xff
-	ldr r4, _08038C98 @ =0x030004DC
+	ldr r4, _08038C98 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _08038C9E
 	.align 2, 0
-_08038C98: .4byte 0x030004DC
+_08038C98: .4byte gUnk_030004DC
 _08038C9C:
 	movs r0, #0
 _08038C9E:
@@ -73508,12 +73508,12 @@ _08038CEE:
 	mov r1, sb
 	adds r2, r4, #0
 	movs r3, #0xff
-	ldr r4, _08038D6C @ =0x030004DC
+	ldr r4, _08038D6C @ =gUnk_030004DC
 	bl _call_via_r4
 	b _08038D72
 	.align 2, 0
 _08038D68: .4byte 0x080F165E
-_08038D6C: .4byte 0x030004DC
+_08038D6C: .4byte gUnk_030004DC
 _08038D70:
 	movs r0, #0
 _08038D72:
@@ -75898,11 +75898,11 @@ _08039FE2:
 	ldr r1, [sp, #0x3c]
 	mov r2, r8
 	adds r3, r4, #0
-	ldr r4, _0803A050 @ =0x030004DC
+	ldr r4, _0803A050 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _0803A056
 	.align 2, 0
-_0803A050: .4byte 0x030004DC
+_0803A050: .4byte gUnk_030004DC
 _0803A054:
 	movs r0, #0
 _0803A056:
@@ -75988,11 +75988,11 @@ _0803A0AA:
 	mov r0, r8
 	ldr r1, [sp, #0x3c]
 	ldr r2, [sp, #0x40]
-	ldr r4, _0803A104 @ =0x030004DC
+	ldr r4, _0803A104 @ =gUnk_030004DC
 	bl _call_via_r4
 	b _0803A10A
 	.align 2, 0
-_0803A104: .4byte 0x030004DC
+_0803A104: .4byte gUnk_030004DC
 _0803A108:
 	movs r0, #0
 _0803A10A:
@@ -77691,7 +77691,7 @@ sub_803AE58: @ 0x0803AE58
 	adds r1, r2, #0
 	adds r2, r3, #0
 	movs r3, #0xaa
-	ldr r4, _0803AE9C @ =0x030004DC
+	ldr r4, _0803AE9C @ =gUnk_030004DC
 	bl _call_via_r4
 	add sp, #0x14
 	pop {r3}
@@ -77700,7 +77700,7 @@ sub_803AE58: @ 0x0803AE58
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0803AE9C: .4byte 0x030004DC
+_0803AE9C: .4byte gUnk_030004DC
 
 	thumb_func_start sub_803AEA0
 sub_803AEA0: @ 0x0803AEA0
@@ -78452,7 +78452,7 @@ _0803B3D4:
 	adds r1, r6, #0
 	adds r2, r5, #0
 	movs r3, #0x55
-	ldr r4, _0803B450 @ =0x030004DC
+	ldr r4, _0803B450 @ =gUnk_030004DC
 	bl _call_via_r4
 	adds r7, #0x1c
 	movs r1, #1
@@ -78469,7 +78469,7 @@ _0803B43E:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_0803B450: .4byte 0x030004DC
+_0803B450: .4byte gUnk_030004DC
 
 	thumb_func_start sub_803B454
 sub_803B454: @ 0x0803B454
@@ -93849,7 +93849,7 @@ _0804315A:
 	cmp r0, #0
 	beq _08043198
 _0804317E:
-	ldr r0, _08043194 @ =0x0300040C
+	ldr r0, _08043194 @ =gUnk_0300040C
 	ldr r0, [r0]
 	movs r1, #0xda
 	lsls r1, r1, #2
@@ -93859,13 +93859,13 @@ _0804317E:
 	b _0804343A
 	.align 2, 0
 _08043190: .4byte 0x00001C2C
-_08043194: .4byte 0x0300040C
+_08043194: .4byte gUnk_0300040C
 _08043198:
 	add r0, sp, #0xc
 	adds r1, r4, #0
 	bl sub_800F20C
 	add r6, sp, #0xc
-	ldr r0, _080431D0 @ =0x0300040C
+	ldr r0, _080431D0 @ =gUnk_0300040C
 	ldr r4, [r0]
 	movs r2, #0xda
 	lsls r2, r2, #2
@@ -93889,7 +93889,7 @@ _080431C6:
 	ldr r0, [r0]
 	mov pc, r0
 	.align 2, 0
-_080431D0: .4byte 0x0300040C
+_080431D0: .4byte gUnk_0300040C
 _080431D4: .4byte 0x0000219B
 _080431D8: .4byte _080431DC
 _080431DC: @ jump table
@@ -100199,7 +100199,7 @@ _0804687C:
 	bl GetAffection__C6Animal
 	bl _08048FEE
 _08046884:
-	ldr r0, _08046894 @ =0x0300040C
+	ldr r0, _08046894 @ =gUnk_0300040C
 	ldr r0, [r0]
 	movs r2, #0xda
 	lsls r2, r2, #2
@@ -100209,7 +100209,7 @@ _0804688E:
 	ldr r0, [r0]
 	bl _08048FEE
 	.align 2, 0
-_08046894: .4byte 0x0300040C
+_08046894: .4byte gUnk_0300040C
 _08046898:
 	mov r1, sp
 	movs r0, #0
@@ -253472,7 +253472,7 @@ _08094A50:
 	adds r5, r1, r0
 	adds r0, r4, #0
 	adds r1, r5, #0
-	ldr r2, _08094ABC @ =0x03000C08
+	ldr r2, _08094ABC @ =gUnk_03000C08
 	bl _call_via_r2
 	adds r6, #1
 	cmp r4, r5
@@ -253516,7 +253516,7 @@ _08094AA2:
 	bx r0
 	.align 2, 0
 _08094AB8: .4byte 0x00000814
-_08094ABC: .4byte 0x03000C08
+_08094ABC: .4byte gUnk_03000C08
 
 	thumb_func_start sub_8094AC0
 sub_8094AC0: @ 0x08094AC0
