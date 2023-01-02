@@ -10923,7 +10923,7 @@ _080147C2:
 	beq _080147E0
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _080147E4
@@ -11030,7 +11030,7 @@ _08014884:
 _0801488A:
 	cmp r0, #0
 	beq _08014892
-	bl func_080D0260
+	bl free
 _08014892:
 	ldr r0, [sp, #0x50]
 	add r0, sl
@@ -11094,7 +11094,7 @@ _080148FE:
 	beq _0801491C
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _08014920
@@ -11179,7 +11179,7 @@ _08014994:
 _0801499A:
 	cmp r0, #0
 	beq _080149A2
-	bl func_080D0260
+	bl free
 _080149A2:
 	ldr r0, [sp, #0x50]
 	add r0, sb
@@ -11245,7 +11245,7 @@ _08014A10:
 	beq _08014A2E
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08014A32
@@ -11326,7 +11326,7 @@ _08014A9E:
 _08014AA4:
 	cmp r0, #0
 	beq _08014AAC
-	bl func_080D0260
+	bl free
 _08014AAC:
 	ldr r0, [sp, #0x50]
 	add r0, r8
@@ -21363,7 +21363,7 @@ _080199CA:
 	beq _080199FC
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	ldr r5, _080199F8 @ =0x00000CB8
 	add r5, sp
 	str r4, [r5]
@@ -21484,7 +21484,7 @@ _08019ABC:
 _08019AC2:
 	cmp r0, #0
 	beq _08019ACA
-	bl func_080D0260
+	bl free
 _08019ACA:
 	ldr r6, _08019B70 @ =0x00000CB8
 	add r6, sp
@@ -77539,7 +77539,7 @@ _0803AD6E:
 	beq _0803AD8E
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0803AD8A
@@ -77630,7 +77630,7 @@ _0803AE12:
 	cmp r1, #0
 	beq _0803AE1C
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _0803AE1C:
 	ldr r0, [sp, #0x24]
 	add r0, r8
@@ -78127,7 +78127,7 @@ _0803B1C6:
 	beq _0803B1E6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0803B1E2
@@ -78213,7 +78213,7 @@ _0803B260:
 	cmp r1, #0
 	beq _0803B26A
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _0803B26A:
 	mov r0, sb
 	add r0, r8
@@ -121780,7 +121780,7 @@ _08051EBC:
 	beq _08051EDA
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _08051EDE
@@ -121868,7 +121868,7 @@ _08051F58:
 _08051F5E:
 	cmp r0, #0
 	beq _08051F66
-	bl func_080D0260
+	bl free
 _08051F66:
 	mov r0, sb
 	add r0, r8
@@ -122031,7 +122031,7 @@ _080520A4:
 	beq _080520C2
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _080520C6
@@ -122119,7 +122119,7 @@ _08052140:
 _08052146:
 	cmp r0, #0
 	beq _0805214E
-	bl func_080D0260
+	bl free
 _0805214E:
 	mov r0, sb
 	add r0, r8
@@ -124471,7 +124471,7 @@ _0805351E:
 	beq _0805353C
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _08053540
@@ -124559,7 +124559,7 @@ _080535BA:
 _080535C0:
 	cmp r0, #0
 	beq _080535C8
-	bl func_080D0260
+	bl free
 _080535C8:
 	mov r0, sb
 	add r0, r8
@@ -126912,7 +126912,7 @@ _080549F8:
 	beq _08054A16
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _08054A1A
@@ -126995,7 +126995,7 @@ _08054A8A:
 _08054A90:
 	cmp r0, #0
 	beq _08054A98
-	bl func_080D0260
+	bl free
 _08054A98:
 	ldr r0, [sp, #0x54]
 	add r0, sb
@@ -127072,7 +127072,7 @@ _08054B1E:
 	beq _08054B3C
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _08054B40
@@ -127155,7 +127155,7 @@ _08054BB0:
 _08054BB6:
 	cmp r0, #0
 	beq _08054BBE
-	bl func_080D0260
+	bl free
 _08054BBE:
 	ldr r0, [sp, #0x54]
 	add r0, sl
@@ -127879,7 +127879,7 @@ _080551A6:
 	beq _080551C6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080551C2
@@ -127963,7 +127963,7 @@ _0805523C:
 	cmp r1, #0
 	beq _08055246
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08055246:
 	ldr r0, [sp, #0x18]
 	add r0, r8
@@ -128876,7 +128876,7 @@ _080559AE:
 	beq _080559CC
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _080559D0
@@ -128959,7 +128959,7 @@ _08055A40:
 _08055A46:
 	cmp r0, #0
 	beq _08055A4E
-	bl func_080D0260
+	bl free
 _08055A4E:
 	ldr r0, [sp, #0x124]
 	add r0, sl
@@ -129036,7 +129036,7 @@ _08055AD6:
 	beq _08055AF4
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _08055AF8
@@ -129119,7 +129119,7 @@ _08055B68:
 _08055B6E:
 	cmp r0, #0
 	beq _08055B76
-	bl func_080D0260
+	bl free
 _08055B76:
 	ldr r0, [sp, #0x124]
 	add r0, sl
@@ -129289,7 +129289,7 @@ _08055CB8:
 	beq _08055CD6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _08055CDA
@@ -129384,7 +129384,7 @@ _08055D62:
 _08055D68:
 	cmp r0, #0
 	beq _08055D70
-	bl func_080D0260
+	bl free
 _08055D70:
 	ldr r0, [sp, #0x124]
 	add r0, sl
@@ -129461,7 +129461,7 @@ _08055DF6:
 	beq _08055E14
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _08055E18
@@ -129544,7 +129544,7 @@ _08055E88:
 _08055E8E:
 	cmp r0, #0
 	beq _08055E96
-	bl func_080D0260
+	bl free
 _08055E96:
 	ldr r0, [sp, #0x124]
 	add r0, sl
@@ -129650,7 +129650,7 @@ _08055F56:
 	beq _08055F74
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _08055F78
@@ -129745,7 +129745,7 @@ _08056000:
 _08056006:
 	cmp r0, #0
 	beq _0805600E
-	bl func_080D0260
+	bl free
 _0805600E:
 	ldr r0, [sp, #0x124]
 	add r0, sl
@@ -129824,7 +129824,7 @@ _0805609A:
 	beq _080560B8
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _080560BC
@@ -129907,7 +129907,7 @@ _0805612C:
 _08056132:
 	cmp r0, #0
 	beq _0805613A
-	bl func_080D0260
+	bl free
 _0805613A:
 	ldr r0, [sp, #0x124]
 	add r0, sl
@@ -130013,7 +130013,7 @@ _080561FA:
 	beq _08056218
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _0805621C
@@ -130108,7 +130108,7 @@ _080562A4:
 _080562AA:
 	cmp r0, #0
 	beq _080562B2
-	bl func_080D0260
+	bl free
 _080562B2:
 	ldr r0, [sp, #0x124]
 	add r0, sl
@@ -130187,7 +130187,7 @@ _0805633E:
 	beq _0805635C
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _08056360
@@ -130270,7 +130270,7 @@ _080563D0:
 _080563D6:
 	cmp r0, #0
 	beq _080563DE
-	bl func_080D0260
+	bl free
 _080563DE:
 	ldr r0, [sp, #0x124]
 	add r0, sl
@@ -130774,7 +130774,7 @@ _080567E6:
 	beq _08056804
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _08056808
@@ -130857,7 +130857,7 @@ _08056878:
 _0805687E:
 	cmp r0, #0
 	beq _08056886
-	bl func_080D0260
+	bl free
 _08056886:
 	ldr r0, [sp, #0x124]
 	add r0, sl
@@ -130937,7 +130937,7 @@ _08056912:
 	beq _08056930
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _08056934
@@ -131020,7 +131020,7 @@ _080569A4:
 _080569AA:
 	cmp r0, #0
 	beq _080569B2
-	bl func_080D0260
+	bl free
 _080569B2:
 	ldr r0, [sp, #0x124]
 	add r0, sl
@@ -131108,7 +131108,7 @@ _08056A4E:
 	beq _08056A6C
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _08056A70
@@ -131191,7 +131191,7 @@ _08056AE0:
 _08056AE6:
 	cmp r0, #0
 	beq _08056AEE
-	bl func_080D0260
+	bl free
 _08056AEE:
 	ldr r0, [sp, #0x124]
 	add r0, sl
@@ -131378,7 +131378,7 @@ _08056C5A:
 	beq _08056C78
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _08056C7C
@@ -131461,7 +131461,7 @@ _08056CEC:
 _08056CF2:
 	cmp r0, #0
 	beq _08056CFA
-	bl func_080D0260
+	bl free
 _08056CFA:
 	ldr r0, [sp, #0x124]
 	add r0, sl
@@ -131638,7 +131638,7 @@ _08056E56:
 	beq _08056E74
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _08056E78
@@ -131721,7 +131721,7 @@ _08056EE8:
 _08056EEE:
 	cmp r0, #0
 	beq _08056EF6
-	bl func_080D0260
+	bl free
 _08056EF6:
 	ldr r0, [sp, #0x124]
 	add r0, sl
@@ -131908,7 +131908,7 @@ _0805706A:
 	beq _08057088
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _0805708C
@@ -131991,7 +131991,7 @@ _080570FC:
 _08057102:
 	cmp r0, #0
 	beq _0805710A
-	bl func_080D0260
+	bl free
 _0805710A:
 	ldr r0, [sp, #0x124]
 	add r0, sl
@@ -132183,7 +132183,7 @@ _0805728A:
 	beq _080572A8
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _080572AC
@@ -132266,7 +132266,7 @@ _0805731C:
 _08057322:
 	cmp r0, #0
 	beq _0805732A
-	bl func_080D0260
+	bl free
 _0805732A:
 	ldr r0, [sp, #0x124]
 	add r0, sl
@@ -132452,7 +132452,7 @@ _08057496:
 	beq _080574B4
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _080574B8
@@ -132535,7 +132535,7 @@ _08057528:
 _0805752E:
 	cmp r0, #0
 	beq _08057536
-	bl func_080D0260
+	bl free
 _08057536:
 	ldr r0, [sp, #0x124]
 	add r0, sl
@@ -132721,7 +132721,7 @@ _080576A2:
 	beq _080576C0
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _080576C4
@@ -132804,7 +132804,7 @@ _08057734:
 _0805773A:
 	cmp r0, #0
 	beq _08057742
-	bl func_080D0260
+	bl free
 _08057742:
 	ldr r0, [sp, #0x124]
 	add r0, sl
@@ -139350,7 +139350,7 @@ _0805AE32:
 	beq _0805AE50
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0805AE54
@@ -139438,7 +139438,7 @@ _0805AECE:
 _0805AED4:
 	cmp r0, #0
 	beq _0805AEDC
-	bl func_080D0260
+	bl free
 _0805AEDC:
 	mov r0, sb
 	add r0, r8
@@ -139572,7 +139572,7 @@ _0805AFD6:
 	beq _0805AFF4
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0805AFF8
@@ -139660,7 +139660,7 @@ _0805B072:
 _0805B078:
 	cmp r0, #0
 	beq _0805B080
-	bl func_080D0260
+	bl free
 _0805B080:
 	mov r0, sb
 	add r0, r8
@@ -139755,7 +139755,7 @@ _0805B12A:
 	beq _0805B148
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0805B14C
@@ -139843,7 +139843,7 @@ _0805B1C6:
 _0805B1CC:
 	cmp r0, #0
 	beq _0805B1D4
-	bl func_080D0260
+	bl free
 _0805B1D4:
 	mov r0, sb
 	add r0, r8
@@ -139969,7 +139969,7 @@ _0805B2BE:
 	beq _0805B2DC
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0805B2E0
@@ -140057,7 +140057,7 @@ _0805B35A:
 _0805B360:
 	cmp r0, #0
 	beq _0805B368
-	bl func_080D0260
+	bl free
 _0805B368:
 	mov r0, sb
 	add r0, r8
@@ -142001,7 +142001,7 @@ _0805C2FC:
 	beq _0805C31A
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	str r4, [sp, #0x80]
 	cmp r0, #0
 	bne _0805C320
@@ -142093,7 +142093,7 @@ _0805C3A0:
 _0805C3A6:
 	cmp r0, #0
 	beq _0805C3AE
-	bl func_080D0260
+	bl free
 _0805C3AE:
 	ldr r0, [sp, #0x80]
 	add r0, sb
@@ -145835,7 +145835,7 @@ _0805E1EC:
 	beq _0805E20A
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0805E20E
@@ -145926,7 +145926,7 @@ _0805E28E:
 _0805E294:
 	cmp r0, #0
 	beq _0805E29C
-	bl func_080D0260
+	bl free
 _0805E29C:
 	mov r0, sb
 	add r0, r8
@@ -146091,7 +146091,7 @@ _0805E3DC:
 	beq _0805E3FA
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0805E3FE
@@ -146179,7 +146179,7 @@ _0805E478:
 _0805E47E:
 	cmp r0, #0
 	beq _0805E486
-	bl func_080D0260
+	bl free
 _0805E486:
 	mov r0, sb
 	add r0, r8
@@ -148099,7 +148099,7 @@ _0805F3A6:
 	beq _0805F3C6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0805F3C2
@@ -148190,7 +148190,7 @@ _0805F44A:
 	cmp r1, #0
 	beq _0805F454
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _0805F454:
 	mov r0, sb
 	add r0, r8
@@ -148255,7 +148255,7 @@ _0805F4C2:
 	beq _0805F4E2
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0805F4DE
@@ -148345,7 +148345,7 @@ _0805F564:
 	cmp r1, #0
 	beq _0805F56E
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _0805F56E:
 	mov r0, sb
 	add r0, r8
@@ -149664,7 +149664,7 @@ _080600E8:
 	beq _08060106
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806010A
@@ -149823,7 +149823,7 @@ _0806021C:
 _08060222:
 	cmp r0, #0
 	beq _0806022A
-	bl func_080D0260
+	bl free
 _0806022A:
 	ldr r0, [sp, #0x298]
 	add r0, sb
@@ -149900,7 +149900,7 @@ _080602B4:
 	beq _080602D2
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080602D6
@@ -149986,7 +149986,7 @@ _0806034C:
 _08060352:
 	cmp r0, #0
 	beq _0806035A
-	bl func_080D0260
+	bl free
 _0806035A:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -150058,7 +150058,7 @@ _080603DA:
 	beq _080603F8
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080603FC
@@ -150141,7 +150141,7 @@ _0806046C:
 _08060472:
 	cmp r0, #0
 	beq _0806047A
-	bl func_080D0260
+	bl free
 _0806047A:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -150218,7 +150218,7 @@ _08060504:
 	beq _08060522
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08060526
@@ -150304,7 +150304,7 @@ _0806059C:
 _080605A2:
 	cmp r0, #0
 	beq _080605AA
-	bl func_080D0260
+	bl free
 _080605AA:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -150383,7 +150383,7 @@ _08060638:
 	beq _08060656
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806065A
@@ -150467,7 +150467,7 @@ _080606CC:
 _080606D2:
 	cmp r0, #0
 	beq _080606DA
-	bl func_080D0260
+	bl free
 _080606DA:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -150546,7 +150546,7 @@ _08060768:
 	beq _08060786
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806078A
@@ -150630,7 +150630,7 @@ _080607FC:
 _08060802:
 	cmp r0, #0
 	beq _0806080A
-	bl func_080D0260
+	bl free
 _0806080A:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -150709,7 +150709,7 @@ _08060898:
 	beq _080608B6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080608BA
@@ -150793,7 +150793,7 @@ _0806092C:
 _08060932:
 	cmp r0, #0
 	beq _0806093A
-	bl func_080D0260
+	bl free
 _0806093A:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -150857,7 +150857,7 @@ _080609A8:
 	beq _080609C6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080609CA
@@ -150940,7 +150940,7 @@ _08060A3A:
 _08060A40:
 	cmp r0, #0
 	beq _08060A48
-	bl func_080D0260
+	bl free
 _08060A48:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -151001,7 +151001,7 @@ _08060AB0:
 	beq _08060ACE
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08060AD2
@@ -151082,7 +151082,7 @@ _08060B3E:
 _08060B44:
 	cmp r0, #0
 	beq _08060B4C
-	bl func_080D0260
+	bl free
 _08060B4C:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -151146,7 +151146,7 @@ _08060BB8:
 	beq _08060BD6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08060BDA
@@ -151229,7 +151229,7 @@ _08060C4A:
 _08060C50:
 	cmp r0, #0
 	beq _08060C58
-	bl func_080D0260
+	bl free
 _08060C58:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -151290,7 +151290,7 @@ _08060CC0:
 	beq _08060CDE
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08060CE2
@@ -151371,7 +151371,7 @@ _08060D4E:
 _08060D54:
 	cmp r0, #0
 	beq _08060D5C
-	bl func_080D0260
+	bl free
 _08060D5C:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -151435,7 +151435,7 @@ _08060DC8:
 	beq _08060DE6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08060DEA
@@ -151518,7 +151518,7 @@ _08060E5A:
 _08060E60:
 	cmp r0, #0
 	beq _08060E68
-	bl func_080D0260
+	bl free
 _08060E68:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -151579,7 +151579,7 @@ _08060ED0:
 	beq _08060EEE
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08060EF2
@@ -151660,7 +151660,7 @@ _08060F5E:
 _08060F64:
 	cmp r0, #0
 	beq _08060F6C
-	bl func_080D0260
+	bl free
 _08060F6C:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -151724,7 +151724,7 @@ _08060FD8:
 	beq _08060FF6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08060FFA
@@ -151807,7 +151807,7 @@ _0806106A:
 _08061070:
 	cmp r0, #0
 	beq _08061078
-	bl func_080D0260
+	bl free
 _08061078:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -151868,7 +151868,7 @@ _080610E0:
 	beq _080610FE
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08061102
@@ -151949,7 +151949,7 @@ _0806116E:
 _08061174:
 	cmp r0, #0
 	beq _0806117C
-	bl func_080D0260
+	bl free
 _0806117C:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -152019,7 +152019,7 @@ _080611F4:
 	beq _08061214
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08061210
@@ -152109,7 +152109,7 @@ _08061296:
 	cmp r1, #0
 	beq _080612A0
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _080612A0:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -152215,7 +152215,7 @@ _08061368:
 	beq _08061388
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08061384
@@ -152308,7 +152308,7 @@ _08061410:
 	cmp r1, #0
 	beq _0806141A
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _0806141A:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -152401,7 +152401,7 @@ _080614CA:
 	beq _080614E8
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080614EC
@@ -152485,7 +152485,7 @@ _0806155E:
 _08061564:
 	cmp r0, #0
 	beq _0806156C
-	bl func_080D0260
+	bl free
 _0806156C:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -152785,7 +152785,7 @@ _080617F2:
 	beq _08061812
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806180E
@@ -152898,7 +152898,7 @@ _080618C2:
 	cmp r1, #0
 	beq _080618CC
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _080618CC:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -152993,7 +152993,7 @@ _08061980:
 	beq _0806199E
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080619A2
@@ -153077,7 +153077,7 @@ _08061A14:
 _08061A1A:
 	cmp r0, #0
 	beq _08061A22
-	bl func_080D0260
+	bl free
 _08061A22:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -153242,7 +153242,7 @@ _08061B62:
 	beq _08061B82
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08061B7E
@@ -153353,7 +153353,7 @@ _08061C2E:
 	cmp r1, #0
 	beq _08061C38
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08061C38:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -153440,7 +153440,7 @@ _08061CD8:
 	beq _08061CF6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08061CFA
@@ -153524,7 +153524,7 @@ _08061D6C:
 _08061D72:
 	cmp r0, #0
 	beq _08061D7A
-	bl func_080D0260
+	bl free
 _08061D7A:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -153662,7 +153662,7 @@ _08061E76:
 	beq _08061E96
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08061E92
@@ -153753,7 +153753,7 @@ _08061F1A:
 	cmp r1, #0
 	beq _08061F24
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08061F24:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -153868,7 +153868,7 @@ _08062004:
 	beq _08062022
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08062026
@@ -153952,7 +153952,7 @@ _08062098:
 _0806209E:
 	cmp r0, #0
 	beq _080620A6
-	bl func_080D0260
+	bl free
 _080620A6:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -154116,7 +154116,7 @@ _080621E2:
 	beq _08062202
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080621FE
@@ -154225,7 +154225,7 @@ _080622AA:
 	cmp r1, #0
 	beq _080622B4
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _080622B4:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -154333,7 +154333,7 @@ _08062380:
 	beq _0806239E
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _080623A2
@@ -154417,7 +154417,7 @@ _08062414:
 _0806241A:
 	cmp r0, #0
 	beq _08062422
-	bl func_080D0260
+	bl free
 _08062422:
 	ldr r0, [sp, #0x298]
 	add r0, sb
@@ -154547,7 +154547,7 @@ _08062516:
 	beq _08062536
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08062532
@@ -154635,7 +154635,7 @@ _080625B4:
 	cmp r1, #0
 	beq _080625BE
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _080625BE:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -154732,7 +154732,7 @@ _08062676:
 	beq _08062696
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08062692
@@ -154817,7 +154817,7 @@ _0806270E:
 	cmp r1, #0
 	beq _08062718
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08062718:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -154922,7 +154922,7 @@ _080627DE:
 	beq _080627FE
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080627FA
@@ -155010,7 +155010,7 @@ _0806287C:
 	cmp r1, #0
 	beq _08062886
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08062886:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -155107,7 +155107,7 @@ _0806293E:
 	beq _0806295E
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806295A
@@ -155192,7 +155192,7 @@ _080629D6:
 	cmp r1, #0
 	beq _080629E0
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _080629E0:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -155294,7 +155294,7 @@ _08062AA2:
 	beq _08062AC2
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08062ABE
@@ -155379,7 +155379,7 @@ _08062B3A:
 	cmp r1, #0
 	beq _08062B44
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08062B44:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -155488,7 +155488,7 @@ _08062C12:
 	beq _08062C32
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08062C2E
@@ -155582,7 +155582,7 @@ _08062CBC:
 	cmp r1, #0
 	beq _08062CC6
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08062CC6:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -155682,7 +155682,7 @@ _08062D86:
 	beq _08062DA6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08062DA2
@@ -155767,7 +155767,7 @@ _08062E1E:
 	cmp r1, #0
 	beq _08062E28
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08062E28:
 	ldr r0, [sp, #0x298]
 	add r0, r8
@@ -155988,7 +155988,7 @@ _08062FEA:
 	beq _0806300A
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08063006
@@ -156109,7 +156109,7 @@ _080630D6:
 	cmp r1, #0
 	beq _080630E0
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _080630E0:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -156180,7 +156180,7 @@ _0806315E:
 	beq _0806317E
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806317A
@@ -156264,7 +156264,7 @@ _080631F4:
 	cmp r1, #0
 	beq _080631FE
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _080631FE:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -156343,7 +156343,7 @@ _0806328E:
 	beq _080632AE
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080632AA
@@ -156427,7 +156427,7 @@ _08063324:
 	cmp r1, #0
 	beq _0806332E
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _0806332E:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -156498,7 +156498,7 @@ _080633AA:
 	beq _080633CA
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080633C6
@@ -156582,7 +156582,7 @@ _08063440:
 	cmp r1, #0
 	beq _0806344A
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _0806344A:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -156653,7 +156653,7 @@ _080634C6:
 	beq _080634E6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080634E2
@@ -156737,7 +156737,7 @@ _0806355C:
 	cmp r1, #0
 	beq _08063566
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08063566:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -156808,7 +156808,7 @@ _080635E2:
 	beq _08063602
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080635FE
@@ -156892,7 +156892,7 @@ _08063678:
 	cmp r1, #0
 	beq _08063682
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08063682:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -156963,7 +156963,7 @@ _080636FE:
 	beq _0806371E
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806371A
@@ -157047,7 +157047,7 @@ _08063794:
 	cmp r1, #0
 	beq _0806379E
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _0806379E:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -157116,7 +157116,7 @@ _08063816:
 	beq _08063836
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08063832
@@ -157200,7 +157200,7 @@ _080638AC:
 	cmp r1, #0
 	beq _080638B6
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _080638B6:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -157271,7 +157271,7 @@ _08063932:
 	beq _08063950
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08063954
@@ -157356,7 +157356,7 @@ _080639CC:
 	cmp r1, #0
 	beq _080639D6
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _080639D6:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -157415,7 +157415,7 @@ _08063A3A:
 	beq _08063A58
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08063A5C
@@ -157498,7 +157498,7 @@ _08063AD0:
 	cmp r1, #0
 	beq _08063ADA
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08063ADA:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -157557,7 +157557,7 @@ _08063B3E:
 	beq _08063B5C
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08063B60
@@ -157640,7 +157640,7 @@ _08063BD4:
 	cmp r1, #0
 	beq _08063BDE
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08063BDE:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -157699,7 +157699,7 @@ _08063C42:
 	beq _08063C60
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08063C64
@@ -157782,7 +157782,7 @@ _08063CD8:
 	cmp r1, #0
 	beq _08063CE2
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08063CE2:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -157841,7 +157841,7 @@ _08063D46:
 	beq _08063D64
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08063D68
@@ -157924,7 +157924,7 @@ _08063DDC:
 	cmp r1, #0
 	beq _08063DE6
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08063DE6:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -158125,7 +158125,7 @@ _08063F46:
 	beq _08063F66
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _08063F62
@@ -158225,7 +158225,7 @@ _08063FFC:
 	cmp r1, #0
 	beq _08064006
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08064006:
 	ldr r0, [sp, #0x68]
 	add r0, sb
@@ -158371,7 +158371,7 @@ _0806411A:
 	beq _0806413A
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _08064136
@@ -158455,7 +158455,7 @@ _080641B0:
 	cmp r1, #0
 	beq _080641BA
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _080641BA:
 	ldr r0, [sp, #0x68]
 	add r0, sb
@@ -159094,7 +159094,7 @@ _080646F6:
 	beq _08064714
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08064718
@@ -159192,7 +159192,7 @@ _080647A8:
 _080647AE:
 	cmp r0, #0
 	beq _080647B6
-	bl func_080D0260
+	bl free
 _080647B6:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -159269,7 +159269,7 @@ _08064840:
 	beq _0806485E
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08064862
@@ -159350,7 +159350,7 @@ _080648CE:
 _080648D4:
 	cmp r0, #0
 	beq _080648DC
-	bl func_080D0260
+	bl free
 _080648DC:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -159427,7 +159427,7 @@ _08064964:
 	beq _08064982
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08064986
@@ -159508,7 +159508,7 @@ _080649F2:
 _080649F8:
 	cmp r0, #0
 	beq _08064A00
-	bl func_080D0260
+	bl free
 _08064A00:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -159585,7 +159585,7 @@ _08064A88:
 	beq _08064AA6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08064AAA
@@ -159666,7 +159666,7 @@ _08064B16:
 _08064B1C:
 	cmp r0, #0
 	beq _08064B24
-	bl func_080D0260
+	bl free
 _08064B24:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -159730,7 +159730,7 @@ _08064B92:
 	beq _08064BB2
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08064BAE
@@ -159814,7 +159814,7 @@ _08064C28:
 	cmp r1, #0
 	beq _08064C32
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08064C32:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -159875,7 +159875,7 @@ _08064C9A:
 	beq _08064CBA
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08064CB6
@@ -159959,7 +159959,7 @@ _08064D30:
 	cmp r1, #0
 	beq _08064D3A
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08064D3A:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -160023,7 +160023,7 @@ _08064DA6:
 	beq _08064DC6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08064DC2
@@ -160107,7 +160107,7 @@ _08064E3C:
 	cmp r1, #0
 	beq _08064E46
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08064E46:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -160171,7 +160171,7 @@ _08064EB2:
 	beq _08064ED2
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08064ECE
@@ -160255,7 +160255,7 @@ _08064F48:
 	cmp r1, #0
 	beq _08064F52
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08064F52:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -160319,7 +160319,7 @@ _08064FBE:
 	beq _08064FDE
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08064FDA
@@ -160403,7 +160403,7 @@ _08065054:
 	cmp r1, #0
 	beq _0806505E
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _0806505E:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -160467,7 +160467,7 @@ _080650CA:
 	beq _080650EA
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080650E6
@@ -160551,7 +160551,7 @@ _08065160:
 	cmp r1, #0
 	beq _0806516A
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _0806516A:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -160617,7 +160617,7 @@ _080651DA:
 	beq _080651F8
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080651FC
@@ -160701,7 +160701,7 @@ _0806526E:
 _08065274:
 	cmp r0, #0
 	beq _0806527C
-	bl func_080D0260
+	bl free
 _0806527C:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -160767,7 +160767,7 @@ _080652EE:
 	beq _0806530C
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08065310
@@ -160851,7 +160851,7 @@ _08065382:
 _08065388:
 	cmp r0, #0
 	beq _08065390
-	bl func_080D0260
+	bl free
 _08065390:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -160914,7 +160914,7 @@ _080653FE:
 	beq _0806541C
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08065420
@@ -160996,7 +160996,7 @@ _0806548E:
 _08065494:
 	cmp r0, #0
 	beq _0806549C
-	bl func_080D0260
+	bl free
 _0806549C:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -161062,7 +161062,7 @@ _0806550E:
 	beq _0806552C
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08065530
@@ -161146,7 +161146,7 @@ _080655A2:
 _080655A8:
 	cmp r0, #0
 	beq _080655B0
-	bl func_080D0260
+	bl free
 _080655B0:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -161212,7 +161212,7 @@ _08065622:
 	beq _08065640
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08065644
@@ -161296,7 +161296,7 @@ _080656B6:
 _080656BC:
 	cmp r0, #0
 	beq _080656C4
-	bl func_080D0260
+	bl free
 _080656C4:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -161362,7 +161362,7 @@ _08065736:
 	beq _08065754
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08065758
@@ -161446,7 +161446,7 @@ _080657CA:
 _080657D0:
 	cmp r0, #0
 	beq _080657D8
-	bl func_080D0260
+	bl free
 _080657D8:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -161509,7 +161509,7 @@ _08065846:
 	beq _08065864
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08065868
@@ -161591,7 +161591,7 @@ _080658D6:
 _080658DC:
 	cmp r0, #0
 	beq _080658E4
-	bl func_080D0260
+	bl free
 _080658E4:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -161654,7 +161654,7 @@ _08065952:
 	beq _08065970
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08065974
@@ -161738,7 +161738,7 @@ _080659E6:
 _080659EC:
 	cmp r0, #0
 	beq _080659F4
-	bl func_080D0260
+	bl free
 _080659F4:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -161801,7 +161801,7 @@ _08065A62:
 	beq _08065A80
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08065A84
@@ -161883,7 +161883,7 @@ _08065AF2:
 _08065AF8:
 	cmp r0, #0
 	beq _08065B00
-	bl func_080D0260
+	bl free
 _08065B00:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -162116,7 +162116,7 @@ _08065CD6:
 	beq _08065CF6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _08065CF2
@@ -162250,7 +162250,7 @@ _08065DD0:
 	cmp r1, #0
 	beq _08065DDA
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08065DDA:
 	ldr r0, [sp, #0x164]
 	add r0, sl
@@ -162392,7 +162392,7 @@ _08065EEC:
 	beq _08065F0C
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08065F08
@@ -162479,7 +162479,7 @@ _08065F88:
 	cmp r1, #0
 	beq _08065F92
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08065F92:
 	ldr r0, [sp, #0x164]
 	add r0, r8
@@ -163273,7 +163273,7 @@ _080665C6:
 	beq _080665E4
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080665E8
@@ -163429,7 +163429,7 @@ _080666F8:
 _080666FE:
 	cmp r0, #0
 	beq _08066706
-	bl func_080D0260
+	bl free
 _08066706:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -163507,7 +163507,7 @@ _08066790:
 	beq _080667AE
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080667B2
@@ -163591,7 +163591,7 @@ _08066824:
 _0806682A:
 	cmp r0, #0
 	beq _08066832
-	bl func_080D0260
+	bl free
 _08066832:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -163672,7 +163672,7 @@ _080668C2:
 	beq _080668E0
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080668E4
@@ -163758,7 +163758,7 @@ _0806695A:
 _08066960:
 	cmp r0, #0
 	beq _08066968
-	bl func_080D0260
+	bl free
 _08066968:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -163839,7 +163839,7 @@ _080669FA:
 	beq _08066A18
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08066A1C
@@ -163925,7 +163925,7 @@ _08066A92:
 _08066A98:
 	cmp r0, #0
 	beq _08066AA0
-	bl func_080D0260
+	bl free
 _08066AA0:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -164002,7 +164002,7 @@ _08066B28:
 	beq _08066B46
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08066B4A
@@ -164083,7 +164083,7 @@ _08066BB6:
 _08066BBC:
 	cmp r0, #0
 	beq _08066BC4
-	bl func_080D0260
+	bl free
 _08066BC4:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -164157,7 +164157,7 @@ _08066C48:
 	beq _08066C66
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08066C6A
@@ -164238,7 +164238,7 @@ _08066CD6:
 _08066CDC:
 	cmp r0, #0
 	beq _08066CE4
-	bl func_080D0260
+	bl free
 _08066CE4:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -164312,7 +164312,7 @@ _08066D68:
 	beq _08066D86
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08066D8A
@@ -164393,7 +164393,7 @@ _08066DF6:
 _08066DFC:
 	cmp r0, #0
 	beq _08066E04
-	bl func_080D0260
+	bl free
 _08066E04:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -164467,7 +164467,7 @@ _08066E88:
 	beq _08066EA6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08066EAA
@@ -164548,7 +164548,7 @@ _08066F16:
 _08066F1C:
 	cmp r0, #0
 	beq _08066F24
-	bl func_080D0260
+	bl free
 _08066F24:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -164631,7 +164631,7 @@ _08066FBA:
 	beq _08066FD8
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08066FDC
@@ -164717,7 +164717,7 @@ _08067052:
 _08067058:
 	cmp r0, #0
 	beq _08067060
-	bl func_080D0260
+	bl free
 _08067060:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -164801,7 +164801,7 @@ _080670F8:
 	beq _08067116
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806711A
@@ -164885,7 +164885,7 @@ _0806718C:
 _08067192:
 	cmp r0, #0
 	beq _0806719A
-	bl func_080D0260
+	bl free
 _0806719A:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -164969,7 +164969,7 @@ _08067230:
 	beq _0806724E
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08067252
@@ -165053,7 +165053,7 @@ _080672C4:
 _080672CA:
 	cmp r0, #0
 	beq _080672D2
-	bl func_080D0260
+	bl free
 _080672D2:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -165116,7 +165116,7 @@ _0806733E:
 	beq _0806735C
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08067360
@@ -165198,7 +165198,7 @@ _080673CE:
 _080673D4:
 	cmp r0, #0
 	beq _080673DC
-	bl func_080D0260
+	bl free
 _080673DC:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -165261,7 +165261,7 @@ _0806744A:
 	beq _08067468
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806746C
@@ -165345,7 +165345,7 @@ _080674DE:
 _080674E4:
 	cmp r0, #0
 	beq _080674EC
-	bl func_080D0260
+	bl free
 _080674EC:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -165409,7 +165409,7 @@ _0806755A:
 	beq _08067578
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806757C
@@ -165491,7 +165491,7 @@ _080675EA:
 _080675F0:
 	cmp r0, #0
 	beq _080675F8
-	bl func_080D0260
+	bl free
 _080675F8:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -165555,7 +165555,7 @@ _08067666:
 	beq _08067684
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08067688
@@ -165639,7 +165639,7 @@ _080676FA:
 _08067700:
 	cmp r0, #0
 	beq _08067708
-	bl func_080D0260
+	bl free
 _08067708:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -165703,7 +165703,7 @@ _08067776:
 	beq _08067794
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08067798
@@ -165785,7 +165785,7 @@ _08067806:
 _0806780C:
 	cmp r0, #0
 	beq _08067814
-	bl func_080D0260
+	bl free
 _08067814:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -165848,7 +165848,7 @@ _08067882:
 	beq _080678A0
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080678A4
@@ -165932,7 +165932,7 @@ _08067916:
 _0806791C:
 	cmp r0, #0
 	beq _08067924
-	bl func_080D0260
+	bl free
 _08067924:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -165995,7 +165995,7 @@ _08067992:
 	beq _080679B0
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080679B4
@@ -166077,7 +166077,7 @@ _08067A22:
 _08067A28:
 	cmp r0, #0
 	beq _08067A30
-	bl func_080D0260
+	bl free
 _08067A30:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -166140,7 +166140,7 @@ _08067A9E:
 	beq _08067ABC
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08067AC0
@@ -166224,7 +166224,7 @@ _08067B32:
 _08067B38:
 	cmp r0, #0
 	beq _08067B40
-	bl func_080D0260
+	bl free
 _08067B40:
 	ldr r0, [sp, #0x188]
 	add r0, r8
@@ -167352,7 +167352,7 @@ _08068436:
 	beq _08068454
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08068458
@@ -167452,7 +167452,7 @@ _080684EC:
 _080684F2:
 	cmp r0, #0
 	beq _080684FA
-	bl func_080D0260
+	bl free
 _080684FA:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -167529,7 +167529,7 @@ _08068584:
 	beq _080685A2
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080685A6
@@ -167610,7 +167610,7 @@ _08068612:
 _08068618:
 	cmp r0, #0
 	beq _08068620
-	bl func_080D0260
+	bl free
 _08068620:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -167685,7 +167685,7 @@ _080686A4:
 	beq _080686C2
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080686C6
@@ -167766,7 +167766,7 @@ _08068732:
 _08068738:
 	cmp r0, #0
 	beq _08068740
-	bl func_080D0260
+	bl free
 _08068740:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -167832,7 +167832,7 @@ _080687B2:
 	beq _080687D2
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080687CE
@@ -167919,7 +167919,7 @@ _0806884E:
 	cmp r1, #0
 	beq _08068858
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08068858:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -167981,7 +167981,7 @@ _080688C2:
 	beq _080688E2
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080688DE
@@ -168065,7 +168065,7 @@ _08068958:
 	cmp r1, #0
 	beq _08068962
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08068962:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -168129,7 +168129,7 @@ _080689CE:
 	beq _080689EE
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080689EA
@@ -168213,7 +168213,7 @@ _08068A64:
 	cmp r1, #0
 	beq _08068A6E
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08068A6E:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -168277,7 +168277,7 @@ _08068ADA:
 	beq _08068AFA
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08068AF6
@@ -168361,7 +168361,7 @@ _08068B70:
 	cmp r1, #0
 	beq _08068B7A
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08068B7A:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -168425,7 +168425,7 @@ _08068BE6:
 	beq _08068C06
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08068C02
@@ -168509,7 +168509,7 @@ _08068C7C:
 	cmp r1, #0
 	beq _08068C86
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08068C86:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -168577,7 +168577,7 @@ _08068CFA:
 	beq _08068D18
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08068D1C
@@ -168664,7 +168664,7 @@ _08068D94:
 _08068D9A:
 	cmp r0, #0
 	beq _08068DA2
-	bl func_080D0260
+	bl free
 _08068DA2:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -168729,7 +168729,7 @@ _08068E12:
 	beq _08068E30
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08068E34
@@ -168813,7 +168813,7 @@ _08068EA6:
 _08068EAC:
 	cmp r0, #0
 	beq _08068EB4
-	bl func_080D0260
+	bl free
 _08068EB4:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -168879,7 +168879,7 @@ _08068F26:
 	beq _08068F44
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08068F48
@@ -168963,7 +168963,7 @@ _08068FBA:
 _08068FC0:
 	cmp r0, #0
 	beq _08068FC8
-	bl func_080D0260
+	bl free
 _08068FC8:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -169029,7 +169029,7 @@ _0806903A:
 	beq _08069058
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806905C
@@ -169113,7 +169113,7 @@ _080690CE:
 _080690D4:
 	cmp r0, #0
 	beq _080690DC
-	bl func_080D0260
+	bl free
 _080690DC:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -169179,7 +169179,7 @@ _0806914E:
 	beq _0806916C
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08069170
@@ -169263,7 +169263,7 @@ _080691E2:
 _080691E8:
 	cmp r0, #0
 	beq _080691F0
-	bl func_080D0260
+	bl free
 _080691F0:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -169670,7 +169670,7 @@ _0806950A:
 	beq _0806952A
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08069526
@@ -169757,7 +169757,7 @@ _080695A6:
 	cmp r1, #0
 	beq _080695B0
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _080695B0:
 	ldr r0, [sp, #0xf0]
 	add r0, r8
@@ -171580,7 +171580,7 @@ _0806A4BA:
 	beq _0806A4D8
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806A4DC
@@ -171724,7 +171724,7 @@ _0806A5CC:
 _0806A5D2:
 	cmp r0, #0
 	beq _0806A5DA
-	bl func_080D0260
+	bl free
 _0806A5DA:
 	ldr r0, [sp, #0x384]
 	add r0, sb
@@ -171817,7 +171817,7 @@ _0806A684:
 	beq _0806A6A2
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806A6A6
@@ -171904,7 +171904,7 @@ _0806A71E:
 _0806A724:
 	cmp r0, #0
 	beq _0806A72C
-	bl func_080D0260
+	bl free
 _0806A72C:
 	ldr r0, [sp, #0x384]
 	add r0, sb
@@ -172011,7 +172011,7 @@ _0806A7F2:
 	beq _0806A810
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806A814
@@ -172101,7 +172101,7 @@ _0806A892:
 _0806A898:
 	cmp r0, #0
 	beq _0806A8A0
-	bl func_080D0260
+	bl free
 _0806A8A0:
 	ldr r0, [sp, #0x384]
 	add r0, sb
@@ -172193,7 +172193,7 @@ _0806A948:
 	beq _0806A966
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806A96A
@@ -172280,7 +172280,7 @@ _0806A9E2:
 _0806A9E8:
 	cmp r0, #0
 	beq _0806A9F0
-	bl func_080D0260
+	bl free
 _0806A9F0:
 	ldr r0, [sp, #0x384]
 	add r0, sb
@@ -172375,7 +172375,7 @@ _0806AA9E:
 	beq _0806AABC
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806AAC0
@@ -172462,7 +172462,7 @@ _0806AB38:
 _0806AB3E:
 	cmp r0, #0
 	beq _0806AB46
-	bl func_080D0260
+	bl free
 _0806AB46:
 	ldr r0, [sp, #0x384]
 	add r0, sb
@@ -172556,7 +172556,7 @@ _0806ABF2:
 	beq _0806AC10
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806AC14
@@ -172643,7 +172643,7 @@ _0806AC8C:
 _0806AC92:
 	cmp r0, #0
 	beq _0806AC9A
-	bl func_080D0260
+	bl free
 _0806AC9A:
 	ldr r0, [sp, #0x384]
 	add r0, sb
@@ -172740,7 +172740,7 @@ _0806AD4A:
 	beq _0806AD68
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806AD6C
@@ -172830,7 +172830,7 @@ _0806ADEA:
 _0806ADF0:
 	cmp r0, #0
 	beq _0806ADF8
-	bl func_080D0260
+	bl free
 _0806ADF8:
 	ldr r0, [sp, #0x384]
 	add r0, sb
@@ -172919,7 +172919,7 @@ _0806AE98:
 	beq _0806AEB6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806AEBA
@@ -173006,7 +173006,7 @@ _0806AF32:
 _0806AF38:
 	cmp r0, #0
 	beq _0806AF40
-	bl func_080D0260
+	bl free
 _0806AF40:
 	ldr r0, [sp, #0x384]
 	add r0, sb
@@ -173095,7 +173095,7 @@ _0806AFE0:
 	beq _0806AFFE
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806B002
@@ -173182,7 +173182,7 @@ _0806B07A:
 _0806B080:
 	cmp r0, #0
 	beq _0806B088
-	bl func_080D0260
+	bl free
 _0806B088:
 	ldr r0, [sp, #0x384]
 	add r0, sb
@@ -173260,7 +173260,7 @@ _0806B112:
 	beq _0806B130
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806B134
@@ -173350,7 +173350,7 @@ _0806B1B2:
 _0806B1B8:
 	cmp r0, #0
 	beq _0806B1C0
-	bl func_080D0260
+	bl free
 _0806B1C0:
 	ldr r0, [sp, #0x384]
 	add r0, sb
@@ -173417,7 +173417,7 @@ _0806B236:
 	beq _0806B254
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806B258
@@ -173504,7 +173504,7 @@ _0806B2D0:
 _0806B2D6:
 	cmp r0, #0
 	beq _0806B2DE
-	bl func_080D0260
+	bl free
 _0806B2DE:
 	ldr r0, [sp, #0x384]
 	add r0, sb
@@ -173577,7 +173577,7 @@ _0806B35E:
 	beq _0806B37C
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806B380
@@ -173664,7 +173664,7 @@ _0806B3F8:
 _0806B3FE:
 	cmp r0, #0
 	beq _0806B406
-	bl func_080D0260
+	bl free
 _0806B406:
 	ldr r0, [sp, #0x384]
 	add r0, sb
@@ -173731,7 +173731,7 @@ _0806B47A:
 	beq _0806B498
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806B49C
@@ -173818,7 +173818,7 @@ _0806B514:
 _0806B51A:
 	cmp r0, #0
 	beq _0806B522
-	bl func_080D0260
+	bl free
 _0806B522:
 	ldr r0, [sp, #0x384]
 	add r0, sb
@@ -173873,7 +173873,7 @@ _0806B58C:
 	ldr r0, [r0]
 	cmp r0, #0
 	beq _0806B596
-	bl func_080D0260
+	bl free
 _0806B596:
 	adds r0, r4, #0
 	bl __builtin_delete
@@ -175455,7 +175455,7 @@ _0806C22E:
 	beq _0806C24C
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806C250
@@ -175542,7 +175542,7 @@ _0806C2C8:
 _0806C2CE:
 	cmp r0, #0
 	beq _0806C2D6
-	bl func_080D0260
+	bl free
 _0806C2D6:
 	ldr r0, [sp, #0x384]
 	add r0, sb
@@ -175637,7 +175637,7 @@ _0806C386:
 	beq _0806C3A4
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _0806C3A8
@@ -175724,7 +175724,7 @@ _0806C420:
 _0806C426:
 	cmp r0, #0
 	beq _0806C42E
-	bl func_080D0260
+	bl free
 _0806C42E:
 	ldr r0, [sp, #0x384]
 	add r0, sl
@@ -177148,7 +177148,7 @@ _0806CF98:
 	beq _0806CFB6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806CFBA
@@ -177244,7 +177244,7 @@ _0806D046:
 _0806D04C:
 	cmp r0, #0
 	beq _0806D054
-	bl func_080D0260
+	bl free
 _0806D054:
 	ldr r0, [sp, #0x384]
 	add r0, sb
@@ -177389,7 +177389,7 @@ _0806D16C:
 	beq _0806D18A
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806D18E
@@ -177476,7 +177476,7 @@ _0806D206:
 _0806D20C:
 	cmp r0, #0
 	beq _0806D214
-	bl func_080D0260
+	bl free
 _0806D214:
 	ldr r0, [sp, #0x384]
 	add r0, sb
@@ -177622,7 +177622,7 @@ _0806D330:
 	beq _0806D34E
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806D352
@@ -177709,7 +177709,7 @@ _0806D3CA:
 _0806D3D0:
 	cmp r0, #0
 	beq _0806D3D8
-	bl func_080D0260
+	bl free
 _0806D3D8:
 	ldr r0, [sp, #0x384]
 	add r0, sb
@@ -177854,7 +177854,7 @@ _0806D4EA:
 	beq _0806D508
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _0806D50C
@@ -177953,7 +177953,7 @@ _0806D59C:
 _0806D5A2:
 	cmp r0, #0
 	beq _0806D5AA
-	bl func_080D0260
+	bl free
 _0806D5AA:
 	ldr r0, [sp, #0x384]
 	add r0, sl
@@ -178017,7 +178017,7 @@ _0806D616:
 	beq _0806D634
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0806D638
@@ -178104,7 +178104,7 @@ _0806D6B0:
 _0806D6B6:
 	cmp r0, #0
 	beq _0806D6BE
-	bl func_080D0260
+	bl free
 _0806D6BE:
 	ldr r0, [sp, #0x384]
 	add r0, sb
@@ -178266,7 +178266,7 @@ _0806D7E6:
 	beq _0806D804
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _0806D808
@@ -178356,7 +178356,7 @@ _0806D886:
 _0806D88C:
 	cmp r0, #0
 	beq _0806D894
-	bl func_080D0260
+	bl free
 _0806D894:
 	ldr r0, [sp, #0x384]
 	add r0, sl
@@ -180735,7 +180735,7 @@ func_0806EB70: @ 0x0806EB70
 	str r4, [r0, #4]
 	movs r0, #0xb0
 	lsls r0, r0, #5
-	bl func_080D01F8
+	bl malloc
 	adds r1, r0, #0
 	cmp r1, #0
 	bne _0806EBA4
@@ -180803,7 +180803,7 @@ _0806EBEA:
 	cmp r2, #0
 	beq _0806EC1A
 	mov r0, ip
-	bl func_080D0260
+	bl free
 _0806EC1A:
 	add sp, #0x18
 	pop {r3}
@@ -181618,7 +181618,7 @@ _0806F2CA:
 	subs r0, r4, r5
 	lsls r5, r0, #2
 	adds r0, r5, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _0806F2EE
@@ -181712,7 +181712,7 @@ _0806F37E:
 	cmp r1, #0
 	beq _0806F388
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _0806F388:
 	mov r1, sl
 	mov r2, r8
@@ -181789,7 +181789,7 @@ _0806F42C:
 	beq _0806F44A
 	lsls r4, r0, #2
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806F44E
@@ -181828,7 +181828,7 @@ _0806F47A:
 	cmp r2, #0
 	beq _0806F484
 	adds r0, r2, #0
-	bl func_080D0260
+	bl free
 _0806F484:
 	mov r1, r8
 	adds r0, r1, r6
@@ -181868,7 +181868,7 @@ _0806F4BC:
 	beq _0806F4DA
 	lsls r4, r0, #2
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806F4DE
@@ -181940,7 +181940,7 @@ _0806F540:
 	beq _0806F55E
 	lsls r4, r0, #2
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806F562
@@ -182045,7 +182045,7 @@ _0806F624:
 	beq _0806F642
 	lsls r4, r0, #2
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806F646
@@ -182117,7 +182117,7 @@ _0806F6A8:
 	beq _0806F6C6
 	lsls r4, r0, #2
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806F6CA
@@ -182189,7 +182189,7 @@ _0806F72C:
 	beq _0806F74A
 	lsls r4, r0, #2
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806F74E
@@ -182294,7 +182294,7 @@ _0806F810:
 	beq _0806F82E
 	lsls r4, r0, #2
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806F832
@@ -182368,7 +182368,7 @@ _0806F898:
 	beq _0806F8B6
 	lsls r4, r0, #2
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806F8BA
@@ -182443,7 +182443,7 @@ _0806F922:
 	beq _0806F940
 	lsls r4, r0, #2
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806F944
@@ -182555,7 +182555,7 @@ _0806FA12:
 	beq _0806FA30
 	lsls r4, r0, #2
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806FA34
@@ -182595,7 +182595,7 @@ _0806FA62:
 	cmp r2, #0
 	beq _0806FA6C
 	adds r0, r2, #0
-	bl func_080D0260
+	bl free
 _0806FA6C:
 	mov r7, r8
 	adds r0, r7, r6
@@ -182633,7 +182633,7 @@ _0806FAA2:
 	beq _0806FAC0
 	lsls r4, r0, #2
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806FAC4
@@ -182711,7 +182711,7 @@ _0806FB2E:
 	beq _0806FB4C
 	lsls r4, r0, #2
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0806FB50
@@ -182751,7 +182751,7 @@ _0806FB7E:
 	cmp r2, #0
 	beq _0806FB88
 	adds r0, r2, #0
-	bl func_080D0260
+	bl free
 _0806FB88:
 	mov r7, r8
 	adds r0, r7, r5
@@ -182907,7 +182907,7 @@ _0806FC90:
 	subs r0, r4, r1
 	lsls r5, r0, #2
 	adds r0, r5, #0
-	bl func_080D01F8
+	bl malloc
 	str r4, [sp, #0x88]
 	cmp r0, #0
 	bne _0806FCB4
@@ -183005,7 +183005,7 @@ _0806FD4C:
 	cmp r1, #0
 	beq _0806FD56
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _0806FD56:
 	ldr r1, [sp, #0x88]
 	mov r2, sb
@@ -183133,7 +183133,7 @@ _0806FE2E:
 	subs r0, r4, r1
 	lsls r5, r0, #2
 	adds r0, r5, #0
-	bl func_080D01F8
+	bl malloc
 	str r4, [sp, #0x78]
 	cmp r0, #0
 	bne _0806FE52
@@ -183231,7 +183231,7 @@ _0806FEE8:
 	cmp r1, #0
 	beq _0806FEF2
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _0806FEF2:
 	ldr r1, [sp, #0x78]
 	mov r2, sb
@@ -183356,7 +183356,7 @@ _0806FFC4:
 	subs r0, r4, r1
 	lsls r5, r0, #2
 	adds r0, r5, #0
-	bl func_080D01F8
+	bl malloc
 	str r4, [sp, #0x8c]
 	cmp r0, #0
 	bne _0806FFE8
@@ -183454,7 +183454,7 @@ _08070080:
 	cmp r1, #0
 	beq _0807008A
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _0807008A:
 	ldr r1, [sp, #0x8c]
 	mov r2, sb
@@ -185211,7 +185211,7 @@ _08070E9C:
 	beq _08070EBA
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08070EBE
@@ -185296,7 +185296,7 @@ _08070F32:
 _08070F38:
 	cmp r0, #0
 	beq _08070F40
-	bl func_080D0260
+	bl free
 _08070F40:
 	ldr r0, [sp, #0x114]
 	add r0, r8
@@ -185443,7 +185443,7 @@ _0807105A:
 	beq _0807107A
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08071076
@@ -185557,7 +185557,7 @@ _0807112C:
 	cmp r1, #0
 	beq _08071136
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08071136:
 	ldr r0, [sp, #0x114]
 	add r0, r8
@@ -185713,7 +185713,7 @@ _08071264:
 	beq _08071284
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08071280
@@ -185800,7 +185800,7 @@ _08071300:
 	cmp r1, #0
 	beq _0807130A
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _0807130A:
 	ldr r0, [sp, #0x114]
 	add r0, r8
@@ -186029,7 +186029,7 @@ _080714D8:
 	beq _080714F6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080714FA
@@ -186156,7 +186156,7 @@ _080715CC:
 _080715D2:
 	cmp r0, #0
 	beq _080715DA
-	bl func_080D0260
+	bl free
 _080715DA:
 	ldr r0, [sp, #0x178]
 	add r0, r8
@@ -186233,7 +186233,7 @@ _08071666:
 	beq _08071684
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08071688
@@ -186317,7 +186317,7 @@ _080716FA:
 _08071700:
 	cmp r0, #0
 	beq _08071708
-	bl func_080D0260
+	bl free
 _08071708:
 	ldr r0, [sp, #0x178]
 	add r0, r8
@@ -186394,7 +186394,7 @@ _08071792:
 	beq _080717B0
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080717B4
@@ -186478,7 +186478,7 @@ _08071826:
 _0807182C:
 	cmp r0, #0
 	beq _08071834
-	bl func_080D0260
+	bl free
 _08071834:
 	ldr r0, [sp, #0x178]
 	add r0, r8
@@ -186555,7 +186555,7 @@ _080718BE:
 	beq _080718DC
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080718E0
@@ -186639,7 +186639,7 @@ _08071952:
 _08071958:
 	cmp r0, #0
 	beq _08071960
-	bl func_080D0260
+	bl free
 _08071960:
 	ldr r0, [sp, #0x178]
 	add r0, r8
@@ -186714,7 +186714,7 @@ _080719E6:
 	beq _08071A04
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08071A08
@@ -186798,7 +186798,7 @@ _08071A7A:
 _08071A80:
 	cmp r0, #0
 	beq _08071A88
-	bl func_080D0260
+	bl free
 _08071A88:
 	ldr r0, [sp, #0x178]
 	add r0, r8
@@ -186875,7 +186875,7 @@ _08071B12:
 	beq _08071B30
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08071B34
@@ -186959,7 +186959,7 @@ _08071BA6:
 _08071BAC:
 	cmp r0, #0
 	beq _08071BB4
-	bl func_080D0260
+	bl free
 _08071BB4:
 	ldr r0, [sp, #0x178]
 	add r0, r8
@@ -187034,7 +187034,7 @@ _08071C3A:
 	beq _08071C58
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08071C5C
@@ -187118,7 +187118,7 @@ _08071CCE:
 _08071CD4:
 	cmp r0, #0
 	beq _08071CDC
-	bl func_080D0260
+	bl free
 _08071CDC:
 	ldr r0, [sp, #0x178]
 	add r0, r8
@@ -187250,7 +187250,7 @@ _08071DD6:
 	beq _08071DF6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _08071DF2
@@ -187362,7 +187362,7 @@ _08071EA4:
 	cmp r1, #0
 	beq _08071EAE
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08071EAE:
 	ldr r0, [sp, #0x180]
 	add r0, sb
@@ -187630,7 +187630,7 @@ _080720BC:
 	beq _080720DC
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080720D8
@@ -187717,7 +187717,7 @@ _08072158:
 	cmp r1, #0
 	beq _08072162
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08072162:
 	ldr r0, [sp, #0x178]
 	add r0, r8
@@ -188196,7 +188196,7 @@ _08072550:
 	beq _0807256E
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08072572
@@ -188475,7 +188475,7 @@ _0807279A:
 _080727A0:
 	cmp r0, #0
 	beq _080727A8
-	bl func_080D0260
+	bl free
 _080727A8:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -188551,7 +188551,7 @@ _08072830:
 	beq _0807284E
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08072852
@@ -188634,7 +188634,7 @@ _080728C2:
 _080728C8:
 	cmp r0, #0
 	beq _080728D0
-	bl func_080D0260
+	bl free
 _080728D0:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -188710,7 +188710,7 @@ _08072958:
 	beq _08072976
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0807297A
@@ -188793,7 +188793,7 @@ _080729EA:
 _080729F0:
 	cmp r0, #0
 	beq _080729F8
-	bl func_080D0260
+	bl free
 _080729F8:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -188869,7 +188869,7 @@ _08072A80:
 	beq _08072A9E
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08072AA2
@@ -188952,7 +188952,7 @@ _08072B12:
 _08072B18:
 	cmp r0, #0
 	beq _08072B20
-	bl func_080D0260
+	bl free
 _08072B20:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -189028,7 +189028,7 @@ _08072BA8:
 	beq _08072BC6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08072BCA
@@ -189111,7 +189111,7 @@ _08072C3A:
 _08072C40:
 	cmp r0, #0
 	beq _08072C48
-	bl func_080D0260
+	bl free
 _08072C48:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -189185,7 +189185,7 @@ _08072CCC:
 	beq _08072CEA
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08072CEE
@@ -189268,7 +189268,7 @@ _08072D5E:
 _08072D64:
 	cmp r0, #0
 	beq _08072D6C
-	bl func_080D0260
+	bl free
 _08072D6C:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -189342,7 +189342,7 @@ _08072DF0:
 	beq _08072E0E
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08072E12
@@ -189425,7 +189425,7 @@ _08072E82:
 _08072E88:
 	cmp r0, #0
 	beq _08072E90
-	bl func_080D0260
+	bl free
 _08072E90:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -189501,7 +189501,7 @@ _08072F18:
 	beq _08072F36
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08072F3A
@@ -189584,7 +189584,7 @@ _08072FAA:
 _08072FB0:
 	cmp r0, #0
 	beq _08072FB8
-	bl func_080D0260
+	bl free
 _08072FB8:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -189660,7 +189660,7 @@ _08073040:
 	beq _0807305E
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08073062
@@ -189743,7 +189743,7 @@ _080730D2:
 _080730D8:
 	cmp r0, #0
 	beq _080730E0
-	bl func_080D0260
+	bl free
 _080730E0:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -190137,7 +190137,7 @@ _0807342C:
 	beq _0807344A
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0807344E
@@ -190227,7 +190227,7 @@ _080734CC:
 _080734D2:
 	cmp r0, #0
 	beq _080734DA
-	bl func_080D0260
+	bl free
 _080734DA:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -190305,7 +190305,7 @@ _08073568:
 	beq _08073586
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0807358A
@@ -190389,7 +190389,7 @@ _080735FC:
 _08073602:
 	cmp r0, #0
 	beq _0807360A
-	bl func_080D0260
+	bl free
 _0807360A:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -190467,7 +190467,7 @@ _08073698:
 	beq _080736B6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080736BA
@@ -190551,7 +190551,7 @@ _0807372C:
 _08073732:
 	cmp r0, #0
 	beq _0807373A
-	bl func_080D0260
+	bl free
 _0807373A:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -190629,7 +190629,7 @@ _080737C8:
 	beq _080737E6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080737EA
@@ -190713,7 +190713,7 @@ _0807385C:
 _08073862:
 	cmp r0, #0
 	beq _0807386A
-	bl func_080D0260
+	bl free
 _0807386A:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -190789,7 +190789,7 @@ _080738F4:
 	beq _08073912
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08073916
@@ -190873,7 +190873,7 @@ _08073988:
 _0807398E:
 	cmp r0, #0
 	beq _08073996
-	bl func_080D0260
+	bl free
 _08073996:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -191259,7 +191259,7 @@ _08073CC8:
 	beq _08073CE6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08073CEA
@@ -191343,7 +191343,7 @@ _08073D5C:
 _08073D62:
 	cmp r0, #0
 	beq _08073D6A
-	bl func_080D0260
+	bl free
 _08073D6A:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -191421,7 +191421,7 @@ _08073DF8:
 	beq _08073E16
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08073E1A
@@ -191505,7 +191505,7 @@ _08073E8C:
 _08073E92:
 	cmp r0, #0
 	beq _08073E9A
-	bl func_080D0260
+	bl free
 _08073E9A:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -191583,7 +191583,7 @@ _08073F28:
 	beq _08073F46
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08073F4A
@@ -191667,7 +191667,7 @@ _08073FBC:
 _08073FC2:
 	cmp r0, #0
 	beq _08073FCA
-	bl func_080D0260
+	bl free
 _08073FCA:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -191745,7 +191745,7 @@ _08074058:
 	beq _08074076
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0807407A
@@ -191829,7 +191829,7 @@ _080740EC:
 _080740F2:
 	cmp r0, #0
 	beq _080740FA
-	bl func_080D0260
+	bl free
 _080740FA:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -191907,7 +191907,7 @@ _08074188:
 	beq _080741A6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080741AA
@@ -191991,7 +191991,7 @@ _0807421C:
 _08074222:
 	cmp r0, #0
 	beq _0807422A
-	bl func_080D0260
+	bl free
 _0807422A:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -192067,7 +192067,7 @@ _080742B4:
 	beq _080742D2
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080742D6
@@ -192151,7 +192151,7 @@ _08074348:
 _0807434E:
 	cmp r0, #0
 	beq _08074356
-	bl func_080D0260
+	bl free
 _08074356:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -192227,7 +192227,7 @@ _080743E0:
 	beq _080743FE
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08074402
@@ -192311,7 +192311,7 @@ _08074474:
 _0807447A:
 	cmp r0, #0
 	beq _08074482
-	bl func_080D0260
+	bl free
 _08074482:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -192488,7 +192488,7 @@ _080745E8:
 	beq _08074606
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0807460A
@@ -192575,7 +192575,7 @@ _08074682:
 _08074688:
 	cmp r0, #0
 	beq _08074690
-	bl func_080D0260
+	bl free
 _08074690:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -192741,7 +192741,7 @@ _080747E0:
 	beq _080747FE
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08074802
@@ -192828,7 +192828,7 @@ _0807487A:
 _08074880:
 	cmp r0, #0
 	beq _08074888
-	bl func_080D0260
+	bl free
 _08074888:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -192994,7 +192994,7 @@ _080749D8:
 	beq _080749F6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080749FA
@@ -193081,7 +193081,7 @@ _08074A72:
 _08074A78:
 	cmp r0, #0
 	beq _08074A80
-	bl func_080D0260
+	bl free
 _08074A80:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -193191,7 +193191,7 @@ _08074B54:
 	beq _08074B72
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08074B76
@@ -193275,7 +193275,7 @@ _08074BE8:
 _08074BEE:
 	cmp r0, #0
 	beq _08074BF6
-	bl func_080D0260
+	bl free
 _08074BF6:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -193353,7 +193353,7 @@ _08074C84:
 	beq _08074CA2
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08074CA6
@@ -193437,7 +193437,7 @@ _08074D18:
 _08074D1E:
 	cmp r0, #0
 	beq _08074D26
-	bl func_080D0260
+	bl free
 _08074D26:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -193515,7 +193515,7 @@ _08074DB4:
 	beq _08074DD2
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08074DD6
@@ -193599,7 +193599,7 @@ _08074E48:
 _08074E4E:
 	cmp r0, #0
 	beq _08074E56
-	bl func_080D0260
+	bl free
 _08074E56:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -193732,7 +193732,7 @@ _08074F5C:
 	beq _08074F7A
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08074F7E
@@ -193816,7 +193816,7 @@ _08074FF0:
 _08074FF6:
 	cmp r0, #0
 	beq _08074FFE
-	bl func_080D0260
+	bl free
 _08074FFE:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -193892,7 +193892,7 @@ _08075088:
 	beq _080750A6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080750AA
@@ -193976,7 +193976,7 @@ _0807511C:
 _08075122:
 	cmp r0, #0
 	beq _0807512A
-	bl func_080D0260
+	bl free
 _0807512A:
 	ldr r0, [sp, #0x2ec]
 	add r0, r8
@@ -194284,7 +194284,7 @@ _08075392:
 	beq _080753B2
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080753AE
@@ -194368,7 +194368,7 @@ _08075428:
 	cmp r1, #0
 	beq _08075432
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08075432:
 	ldr r0, [sp, #0x18]
 	add r0, r8
@@ -194784,7 +194784,7 @@ _0807577A:
 	ldr r0, [r7, #4]
 	cmp r0, #0
 	beq _08075784
-	bl func_080D0260
+	bl free
 _08075784:
 	adds r0, r6, #0
 	movs r1, #2
@@ -194810,7 +194810,7 @@ _080757AE:
 	ldr r0, [r1, #4]
 	cmp r0, #0
 	beq _080757BA
-	bl func_080D0260
+	bl free
 _080757BA:
 	adds r0, r5, #0
 	movs r1, #2
@@ -195016,7 +195016,7 @@ _08075930:
 	bl func_080E25FC
 	cmp r0, #0
 	beq _0807594E
-	bl func_080D0260
+	bl free
 _0807594E:
 	mov r2, r8
 	ldr r0, [r2, #8]
@@ -195177,7 +195177,7 @@ func_08075B00: @ 0x08075B00
 	beq _08075B3E
 	lsls r4, r5, #6
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08075B42
@@ -195990,7 +195990,7 @@ _080761C6:
 	beq _080761E4
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _080761E8
@@ -196076,7 +196076,7 @@ _0807625E:
 _08076264:
 	cmp r0, #0
 	beq _0807626C
-	bl func_080D0260
+	bl free
 _0807626C:
 	ldr r0, [sp, #0xa0]
 	add r0, sl
@@ -196288,7 +196288,7 @@ _080763FA:
 	beq _08076418
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	str r4, [sp, #0xb4]
 	cmp r0, #0
 	bne _0807641E
@@ -196401,7 +196401,7 @@ _080764C8:
 _080764CE:
 	cmp r0, #0
 	beq _080764D6
-	bl func_080D0260
+	bl free
 _080764D6:
 	ldr r0, [sp, #0xb4]
 	add r0, sb
@@ -196518,7 +196518,7 @@ _080765B0:
 	beq _080765CE
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _080765D2
@@ -196606,7 +196606,7 @@ _0807664C:
 _08076652:
 	cmp r0, #0
 	beq _0807665A
-	bl func_080D0260
+	bl free
 _0807665A:
 	mov r0, sb
 	add r0, r8
@@ -196727,7 +196727,7 @@ _0807673A:
 	beq _08076758
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0807675C
@@ -196813,7 +196813,7 @@ _080767D2:
 _080767D8:
 	cmp r0, #0
 	beq _080767E0
-	bl func_080D0260
+	bl free
 _080767E0:
 	ldr r0, [sp, #0xe0]
 	add r0, sb
@@ -196938,7 +196938,7 @@ _080768CA:
 	beq _080768E8
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _080768EC
@@ -197024,7 +197024,7 @@ _08076962:
 _08076968:
 	cmp r0, #0
 	beq _08076970
-	bl func_080D0260
+	bl free
 _08076970:
 	ldr r0, [sp, #0xe0]
 	add r0, sl
@@ -197520,7 +197520,7 @@ _08076D4E:
 	beq _08076D6C
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _08076D70
@@ -197603,7 +197603,7 @@ _08076DE0:
 _08076DE6:
 	cmp r0, #0
 	beq _08076DEE
-	bl func_080D0260
+	bl free
 _08076DEE:
 	ldr r0, [sp, #0x34]
 	add r0, sl
@@ -197645,7 +197645,7 @@ _08076E2C:
 	ldr r0, [r0]
 	cmp r0, #0
 	beq _08076E36
-	bl func_080D0260
+	bl free
 _08076E36:
 	ldr r1, _08076EA4 @ =0x00000594
 	adds r0, r5, r1
@@ -197661,7 +197661,7 @@ _08076E48:
 	ldr r0, [r0]
 	cmp r0, #0
 	beq _08076E52
-	bl func_080D0260
+	bl free
 _08076E52:
 	ldr r0, [r5, #4]
 	cmp r0, #0
@@ -197684,7 +197684,7 @@ _08076E74:
 	ldr r0, [r0]
 	cmp r0, #0
 	beq _08076E7E
-	bl func_080D0260
+	bl free
 _08076E7E:
 	adds r0, r4, #0
 	bl __builtin_delete
@@ -197859,7 +197859,7 @@ _08076FC0:
 	beq _08076FDE
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _08076FE2
@@ -197954,7 +197954,7 @@ _0807706A:
 _08077070:
 	cmp r0, #0
 	beq _08077078
-	bl func_080D0260
+	bl free
 _08077078:
 	ldr r0, [sp, #0x70]
 	add r0, sb
@@ -198019,7 +198019,7 @@ _080770E6:
 	beq _08077104
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08077108
@@ -198102,7 +198102,7 @@ _08077178:
 _0807717E:
 	cmp r0, #0
 	beq _08077186
-	bl func_080D0260
+	bl free
 _08077186:
 	ldr r0, [sp, #0x70]
 	add r0, r8
@@ -198290,7 +198290,7 @@ _080772DE:
 	beq _080772FC
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _08077300
@@ -198374,7 +198374,7 @@ _08077372:
 _08077378:
 	cmp r0, #0
 	beq _08077380
-	bl func_080D0260
+	bl free
 _08077380:
 	ldr r0, [sp, #0x70]
 	add r0, sb
@@ -199333,7 +199333,7 @@ _08077B88:
 	beq _08077BA6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _08077BAA
@@ -199414,7 +199414,7 @@ _08077C16:
 _08077C1C:
 	cmp r0, #0
 	beq _08077C24
-	bl func_080D0260
+	bl free
 _08077C24:
 	ldr r0, [sp, #0x50]
 	add r0, sb
@@ -200524,7 +200524,7 @@ _080784E8:
 	subs r0, r4, r5
 	lsls r5, r0, #2
 	adds r0, r5, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _0807850C
@@ -200618,7 +200618,7 @@ _0807859A:
 	cmp r1, #0
 	beq _080785A4
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _080785A4:
 	mov r1, sl
 	mov r2, r8
@@ -200838,7 +200838,7 @@ func_0807865C: @ 0x0807865C
 	adds r4, r7, r3
 	str r1, [r4, #4]
 	movs r0, #0x18
-	bl func_080D01F8
+	bl malloc
 	cmp r0, #0
 	bne _0807877E
 	movs r0, #0x18
@@ -203310,7 +203310,7 @@ _08079ED4:
 	beq _08079EF2
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08079EF6
@@ -203391,7 +203391,7 @@ _08079F62:
 _08079F68:
 	cmp r0, #0
 	beq _08079F70
-	bl func_080D0260
+	bl free
 _08079F70:
 	ldr r0, [sp, #0x3c]
 	add r0, r8
@@ -203584,7 +203584,7 @@ _0807A0D0:
 	lsls r4, r0, #2
 	adds r0, r4, #0
 	str r3, [sp, #0xa0]
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	ldr r3, [sp, #0xa0]
 	cmp r0, #0
@@ -203628,7 +203628,7 @@ _0807A12A:
 	cmp r2, #0
 	beq _0807A134
 	adds r0, r2, #0
-	bl func_080D0260
+	bl free
 _0807A134:
 	mov r1, r8
 	adds r0, r1, r6
@@ -204256,7 +204256,7 @@ _0807A650:
 	beq _0807A66E
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0807A672
@@ -204337,7 +204337,7 @@ _0807A6DE:
 _0807A6E4:
 	cmp r0, #0
 	beq _0807A6EC
-	bl func_080D0260
+	bl free
 _0807A6EC:
 	ldr r0, [sp, #0x3c]
 	add r0, r8
@@ -204975,7 +204975,7 @@ _0807ABEA:
 	beq _0807AC08
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0807AC0C
@@ -205056,7 +205056,7 @@ _0807AC78:
 _0807AC7E:
 	cmp r0, #0
 	beq _0807AC86
-	bl func_080D0260
+	bl free
 _0807AC86:
 	ldr r0, [sp, #0x78]
 	add r0, sb
@@ -205223,7 +205223,7 @@ _0807ADD2:
 	beq _0807ADF0
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0807ADF4
@@ -205306,7 +205306,7 @@ _0807AE64:
 _0807AE6A:
 	cmp r0, #0
 	beq _0807AE72
-	bl func_080D0260
+	bl free
 _0807AE72:
 	ldr r0, [sp, #0x7c]
 	add r0, sb
@@ -206149,7 +206149,7 @@ _0807B56E:
 	beq _0807B58C
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	str r4, [sp, #0x64]
 	cmp r0, #0
 	bne _0807B592
@@ -206245,7 +206245,7 @@ _0807B61A:
 _0807B620:
 	cmp r0, #0
 	beq _0807B628
-	bl func_080D0260
+	bl free
 _0807B628:
 	ldr r1, [sp, #0x64]
 	ldr r2, [sp, #0x6c]
@@ -206324,7 +206324,7 @@ _0807B6B6:
 	beq _0807B6D6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0807B6D2
@@ -206410,7 +206410,7 @@ _0807B750:
 	cmp r1, #0
 	beq _0807B75A
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _0807B75A:
 	ldr r0, [sp, #0x6c]
 	add r0, sb
@@ -206470,7 +206470,7 @@ _0807B7C2:
 	beq _0807B7E2
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0807B7DE
@@ -206554,7 +206554,7 @@ _0807B858:
 	cmp r1, #0
 	beq _0807B862
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _0807B862:
 	ldr r0, [sp, #0x6c]
 	add r0, sb
@@ -207550,7 +207550,7 @@ _0807C04C:
 	beq _0807C06A
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _0807C06E
@@ -207638,7 +207638,7 @@ _0807C0E8:
 _0807C0EE:
 	cmp r0, #0
 	beq _0807C0F6
-	bl func_080D0260
+	bl free
 _0807C0F6:
 	ldr r0, [sp, #0xa0]
 	add r0, sl
@@ -219634,7 +219634,7 @@ _0808247C:
 	beq _0808249A
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _0808249E
@@ -219729,7 +219729,7 @@ _08082526:
 _0808252C:
 	cmp r0, #0
 	beq _08082534
-	bl func_080D0260
+	bl free
 _08082534:
 	ldr r0, [sp, #0xdc]
 	add r0, r8
@@ -219792,7 +219792,7 @@ _080825A0:
 	beq _080825BE
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _080825C2
@@ -219875,7 +219875,7 @@ _08082632:
 _08082638:
 	cmp r0, #0
 	beq _08082640
-	bl func_080D0260
+	bl free
 _08082640:
 	ldr r0, [sp, #0xdc]
 	add r0, sb
@@ -220136,7 +220136,7 @@ _08082836:
 	beq _08082854
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _08082858
@@ -220236,7 +220236,7 @@ _080828EA:
 _080828F0:
 	cmp r0, #0
 	beq _080828F8
-	bl func_080D0260
+	bl free
 _080828F8:
 	mov r0, sl
 	add r0, r8
@@ -223294,7 +223294,7 @@ _08084334:
 	beq _08084352
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _08084356
@@ -223384,7 +223384,7 @@ _080843D4:
 _080843DA:
 	cmp r0, #0
 	beq _080843E2
-	bl func_080D0260
+	bl free
 _080843E2:
 	mov r0, sb
 	add r0, r8
@@ -225462,7 +225462,7 @@ _08085AD6:
 	beq _08085AF4
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	str r4, [sp, #0x70]
 	cmp r0, #0
 	bne _08085AFA
@@ -225563,7 +225563,7 @@ _08085B8C:
 _08085B92:
 	cmp r0, #0
 	beq _08085B9A
-	bl func_080D0260
+	bl free
 _08085B9A:
 	ldr r0, [sp, #0x70]
 	add r0, r8
@@ -225641,7 +225641,7 @@ _08085C26:
 	beq _08085C46
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _08085C42
@@ -225732,7 +225732,7 @@ _08085CCA:
 	cmp r1, #0
 	beq _08085CD4
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08085CD4:
 	mov r0, sb
 	add r0, r8
@@ -225792,7 +225792,7 @@ _08085D3A:
 	beq _08085D5A
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _08085D56
@@ -225882,7 +225882,7 @@ _08085DDC:
 	cmp r1, #0
 	beq _08085DE6
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08085DE6:
 	mov r0, sb
 	add r0, r8
@@ -227738,7 +227738,7 @@ _08086CA0:
 	beq _08086CBE
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _08086CC2
@@ -227826,7 +227826,7 @@ _08086D3C:
 _08086D42:
 	cmp r0, #0
 	beq _08086D4A
-	bl func_080D0260
+	bl free
 _08086D4A:
 	ldr r0, [sp, #0xb0]
 	add r0, sl
@@ -255100,7 +255100,7 @@ _08095772:
 	beq _08095790
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08095794
@@ -255183,7 +255183,7 @@ _08095804:
 _0809580A:
 	cmp r0, #0
 	beq _08095812
-	bl func_080D0260
+	bl free
 _08095812:
 	ldr r0, [sp, #0x6c]
 	add r0, r8
@@ -257849,7 +257849,7 @@ _08096DA4:
 	beq _08096DC6
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sl, r4
 	cmp r0, #0
 	bne _08096DC0
@@ -257938,7 +257938,7 @@ _08096E44:
 	cmp r1, #0
 	beq _08096E4E
 	adds r0, r1, #0
-	bl func_080D0260
+	bl free
 _08096E4E:
 	mov r0, sl
 	add r0, r8
@@ -261000,7 +261000,7 @@ _08098726:
 	beq _08098744
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _08098748
@@ -261081,7 +261081,7 @@ _080987B4:
 _080987BA:
 	cmp r0, #0
 	beq _080987C2
-	bl func_080D0260
+	bl free
 _080987C2:
 	ldr r0, [sp, #0x8c]
 	add r0, sb
@@ -261243,7 +261243,7 @@ _080988FC:
 	beq _0809891A
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0809891E
@@ -261326,7 +261326,7 @@ _0809898E:
 _08098994:
 	cmp r0, #0
 	beq _0809899C
-	bl func_080D0260
+	bl free
 _0809899C:
 	ldr r0, [sp, #0x8c]
 	add r0, sb
@@ -262438,7 +262438,7 @@ _080992B2:
 	beq _080992D0
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _080992D4
@@ -262519,7 +262519,7 @@ _08099340:
 _08099346:
 	cmp r0, #0
 	beq _0809934E
-	bl func_080D0260
+	bl free
 _0809934E:
 	ldr r0, [sp, #0x7c]
 	add r0, r8
@@ -262787,7 +262787,7 @@ _08099552:
 	beq _08099570
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov r8, r4
 	cmp r0, #0
 	bne _08099574
@@ -262868,7 +262868,7 @@ _080995E0:
 _080995E6:
 	cmp r0, #0
 	beq _080995EE
-	bl func_080D0260
+	bl free
 _080995EE:
 	ldr r0, [sp, #0x7c]
 	add r0, r8
@@ -263937,7 +263937,7 @@ _08099EAC:
 	beq _08099ECA
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _08099ECE
@@ -264023,7 +264023,7 @@ _08099F44:
 _08099F4A:
 	cmp r0, #0
 	beq _08099F52
-	bl func_080D0260
+	bl free
 _08099F52:
 	ldr r0, [sp, #0x94]
 	add r0, sb
@@ -264250,7 +264250,7 @@ _0809A114:
 	beq _0809A132
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0809A136
@@ -264336,7 +264336,7 @@ _0809A1AC:
 _0809A1B2:
 	cmp r0, #0
 	beq _0809A1BA
-	bl func_080D0260
+	bl free
 _0809A1BA:
 	ldr r0, [sp, #0x94]
 	add r0, sb
@@ -264501,7 +264501,7 @@ _0809A2FC:
 	beq _0809A31A
 	lsls r4, r0, #4
 	adds r0, r4, #0
-	bl func_080D01F8
+	bl malloc
 	mov sb, r4
 	cmp r0, #0
 	bne _0809A31E
@@ -264587,7 +264587,7 @@ _0809A394:
 _0809A39A:
 	cmp r0, #0
 	beq _0809A3A2
-	bl func_080D0260
+	bl free
 _0809A3A2:
 	ldr r0, [sp, #0x94]
 	add r0, sb
