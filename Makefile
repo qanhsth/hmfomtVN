@@ -61,6 +61,11 @@ ELF := $(ROM:.gba=.elf)
 MAP := $(ROM:.gba=.map)
 LDS := $(BUILD_NAME).lds
 
+HOSTCXX    ?= g++
+VITEXT     := tools/vitext/vitext$(EXE)
+VI_CHARMAP := data/font16/vi_wide_charmap.json
+VI_TEXT    := $(shell find text -name '*.txt' 2>/dev/null)
+
 C_SRCS := $(wildcard $(SRC_DIR)/*.c $(SRC_DIR)/rt/*.c)
 C_OBJS := $(C_SRCS:%.c=$(BUILD_DIR)/%.o)
 
@@ -88,9 +93,20 @@ compare: $(ROM)
 
 .PHONY: compare
 
-# ROM from ELF
+# translation tool: built with the host compiler, not agbcc
+$(VITEXT): tools/vitext/vitext.cpp tools/vitext/nfc_table.h
+	@echo "HOSTCXX $<"
+	@$(HOSTCXX) -std=c++17 -O2 -o $@ $<
+
+# editing a translation (or the charmap) rebuilds the ROM
+$(ROM): $(VITEXT) $(VI_CHARMAP) $(VI_TEXT)
+
+# ROM from ELF, then the Vietnamese dialogue is patched in
 %.gba: %.elf
 	$(OBJCOPY) -O binary $< $@
+	@$(VITEXT) --text text --charmap $(VI_CHARMAP) --width 30 $@ $@
+# %.gba: %.elf
+# 	$(OBJCOPY) -O binary $< $@
 
 # ELF
 $(ELF): $(ALL_OBJS) $(LDS)

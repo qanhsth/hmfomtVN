@@ -1,5 +1,32 @@
 # Installation
 
+## Hướng dẫn ngắn gọn:
+- Lưu ý cần phải tải tool để xài `makefile`.
+
+-> Nếu không biết tải thì qua [pret](https://github.com/pret/pokeemerald/blob/master/INSTALL.md) coi.
+
+- Tải tool `arm-none-eabi` về máy.
+
+- Clone [notyourav/agbcc] về rồi cài thư viện agbcp vô.
+
+-> Nếu bị thiếu file, chắc là do nhiều file quá, nên không cài được.
+
+Giải pháp là copy trong folder `notyourav`, cái file thiếu qua là được.
+
+Thí dụ như file `libc.a` hoặc là `libgcc.a`.
+
+- Hoặc có thể chạy file [install_agbcp.sh](tools/install_agbcp.sh) để cài.
+
+```
+chmod +x ~/tools/install_agbcp.sh
+./tools/install_agbcp.sh
+```
+
+- Nhớ tải ROM gốc về, rồi để vô, đặt tên là `baserom.gba`.
+
+- Rồi chạy `make`.
+- Chắc chắn, nó sẽ hiện FAILED, tại vì mình đổi rất nhiều từ font tới thoại, nhưng chắc chắn sẽ không ảnh hưởng cốt truyện game.
+
 ## New instructions
 
 Better instructions will come eventually.

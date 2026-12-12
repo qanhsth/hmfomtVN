@@ -15,5 +15,10 @@ __pycache__/
 !latin_wide.png
 !latin.png
 *.json
+!vi_wide_charmap.json
 *.txt
-text*/
+text_scan/
+text/strings.json
+text/report.txt
+!text_en.py
+!text_dump.py
