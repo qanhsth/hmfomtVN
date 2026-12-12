@@ -6378,10 +6378,11 @@ func_080069F4: @ 0x080069F4
     ldrsb r0, [r3, r0]
     cmp r0, #6
     bne .L08006AFC
-    ldr r3, .L08006AF8 @ =0x00004604
-    adds r1, r4, r3
-    movs r0, #0xc
-    b .L08006B88
+.Lrow6_pre:
+    subs r1, r3, #1
+    ldrb r0, [r1]
+    movs r2, #8
+    b .Lrow6_toggle
     .align 2, 0
 .L08006AF0: .4byte 0x000045F4
 .L08006AF4: .4byte 0x00004605
@@ -6426,10 +6427,11 @@ func_080069F4: @ 0x080069F4
     ldrsb r0, [r3, r0]
     cmp r0, #6
     bne .L08006B60
-    ldr r3, .L08006B5C @ =0x00004604
-    adds r1, r4, r3
-    movs r0, #0xc
+    b .Lrow6_pre
+.Lrow6_toggle:
+    eors r0, r2
     b .L08006B88
+    nop
     .align 2, 0
 .L08006B54: .4byte 0x000045F4
 .L08006B58: .4byte 0x00004605
@@ -6463,113 +6465,103 @@ func_080069F4: @ 0x080069F4
     pop {r0}
     bx r0
 
-    thumb_func_start func_08006B90
+	thumb_func_start func_08006B90
 func_08006B90: @ 0x08006B90
-    push {r4, r5, lr}
-    sub sp, #4
-    adds r5, r0, #0
-    mov r4, sp
-    ldr r3, .L08006BDC @ =gUnk_080E89B6
-    ldr r1, .L08006BE0 @ =0x00004604
-    adds r0, r5, r1
-    movs r1, #0
-    ldrsb r1, [r0, r1]
-    lsls r1, r1, #1
-    ldr r2, .L08006BE4 @ =0x00004605
-    adds r0, r5, r2
-    movs r2, #0
-    ldrsb r2, [r0, r2]
-    lsls r0, r2, #5
-    subs r0, r0, r2
-    adds r1, r1, r0
-    movs r2, #0x8c
-    lsls r2, r2, #7
-    adds r0, r5, r2
-    ldr r2, [r0]
-    movs r0, #0xba
-    muls r0, r2, r0
-    adds r1, r1, r0
-    adds r1, r1, r3
-    ldrb r1, [r1]
-    strb r1, [r4]
-    ldr r3, .L08006BE8 @ =0x00004610
-    adds r2, r5, r3
-    ldrb r4, [r2]
-    adds r3, #0xc
-    adds r0, r5, r3
-    adds r3, r0, r4
-    ldrb r0, [r3]
-    cmp r0, r1
-    bne .L08006BEC
-    adds r0, r4, #1
-    b .L08006BF2
-    .align 2, 0
-.L08006BDC: .4byte gUnk_080E89B6
-.L08006BE0: .4byte 0x00004604
-.L08006BE4: .4byte 0x00004605
-.L08006BE8: .4byte 0x00004610
-.L08006BEC:
-    strb r1, [r3]
-    ldrb r0, [r2]
-    adds r0, #1
-.L08006BF2:
-    strb r0, [r2]
-    ldr r0, .L08006C1C @ =0x00004610
-    adds r2, r5, r0
-    ldrb r0, [r2]
-    cmp r0, #0xb
-    bls .L08006C12
-    ldr r3, .L08006C20 @ =0x00004604
-    adds r1, r5, r3
-    movs r0, #0xc
-    strb r0, [r1]
-    ldr r0, .L08006C24 @ =0x00004605
-    adds r1, r5, r0
-    movs r0, #6
-    strb r0, [r1]
-    movs r0, #0xb
-    strb r0, [r2]
-.L08006C12:
-    add sp, #4
-    pop {r4, r5}
-    pop {r0}
-    bx r0
-    .align 2, 0
-.L08006C1C: .4byte 0x00004610
-.L08006C20: .4byte 0x00004604
-.L08006C24: .4byte 0x00004605
+	push {r4, lr}
+	movs r1, #0x46
+	lsls r1, r1, #8
+	adds r4, r0, r1
+	ldr r1, [r4]
+	movs r2, #0xba
+	muls r1, r2, r1
+	movs r3, #5
+	ldrsb r2, [r4, r3]
+	lsls r3, r2, #5
+	subs r3, r3, r2
+	adds r1, r1, r3
+	movs r3, #4
+	ldrsb r2, [r4, r3]
+	lsls r2, r2, #1
+	adds r1, r1, r2
+	ldr r2, .Lkbsel_table
+	adds r1, r1, r2
+	ldrb r2, [r1]
+	ldrb r3, [r4, #0x10]
+	movs r0, #0x1c
+	adds r0, r0, r4
+	adds r0, r0, r3
+	cmp r2, #0xff
+	blo .Lkbsel_one
+	cmp r3, #0xa
+	bhi .Lkbsel_done
+	strb r2, [r0]
+	ldrb r1, [r1, #1]
+	strb r1, [r0, #1]
+	adds r3, #2
+	b .Lkbsel_store
+.Lkbsel_one:
+	strb r2, [r0]
+	adds r3, #1
+.Lkbsel_store:
+	strb r3, [r4, #0x10]
+	cmp r3, #0xb
+	bls .Lkbsel_done
+	movs r0, #0xc
+	strb r0, [r4, #4]
+	movs r0, #6
+	strb r0, [r4, #5]
+	movs r0, #0xb
+	strb r0, [r4, #0x10]
+.Lkbsel_done:
+	pop {r4}
+	pop {r0}
+	bx r0
+	.align 2, 0
+.Lkbsel_table: .4byte gUnk_080E89B6
+.Ldel_shift:
+	movs r5, #0x1c
+	adds r5, r5, r4
+	adds r3, r5, #1
+	adds r2, r1, #0
+	cmp r2, #0xa
+	bhi .Ldel_end
+.Ldel_loop:
+	ldrb r0, [r3, r2]
+	strb r0, [r5, r2]
+	adds r2, #1
+	cmp r2, #0xa
+	bls .Ldel_loop
+.Ldel_end:
+	movs r0, #0x5f
+	strb r0, [r5, #0xb]
+	bx lr
+	.space 28, 0
 
-    thumb_func_start func_08006C28
+	thumb_func_start func_08006C28
 func_08006C28: @ 0x08006C28
-    push {r4, lr}
-    adds r4, r0, #0
-    lsls r1, r1, #0x18
-    lsrs r1, r1, #0x18
-    cmp r1, #0xa
-    bhi .L08006C4A
-    ldr r0, .L08006C58 @ =0x0000461C
-    adds r3, r4, r0
-.L08006C38:
-    adds r2, r3, r1
-    adds r1, #1
-    adds r0, r3, r1
-    ldrb r0, [r0]
-    strb r0, [r2]
-    lsls r1, r1, #0x18
-    lsrs r1, r1, #0x18
-    cmp r1, #0xa
-    bls .L08006C38
-.L08006C4A:
-    ldr r0, .L08006C5C @ =0x00004627
-    adds r1, r4, r0
-    movs r0, #0x5f
-    strb r0, [r1]
-    pop {r4}
-    pop {r0}
-    bx r0
-    .align 2, 0
-.L08006C58: .4byte 0x0000461C
-.L08006C5C: .4byte 0x00004627
+	push {r4, r5, lr}
+	movs r2, #0x46
+	lsls r2, r2, #8
+	adds r4, r0, r2
+	lsls r1, r1, #0x18
+	lsrs r1, r1, #0x18
+	bl .Ldel_shift
+	cmp r1, #0
+	beq .Ldel_done
+	adds r2, r4, r1
+	ldrb r2, [r2, #0x1b]
+	cmp r2, #0xff
+	blo .Ldel_done
+	ldrb r2, [r4, #0x10]
+	subs r2, #1
+	strb r2, [r4, #0x10]
+	subs r1, #1
+	bl .Ldel_shift
+.Ldel_done:
+	pop {r4, r5}
+	pop {r0}
+	bx r0
+	.space 10, 0
 
     thumb_func_start func_08006C60
 func_08006C60: @ 0x08006C60

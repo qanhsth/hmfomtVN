@@ -103101,13 +103101,13 @@ func_080D0D28: @ 0x080D0D28
 	ldr r0, .L080D0E18 @ =gUnk_08117BC8
 .L080D0E0A:
 	adds r1, r4, #0
-	ldr r2, .L080D0E1C @ =func_0300085C
+	ldr r2, .L080D0E1C @ =func_icon12
 	bl _call_via_r2
 	movs r0, #1
 	b .L080D0EB6
 	.align 2, 0
 .L080D0E18: .4byte gUnk_08117BC8
-.L080D0E1C: .4byte func_0300085C
+.L080D0E1C: .4byte func_icon12
 .L080D0E20:
 	cmp r2, #0
 	ble .L080D0E58
@@ -103121,7 +103121,7 @@ func_080D0D28: @ 0x080D0D28
 	movs r6, #1
 	b .L080D0E58
 	.align 2, 0
-.L080D0E38: .4byte gUnk_084FA7A0
+.L080D0E38: .4byte gFont16Index
 .L080D0E3C:
 	ldr r0, .L080D0E78 @ =0x0000FFFF
 	cmp r2, r0
@@ -103143,9 +103143,9 @@ func_080D0D28: @ 0x080D0D28
 	blt .L080D0EA4
 	cmp r6, #1
 	beq .L080D0E88
-	lsls r0, r5, #1
-	adds r0, r0, r5
-	lsls r0, r0, #3
+	lsls r0, r5, #5
+	nop
+	nop
 	ldr r1, .L080D0E80 @ =gUnk_084FA9A0
 	adds r0, r0, r1
 	adds r1, r4, #0
@@ -103154,13 +103154,13 @@ func_080D0D28: @ 0x080D0D28
 	b .L080D0EAE
 	.align 2, 0
 .L080D0E78: .4byte 0x0000FFFF
-.L080D0E7C: .4byte gUnk_08523290
-.L080D0E80: .4byte gUnk_084FA9A0
-.L080D0E84: .4byte func_03000714
+.L080D0E7C: .4byte gFont16WideIndex
+.L080D0E80: .4byte gFont16Wide
+.L080D0E84: .4byte 0x0875BC7C
 .L080D0E88:
-	lsls r0, r5, #1
-	adds r0, r0, r5
-	lsls r0, r0, #2
+	lsls r0, r5, #4
+	nop
+	nop
 	ldr r1, .L080D0E9C @ =gUnk_084F90CC
 	adds r0, r0, r1
 	adds r1, r4, #0
@@ -103168,8 +103168,8 @@ func_080D0D28: @ 0x080D0D28
 	bl _call_via_r2
 	b .L080D0EAE
 	.align 2, 0
-.L080D0E9C: .4byte gUnk_084F90CC
-.L080D0EA0: .4byte func_0300085C
+.L080D0E9C: .4byte gFont16Half
+.L080D0EA0: .4byte 0x0875BDC4
 .L080D0EA4:
 	adds r0, r4, #0
 	movs r1, #0

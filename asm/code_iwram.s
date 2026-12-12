@@ -25,13 +25,13 @@ func_030004DC:
     .type func_03000714, function
     .arm
 func_03000714:
-    inc 0x03000714, 0x0300085C
+    .include "asm/font16_wide.inc"
 
     .global func_0300085C
     .type func_0300085C, function
     .arm
 func_0300085C:
-    inc 0x0300085C, 0x03000958
+    .include "asm/font16_half.inc"
 
     .global func_03000958
     .type func_03000958, function

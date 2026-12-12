@@ -5,6 +5,15 @@
 *.elf
 *.gba
 *.map
+*.ss*
 *.sav
 
 build/
+*.py
+__pycache__/
+*.png
+!latin_wide.png
+!latin.png
+*.json
+*.txt
+text*/

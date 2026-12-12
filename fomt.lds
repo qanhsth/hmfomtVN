@@ -182,10 +182,16 @@ SECTIONS
     __iwram_vma_end = ADDR(.iwram) + SIZEOF(.iwram);
     __iwram_lma     = LOADADDR(.iwram);
 
+    .font16 : ALIGN(4)
+    {
+        . = ALIGN(4); asm/data/font16.o(.rodata);
+        . = ALIGN(4); asm/font16_icon.o(.text);
+    } > ROM = 0xFF
+
     .pad : ALIGN(4)
     {
         LONG(0);
-        . = 0x08800000 - 0x0875C240;
+        . = 0x08800000 - 0x0875C240 - SIZEOF(.font16);
     } > ROM = 0xFF
 
     /* DWARF 2 sections */

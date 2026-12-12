@@ -145,7 +145,7 @@ gUnk_080E89A8:
 
 	.global gUnk_080E89B6
 gUnk_080E89B6:
-	.incbin "baserom.gba", 0xE89B6, 0x22E
+	.incbin "data/font16/kb_pages.bin"
 
 	.global gUnk_080E8BE4
 gUnk_080E8BE4:
@@ -157,11 +157,12 @@ gUnk_080E8BF4:
 
 	.global gUnk_080E8BFC
 gUnk_080E8BFC:
-	.incbin "baserom.gba", 0xE8BFC, 0x18
-
+	.ascii " VN                 "
+	.incbin "baserom.gba", 0xE8C10, 0x4
 	.global gUnk_080E8C14
 gUnk_080E8C14:
-	.incbin "baserom.gba", 0xE8C14, 0x18
+	.ascii " VN                 "
+	.incbin "baserom.gba", 0xE8C28, 0x4
 
 	.global gUnk_080E8C2C
 gUnk_080E8C2C:
