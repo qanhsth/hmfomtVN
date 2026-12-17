@@ -92795,7 +92795,7 @@ func_0806E234: @ 0x0806E234
 	movs r2, #0x40
 	bl func_08008E64
 	adds r5, #1
-	cmp r5, #0x2a
+	cmp r5, #0x2b
 	ble .L0806E3A8
 	add sp, #0x58
 	pop {r3, r4, r5}
@@ -93229,7 +93229,7 @@ func_0806E578: @ 0x0806E578
 	bl func_0806E78C
 	adds r5, #8
 	adds r4, #1
-	cmp r4, #7
+	cmp r4, #8
 	ble .L0806E760
 	add sp, #0x24
 	pop {r3, r4, r5}

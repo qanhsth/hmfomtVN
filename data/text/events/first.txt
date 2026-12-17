@@ -1,0 +1,157 @@
+### 0827 | @0xFB234 | refs 4 | len 6
+VI> Mẹ
+
+### 0828 | @0xFB23C | refs 1 | len 60
+VI> {page}Sao vậy, {name}?
+VI> Nãy thấy con háo hức
+VI> lắm mà?{wait}
+
+### 0829 | @0xFB27C | refs 4 | len 6
+VI> Cha
+
+### 0830 | @0xFB284 | refs 1 | len 75
+VI> {page}Được đi chơi như vầy,
+VI> cha cũng rất vui. Hay là, 
+VI> cha dắt con đi câu cá nha?{wait}
+
+### 0831 | @0xFB2D0 | refs 1 | len 33
+VI> {page}{name} ơi!{wait}{page}Trời ơi! {name}
+VI> đi đâu mất tiêu rồi!{wait}
+
+### 0832 | @0xFB2F4 | refs 1 | len 10
+VI> {page}Hả...?{wait}
+
+### 0833 | @0xFB300 | refs 8 | len 7
+VI> Ông Già
+
+### 0834 | @0xFB308 | refs 1 | len 140
+VI> {page}Ê, cậu nhóc. 
+VI> Sao khóc vậy?
+VI> Đi lạc hả?{wait}
+VI> Cái gì đây? Số điện thoại
+VI> trên cái cặp nè phải không?{wait}
+VI> Điện ba mẹ lại rước đi.{wait}
+
+### 0835 | @0xFB398 | refs 1 | len 50
+VI> {page}Con mình đây rồi!
+VI> Cảm ơn chú rất nhiều!{wait}
+
+### 0836 | @0xFB3CC | refs 1 | len 80
+VI> {page}Tụi con sống ở thành phố.
+VI> Tụi con muốn con mình được
+VI> thấy cảnh miền quê ở đây.{wait}
+
+### 0837 | @0xFB420 | refs 1 | len 74
+VI> {page}Vậy hả? {wait}{page}Nếu vậy thì, sao không
+VI> ở lại chơi 
+VI> mấy bữa đi?{wait}
+
+### 0838 | @0xFB46C | refs 1 | len 21
+VI> {page}Được không chú?{wait}
+
+### 0839 | @0xFB484 | refs 1 | len 77
+VI> {page}Được sao hông! Tui sống có
+VI> một mình à, không sao đâu.
+VI> Cô cậu cứ thoải mái đi.{wait}
+
+### 0840 | @0xFB4D4 | refs 1 | len 68
+VI> {page}Tốt quá rồi, 
+VI> {name} ha?{wait}
+VI> Giờ con được chơi nguyên
+VI> cái nông trại luôn!{wait}
+
+### 0841 | @0xFB520 | refs 1 | len 19
+VI> {page}b...{wait}{page}bạn...{wait}{page}Bạn ơi.{wait}
+
+### 0842 | @0xFB53C | refs 5 | len 4
+VI> Cô gái
+
+### 0843 | @0xFB544 | refs 1 | len 50
+VI> {page}Thấy bạn im ru, tui
+VI> tưởng bạn chết rồi chớ!{wait}
+
+### 0844 | @0xFB578 | refs 1 | len 88
+VI> {page}Vui ghê. Tui đang 
+VI> kiếm người đặng chơi
+VI> chung với tui. {wait}
+VI> Bạn sẽ chơi với tui chứ?{wait}
+
+### 0845 | @0xFB5D4 | refs 1 | len 93
+VI> {page}Ngồi yên một chỗ, hổng
+VI> nói gì hết trơn, chán vậy!{wait}{page}Kể cho tui chút xíu
+VI> về bạn đi, được hông?{wait}
+
+### 0846 | @0xFB634 | refs 1 | len 139
+VI> {page}Vui không con?{wait}{page}Ông thì rất vui.
+VI> Ông không có cháu chắt gì, 
+VI> nên là...{wait}{page}Mà, giờ con phải đi rồi ha.
+VI> Tạm biệt!...{wait}
+
+### 0847 | @0xFB6C0 | refs 1 | len 78
+VI> {page}Thi thoảng, con có thể nào
+VI> viết cho ông già này 1 lá
+VI> thơ, được không...?{wait}
+
+### 0848 | @0xFB710 | refs 1 | len 36
+VI> {page}Thiệt hả? 
+VI> Địa chỉ của ông đây.{wait}
+
+### 0849 | @0xFB738 | refs 1 | len 25
+VI> {page}Giờ chuẩn bị đi rồi hả?{wait}
+
+### 0850 | @0xFB754 | refs 1 | len 75
+VI> {page}Bạn mà đi là hông còn ai
+VI> chơi với tui nữa...{wait}{page}Nhớ quay lại đó nha?{wait}
+
+### 0851 | @0xFB7A0 | refs 1 | len 79
+VI> {page}Con cũng kết bạn được rồi 
+VI> ha! Đó cũng là một cái cớ 
+VI> để quay lại đây.{wait}
+
+### 0852 | @0xFB7F0 | refs 1 | len 38
+VI> {page}Ông mong chờ lá thơ 
+VI> từ con...{wait}
+
+### 6516 | @0x379FC8 | refs 0 | len 89
+VI> Ê! Người chủ nông trại này
+VI> mất cũng lâu rồi.{wait}{page}Đừng có lảng vảng
+VI> ở đây nữa!{wait}
+
+### 6517 | @0x37A022 | refs 0 | len 63
+VI> Hả? Cậu quen ổng hả?{wait}{page}Vậy mà cậu không biết
+VI> là ổng mất rồi hả...?{wait}
+
+### 6518 | @0x37A062 | refs 0 | len 217
+VI> Ổng mất cũng được...{wait}{page}Ừm, 6 tháng rồi thì phải.
+VI> Lúc dọn chỗ này, tui mới
+VI> tìm thấy di nguyện của ổng.{wait}{page}Ổng kêu là "Tui để lại chỗ
+VI> này cho {name}!."{wait}{page}Nên là, cho tới khi 
+VI> người đó xuất hiện, tui coi
+VI> cái chỗ này giùm ổng.{wait}
+
+### 7796 | @0x37A13C | refs 0 | len 28
+VI> Hả? Cậu nói cậu 
+VI> là {name}!? {wait}
+
+### 6519 | @0x37A159 | refs 0 | len 46
+VI> Có thể cho tui biết, sao mà
+VI> cậu gặp được ổng không...?{wait}
+
+### 6520 | @0x37A188 | refs 0 | len 120
+VI> Là cậu viết thơ, gởi qua 
+VI> lại, cho ổng á hả?{wait}{page}Rồi khi mà ổng ngưng
+VI> phản hồi lại, cậu mới tới
+VI> đây, kiếm ổng á hả? {wait}
+
+### 6521 | @0x37A201 | refs 0 | len 84
+VI> Dù gì ổng cũng để lại rồi,
+VI> nếu muốn, cậu cứ lấy đi. {wait}{page}Mà, cậu thấy sao? {wait}
+
+### 6522 | @0x37A256 | refs 0 | len 46
+VI> Vậy ha! Kể từ giờ, chỗ
+VI> này thuộc về cậu!{wait}
+
+### 6523 | @0x37A285 | refs 0 | len 79
+VI> Cũng hơi khó, nhưng mà  
+VI> nếu cậu chịu khó được 
+VI> thì ổng sẽ vui lắm. {wait}

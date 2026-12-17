@@ -1,0 +1,258 @@
+### 1003 | @0xFC6D4 | refs 1 | len 19
+VI> Nhà bạn ở đây nè.
+
+### 1005 | @0xFC6F0 | refs 2 | len 16
+VI> Nhà tranh trên Núi
+
+### 1006 | @0xFC704 | refs 2 | len 15
+VI> Nhà tranh ở Biển
+
+### 1007 | @0xFC714 | refs 2 | len 12
+VI> Nhà tranh Thị Trấn
+
+### 1008 | @0xFC724 | refs 2 | len 40
+VI> Ngày Giờ
+VI> Cái này là Mùa.
+
+### 1009 | @0xFC750 | refs 2 | len 34
+VI> Ngày Giờ
+VI> Cái này là Ngày với Thứ.
+
+### 1010 | @0xFC774 | refs 2 | len 33
+VI> Ngày Giờ
+VI> Cái này là Thứ.
+
+### 1011 | @0xFC798 | refs 2 | len 38
+VI> Ngày Giờ
+VI> Cái này là giờ.
+
+### 1012 | @0xFC7C0 | refs 2 | len 37
+VI> Ngày Giờ
+VI> Cái này là thời tiết.
+
+### 1013 | @0xFC7E8 | refs 2 | len 11
+VI> Ngày Giờ
+
+### 1014 | @0xFC7F4 | refs 2 | len 13
+VI> Nhà của Basil
+
+### 1015 | @0xFC804 | refs 1 | len 38
+VI> Thư viện Mary
+VI> Ở đây có nhiều sách.
+
+### 1016 | @0xFC82C | refs 1 | len 48
+VI> Thư viện Mary
+VI> Giờ: 10SA-4CH
+VI> Đóng cửa: T2
+
+### 1017 | @0xFC860 | refs 2 | len 13
+VI> Nhà của Ellen
+
+### 1018 | @0xFC870 | refs 2 | len 13
+VI> Nhà của Thị Trưởng
+
+### 1019 | @0xFC880 | refs 1 | len 64
+VI> Siêu thị
+VI> Bán rất nhiều đồ, như là
+VI> hạt giống với nguyên liệu.
+
+### 1020 | @0xFC8C4 | refs 1 | len 54
+VI> Siêu thị
+VI> Giờ: 9SA-5CH
+VI> Đóng cửa: T3, CN
+
+### 1021 | @0xFC8FC | refs 1 | len 42
+VI> Tiệm thuốc
+VI> Khám bịnh, mua thuốc.
+
+### 1022 | @0xFC928 | refs 1 | len 50
+VI> Tiệm thuốc
+VI> Giờ: 9SA-4CH
+VI> Đóng: T4
+
+### 1023 | @0xFC95C | refs 1 | len 60
+VI> Nhà thờ
+VI> Làm đám cưới, đám tang
+VI> và đám hỏi ở đây.
+
+### 1024 | @0xFC99C | refs 1 | len 22
+VI> Nhà thờ
+VI> Giờ: 10SA-7CH
+
+### 1025 | @0xFC9B4 | refs 1 | len 57
+VI> Tiệm rượu Aja
+VI> Vợ chồng ông Duke
+VI> bán rượu với nước ép.
+
+### 1026 | @0xFC9F0 | refs 1 | len 47
+VI> Tiệm rượu Aja
+VI> Giờ: 10SA-Trưa
+VI> Đóng cửa: T7
+
+### 1027 | @0xFCA20 | refs 2 | len 13
+VI> Hầm của Duke
+
+### 1028 | @0xFCA30 | refs 1 | len 87
+VI> Nhà trọ Doug. Bán đồ ăn ban
+VI> ngày. Ban đêm bán rượu.
+VI> Ổng có 1 cái điện thoại.
+
+### 1029 | @0xFCA88 | refs 1 | len 41
+VI> Nhà trọ Doug
+VI> Giờ: 8SA-9CH
+VI> Đóng cửa: Không
+
+### 1030 | @0xFCAB4 | refs 1 | len 57
+VI> Nhà của 7 Chú Lùn
+VI> Ngôi nhà nhỏ ở
+VI> đằng sau Nhà Thờ
+
+### 1031 | @0xFCAF0 | refs 1 | len 37
+VI> Nhà của 7 Chú Lùn
+VI> Giờ: 9SA-6CH
+
+### 1032 | @0xFCB18 | refs 1 | len 49
+VI> Nhà của Zack
+VI> Thương nhân Won
+VI> cũng sống ở đây
+
+### 1033 | @0xFCB4C | refs 1 | len 12
+VI> Nhà của Zack
+
+### 1034 | @0xFCB5C | refs 1 | len 40
+VI> Nhà bãi biển của Kai
+VI> Chỉ mở vào Mùa Hạ
+
+### 1035 | @0xFCB88 | refs 1 | len 52
+VI> Nhà bãi biển của Kai
+VI> Giờ: 11SA-1CH
+VI>      5CH-7CH
+
+### 1036 | @0xFCBC0 | refs 1 | len 75
+VI> Thợ rèn Saibara
+VI> Làm được nhiều thứ, nếu
+VI> bạn đưa ổng Quặng sắt.
+
+### 1037 | @0xFCC0C | refs 1 | len 58
+VI> Thợ rèn Saibara
+VI> Giờ: 10SA-4CH
+VI> Đóng cửa: T5
+
+### 1038 | @0xFCC48 | refs 1 | len 33
+VI> Nông trại Yodel
+VI> Bán Bò với Cừu.
+
+### 1039 | @0xFCC6C | refs 1 | len 44
+VI> Nông trại Yodel
+VI> Giờ: 10SA-3CH
+VI> Đóng cửa: T2
+
+### 1040 | @0xFCC9C | refs 1 | len 29
+VI> Nông trại Poultry
+VI> Bán Gà.
+
+### 1041 | @0xFCCBC | refs 1 | len 46
+VI> Nông trại Poultry
+VI> Giờ: 11SA-4CH
+VI> Đóng cửa: CN
+
+### 1042 | @0xFCCEC | refs 1 | len 62
+VI> Nhà của Thợ mộc
+VI> Bán gỗ, và mở rộng
+VI> nhà cho bạn.
+
+### 1043 | @0xFCD2C | refs 1 | len 54
+VI> Nhà của Thợ mộc
+VI> Giờ: 11SA-4CH
+VI> Đóng cửa: T7
+
+### 1044 | @0xFCD64 | refs 1 | len 42
+VI> Hồ Khoáng Vật
+VI> Bạn có thể đào được
+VI> nhiều thứ ở đây.
+
+### 1045 | @0xFCD90 | refs 1 | len 9
+VI> Hồ Khoáng Vật
+
+### 1046 | @0xFCD9C | refs 1 | len 44
+VI> Khoáng Vật Suối Nước Nóng
+VI> Bạn có thể đào được
+VI> nhiều cái ở đây.
+
+### 1047 | @0xFCDCC | refs 1 | len 11
+VI> Khoáng Vật Suối Nước Nóng
+
+### 1048 | @0xFCDD8 | refs 1 | len 44
+VI> Suối Nước Nóng
+VI> Phục hồi Thể Lực
+VI> và giảm Mệt Mỏi.
+
+### 1049 | @0xFCE08 | refs 1 | len 10
+VI> Suối Nước Nóng
+
+### 1050 | @0xFCE18 | refs 1 | len 52
+VI> Phía Bắc Thị Trấn Mineral
+VI> Nhiều cửa hàng và nhà ở.
+
+### 1051 | @0xFCE50 | refs 1 | len 26
+VI> Phía Bắc Thị Trấn Mineral
+
+### 1052 | @0xFCE6C | refs 1 | len 48
+VI> Phía sau Nhà Thờ
+VI> Nhà của 7 Chú Lùn
+VI> ở đây.
+
+### 1053 | @0xFCEA0 | refs 1 | len 14
+VI> Phía sau Nhà Thờ
+
+### 1054 | @0xFCEB0 | refs 1 | len 39
+VI> Quảng trường Bông Hồng
+VI> Tổ chức nhiều sự kiện.
+
+### 1055 | @0xFCED8 | refs 1 | len 11
+VI> Quảng trường Bông Hồng
+
+### 1056 | @0xFCEE4 | refs 1 | len 64
+VI> Biển Mineral
+VI> Nhà ở Biển mở vào mùa
+VI> Hạ. Zack sống ở đây.
+
+### 1057 | @0xFCF28 | refs 1 | len 13
+VI> Biển Mineral
+
+### 1058 | @0xFCF38 | refs 2 | len 80
+VI> Phía Nam Thị Trấn Mineral
+VI> Nông trại Yodel, Poultry,
+VI> với Lò rèn ở đây.
+
+### 1059 | @0xFCF8C | refs 2 | len 26
+VI> Phía Nam Thị Trấn Mineral
+
+### 1060 | @0xFCFA8 | refs 2 | len 40
+VI> Khu rừng
+VI> Nhà của Thợ mộc
+VI> ở đây.
+
+### 1061 | @0xFCFD4 | refs 2 | len 6
+VI> Khu rừng
+
+### 1062 | @0xFCFDC | refs 1 | len 55
+VI> Đỉnh Đồi Đức Mẹ
+VI> Ở đây có cảnh
+VI> rất là đẹp.
+
+### 1063 | @0xFD014 | refs 1 | len 21
+VI> Đỉnh Đồi Đức Mẹ
+
+### 1064 | @0xFD02C | refs 1 | len 66
+VI> Đồi Đức Mẹ
+VI> Nghe nói Nữ thần Bội thu
+VI> sống ở suối.
+
+### 1065 | @0xFD070 | refs 1 | len 13
+VI> Đồi Đức Mẹ
+
+### 1067 | @0xFD550 | refs 1 | len 50
+VI> Thư viện Mary
+VI> Giờ: 10SA-4CH
+VI> Đóng cửa: T5

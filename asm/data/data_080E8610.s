@@ -161,7 +161,7 @@ gUnk_080E8BFC:
 	.incbin "baserom.gba", 0xE8C10, 0x4
 	.global gUnk_080E8C14
 gUnk_080E8C14:
-	.ascii " VN                 "
+	.ascii " EN                 "
 	.incbin "baserom.gba", 0xE8C28, 0x4
 
 	.global gUnk_080E8C2C

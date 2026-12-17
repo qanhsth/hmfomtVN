@@ -1,4 +1,4 @@
-// vitext - puts the VI> translations of text/**/*.txt into the built ROM (dialogue RIFF files).
+// vitext - puts the VI> translations of data/text/**/*.txt into the built ROM (dialogue RIFF files).
 //
 //   vitext [--selftest] [--text DIR] [--charmap FILE] [--width N] IN.gba OUT.gba
 //
@@ -8,6 +8,7 @@
 // appended after the end of the ROM (the ROM grows to the next power of two) and every pointer to it is patched.
 // Strings whose VI> is empty keep their English text.  Plain C++17, no libraries.
 #include <algorithm>
+#include <array>
 #include <cstdint>
 #include <cstdio>
 #include <cstdlib>
@@ -102,7 +103,7 @@ static std::unordered_map<uint32_t, uint8_t> load_charmap(const std::string &pat
 }
 
 // ---------- text blocks ----------
-struct Block { int id; uint32_t off; std::vector<std::string> vi; std::string file; };
+struct Block { int id; uint32_t off; std::vector<std::string> vi; std::string file; int u16slots = 0; bool nopad = false; };   // u16slots > 0: a table of 16-bit characters
 
 static bool nonblank(const std::string &s) { return s.find_first_not_of(" \t\r") != std::string::npos; }
 
@@ -126,7 +127,15 @@ static std::map<uint32_t, Block> load_blocks(const std::string &root, int &nfile
                 unsigned id = 0, off = 0;
                 size_t at = ln.find("@0x");
                 if (at != std::string::npos && sscanf(ln.c_str() + 4, "%u", &id) == 1 && sscanf(ln.c_str() + at + 3, "%x", &off) == 1) {
-                    local.push_back({(int)id, off, {}, f}); cur = &local.back();
+                    local.push_back({(int)id, off, {}, f});
+                    if (ln.find("| nopad") != std::string::npos) local.back().nopad = true;
+                    if (ln.find("| u16") != std::string::npos) {           // "### 9101 | @0xFBD44 | refs 0 | len 6 | u16"
+                        size_t lp = ln.find("len ");
+                        unsigned n = 0;
+                        if (lp != std::string::npos) sscanf(ln.c_str() + lp + 4, "%u", &n);
+                        local.back().u16slots = n;
+                    }
+                    cur = &local.back();
                 } else cur = nullptr;
             } else if (cur && ln.compare(0, 3, "VI>") == 0) {
                 std::string t = ln.substr(3);
@@ -174,7 +183,7 @@ struct Enc {
                 while (j < cps.size() && cps[j] != '}' && cps[j] < 128) tag += (char)cps[j++];
                 if (j < cps.size() && cps[j] == '}') {
                     if (tag == "wait") out.push_back(0x05);
-                    else if (tag == "page") out.push_back(0x0C);
+                    else if (tag == "page") { out.push_back(0x0C); cur = 0; }      // new page = new line for the width count
                     else if (tag == "tab") out.push_back(0x09);
                     else if (tag == "name") { out.push_back(0xFF); cur += 6; }
                     else {
@@ -290,20 +299,29 @@ static bool rebuild(const Bytes &d, const Riff &i, const std::map<uint32_t, Bloc
 
 int main(int argc, char **argv)
 {
-    std::string textdir = "text", charmap = "data/font16/vi_wide_charmap.json", in, out;
-    int width = 0;
-    bool selftest = false;
+    std::string textdir = "data/text", charmap = "data/font16/vi_wide_charmap.json", in, out;
+    int width = 0, uiwidth = 0;
+    std::vector<std::array<uint32_t, 3>> limits;     // start, end, max width: for UI strings (e.g. a menu)
+    bool selftest = false, verbose = false, padui = false;
     for (int k = 1; k < argc; k++) {
         std::string a = argv[k];
         if (a == "--selftest") selftest = true;
         else if (a == "--text" && k + 1 < argc) textdir = argv[++k];
         else if (a == "--charmap" && k + 1 < argc) charmap = argv[++k];
         else if (a == "--width" && k + 1 < argc) width = atoi(argv[++k]);
+        else if (a == "--ui-width" && k + 1 < argc) uiwidth = atoi(argv[++k]);
+        else if (a == "--verbose" || a == "-v") verbose = true;
+        else if (a == "--pad-ui") padui = true;
+        else if (a == "--limit" && k + 1 < argc) {            // --limit 0xF19E8-0xF2000=12
+            unsigned lo, hi, n;
+            if (sscanf(argv[++k], "%x-%x=%u", &lo, &hi, &n) != 3) die("--limit needs START-END=WIDTH, e.g. 0xF19E8-0xF2000=12");
+            limits.push_back({lo, hi, n});
+        }
         else if (in.empty()) in = a;
         else if (out.empty()) out = a;
         else die("unexpected argument " + a);
     }
-    if (in.empty() || (out.empty() && !selftest)) die("usage: vitext [--selftest] [--text DIR] [--charmap FILE] [--width N] IN.gba OUT.gba");
+    if (in.empty() || (out.empty() && !selftest)) die("usage: vitext [--selftest] [--text DIR] [--charmap FILE] [--width N] [--ui-width N] [--limit START-END=N] [--pad-ui] [-v] IN.gba OUT.gba");
     Bytes d = read_file(in);
     size_t nriff;
     auto riffs = parse_riffs(d, nriff);
@@ -332,6 +350,7 @@ int main(int argc, char **argv)
     size_t base = (d.size() + 3) & ~(size_t)3;
     std::vector<std::pair<size_t, uint32_t>> patches;
     int nin = 0, nout = 0, nskip = 0, ns = 0;
+    const Bytes d0 = d;                      // the ROM as it was read: pointer scans use this copy
     for (auto &r : riffs) {
         Bytes data;
         int hits;
@@ -353,6 +372,114 @@ int main(int argc, char **argv)
             errs.push_back(b);
         }
     }
+
+    // ---------- UI strings (menus, shop, calendar, ...): plain strings that are not inside a dialogue RIFF ----------
+    int ui_in = 0, ui_out = 0, ui_skip = 0, ui_ptrs = 0;
+    const size_t dlg_patches = patches.size();
+    {
+        struct Job { const Block *b; Bytes data; size_t L; };
+        std::vector<Job> grow;
+        std::unordered_set<uint32_t> wantp;
+        for (auto &kv : trans) {
+            uint32_t off = kv.first;
+            bool inr = false;
+            for (auto &r : riffs) if (off >= r.r && off < r.end) { inr = true; break; }
+            if (inr || off >= d0.size()) continue;
+            const Block &b = kv.second;
+            if (b.u16slots > 0) {                       // 16-bit character table: one character per slot, padded with spaces
+                std::string text;
+                for (size_t k = 0; k < b.vi.size(); k++) text += (k ? " " : "") + b.vi[k];
+                while (!text.empty() && text.back() == ' ') text.pop_back();
+                std::set<std::string> bad;
+                int wmax;
+                Bytes data = enc.encode(text, bad, wmax);
+                char head[64];
+                snprintf(head, sizeof head, "UI id %04d @0x%X: ", b.id, b.off);
+                if (!bad.empty()) {
+                    std::string l;
+                    for (auto &x : bad) l += x + " ";
+                    errs.push_back(std::string(head) + "no glyph for " + l + "(kept in English)");
+                    ui_skip++; continue;
+                }
+                if ((int)data.size() > b.u16slots || off + 2 * (size_t)b.u16slots > d.size()) {
+                    errs.push_back(std::string(head) + "needs " + std::to_string(data.size()) + " characters, only " + std::to_string(b.u16slots) + " slots (kept in English)");
+                    ui_skip++; continue;
+                }
+                for (int k = 0; k < b.u16slots; k++) {
+                    d[off + 2 * k] = k < (int)data.size() ? data[k] : 0x20;
+                    d[off + 2 * k + 1] = 0;
+                }
+                ui_in++;
+                if (verbose) printf("  UI @0x%X: 16-bit table, %d slots\n", off, b.u16slots);
+                continue;
+            }
+            std::string text;
+            for (size_t k = 0; k < b.vi.size(); k++) text += (k ? "\n" : "") + b.vi[k];
+            while (!text.empty() && (text.back() == '\n' || text.back() == ' ')) text.pop_back();
+            std::set<std::string> bad;
+            int wmax;
+            Bytes data = enc.encode(text, bad, wmax);
+            char head[64];
+            snprintf(head, sizeof head, "UI id %04d @0x%X: ", b.id, b.off);
+            size_t L = 0;
+            while (off + L < d0.size() && d0[off + L]) L++;
+            if (!bad.empty()) {
+                std::string l;
+                for (auto &x : bad) l += x + " ";
+                errs.push_back(std::string(head) + "no glyph for " + l + "(kept in English)");
+                ui_skip++; continue;
+            }
+            {
+                int lim = uiwidth;
+                for (auto &l : limits) if (off >= l[0] && off < l[1]) lim = l[2];
+                if (lim && wmax > lim)
+                    errs.push_back(std::string(head) + "line of " + std::to_string(wmax) + " > " + std::to_string(lim) + " (still inserted)");
+            }
+            if (!L) { errs.push_back(std::string(head) + "the original string is empty here, not a text (kept)"); ui_skip++; continue; }
+            if (padui && !b.nopad && data.size() < L &&
+                std::none_of(data.begin(), data.end(), [](uint8_t c) { return c == 0x0A || c == 0x0D || c == 0x0C; }))   // single-line strings only: padding a multi-line text would make its last line too long
+                data.insert(data.end(), L - data.size(), 0x20);   // fill the old field with blanks, as the English padding does
+            if (data.size() <= L) {
+                std::copy(data.begin(), data.end(), d.begin() + off);
+                std::fill(d.begin() + off + data.size(), d.begin() + off + L + 1, 0);
+                ui_in++;
+                if (verbose) printf("  UI @0x%X: in place (%zu of %zu bytes)\n", off, data.size(), L);
+            } else {
+                grow.push_back({&b, data, L});
+                wantp.insert(0x08000000 + off);
+            }
+        }
+        std::unordered_map<uint32_t, std::vector<size_t>> up;
+        if (!grow.empty())
+            for (size_t o = 0; o + 4 <= d0.size(); o += 4) {
+                uint32_t v = rd32(d0, o);
+                if ((v >> 24) == 8 && wantp.count(v)) up[v].push_back(o);
+            }
+        for (auto &j : grow) {
+            uint32_t off = j.b->off;
+            auto &ps = up[0x08000000 + off];
+            std::vector<size_t> use;
+            for (size_t p : ps) if (!(p + 4 > off && p < off + j.L + 1)) use.push_back(p);    // ignore a "pointer" inside the string itself
+            char head[96];
+            snprintf(head, sizeof head, "UI id %04d @0x%X: ", j.b->id, off);
+            if (use.empty()) {
+                errs.push_back(std::string(head) + "needs " + std::to_string(j.data.size()) + " bytes, only " + std::to_string(j.L) + " fit, and no pointer to it was found (kept in English)");
+                ui_skip++; continue;
+            }
+            while (tail.size() % 4) tail.push_back(0);
+            uint32_t pos = base + tail.size();
+            tail.insert(tail.end(), j.data.begin(), j.data.end());
+            tail.push_back(0);
+            for (size_t p : use) patches.push_back({p, 0x08000000 + pos});
+            ui_out++; ui_ptrs += use.size();
+            if (verbose) {
+                printf("  UI @0x%X: MOVED to 0x%X (%zu bytes, original %zu), pointers patched at:", off, pos, j.data.size(), j.L);
+                for (size_t p : use) printf(" 0x%zX", p);
+                printf("\n");
+            }
+        }
+        while (tail.size() % 4) tail.push_back(0);
+    }
     for (auto &p : patches) wr32(d, p.first, p.second);
     d.resize(base, 0xFF);
     d.insert(d.end(), tail.begin(), tail.end());
@@ -363,8 +490,9 @@ int main(int argc, char **argv)
     if (!f) die("cannot write " + out);
     f.write((const char *)d.data(), d.size());
     printf("vitext: strings translated: %d   RIFF in place: %d, moved to the end: %d (%zu pointers patched), skipped: %d\n",
-           ns, nin, nout, patches.size(), nskip);
-    if (trans.size() > (size_t)ns) printf("vitext: %zu translated block(s) are not dialogue (menus/UI) or were rejected; they are not inserted by this tool\n", trans.size() - ns);
+           ns, nin, nout, dlg_patches, nskip);
+    printf("vitext: UI strings: %d written in place, %d moved to the end (%d pointers patched), %d skipped\n", ui_in, ui_out, ui_ptrs, ui_skip);
+    if (trans.size() > (size_t)(ns + ui_in + ui_out)) printf("vitext: %zu translated block(s) were rejected (see the list below)\n", trans.size() - ns - ui_in - ui_out);
     for (size_t k = 0; k < errs.size() && k < 40; k++) printf("  %s\n", errs[k].c_str());
     if (errs.size() > 40) printf("  ... %zu more\n", errs.size() - 40);
     printf("vitext: ROM size 0x%zX written to %s\n", d.size(), out.c_str());

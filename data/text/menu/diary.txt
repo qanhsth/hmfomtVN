@@ -1,0 +1,74 @@
+### 0007 | @0xE86A8 | refs 1 | len 5
+VI> Nhựt ký
+
+### 0008 | @0xE86B0 | refs 1 | len 4
+VI> Viết
+
+### 0009 | @0xE86B8 | refs 1 | len 4
+VI> Đọc
+
+### 0010 | @0xE86C4 | refs 1 | len 6
+VI> Tập 1
+
+### 0011 | @0xE86CC | refs 1 | len 6
+VI> Tập 2
+
+### 0012 | @0xE86D4 | refs 1 | len 7
+VI> Nút
+
+### 0013 | @0xE86E4 | refs 1 | len 5
+VI> Đồng hồ
+
+### 0014 | @0xE86EC | refs 5 | len 3
+VI> Hiện
+
+### 0015 | @0xE86F0 | refs 5 | len 2
+VI> Thôi
+
+### 0016 | @0xE86F4 | refs 1 | len 4
+VI> Mặt
+
+### 0017 | @0xE86FC | refs 1 | len 4
+VI> Tên
+
+### 0021 | @0xE8770 | refs 1 | len 11
+VI> Đọc nhựt ký.
+
+### 0022 | @0xE877C | refs 1 | len 15
+VI> Viết nhựt ký.
+
+### 0023 | @0xE878C | refs 2 | len 23
+VI> Không có chữ nào.
+
+### 0024 | @0xE87A4 | refs 1 | len 84
+VI> Kiểu        1        2
+VI> Tay Cầm     Đi bộ    Chạy
+VI> Nút R       Chạy     Đi bộ
+
+### 0025 | @0xE87FC | refs 1 | len 42
+VI> Che hoặc hiện Đồng hồ
+VI> trong màn hình Bản đồ.
+
+### 0026 | @0xE8828 | refs 1 | len 79
+VI> Che hoặc hiện mặt của
+VI> người mà bạn đang nói chuyện
+VI> trong Câu thoại{wait}
+
+### 0027 | @0xE8878 | refs 1 | len 79
+VI> Che hoặc hiện tên của
+VI> người mà bạn đang nói chuyện
+VI> trong Câu thoại{wait}
+
+### 0028 | @0xE88C8 | refs 1 | len 13
+VI> Hông viết được rồi.{wait}
+
+### 0029 | @0xE88D8 | refs 1 | len 48
+VI> Đọc hông được.
+VI> Hình như trang nhựt ký
+VI> bị lỗi rồi.{wait}
+
+### 0030 | @0xE890C | refs 1 | len 5
+VI> Đọc cái này?
+
+### 0031 | @0xE8914 | refs 1 | len 10
+VI> Viết chồng lên luôn?

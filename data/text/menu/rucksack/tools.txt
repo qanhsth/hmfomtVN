@@ -1,0 +1,27 @@
+### 0134 | @0xEA1C4 | refs 1 | len 23
+VI> Cần Câu
+VI> Để câu cá.
+
+### 0153 | @0xEA440 | refs 1 | len 12
+VI> Hạt Turnip
+
+### 0154 | @0xEA450 | refs 1 | len 32
+VI> Trồng vào mùa Xuân.
+
+### 0155 | @0xEA474 | refs 1 | len 12
+VI> Hạt Khoai Tây
+
+### 0156 | @0xEA484 | refs 1 | len 32
+VI> Trồng vào mùa Xuân.
+
+### 0157 | @0xEA4A8 | refs 1 | len 14
+VI> Hạt Dưa Leo
+
+### 0158 | @0xEA4B8 | refs 1 | len 34
+VI> Trồng vào mùa Xuân.
+
+### 0159 | @0xEA4DC | refs 1 | len 16
+VI> Hạt Dâu Tây
+
+### 0160 | @0xEA4F0 | refs 1 | len 36
+VI> Trồng vào mùa Xuân.

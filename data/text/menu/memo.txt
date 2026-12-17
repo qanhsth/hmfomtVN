@@ -1,0 +1,179 @@
+### 0215 | @0xEAED8 | refs 1 | len 6
+VI> Cải Turnip
+
+### 0217 | @0xEAF04 | refs 1 | len 6 | tails 1
+VI> Khoai Tây
+
+### 0219 | @0xEAF30 | refs 1 | len 8
+VI> Dưa Leo
+
+### 0221 | @0xEAF64 | refs 1 | len 10
+VI> Dâu Tây
+
+### 0223 | @0xEAF98 | refs 1 | len 7
+VI> Bắp Cải
+
+### 0225 | @0xEAFC4 | refs 1 | len 6
+VI> Cà Chua
+
+### 0227 | @0xEAFF0 | refs 1 | len 4
+VI> Bắp
+
+### 0229 | @0xEB01C | refs 1 | len 5
+VI> Củ Hành
+
+### 0231 | @0xEB048 | refs 1 | len 7
+VI> Bí Ngô
+
+### 0233 | @0xEB074 | refs 1 | len 9
+VI> Khóm
+
+### 0235 | @0xEB0A8 | refs 1 | len 8
+VI> Cà Tím
+
+### 0237 | @0xEB0DC | refs 1 | len 6
+VI> Cà Rốt
+
+### 0239 | @0xEB108 | refs 1 | len 12
+VI> Khoai Lang Mật
+
+### 0241 | @0xEB144 | refs 1 | len 7
+VI> Rau Bó Xôi
+
+### 0243 | @0xEB170 | refs 1 | len 12
+VI> Ớt Đà Lạt
+
+### 0245 | @0xEB1AC | refs 1 | len 19
+VI> Trứng Loại Thường
+
+### 0247 | @0xEB1F0 | refs 1 | len 16
+VI> Trứng Loại Tốt
+
+### 0249 | @0xEB234 | refs 1 | len 16
+VI> Trứng Cao Cấp
+
+### 0251 | @0xEB278 | refs 1 | len 10
+VI> Trứng Vàng
+
+### 0253 | @0xEB2AC | refs 1 | len 5
+VI> Trứng P
+
+### 0255 | @0xEB2D8 | refs 1 | len 5
+VI> Trứng X
+
+### 0257 | @0xEB304 | refs 1 | len 14
+VI> Trứng Luộc ở Suối
+
+### 0271 | @0xEB508 | refs 1 | len 8
+VI> Sữa (S)
+
+### 0273 | @0xEB54C | refs 1 | len 8
+VI> Sữa (M)
+
+### 0275 | @0xEB590 | refs 1 | len 8
+VI> Sữa (L)
+
+### 0277 | @0xEB5D4 | refs 1 | len 8
+VI> Sữa (G)
+
+### 0279 | @0xEB618 | refs 1 | len 8
+VI> Sữa (P)
+
+### 0281 | @0xEB65C | refs 1 | len 8
+VI> Sữa (X)
+
+### 0283 | @0xEB6A0 | refs 1 | len 10
+VI> Phô Mai (S)
+
+### 0285 | @0xEB6DC | refs 1 | len 10
+VI> Phô Mai (M)
+
+### 0287 | @0xEB718 | refs 1 | len 10
+VI> Phô Mai (L)
+
+### 0289 | @0xEB754 | refs 1 | len 10
+VI> Phô Mai (G)
+
+### 0291 | @0xEB790 | refs 1 | len 10
+VI> Phô Mai (P)
+
+### 0911 | @0xFBE7C | refs 1 | len 14
+VI>  Đã bán được
+
+### 0912 | @0xFBE90 | refs 1 | len 8
+VI> Câu cá
+
+### 0913 | @0xFBE9C | refs 1 | len 4
+VI> Tên
+
+### 0914 | @0xFBEA4 | refs 1 | len 12
+VI> Bự nhứt
+
+### 0915 | @0xFBEB4 | refs 1 | len 8
+VI> Được
+
+### 0916 | @0xFBEC0 | refs 1 | len 4
+VI>  cá
+
+### 0919 | @0xFBED8 | refs 1 | len 6
+VI> Khác
+
+### 13028 | @0xFBEE0 | refs 1 | len 26
+VI> Kỷ lục Mini-Game  {81 A1}{81 A1}{81 A1}{81 A1}
+
+### 0920 | @0xFBEFC | refs 1 | len 8
+VI> Gặt Hái
+
+### 0921 | @0xFBF08 | refs 1 | len 16
+VI> Chăn Nuôi
+
+### 0922 | @0xFBF1C | refs 1 | len 8
+VI> Tưới Cây
+
+### 0923 | @0xFBF28 | refs 1 | len 8
+VI> Chọi Dĩa
+
+### 0924 | @0xFBF34 | refs 1 | len 4
+VI> giây
+
+### 13029 | @0xFBF3C | refs 1 | len 26
+VI> Thu/Chi  {81 A1}{81 A1}{81 A1}{81 A1}{81 A1}{81 A1}
+
+### 0925 | @0xFBF58 | refs 1 | len 14
+VI> Nhiều nhứt
+
+### 0926 | @0xFBF68 | refs 1 | len 8
+VI>  thu
+
+### 0927 | @0xFBF74 | refs 1 | len 8
+VI>  chi
+
+### 0928 | @0xFBF80 | refs 1 | len 2
+VI> Đ
+
+### 0929 | @0xFBF84 | refs 1 | len 26
+VI> Vật nuôi sống lâu nhứt{81 A1}{81 A1}
+
+### 0930 | @0xFBFA0 | refs 1 | len 8
+VI> Gà
+
+### 0931 | @0xFBFAC | refs 1 | len 4
+VI> Bò
+
+### 0932 | @0xFBFB4 | refs 1 | len 6
+VI> Cừu
+
+### 0933 | @0xFBFBC | refs 1 | len 6
+VI> năm
+
+### 0934 | @0xFBFC4 | refs 1 | len 2
+VI> Th
+
+### 0935 | @0xFBFC8 | refs 1 | len 2
+VI> N
+
+### 13030 | @0xFBFCC | refs 1 | len 26
+VI> Đào Sâu Nhứt {81 A1}{81 A1}{81 A1}{81 A1}
+
+### 0936 | @0xFBFF0 | refs 1 | len 20
+VI>  tầng dưới đất

@@ -4791,7 +4791,7 @@ func_0803CD4C: @ 0x0803CD4C
 	movs r2, #0x82
 	lsls r2, r2, #1
 	adds r0, r7, r2
-	movs r2, #0x20
+	movs r2, #0x40
 	bl memcpy
 	mov r0, sb
 	strb r6, [r0]

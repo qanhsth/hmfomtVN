@@ -1,0 +1,86 @@
+### 0740 | @0xF05B8 | refs 2 | len 5
+VI> Ruộng
+
+### 0741 | @0xF05C0 | refs 2 | len 7
+VI> Vật nuôi
+
+### 0742 | @0xF05C8 | refs 2 | len 11
+VI> Mẹo hay
+
+### 0743 | @0xF05D4 | refs 2 | len 4
+VI> Thôi
+
+### 3378 | @0x11561C | refs 1 | len 15
+VI> Điều khiển
+
+### 3379 | @0x11562C | refs 1 | len 13
+VI> Mở Bản Đồ Thị Trấn lên 
+
+### 3380 | @0x11563C | refs 1 | len 25
+VI> Nhấn Start khi đang đè
+
+### 3381 | @0x115658 | refs 2 | len 18
+VI> nút chữ L.
+
+### 3382 | @0x11566C | refs 1 | len 13
+VI> Mở Bản Đồ Nông Trại lên
+
+### 3383 | @0x11567C | refs 1 | len 26
+VI> Nhấn Select khi đang đè
+
+### 3384 | @0x115698 | refs 1 | len 12
+VI> Đổi Dụng Cụ
+
+### 3385 | @0x1156A8 | refs 1 | len 17
+VI> Bằng tay không,
+
+### 3386 | @0x1156BC | refs 1 | len 25
+VI> nhấn Nút B khi đang đè
+
+### 3387 | @0x1156D8 | refs 1 | len 26
+VI> Coi Dụng Cụ và Vật Phẩm
+
+### 3388 | @0x1156F4 | refs 1 | len 24
+VI> Nhấn Nút B khi đang đè
+
+### 3389 | @0x115710 | refs 1 | len 26
+VI> Nút A.
+
+### 3390 | @0x11572C | refs 1 | len 13
+VI> Bỏ đồ vô Túi
+
+### 3391 | @0x11573C | refs 1 | len 18
+VI> Nhấn Nút B
+
+### 3392 | @0x115750 | refs 1 | len 23
+VI> khi đang cầm cái gì đó.
+
+### 3393 | @0x115768 | refs 1 | len 22
+VI>  *Chỉ khi Túi chưa
+
+### 3394 | @0x115780 | refs 1 | len 9
+VI>  đầy.
+
+### 3395 | @0x11578C | refs 1 | len 18
+VI> Kêu ai đó
+
+### 3396 | @0x1157A0 | refs 1 | len 20
+VI> Nhấn Nút L khi
+
+### 3397 | @0x1157B8 | refs 1 | len 21
+VI> không cầm cái gì.
+
+### 12116 | @0x4C94CC | refs 0 | len 13
+VI> Con nào?
+
+### 12117 | @0x4C94DA | refs 0 | len 8
+VI> Gà      
+
+### 12118 | @0x4C94E3 | refs 0 | len 4
+VI> Bò  
+
+### 12119 | @0x4C94E8 | refs 0 | len 5
+VI> Cừu  
+
+### 12120 | @0x4C94EE | refs 0 | len 6
+VI> Thôi  

@@ -626,7 +626,9 @@ gUnk_0874F2EC:
 
 	.global gUnk_0874F34C
 gUnk_0874F34C:
-	.incbin "baserom.gba", 0x74F34C, 0x1394
+   .incbin "baserom.gba", 0x74F34C, 0x210
+   .incbin "data/calendar/labels.4bpp"
+   .incbin "baserom.gba", 0x75061C, 0xC4
 
 	.global gUnk_087506E0
 gUnk_087506E0:
@@ -1134,7 +1136,8 @@ gUnk_0875A438:
 
 	.global gUnk_0875A440 @ gClockFont
 gUnk_0875A440:
-	.incbin "baserom.gba", 0x75A440, 0x1004
+    .incbin "data/clock/clockfont.4bpp"
+    .incbin "baserom.gba", 0x75B440, 4
 
 	.global gUnk_0875B444
 gUnk_0875B444:

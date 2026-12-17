@@ -1,0 +1,83 @@
+### 0032 | @0xE8934 | refs 1 | len 6
+VI> Bạn
+
+### 0033 | @0xE893C | refs 1 | len 6
+VI> Nông Trại
+
+### 0034 | @0xE8944 | refs 1 | len 6
+VI> Chó
+
+### 0035 | @0xE8958 | refs 1 | len 14
+VI> Bạn  tên
+
+### 0036 | @0xE8968 | refs 1 | len 14
+VI> Sanh nhựt 
+
+### 0037 | @0xE8978 | refs 1 | len 14
+VI> Nông trại
+
+### 0038 | @0xE8988 | refs 1 | len 14
+VI> Tên  chó
+
+### 0039 | @0xE8998 | refs 1 | len 11
+VI> Vầy đúng không?
+
+### 0040 | @0xE89A4 | refs 1 | len 3
+VI> Đúng
+
+### 0041 | @0xE89A8 | refs 1 | len 2
+VI> Không
+
+### 0043 | @0xE8BF4 | refs 1 | len 6
+VI> tên
+
+### 0044 | @0xE8BFC | refs 1 | len 23
+VI>  VN                 Xong
+
+### 9201 | @0xE8C14 | refs 1 | len 23
+VI>  VN                 Xong
+
+### 0045 | @0xE8C2C | refs 1 | len 21
+VI> Tên vầy đúng không?
+
+### 0046 | @0xE8C44 | refs 1 | len 3
+VI> Đúng
+
+### 0047 | @0xE8C48 | refs 1 | len 2
+VI> Không
+
+### 0735 | @0xF04EE | refs 1 | len 6
+VI> Xuân
+
+### 9301 | @0xF04F5 | refs 0 | len 6
+VI> Hạ
+
+### 0736 | @0xF04FC | refs 1 | len 6
+VI> Thu
+
+### 9302 | @0xF0503 | refs 0 | len 6
+VI> Đông
+
+### 0908 | @0xFBD18 | refs 1 | len 13
+VI> Chắc chưa?
+
+### 0909 | @0xFBD28 | refs 1 | len 3
+VI> Chắc
+
+### 0910 | @0xFBD2C | refs 1 | len 2
+VI> Khoan
+
+### 9101 | @0xFBD44 | refs 0 | len 6 | u16
+VI> Xuân
+
+### 9102 | @0xFBD50 | refs 0 | len 6 | u16
+VI> Hạ 
+
+### 9103 | @0xFBD5C | refs 0 | len 6 | u16
+VI> Thu 
+
+### 9104 | @0xFBD68 | refs 0 | len 6 | u16
+VI> Đông
+
+### 9105 | @0xFBD76 | refs 0 | len 9 | u16
+VI> Sanh Nhựt

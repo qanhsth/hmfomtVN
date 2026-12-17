@@ -1,0 +1,73 @@
+### 5877 | @0x35AC08 | refs 0 | len 452
+VI> Chào buổi sáng, 
+VI> {name}!. {wait}{page}Nghe nói cậu lần đầu sống
+VI> ở nông trại, nên để tui 
+VI> chỉ cho mấy cái cơ bản. {wait}{page}Nhấn Nút A để lụm Vật Phẩm
+VI> ở trước mặt lên, 
+VI> bỏ Vật Phẩm đi, hoặc là{wait}
+VI> nói chuyện với người ta. {wait}{page}Nếu muốn mua đồ, thì hãy 
+VI> nói chuyện với người ta
+VI> tại quầy trong cửa hàng. {wait}{page}Cửa hàng mà đóng cửa là
+VI> không có ai bán đồ cho
+VI> cậu đâu, nên là{wait}
+VI> đừng có mắc công đi thử.{wait}{page}Nhấn Nút B để xài Vật Phẩm
+VI> hoặc Dụng Cụ. {wait}{page}Nếu cậu không cầm gì hết,
+VI> không xài được cái gì đâu.{wait}
+
+### 5878 | @0x35ADCD | refs 0 | len 46
+VI> Cậu có muốn
+VI> nghe thêm không?{wait}
+
+### 6953 | @0x35ADFC | refs 0 | len 3
+VI> Dạ, có
+
+### 6954 | @0x35AE00 | refs 0 | len 2
+VI> Dạ, thôi
+
+### 6955 | @0x35AE03 | refs 0 | len 16
+VI> Rồi, nghe tiếp nè.
+
+### 6956 | @0x35AE14 | refs 0 | len 5
+VI> Ruộng
+
+### 6957 | @0x35AE1A | refs 0 | len 7
+VI> Vật nuôi
+
+### 6958 | @0x35AE22 | refs 0 | len 11
+VI> Mẹo hay
+
+### 6959 | @0x35AE2E | refs 0 | len 4
+VI> Thôi
+
+### 5879 | @0x35AE33 | refs 0 | len 148
+VI> Chắc chưa? Cậu
+VI> không cần phải
+VI> ngại đâu. {wait}{page}Vậy, nếu muốn nghe thêm
+VI> nữa, cứ nhấn Nút
+VI> START nha. Hiểu chưa? {wait}
+
+### 5880 | @0x35AEC8 | refs 0 | len 193
+VI> Đây là nông trại của cậu, 
+VI> thích làm gì cũng được.{wait}{page}Mà, giờ cậu nên ưu tiên
+VI> kiếm tiền đặng trang trải
+VI> cuộc sống đi.{wait}{page}Thí dụ như
+VI> lên núi kiếm đồ rồi đem
+VI> về bán.{wait}
+
+### 5881 | @0x35AF8A | refs 0 | len 187
+VI> Quen được với nông trại 
+VI> rồi thì ra ngoài thị trấn 
+VI> khám phá thử đi.{wait}{page}Chỉ cần ra khỏi 
+VI> đây rồi quẹo phải,
+VI> cậu sẽ thấy Nông trại{wait}
+VI> Yodel với Poultry thôi.{wait}{page}Vô đó coi thử đi.{wait}
+
+### 5882 | @0x35B046 | refs 0 | len 143
+VI> À, đúng rồi, tui có để lại
+VI> cái Máy Đếm Bước ở Hộp 
+VI> Đồ Nghề cho cậu á.{wait}{page}Cậu cũng muốn biết, mình
+VI> đi được bao nhiêu bước,
+VI> mà đúng không?{wait}
+
+### 5883 | @0x35B0D6 | refs 0 | len 15
+VI> Gặp lại sau nha!{wait}

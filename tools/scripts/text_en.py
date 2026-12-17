@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """text_en.py - keep the game's English text OUT of the repository, and put it back locally.
 
-  python3 tools/scripts/text_en.py strip        remove every EN> line, and every block without a translation, from text/**/*.txt
+  python3 text_en.py strip        remove every EN> line, and every block without a translation, from data/text/**/*.txt
                                   (do this before `git commit`; only the offsets and your VI> lines stay)
-  python3 tools/scripts/text_en.py fill         read baserom.gba, put the English back under every block, and add blocks for all
-                                  strings that are not in text/ yet (empty VI>) so they can be translated
-Options: --text text  --rom baserom.gba   (fill also needs text_dump.py in the same folder)
+  python3 text_en.py fill         read baserom.gba, put the English back under every block, and add blocks for all
+                                  strings that are not in data/text/ yet (empty VI>) so they can be translated
+Options: --text data/text  --rom baserom.gba   (fill also needs text_dump.py in the same folder)
 
 The build (make / vitext) reads only the "### id | @0x... " line and the VI> lines, so the ROM comes out the same
 whether the EN> lines are there or not.
@@ -78,18 +78,20 @@ def cmd_fill(a):
         subprocess.run([sys.executable, dump, '--rom', a.rom, '--out', tmp], check=True, stdout=subprocess.DEVNULL)
         meta = json.load(open(os.path.join(tmp, 'strings.json')))
     en = {m['offset']: m['en'] for m in meta}
-    known = set()
+    known, maxid = set(), 0
     for p in files(a.text):
         head, blocks = load(p)
         known |= {b['off'] for b in blocks}
+        maxid = max([maxid] + [b['id'] for b in blocks])
         save(p, head, blocks, en)
     new = [m for m in meta if m['offset'] not in known]
     if new:
         path = os.path.join(a.text, 'strings.txt')
         head, blocks = load(path) if os.path.exists(path) else (['# Strings not placed in another file yet. Write the translation on the VI> lines.'], [])
         for m in new:
-            blocks.append({'hdr': '### %04d | @0x%X | refs %d | len %d' % (m['id'], m['offset'], len(m['refs']), m['len']),
-                           'id': m['id'], 'off': m['offset'], 'vi': [], 'other': []})
+            maxid += 1                      # the dump's own numbers shift when strings are added: number new blocks after the highest one in use
+            blocks.append({'hdr': '### %04d | @0x%X | refs %d | len %d' % (maxid, m['offset'], len(m['refs']), m['len']),
+                           'id': maxid, 'off': m['offset'], 'vi': [], 'other': []})
         save(path, head, blocks, en)
     print('fill: English added to the existing blocks, %d new blocks written to %s/strings.txt' % (len(new), a.text))
 
@@ -97,7 +99,7 @@ def cmd_fill(a):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('cmd', choices=['strip', 'fill'])
-    ap.add_argument('--text', default='text')
+    ap.add_argument('--text', default='data/text')
     ap.add_argument('--rom', default='baserom.gba')
     a = ap.parse_args()
     (cmd_strip if a.cmd == 'strip' else cmd_fill)(a)

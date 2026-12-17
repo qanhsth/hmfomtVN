@@ -64,7 +64,8 @@ LDS := $(BUILD_NAME).lds
 HOSTCXX    ?= g++
 VITEXT     := tools/vitext/vitext$(EXE)
 VI_CHARMAP := data/font16/vi_wide_charmap.json
-VI_TEXT    := $(shell find text -name '*.txt' 2>/dev/null)
+VI_TEXTDIR := data/text
+VI_TEXT    := $(shell find $(VI_TEXTDIR) -name '*.txt' 2>/dev/null)
 
 C_SRCS := $(wildcard $(SRC_DIR)/*.c $(SRC_DIR)/rt/*.c)
 C_OBJS := $(C_SRCS:%.c=$(BUILD_DIR)/%.o)
@@ -104,7 +105,7 @@ $(ROM): $(VITEXT) $(VI_CHARMAP) $(VI_TEXT)
 # ROM from ELF, then the Vietnamese dialogue is patched in
 %.gba: %.elf
 	$(OBJCOPY) -O binary $< $@
-	@$(VITEXT) --text text --charmap $(VI_CHARMAP) --width 30 $@ $@
+	@$(VITEXT) --text $(VI_TEXTDIR) --charmap $(VI_CHARMAP) --width 27 --ui-width 30 --pad-ui --limit 0xF19E8-0xF2000=12 --limit 0xF04EE-0xF050A=6 $@ $@
 # %.gba: %.elf
 # 	$(OBJCOPY) -O binary $< $@
 

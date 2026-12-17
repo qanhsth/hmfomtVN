@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
 """text_dump.py - pull the English text out of baserom.gba into one editable file.
 
-  python3 tools/scripts/text_dump.py                      -> text/strings.txt  (+ text/strings.json, text/report.txt)
+  python3 text_dump.py                      -> data/text/strings.txt  (+ strings.json, report.txt there)
 
 How it finds the text: every 4-byte word in the ROM that points into the text areas is a reference; the
 place it points to is a string (it is read up to the 00 that ends it).  Real-looking sentences that nothing
 points to are listed too (marked "no refs").  Nothing in the ROM is changed.
 
-File format (text/strings.txt), one block per string, blocks separated by a blank line:
+File format (data/text/strings.txt), one block per string, blocks separated by a blank line:
 
   ### 0123 | @0x2AE372 | refs 2 | len 87
   EN> Hello, {name}!
   EN> Did you come to shop?{wait}
   VI>
 
-* @0x... is the string's position in the ROM; it is the key, so blocks can be moved to any file under text/ (see text_move.py).
+* @0x... is the string's position in the ROM; it is the key, so blocks can be moved to any file under data/text/ (see text_move.py).
 * Each EN> line is one line of the box (a CR LF pair in the ROM).  Write your translation on VI> lines in the same way.
 * An empty VI> means "not translated yet" (the English is kept).
 * Tags:  {wait}=05  {page}=0C  {name}=FF  {tab}=09   {XX}= any other single byte (hex)   {81 66}= a two-byte symbol
@@ -59,7 +59,7 @@ def texty(b):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--rom', default='baserom.gba')
-    ap.add_argument('--out', default='text')
+    ap.add_argument('--out', default='data/text')
     ap.add_argument('--range', action='append', help='extra text area as START-END in hex (adds to the built-in two)')
     a = ap.parse_args()
     ranges = list(RANGES)
@@ -98,6 +98,34 @@ def main():
                 if not inside:
                     found[off] = seg
             off = end + 1
+    # 3b. every string of every script string table (RIFF/SCR/STR).  The heuristics above miss short lines
+    #     and lines such as "What? You say" (question mark), but the game reads all of them by index.
+    nstr = 0
+    for p in range(0x2A0000, len(d) - 12, 4):
+        if d[p:p + 4] != b'RIFF' or d[p + 8:p + 12] != b'SCR ':
+            continue
+        S = struct.unpack_from('<I', d, p + 4)[0]
+        if not S or S >= 0x20000:
+            continue
+        q = next((x for x in range(p + 8, min(p + S + 16, len(d) - 12), 4) if d[x:x + 4] == b'STR '), 0)
+        if not q:
+            continue
+        sz, c = struct.unpack_from('<II', d, q + 4)
+        if sz < 4 + 4 * c or c > 4096:
+            continue
+        area, end = q + 12 + 4 * c, q + 8 + sz
+        cuts = {0} | set(struct.unpack_from('<%dI' % c, d, q + 12))
+        for x in sorted(cuts):
+            t = area + x
+            if t >= end or t in found:
+                continue
+            e = d.find(b'\x00', t, end)
+            e = end if e < 0 else e
+            if e > t and not any(u < t < u + len(found[u]) for u in found if u <= t and t - u < 4096):
+                found[t] = d[t:e]
+                nstr += 1
+    if nstr:
+        print('script string tables: %d strings added that the sentence search had missed' % nstr)
     # 4. tails: a pointer into the middle of another string
     order = sorted(found)
     items, aliases, prev_end = [], {}, -1

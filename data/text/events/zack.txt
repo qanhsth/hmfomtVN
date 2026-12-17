@@ -1,0 +1,46 @@
+### 5884 | @0x35B0E6 | refs 0 | len 117
+VI> Tên Zack. Tui phụ trách 
+VI> giao hàng cho Thị Trấn 
+VI> Mineral.{wait}{page}Để tui chỉ cậu, cách để mấy
+VI> món hàng cho tui đi giao.{wait}
+
+### 5885 | @0x35B15C | refs 0 | len 146
+VI> Đây là Thùng Giao Hàng.{wait}
+VI> Để đồ mà cậu muốn bán vô
+VI> đây, rồi tui sẽ lại lấy
+VI> vào lúc 5CH mỗi ngày.{wait}{page}Lúc đó tui sẽ 
+VI> trả tiền cho.{wait}
+
+### 5886 | @0x35B1EF | refs 0 | len 87
+VI> Mấy ngày lễ, tui
+VI> không có làm đâu nha!{wait}{page}Thì, tui cũng cần 
+VI> nghỉ ngơi mà!{wait}
+
+### 6968 | @0x35B247 | refs 0 | len 6
+VI> Rồi, vậy thôi...{wait}
+
+### 5887 | @0x35B24E | refs 0 | len 81
+VI> Cậu cũng có Chuồng Gà,
+VI> nuôi Gà, với Chuồng Bò,
+VI> nuôi Bò với Cừu.{wait}
+
+### 5888 | @0x35B2A0 | refs 0 | len 113
+VI> Cậu có thể bán bất cứ
+VI> thứ gì, rau củ hay là
+VI> đồ ở trên núi.{wait}{page}Và tất nhiên, Trứng,
+VI> Lông Cừu hoặc là Sữa luôn.{wait}
+
+### 5889 | @0x35B312 | refs 0 | len 193
+VI> Cố quá là quá cố đó!{wait}{page}Nếu mặt bắt đầu xanh lại, 
+VI> có nghĩa là cậu sắp
+VI> xỉu tới nơi rồi đó.{wait}{page}Nếu mà bị như vậy, cậu
+VI> sẽ được đưa tới Phòng Khám,
+VI> và phải nghỉ ngơi{wait}
+VI> một thời gian!{wait}
+
+### 6972 | @0x35B3D4 | refs 0 | len 38
+VI> Vậy thôi. Nhớ:
+VI> 5CH mỗi ngày!{wait}
+
+### 6972 | @0x394190 | refs 0 | len 27
+VI> Tui lấy hàng bữa nay!{wait}

@@ -1,0 +1,91 @@
+### 1472 | @0x10497C | refs 1 | len 70
+VI> {page}Ngày đầu Xuân, Lễ Tết
+VI> ở Quảng trường Bông Hồng.
+VI> Từ 6CH tới Nửa đêm{wait}
+
+### 1473 | @0x1049C4 | refs 1 | len 50
+VI> {page}Mùa Xuân, ngày 14
+VI> Lễ Tạ Ơn mùa Xuân{wait}
+
+### 1474 | @0x1049F8 | refs 1 | len 70
+VI> {page}Mùa Xuân, ngày 18
+VI> Đua Ngựa tại Quảng trường 
+VI> Bông Hồng (10SA - 6CH){wait}
+
+### 1475 | @0x104A40 | refs 1 | len 67
+VI> {page}Mùa Xuân, ngày 22
+VI> Lễ hội Nấu Ăn, Quảng trường
+VI> Bông Hồng (10SA - 6CH){wait}
+
+### 1476 | @0x104A84 | refs 1 | len 62
+VI> {page}Ngày đầu mùa Hạ
+VI> Ngày Biển, ở Biển Mineral
+VI> (10SA - 6CH){wait}
+
+### 1477 | @0x104AC4 | refs 1 | len 67
+VI> {page}Mùa Hạ, ngày 7
+VI> Lễ hội Gà, Quảng trường
+VI> Bông Hồng (10SA - 6CH){wait}
+
+### 1478 | @0x104B08 | refs 1 | len 64
+VI> {page}Mùa Hạ, ngày 20
+VI> Lễ hội Bò Sữa, Quảng trường
+VI> Bông Hồng (10SA - 6CH){wait}
+
+### 1479 | @0x104B4C | refs 1 | len 68
+VI> {page}Mùa Hạ, ngày 24
+VI> Lễ hội Pháo Bông
+VI> Biển Mineral (6CH-9CH){wait}
+
+### 1480 | @0x104B94 | refs 1 | len 63
+VI> {page}Mùa Thu, ngày 3
+VI> Lễ hội Âm Nhạc
+VI> Nhà Thờ (6CH - Nửa đêm){wait}
+
+### 1481 | @0x104BD4 | refs 1 | len 65
+VI> {page}Mùa Thu, ngày 9
+VI> Lễ hội Thu Hoạch, Quảng trường
+VI> Bông Hồng (10SA - 6CH){wait}
+
+### 1482 | @0x104C18 | refs 1 | len 58
+VI> {page}Mùa Thu, ngày 13 
+VI> Trung Thu
+VI> (6CH - Nửa đêm) {wait}
+
+### 1483 | @0x104C54 | refs 1 | len 67
+VI> {page}Mùa Thu, ngày 18
+VI> Đua Ngựa mùa Thu, Quảng
+VI> trường Bông Hồng (10SA - 6CH){wait}
+
+### 1484 | @0x104C98 | refs 1 | len 65
+VI> {page}Mùa Thu, ngày 21 
+VI> Lễ hội con Cừu, Quảng
+VI> trường Bông Hồng (10SA - 6CH){wait}
+
+### 1485 | @0x104CDC | refs 1 | len 37
+VI> {page}Mùa Thu, ngày 30
+VI> Lễ hội Bí Ngô{wait}
+
+### 1486 | @0x104D04 | refs 1 | len 34
+VI> {page}Mùa Đông, ngày 14
+VI> Lễ Tạ Ơn{wait}
+
+### 1487 | @0x104D28 | refs 1 | len 44 | tails 1
+VI> {page}Mùa Đông, ngày 24
+VI> Đêm Trăng Đẹp{wait}
+
+### 1488 | @0x104D58 | refs 1 | len 61
+VI> {page}Mùa Đông, ngày 30
+VI> Tổng Kết Cuối Năm
+VI> Lễ Tổng Kết{wait}
+
+### 1489 | @0x104D98 | refs 1 | len 29
+VI> {page}{F1}Ngày của {F0}
+VI> Đám cưới {F2}{wait}
+
+### 1490 | @0x104DB8 | refs 1 | len 35
+VI> {page}{F1}Ngày của {F0}
+VI> Kỷ niệm Ngày Cưới{wait}
+
+### 1491 | @0x104DDC | refs 1 | len 13
+VI> {page}Không có kế hoạch...{wait}

@@ -10,15 +10,21 @@
 
 build/
 *.py
+!graphics/**/*.py
+!tools/scripts/*.py
 __pycache__/
 *.png
-!latin_wide.png
-!latin.png
+!graphics/**/*.png
 *.json
+!tools/scripts/*.json
 !vi_wide_charmap.json
 *.txt
+!data/text/**/*.txt
 text_scan/
-text/strings.json
-text/report.txt
+data/text/strings.json
+data/text/report.txt
 !text_en.py
 !text_dump.py
+
+*.bin
+!data/**/*.bin
